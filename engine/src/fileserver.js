@@ -3,7 +3,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const VIDEOFORGE_DIR = '/opt/videoforge';
+const VIDEOFORGE_DIR = '/opt/videvo/engine';
 const PORT = 3001;
 
 const app = express();

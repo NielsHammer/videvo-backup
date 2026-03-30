@@ -4,17 +4,17 @@ import fs from 'fs';
 import path from 'path';
 import dotenv from 'dotenv';
 import Anthropic from '@anthropic-ai/sdk';
-dotenv.config();
+dotenv.config({ path: path.resolve('/opt/videvo/.env') });
 
 const anthropic = new Anthropic();
 
-const SUPABASE_URL = 'https://fhrznlqtnjgyzpvthyyl.supabase.co';
-const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
+const SUPABASE_URL = process.env.SUPABASE_URL;
+const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_KEY;
 const POLL_INTERVAL = 30000;
 const MAX_CONCURRENT_JOBS = 2; // max simultaneous video renders to protect VPS memory
 let activeJobs = 0;
 const STUCK_INTERVAL = 30 * 60 * 1000;
-const VIDEOFORGE_DIR = '/opt/videoforge';
+const VIDEOFORGE_DIR = '/opt/videvo/engine';
 const OUTPUT_DIR = path.join(VIDEOFORGE_DIR, 'output');
 const OUTPUT_BASE = path.join(VIDEOFORGE_DIR, 'output');
 
@@ -189,7 +189,7 @@ async function regenerateThumbnail(order) {
       { cwd: VIDEOFORGE_DIR, encoding: 'utf8', maxBuffer: 50 * 1024 * 1024, timeout: 600000 }
     );
 
-    const baseUrl = `https://files.tubeautomate.com/output/${outputDirName}`;
+    const baseUrl = `http://157.180.124.232:3001/output/${outputDirName}`;
     const thumbUrl = fs.existsSync(thumbFile) ? `${baseUrl}/thumbnail.png?t=${Date.now()}` : null;
 
     await supabase.from('orders').update({
@@ -349,12 +349,12 @@ async function processOrder(order) {
 
     await generateUploadGuide(topic, outputPath);
 
-    const baseUrl = `https://files.tubeautomate.com/output/${outputDirName}`;
+    const baseUrl = `http://157.180.124.232:3001/output/${outputDirName}`;
     const thumbUrl = fs.existsSync(thumbFile) ? `${baseUrl}/thumbnail.png` : null;
 
     const expiresAt = new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString();
     await supabase.from('orders').update({
-      status: 'review',
+      status: 'delivered',
       video_url: `${baseUrl}/final.mp4`,
       thumbnail_url: thumbUrl,
       output_dir: outputDirName,

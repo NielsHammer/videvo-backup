@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const ASSET_CACHE_DIR = '/opt/videoforge/asset-cache';
+const ASSET_CACHE_DIR = '/opt/videvo/engine/asset-cache';
 
 // Ensure cache dir exists
 fs.mkdirSync(ASSET_CACHE_DIR, { recursive: true });

@@ -140,7 +140,7 @@ ${textIssues.length > 0
 
   const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 
-  const reviewPrompt = `You are reviewing a faceless YouTube video for TubeAutomate. Paying customers get these videos for $150 each. Your job is to catch every quality issue before delivery.
+  const reviewPrompt = `You are reviewing a faceless YouTube video for Videvo. Paying customers get these videos for $150 each. Your job is to catch every quality issue before delivery.
 
 ${storyboardContext}
 

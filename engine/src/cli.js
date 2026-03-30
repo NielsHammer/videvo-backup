@@ -10,7 +10,7 @@ const program = new Command();
 
 program
   .name('videoforge')
-  .description('Script-to-video pipeline for TubeAutomate')
+  .description('Script-to-video pipeline for Videvo')
   .version('23.0.0');
 
 program

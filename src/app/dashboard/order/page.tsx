@@ -154,10 +154,12 @@ export default function OrderPage() {
     const v = VOICES.find((x) => x.id === voice);
     const { error: e } = await supabase.from("orders").insert({
       user_id: user.id, topic, niche, tone,
+      voice: v?.voiceId || null,
+      voice_id: v?.voiceId || null,
+      voice_name: v?.name || "Auto",
       video_length: String(effectiveCredits * 10) + " minutes",
-      voice_id: v?.voiceId || null, voice_name: v?.name || "Auto",
       key_points: keyPoints || null,
-      cta_text: ctaText || null,
+      cta: ctaText || null,
       background_theme: backgroundTheme || null,
       custom_script: customScript || null,
       credits_used: effectiveCredits,

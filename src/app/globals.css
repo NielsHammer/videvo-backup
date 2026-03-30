@@ -91,6 +91,12 @@ body {
   animation: dash-enter .5s cubic-bezier(.16,1,.3,1) both;
 }
 
+/* Banner glow for implementation call */
+@keyframes banner-glow {
+  0%,100% { box-shadow: 0 0 15px -4px rgba(245,158,11,.1); }
+  50%     { box-shadow: 0 0 35px -4px rgba(245,158,11,.25), 0 0 60px -8px rgba(245,158,11,.1); }
+}
+
 /* CTA pulse for empty state */
 @keyframes cta-pulse {
   0%,100% { box-shadow: 0 0 20px -4px rgba(139,92,246,.3), 0 0 0 1px rgba(139,92,246,.3); }

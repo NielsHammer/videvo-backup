@@ -95,7 +95,7 @@ export default function DashboardShell({
 
   return (
     <div className="flex min-h-screen bg-[#0A0A0F] font-sans text-white">
-      {/* Animated background — shared with landing page */}
+      {/* Animated background */}
       <div className="fixed inset-0 pointer-events-none z-0">
         <div className="absolute" style={{ inset: "-80px", animation: "grid-drift 28s linear infinite" }}>
           <div className="absolute inset-0" style={{
@@ -145,7 +145,7 @@ export default function DashboardShell({
           >
             <div className="flex items-center justify-between">
               <div className="flex items-baseline gap-1.5">
-                <span className="text-[12px] font-medium text-violet-300/60">
+                <span className="text-[12px] font-medium" style={{ color: "rgba(255,255,255,.55)" }}>
                   Videos
                 </span>
                 <span className="text-[16px] font-bold tabular-nums text-white">
@@ -154,7 +154,7 @@ export default function DashboardShell({
               </div>
               <Link
                 href="/pricing"
-                className="text-[11px] font-semibold text-amber-400/80 transition-colors hover:text-amber-300"
+                className="text-[11px] font-semibold text-amber-400 transition-colors hover:text-amber-300"
               >
                 Get more
               </Link>
@@ -173,14 +173,13 @@ export default function DashboardShell({
                 className={`group relative flex items-center gap-2.5 rounded-lg px-2.5 py-[8px] text-[13px] font-medium transition-all duration-200 ${
                   active
                     ? "text-white"
-                    : "text-white/35 hover:text-white/70"
+                    : "text-white/50 hover:text-white/80"
                 }`}
                 style={active ? {
                   background: "rgba(139,92,246,.1)",
                   boxShadow: "0 0 20px -4px rgba(139,92,246,.15)",
                 } : {}}
               >
-                {/* Hover glow */}
                 {!active && (
                   <span
                     className="absolute inset-0 rounded-lg opacity-0 transition-opacity duration-200 group-hover:opacity-100"
@@ -204,7 +203,7 @@ export default function DashboardShell({
           {isAdmin && (
             <Link
               href="/admin"
-              className="group relative mt-4 flex items-center gap-2.5 rounded-lg px-2.5 py-[8px] text-[13px] font-medium text-white/25 transition-all duration-200 hover:text-white/50"
+              className="group relative mt-4 flex items-center gap-2.5 rounded-lg px-2.5 py-[8px] text-[13px] font-medium text-white/40 transition-all duration-200 hover:text-white/65"
             >
               <span className="absolute inset-0 rounded-lg opacity-0 transition-opacity duration-200 group-hover:opacity-100" style={{ background: "rgba(139,92,246,.04)" }} />
               <svg className="relative shrink-0" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -229,13 +228,14 @@ export default function DashboardShell({
               {initials}
             </div>
             <div className="min-w-0 flex-1">
-              <div className="truncate text-[13px] font-medium text-white/60">
+              <div className="truncate text-[13px] font-medium" style={{ color: "rgba(255,255,255,.7)" }}>
                 {name || "Account"}
               </div>
             </div>
             <button
               onClick={handleSignOut}
-              className="shrink-0 rounded-md px-2 py-1 text-[11px] font-medium text-white/20 transition-all duration-200 hover:bg-white/[0.04] hover:text-white/40"
+              className="shrink-0 rounded-md px-2 py-1 text-[11px] font-medium transition-all duration-200 hover:bg-white/[0.04]"
+              style={{ color: "rgba(255,255,255,.35)" }}
             >
               Sign out
             </button>
@@ -245,7 +245,7 @@ export default function DashboardShell({
 
       {/* Main area */}
       <div className="relative z-10 flex min-w-0 flex-1 flex-col">
-        {/* Top bar — glassmorphism */}
+        {/* Top bar */}
         <header
           className="flex h-14 shrink-0 items-center justify-between px-8"
           style={{
@@ -254,7 +254,7 @@ export default function DashboardShell({
             borderBottom: "1px solid rgba(139,92,246,.06)",
           }}
         >
-          <div /> {/* spacer */}
+          <div />
           <Link
             href="/dashboard/order"
             className="group relative flex items-center gap-2 rounded-lg px-4 py-[7px] text-[13px] font-semibold text-white no-underline transition-all duration-300"
@@ -271,7 +271,7 @@ export default function DashboardShell({
           </Link>
         </header>
 
-        {/* Content with page transition */}
+        {/* Content */}
         <main className="flex-1 overflow-y-auto px-8 py-8">
           <div className="dash-enter mx-auto w-full max-w-[1100px]">{children}</div>
         </main>

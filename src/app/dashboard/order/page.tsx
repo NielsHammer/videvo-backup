@@ -8,8 +8,8 @@ import Link from "next/link";
 function Tip({ text }: { text: string }) {
   return (
     <span className="tooltip-trigger relative ml-1 inline-flex items-center cursor-help">
-      <span className="w-4 h-4 rounded-full bg-white/[0.06] text-[10px] text-slate-500 inline-flex items-center justify-center font-bold">?</span>
-      <span className="tooltip-box absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-[220px] p-2.5 rounded-lg bg-[#1a1f35] border border-white/[0.1] text-[11px] text-slate-300 leading-relaxed z-50 shadow-xl">{text}</span>
+      <span className="w-4 h-4 rounded-full bg-white/[0.06] text-[10px] text-white/50 inline-flex items-center justify-center font-bold">?</span>
+      <span className="tooltip-box absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-[220px] p-2.5 rounded-lg bg-[#1a1f35] border border-white/[0.1] text-[11px] text-white/70 leading-relaxed z-50 shadow-xl">{text}</span>
     </span>
   );
 }
@@ -177,8 +177,8 @@ export default function OrderPage() {
         <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500/10 border border-emerald-500/20">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
         </div>
-        <h2 className="text-xl font-semibold text-slate-100 mb-1.5">Video Queued</h2>
-        <p className="text-sm text-slate-500 mb-6">Your video is being generated. Check back soon.</p>
+        <h2 className="text-xl font-semibold text-white mb-1.5">Video Queued</h2>
+        <p className="text-sm text-white/50 mb-6">Your video is being generated. Check back soon.</p>
         <button onClick={() => router.push("/dashboard")} className="px-6 py-2.5 rounded-lg text-sm font-medium bg-violet-600 hover:bg-violet-500 text-white transition-colors cursor-pointer">Back to Dashboard</button>
       </div>
     </div>
@@ -191,18 +191,18 @@ export default function OrderPage() {
         <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-violet-500/10 border border-violet-500/20">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
         </div>
-        <h2 className="text-xl font-semibold text-slate-100 mb-1.5">No Videos Available</h2>
-        <p className="text-sm text-slate-500 mb-6">Subscribe or top up to generate videos.</p>
+        <h2 className="text-xl font-semibold text-white mb-1.5">No Videos Available</h2>
+        <p className="text-sm text-white/50 mb-6">Subscribe or top up to generate videos.</p>
         <div className="flex gap-3 justify-center">
           <Link href="/pricing" className="px-6 py-2.5 rounded-lg text-sm font-medium bg-violet-600 hover:bg-violet-500 text-white transition-colors">View Plans</Link>
-          <button onClick={() => router.push("/dashboard")} className="px-5 py-2.5 rounded-lg text-sm font-medium text-slate-400 border border-white/[0.08] hover:border-white/[0.12] transition-colors cursor-pointer">Back</button>
+          <button onClick={() => router.push("/dashboard")} className="px-5 py-2.5 rounded-lg text-sm font-medium text-white/60 border border-white/[0.08] hover:border-white/[0.12] transition-colors cursor-pointer">Back</button>
         </div>
       </div>
     </div>
   );
 
   /* ── Loading state ─────────────────────────────────────────── */
-  if (availableCredits === null) return <div className="text-slate-500 py-20 text-center text-sm">Loading...</div>;
+  if (availableCredits === null) return <div className="text-white/50 py-20 text-center text-sm">Loading...</div>;
 
   const maxCredits = Math.min(availableCredits, 6);
   const lengths = [1,2,3,4,5,6].filter(n => n <= maxCredits).map(n => ({ n, label: n * 10 + " min" }));
@@ -215,8 +215,8 @@ export default function OrderPage() {
     <div>
       {/* ── Header ─────────────────────────────────────────────── */}
       <div className="flex items-center justify-between mb-8">
-        <h1 className="text-xl font-semibold text-slate-100">Generate a New Video</h1>
-        <div className="flex items-center gap-2 text-sm text-slate-500">
+        <h1 className="text-xl font-semibold text-white">Generate a New Video</h1>
+        <div className="flex items-center gap-2 text-sm text-white/50">
           <span>{availableCredits} video{availableCredits !== 1 ? "s" : ""} available</span>
         </div>
       </div>
@@ -232,12 +232,12 @@ export default function OrderPage() {
       <div className="max-w-[700px]">
         {/* ── Video Topic ──────────────────────────────────────── */}
         <fieldset className="mb-5">
-          <label className="block text-xs font-medium text-slate-400 mb-1.5">
+          <label className="block text-xs font-medium text-white/60 mb-1.5">
             Video Topic <span className="text-red-400">*</span>
             <Tip text="What is the video about? Be specific. Example: Why 90% of people will never be rich" />
           </label>
           <input
-            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-slate-200 placeholder-slate-600 outline-none focus:border-violet-500/50 transition-colors"
+            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-white/85 placeholder-white/30 outline-none focus:border-violet-500/50 transition-colors"
             value={topic}
             onChange={(e) => setTopic(e.target.value)}
             placeholder="e.g. Why Most People Stay Broke"
@@ -247,36 +247,36 @@ export default function OrderPage() {
         {/* ── Niche + Tone ─────────────────────────────────────── */}
         <div className="grid grid-cols-2 gap-4 mb-5">
           <fieldset>
-            <label className="block text-xs font-medium text-slate-400 mb-1.5">
+            <label className="block text-xs font-medium text-white/60 mb-1.5">
               Channel Niche <span className="text-red-400">*</span>
               <Tip text="Describe your channel so we can match the video style. Example: Finance tips for millennials" />
             </label>
             <input
-              className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-slate-200 placeholder-slate-600 outline-none focus:border-violet-500/50 transition-colors"
+              className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-white/85 placeholder-white/30 outline-none focus:border-violet-500/50 transition-colors"
               value={niche}
               onChange={(e) => setNiche(e.target.value)}
               placeholder="e.g. Finance tips for millennials"
             />
           </fieldset>
           <fieldset>
-            <label className="block text-xs font-medium text-slate-400 mb-1.5">
+            <label className="block text-xs font-medium text-white/60 mb-1.5">
               Tone <span className="text-red-400">*</span>
               <Tip text="The mood of the narration." />
             </label>
             <select
-              className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-slate-200 outline-none focus:border-violet-500/50 appearance-none cursor-pointer transition-colors"
+              className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-white/85 outline-none focus:border-violet-500/50 appearance-none cursor-pointer transition-colors"
               value={tone}
               onChange={(e) => setTone(e.target.value)}
             >
-              <option value="" className="bg-[#111118] text-slate-500">Select tone...</option>
-              {TONES.map((t) => <option key={t} value={t} className="bg-[#111118] text-slate-200">{t}</option>)}
+              <option value="" className="bg-[#111118] text-white/50">Select tone...</option>
+              {TONES.map((t) => <option key={t} value={t} className="bg-[#111118] text-white/85">{t}</option>)}
             </select>
           </fieldset>
         </div>
 
         {/* ── Video Length ──────────────────────────────────────── */}
         <fieldset className="mb-5">
-          <label className="block text-xs font-medium text-slate-400 mb-2">
+          <label className="block text-xs font-medium text-white/60 mb-2">
             Video Length
             <Tip text="1 credit = approximately 10 minutes of video." />
           </label>
@@ -289,24 +289,24 @@ export default function OrderPage() {
                   "px-4 py-2 rounded-full text-sm font-medium transition-all cursor-pointer " +
                   (credits === l.n
                     ? "bg-violet-500/15 text-violet-400 border border-violet-500/40"
-                    : "text-slate-400 border border-white/[0.08] hover:border-white/[0.14]")
+                    : "text-white/60 border border-white/[0.08] hover:border-white/[0.14]")
                 }
               >
                 {l.label}
               </button>
             ))}
           </div>
-          {credits > 1 && <p className="text-xs text-slate-500 mt-2">Uses {credits} credits for a ~{credits * 10} minute video</p>}
+          {credits > 1 && <p className="text-xs text-white/50 mt-2">Uses {credits} credits for a ~{credits * 10} minute video</p>}
         </fieldset>
 
         {/* ── Key Points ───────────────────────────────────────── */}
         <fieldset className="mb-5">
-          <label className="block text-xs font-medium text-slate-400 mb-1.5">
+          <label className="block text-xs font-medium text-white/60 mb-1.5">
             Key Points
             <Tip text="Optional. Add specific facts, angles, or talking points you want included." />
           </label>
           <textarea
-            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-slate-200 placeholder-slate-600 outline-none focus:border-violet-500/50 transition-colors min-h-[72px] resize-y"
+            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-white/85 placeholder-white/30 outline-none focus:border-violet-500/50 transition-colors min-h-[72px] resize-y"
             value={keyPoints}
             onChange={(e) => setKeyPoints(e.target.value)}
             placeholder="Optional: specific facts or angles..."
@@ -315,32 +315,32 @@ export default function OrderPage() {
 
         {/* ── Call to Action ───────────────────────────────────── */}
         <fieldset className="mb-5">
-          <label className="block text-xs font-medium text-slate-400 mb-1.5">
+          <label className="block text-xs font-medium text-white/60 mb-1.5">
             Call to Action
             <Tip text="Optional. Your exact CTA wording -- e.g. 'subscribe and hit the bell'." />
           </label>
           <input
-            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-slate-200 placeholder-slate-600 outline-none focus:border-violet-500/50 transition-colors"
+            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-white/85 placeholder-white/30 outline-none focus:border-violet-500/50 transition-colors"
             value={ctaText}
             onChange={(e) => setCtaText(e.target.value)}
             placeholder="e.g. Subscribe and hit the bell icon"
           />
-          {ctaText && <p className="text-xs text-slate-600 mt-1.5">Your CTA will appear near the start and at the end of the video.</p>}
+          {ctaText && <p className="text-xs text-white/40 mt-1.5">Your CTA will appear near the start and at the end of the video.</p>}
         </fieldset>
 
         {/* ── Background Style ─────────────────────────────────── */}
         <fieldset className="mb-6">
-          <label className="block text-xs font-medium text-slate-400 mb-1.5">
+          <label className="block text-xs font-medium text-white/60 mb-1.5">
             Background Style
             <Tip text="Optional. Leave on Auto-detect and we'll pick the best match." />
           </label>
           <select
-            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-slate-200 outline-none focus:border-violet-500/50 appearance-none cursor-pointer transition-colors"
+            className="w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border border-white/[0.08] text-sm text-white/85 outline-none focus:border-violet-500/50 appearance-none cursor-pointer transition-colors"
             value={backgroundTheme}
             onChange={(e) => setBackgroundTheme(e.target.value)}
           >
             {BACKGROUND_THEMES.map((t) => (
-              <option key={t.value} value={t.value} className="bg-[#111118] text-slate-200">{t.label}</option>
+              <option key={t.value} value={t.value} className="bg-[#111118] text-white/85">{t.label}</option>
             ))}
           </select>
         </fieldset>
@@ -348,7 +348,7 @@ export default function OrderPage() {
         {/* ── Own Script toggle ────────────────────────────────── */}
         <div className="mb-6">
           <div className="flex items-center gap-3 mb-2">
-            <label className="text-xs font-medium text-slate-400">
+            <label className="text-xs font-medium text-white/60">
               Own Script
               <Tip text="Toggle on to provide your own script instead of AI-generated." />
             </label>
@@ -369,7 +369,7 @@ export default function OrderPage() {
             <div>
               <textarea
                 className={
-                  "w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border text-sm text-slate-200 placeholder-slate-600 outline-none focus:border-violet-500/50 transition-colors min-h-[120px] resize-y font-mono text-xs mt-1 " +
+                  "w-full px-3.5 py-2.5 rounded-lg bg-white/[0.03] border text-sm text-white/85 placeholder-white/30 outline-none focus:border-violet-500/50 transition-colors min-h-[120px] resize-y font-mono text-xs mt-1 " +
                   (scriptOverLimit ? "border-red-500/50" : "border-white/[0.08]")
                 }
                 value={customScript}
@@ -378,13 +378,13 @@ export default function OrderPage() {
               />
               <div className="mt-2 space-y-1.5">
                 <div className="flex items-center justify-between text-xs">
-                  <div className="flex items-center gap-3 text-slate-500">
+                  <div className="flex items-center gap-3 text-white/50">
                     <span>{scriptWords.toLocaleString()} words</span>
-                    <span className="text-slate-700">|</span>
+                    <span className="text-white/30">|</span>
                     <span>{scriptLength.toLocaleString()} / {maxChars.toLocaleString()} chars</span>
-                    {estMinutes > 0 && (<><span className="text-slate-700">|</span><span>~{estMinutes} min</span></>)}
+                    {estMinutes > 0 && (<><span className="text-white/30">|</span><span>~{estMinutes} min</span></>)}
                   </div>
-                  <span className={"font-medium " + (scriptOverLimit ? "text-red-400" : "text-slate-500")}>
+                  <span className={"font-medium " + (scriptOverLimit ? "text-red-400" : "text-white/50")}>
                     {credits} credit{credits > 1 ? "s" : ""} max: {maxChars.toLocaleString()} chars
                   </span>
                 </div>
@@ -402,7 +402,7 @@ export default function OrderPage() {
                   </p>
                 )}
                 {!scriptOverLimit && scriptLength > 0 && (
-                  <p className="text-xs text-slate-600">{(maxChars - scriptLength).toLocaleString()} characters remaining</p>
+                  <p className="text-xs text-white/40">{(maxChars - scriptLength).toLocaleString()} characters remaining</p>
                 )}
               </div>
             </div>
@@ -414,14 +414,14 @@ export default function OrderPage() {
 
         {/* ── Voice Picker ─────────────────────────────────────── */}
         <div className="mb-8">
-          <label className="block text-xs font-medium text-slate-400 mb-1">
+          <label className="block text-xs font-medium text-white/60 mb-1">
             Narrator <span className="text-red-400">*</span>
             <Tip text="Select the voice for your video. Click the play button to preview each voice." />
           </label>
-          <p className="text-xs text-slate-600 mb-4">Click the play button on each voice to hear a preview</p>
+          <p className="text-xs text-white/40 mb-4">Click the play button on each voice to hear a preview</p>
 
           {/* Male narrators */}
-          <div className="text-[10px] font-semibold text-slate-600 uppercase tracking-wider mb-2">Male</div>
+          <div className="text-[10px] font-semibold text-white/40 uppercase tracking-wider mb-2">Male</div>
           <div className="grid grid-cols-4 gap-2 mb-5">
             {maleVoices.map((v) => {
               const isPlaying = playingVoice === v.id;
@@ -438,13 +438,13 @@ export default function OrderPage() {
                   }
                 >
                   <div className="flex items-center justify-between mb-0.5">
-                    <span className={"text-xs font-semibold " + (isSelected ? "text-violet-400" : "text-slate-300")}>{v.name}</span>
+                    <span className={"text-xs font-semibold " + (isSelected ? "text-violet-400" : "text-white/70")}>{v.name}</span>
                     {VOICE_SAMPLES[v.id] && (
                       <span
                         onClick={(e) => playVoiceSample(v.id, e)}
                         className={
                           "flex items-center justify-center w-5 h-5 rounded-full shrink-0 cursor-pointer transition-colors " +
-                          (isPlaying ? "bg-violet-500 text-white" : "bg-white/[0.06] text-slate-500 hover:bg-white/[0.1]")
+                          (isPlaying ? "bg-violet-500 text-white" : "bg-white/[0.06] text-white/50 hover:bg-white/[0.1]")
                         }
                         title="Preview voice"
                       >
@@ -456,7 +456,7 @@ export default function OrderPage() {
                       </span>
                     )}
                   </div>
-                  <div className="text-[10px] text-slate-600 truncate">{v.style}</div>
+                  <div className="text-[10px] text-white/40 truncate">{v.style}</div>
                   {isPlaying && <div className="absolute bottom-0 left-2 right-2 h-0.5 rounded-full bg-violet-500" />}
                 </button>
               );
@@ -464,7 +464,7 @@ export default function OrderPage() {
           </div>
 
           {/* Female narrators */}
-          <div className="text-[10px] font-semibold text-slate-600 uppercase tracking-wider mb-2">Female</div>
+          <div className="text-[10px] font-semibold text-white/40 uppercase tracking-wider mb-2">Female</div>
           <div className="grid grid-cols-4 gap-2">
             {femaleVoices.map((v) => {
               const isPlaying = playingVoice === v.id;
@@ -481,13 +481,13 @@ export default function OrderPage() {
                   }
                 >
                   <div className="flex items-center justify-between mb-0.5">
-                    <span className={"text-xs font-semibold " + (isSelected ? "text-violet-400" : "text-slate-300")}>{v.name}</span>
+                    <span className={"text-xs font-semibold " + (isSelected ? "text-violet-400" : "text-white/70")}>{v.name}</span>
                     {VOICE_SAMPLES[v.id] && (
                       <span
                         onClick={(e) => playVoiceSample(v.id, e)}
                         className={
                           "flex items-center justify-center w-5 h-5 rounded-full shrink-0 cursor-pointer transition-colors " +
-                          (isPlaying ? "bg-violet-500 text-white" : "bg-white/[0.06] text-slate-500 hover:bg-white/[0.1]")
+                          (isPlaying ? "bg-violet-500 text-white" : "bg-white/[0.06] text-white/50 hover:bg-white/[0.1]")
                         }
                         title="Preview voice"
                       >
@@ -499,7 +499,7 @@ export default function OrderPage() {
                       </span>
                     )}
                   </div>
-                  <div className="text-[10px] text-slate-600 truncate">{v.style}</div>
+                  <div className="text-[10px] text-white/40 truncate">{v.style}</div>
                   {isPlaying && <div className="absolute bottom-0 left-2 right-2 h-0.5 rounded-full bg-violet-500" />}
                 </button>
               );
@@ -520,7 +520,7 @@ export default function OrderPage() {
           </button>
           <button
             onClick={() => router.push("/dashboard")}
-            className="px-5 py-2.5 rounded-lg text-sm font-medium text-slate-400 border border-white/[0.08] hover:border-white/[0.12] transition-colors cursor-pointer"
+            className="px-5 py-2.5 rounded-lg text-sm font-medium text-white/60 border border-white/[0.08] hover:border-white/[0.12] transition-colors cursor-pointer"
           >
             Cancel
           </button>

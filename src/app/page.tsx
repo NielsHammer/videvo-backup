@@ -29,31 +29,51 @@ export default function LandingPage() {
   return (
     <div className="min-h-screen text-zinc-100 overflow-x-hidden">
 
-      {/* ══════════ FULL-PAGE ANIMATED GRID BACKGROUND ══════════ */}
+      {/* ══════════ FULL-PAGE ANIMATED BACKGROUND ══════════ */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        {/* Animated line grid — moves slowly and glows */}
-        <div className="absolute inset-[-60px] opacity-100" style={{ animation: "grid-move 20s linear infinite" }}>
+        {/* Layer 1: Primary grid — drifts diagonally, breathes */}
+        <div className="absolute inset-[-80px]" style={{ animation: "grid-drift 25s linear infinite" }}>
           <div className="absolute inset-0" style={{
             backgroundImage:
-              "linear-gradient(rgba(124,58,237,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(124,58,237,0.06) 1px, transparent 1px)",
+              "linear-gradient(rgba(124,58,237,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(124,58,237,0.07) 1px, transparent 1px)",
             backgroundSize: "60px 60px",
-            animation: "grid-glow 8s ease-in-out infinite",
+            animation: "grid-breathe 6s ease-in-out infinite",
           }} />
         </div>
-        {/* Aurora blobs */}
-        <div className="absolute top-[-25%] left-[15%] w-[1000px] h-[1000px] rounded-full opacity-[0.08]"
-          style={{ background: "radial-gradient(ellipse, #7c3aed, transparent 65%)", animation: "aurora 22s ease-in-out infinite" }} />
-        <div className="absolute top-[30%] right-[-10%] w-[800px] h-[800px] rounded-full opacity-[0.06]"
-          style={{ background: "radial-gradient(ellipse, #6d28d9, transparent 65%)", animation: "aurora2 28s ease-in-out infinite" }} />
-        <div className="absolute bottom-[-15%] left-[25%] w-[700px] h-[700px] rounded-full opacity-[0.04]"
-          style={{ background: "radial-gradient(ellipse, #4f46e5, transparent 65%)", animation: "aurora 19s ease-in-out infinite reverse" }} />
-        {/* Subtle warm accent */}
-        <div className="absolute top-[60%] left-[-5%] w-[500px] h-[500px] rounded-full opacity-[0.03]"
-          style={{ background: "radial-gradient(ellipse, #f59e0b, transparent 65%)", animation: "aurora2 24s ease-in-out infinite" }} />
-        {/* Top gradient fade for depth */}
-        <div className="absolute top-0 left-0 right-0 h-[60vh] bg-gradient-to-b from-[rgba(124,58,237,0.03)] to-transparent" />
-        {/* Bottom fade to solid */}
-        <div className="absolute bottom-0 left-0 right-0 h-[30vh] bg-gradient-to-t from-[#09090b] to-transparent" />
+        {/* Layer 2: Secondary grid — slightly offset, different speed */}
+        <div className="absolute inset-[-80px]" style={{ animation: "grid-drift-2 35s linear infinite" }}>
+          <div className="absolute inset-0" style={{
+            backgroundImage:
+              "linear-gradient(rgba(79,70,229,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(79,70,229,0.04) 1px, transparent 1px)",
+            backgroundSize: "60px 60px",
+            backgroundPosition: "30px 30px",
+            animation: "grid-breathe-2 9s ease-in-out infinite",
+          }} />
+        </div>
+        {/* Layer 3: Dot intersections — glowing crosshairs */}
+        <div className="absolute inset-0" style={{
+          backgroundImage: "radial-gradient(circle 2px at center, rgba(139,92,246,0.2) 0%, transparent 100%)",
+          backgroundSize: "60px 60px",
+          animation: "crosshair-pulse 8s ease-in-out infinite",
+        }} />
+
+        {/* Aurora blobs — 5 blobs, richer colors, more movement */}
+        <div className="absolute top-[-20%] left-[10%] w-[1100px] h-[1100px] rounded-full opacity-[0.09]"
+          style={{ background: "radial-gradient(ellipse, #7c3aed, transparent 60%)", animation: "aurora-1 26s ease-in-out infinite" }} />
+        <div className="absolute top-[25%] right-[-12%] w-[900px] h-[900px] rounded-full opacity-[0.07]"
+          style={{ background: "radial-gradient(ellipse, #6d28d9, transparent 60%)", animation: "aurora-2 32s ease-in-out infinite" }} />
+        <div className="absolute bottom-[-10%] left-[20%] w-[800px] h-[800px] rounded-full opacity-[0.05]"
+          style={{ background: "radial-gradient(ellipse, #4f46e5, transparent 60%)", animation: "aurora-3 22s ease-in-out infinite" }} />
+        <div className="absolute top-[55%] left-[-8%] w-[600px] h-[600px] rounded-full opacity-[0.035]"
+          style={{ background: "radial-gradient(ellipse, #a78bfa, transparent 60%)", animation: "aurora-1 30s ease-in-out infinite reverse" }} />
+        <div className="absolute top-[10%] right-[20%] w-[400px] h-[400px] rounded-full opacity-[0.025]"
+          style={{ background: "radial-gradient(ellipse, #f59e0b, transparent 60%)", animation: "aurora-2 20s ease-in-out infinite" }} />
+
+        {/* Depth gradients */}
+        <div className="absolute top-0 left-0 right-0 h-[50vh] bg-gradient-to-b from-[rgba(124,58,237,0.04)] to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-[20vh] bg-gradient-to-t from-[#09090b] to-transparent" />
+        {/* Vignette */}
+        <div className="absolute inset-0" style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(9,9,11,0.6) 100%)" }} />
       </div>
 
       {/* ══════════ NAV ══════════ */}
@@ -75,13 +95,14 @@ export default function LandingPage() {
 
       {/* ══════════ HERO ══════════ */}
       <section className="relative z-10 max-w-[1000px] mx-auto px-6 pt-24 md:pt-32 pb-10 text-center">
-        {/* Bloom glow behind headline */}
-        <div className="absolute top-[15%] left-1/2 -translate-x-1/2 w-[600px] h-[300px] rounded-full bg-violet-500/[0.06] blur-[100px] pointer-events-none" />
+        {/* Bloom glow behind headline — large, layered */}
+        <div className="absolute top-[10%] left-1/2 -translate-x-1/2 w-[800px] h-[400px] rounded-full bg-violet-600/[0.07] blur-[120px] pointer-events-none" />
+        <div className="absolute top-[20%] left-1/2 -translate-x-1/2 w-[400px] h-[200px] rounded-full bg-violet-400/[0.05] blur-[80px] pointer-events-none" />
 
         {/* Badge */}
-        <div className="ani inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/[0.1] border border-violet-500/25 mb-8">
+        <div className="ani inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-violet-500/[0.1] border border-violet-500/25 mb-8 backdrop-blur-sm">
           <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-pulse" />
-          <span className="text-[12px] font-semibold text-violet-300 tracking-wide">Now in public beta</span>
+          <span className="text-[12px] font-semibold text-violet-300 tracking-wide">The premium AI video engine</span>
         </div>
 
         {/* Word-by-word animated headline */}
@@ -103,7 +124,7 @@ export default function LandingPage() {
         </h1>
 
         <p className="ani-2 text-[17px] md:text-[19px] text-zinc-400 max-w-[540px] mx-auto mb-10 leading-relaxed tracking-[-0.01em]">
-          Type a topic. Our AI writes the script, generates narration, creates visuals, burns subtitles, and designs the thumbnail. You just upload.
+          The most advanced AI video engine available. Type a topic — get a fully produced, publish-ready YouTube video. Script, narration, visuals, subtitles, thumbnail. All done.
         </p>
 
         <div className="ani-3 flex items-center justify-center gap-3 mb-20">
@@ -199,10 +220,10 @@ export default function LandingPage() {
               <span className="text-[11px] font-semibold text-violet-400 tracking-wide uppercase">Pricing</span>
             </div>
             <h2 className="text-3xl md:text-[42px] font-[900] tracking-[-0.03em] text-white mb-4 leading-tight">
-              Start generating today
+              Choose your plan
             </h2>
-            <p className="text-zinc-400 text-[15px] max-w-[420px] mx-auto">
-              Monthly credits that stack. Cancel anytime. Every plan includes the full production pipeline.
+            <p className="text-zinc-400 text-[15px] max-w-[460px] mx-auto">
+              Every plan unlocks the full production engine — AI scripting, 20+ premium voices, cinematic visuals, and auto thumbnails. Credits stack monthly.
             </p>
           </div>
 
@@ -304,7 +325,7 @@ export default function LandingPage() {
             <h2 className="text-3xl md:text-[42px] font-[900] tracking-[-0.03em] text-white mb-4 leading-tight">
               Three steps. One video.
             </h2>
-            <p className="text-zinc-400 text-[15px]">From idea to upload-ready in under 45 minutes.</p>
+            <p className="text-zinc-400 text-[15px]">From concept to publish-ready in minutes. No freelancers. No editing. No compromise.</p>
           </div>
 
           <div className="relative">
@@ -379,7 +400,7 @@ export default function LandingPage() {
             <h2 className="text-3xl md:text-[42px] font-[900] tracking-[-0.03em] text-white mb-4 leading-tight">
               Everything your video needs
             </h2>
-            <p className="text-zinc-400 text-[15px]">Every component of a professional YouTube video, fully automated.</p>
+            <p className="text-zinc-400 text-[15px]">Production-grade quality. Every component automated. Nothing templated.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -423,13 +444,13 @@ export default function LandingPage() {
       {/* ══════════ FINAL CTA ══════════ */}
       <Reveal>
         <section className="relative z-10 py-32 text-center">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] rounded-full bg-violet-500/[0.05] blur-[100px] pointer-events-none" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] rounded-full bg-violet-500/[0.06] blur-[120px] pointer-events-none" />
           <div className="relative max-w-[600px] mx-auto px-6">
             <h2 className="text-3xl md:text-5xl font-[900] tracking-[-0.04em] text-white mb-5 leading-[1.05]">
               Stop editing.<br />
-              <span className="text-zinc-500">Start publishing.</span>
+              <span className="text-zinc-500">Start scaling.</span>
             </h2>
-            <p className="text-zinc-400 mb-10 text-[15px]">Your next video is one prompt away.</p>
+            <p className="text-zinc-400 mb-10 text-[15px] max-w-[400px] mx-auto">One prompt. One video. Zero compromise on quality. Your next channel starts here.</p>
             <Link href="/login" className="group relative inline-flex items-center gap-2 px-8 py-3.5 rounded-xl text-[14px] font-semibold text-white transition-all duration-300 overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-violet-600 to-violet-500 transition-all duration-300 group-hover:from-violet-500 group-hover:to-violet-400" />
               <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style={{boxShadow:"0 0 48px rgba(139,92,246,0.4)"}} />

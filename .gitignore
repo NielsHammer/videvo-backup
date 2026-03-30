@@ -1,16 +1,37 @@
+# dependencies
 node_modules/
-output/
+engine/node_modules/
+
+# next.js
+/.next/
+/out/
+/build
+
+# env files
 .env
+.env*.local
+
+# credentials
 google-credentials.json
 
-# Generated scripts (auto-created by pipeline, not source code)
-scripts/*.txt
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
 
-# Patch/fix scripts (one-time use, never commit)
-*.cjs
-fix-*.js
+# debug
+npm-debug.log*
+yarn-debug.log*
 
-# Temp files from pipeline
-src/**/_chunk_*.mp3
-src/**/_concat_list*.txt
-asset-cache/
+# vercel
+.vercel
+
+# engine artifacts
+engine/output/
+engine/asset-cache/
+engine/scripts/*.txt
+engine/*.cjs
+engine/fix-*.js
+engine/src/**/_chunk_*.mp3
+engine/src/**/_concat_list*.txt

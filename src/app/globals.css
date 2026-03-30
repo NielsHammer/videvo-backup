@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg: #0A0A0F;
+  --bg-card: #111118;
+  --border: rgba(124,58,237,0.2);
+  --primary: #7C3AED;
+  --primary-hover: #6D28D9;
+  --accent: #F59E0B;
+  --accent-hover: #D97706;
+}
+
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: #f1f5f9; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(124,58,237,0.3); border-radius: 3px; }
+
+input[type=range] { -webkit-appearance: none; appearance: none; background: transparent; cursor: pointer; }
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
+  background: linear-gradient(135deg, #7C3AED, #4F46E5);
+  border: 3px solid #0A0A0F; cursor: pointer;
+  box-shadow: 0 0 20px rgba(124,58,237,0.5); margin-top: -7px;
+}
+input[type=range]::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: rgba(255,255,255,0.06); }
+input[type=range]::-moz-range-thumb {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: linear-gradient(135deg, #7C3AED, #4F46E5);
+  border: 3px solid #0A0A0F; box-shadow: 0 0 20px rgba(124,58,237,0.5);
+}
+input[type=range]::-moz-range-track { height: 8px; border-radius: 4px; background: rgba(255,255,255,0.06); }
+
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes pulse-glow { 0%,100% { opacity: 1; } 50% { opacity: 0.7; } }
+@keyframes gradient-x { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+
+.float { animation: float 3s ease-in-out infinite; }
+.pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+.gradient-x { background-size: 200% 200%; animation: gradient-x 6s ease infinite; }
+.fade-up { animation: fade-up 0.6s ease-out forwards; }
+.shimmer { background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.05) 50%, transparent 100%); background-size: 200% 100%; animation: shimmer 2s infinite; }
+
+.tooltip-trigger:hover .tooltip-box { opacity: 1; visibility: visible; transform: translateY(0); }
+.tooltip-box { opacity: 0; visibility: hidden; transform: translateY(4px); transition: all 0.2s ease; }

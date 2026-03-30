@@ -191,8 +191,8 @@ export default function OrderPage() {
         <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-violet-500/10 border border-violet-500/20">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
         </div>
-        <h2 className="text-xl font-semibold text-slate-100 mb-1.5">No Credits Available</h2>
-        <p className="text-sm text-slate-500 mb-6">Subscribe or top up credits to generate videos.</p>
+        <h2 className="text-xl font-semibold text-slate-100 mb-1.5">No Videos Available</h2>
+        <p className="text-sm text-slate-500 mb-6">Subscribe or top up to generate videos.</p>
         <div className="flex gap-3 justify-center">
           <Link href="/pricing" className="px-6 py-2.5 rounded-lg text-sm font-medium bg-violet-600 hover:bg-violet-500 text-white transition-colors">View Plans</Link>
           <button onClick={() => router.push("/dashboard")} className="px-5 py-2.5 rounded-lg text-sm font-medium text-slate-400 border border-white/[0.08] hover:border-white/[0.12] transition-colors cursor-pointer">Back</button>
@@ -217,7 +217,7 @@ export default function OrderPage() {
       <div className="flex items-center justify-between mb-8">
         <h1 className="text-xl font-semibold text-slate-100">Generate a New Video</h1>
         <div className="flex items-center gap-2 text-sm text-slate-500">
-          <span>{availableCredits} credit{availableCredits !== 1 ? "s" : ""} available</span>
+          <span>{availableCredits} video{availableCredits !== 1 ? "s" : ""} available</span>
         </div>
       </div>
 

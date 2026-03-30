@@ -82,5 +82,26 @@ body {
   100% { left: calc(100% - 8px); }
 }
 
+/* Dashboard entrance */
+@keyframes dash-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.dash-enter {
+  animation: dash-enter .5s cubic-bezier(.16,1,.3,1) both;
+}
+
+/* CTA pulse for empty state */
+@keyframes cta-pulse {
+  0%,100% { box-shadow: 0 0 20px -4px rgba(139,92,246,.3), 0 0 0 1px rgba(139,92,246,.3); }
+  50%     { box-shadow: 0 0 40px -4px rgba(139,92,246,.5), 0 0 0 1px rgba(139,92,246,.5), 0 0 60px -8px rgba(139,92,246,.2); }
+}
+
+/* Orbiting dot for empty state illustration */
+@keyframes orbit {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
 .tooltip-trigger:hover .tooltip-box { opacity: 1; visibility: visible; transform: translateY(0); }
 .tooltip-box { opacity: 0; visibility: hidden; transform: translateY(4px); transition: all .15s ease; }

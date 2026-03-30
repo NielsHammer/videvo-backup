@@ -59,7 +59,8 @@
       "Bash(pm2 list:*)",
       "Bash(pm2 start:*)",
       "Bash(pm2 save:*)",
-      "Bash(npx next:*)"
+      "Bash(npx next:*)",
+      "Bash(xxd)"
     ]
   }
 }

@@ -41,19 +41,106 @@ const BACKGROUND_THEMES = [
 
 const CHARS_PER_CREDIT = 7500;
 
-function VoiceCard({ v, selected, playing, onSelect, onPlay }: { v: any; selected: boolean; playing: boolean; onSelect: () => void; onPlay: (e: React.MouseEvent) => void }) {
+// Each voice gets a unique avatar: gradient colors + facial expression via SVG
+const VOICE_AVATARS: Record<string, { gradient: string; face: string; emoji: string }> = {
+  matt_par:     { gradient: "linear-gradient(135deg, #F59E0B, #D97706)", face: "confident", emoji: "🔥" },
+  heisenberg:   { gradient: "linear-gradient(135deg, #1E40AF, #1E3A5F)", face: "serious", emoji: "🎩" },
+  charles:      { gradient: "linear-gradient(135deg, #7C3AED, #5B21B6)", face: "grin", emoji: "⚡" },
+  frank:        { gradient: "linear-gradient(135deg, #92400E, #78350F)", face: "wise", emoji: "🧠" },
+  archer:       { gradient: "linear-gradient(135deg, #065F46, #064E3B)", face: "smooth", emoji: "📖" },
+  brian_nguyen: { gradient: "linear-gradient(135deg, #0E7490, #155E75)", face: "calm", emoji: "🧘" },
+  drew:         { gradient: "linear-gradient(135deg, #EA580C, #C2410C)", face: "grin", emoji: "🍕" },
+  aaron:        { gradient: "linear-gradient(135deg, #2563EB, #1D4ED8)", face: "sharp", emoji: "🤖" },
+  daniel:       { gradient: "linear-gradient(135deg, #0891B2, #0E7490)", face: "calm", emoji: "📚" },
+  carters_edge: { gradient: "linear-gradient(135deg, #991B1B, #7F1D1D)", face: "tough", emoji: "💪" },
+  casey:        { gradient: "linear-gradient(135deg, #DC2626, #B91C1C)", face: "grin", emoji: "🎙️" },
+  australian:   { gradient: "linear-gradient(135deg, #059669, #047857)", face: "calm", emoji: "🦘" },
+  frederick:    { gradient: "linear-gradient(135deg, #4338CA, #3730A3)", face: "serious", emoji: "🎓" },
+  ray:          { gradient: "linear-gradient(135deg, #374151, #1F2937)", face: "creepy", emoji: "👻" },
+  christina:    { gradient: "linear-gradient(135deg, #DB2777, #BE185D)", face: "bright", emoji: "✨" },
+  tanya:        { gradient: "linear-gradient(135deg, #E11D48, #BE123C)", face: "grin", emoji: "🎬" },
+  belle:        { gradient: "linear-gradient(135deg, #D946EF, #A21CAF)", face: "warm", emoji: "💜" },
+  casey_female: { gradient: "linear-gradient(135deg, #6366F1, #4F46E5)", face: "bright", emoji: "🎯" },
+};
+
+// Simple SVG face expressions
+function AvatarFace({ expression, size = 36 }: { expression: string; size?: number }) {
+  const s = size;
+  const cx = s / 2, cy = s / 2;
+  // Eye positions
+  const el = cx - s * 0.15, er = cx + s * 0.15, ey = cy - s * 0.05;
+  const eSize = s * 0.04;
+
+  const faces: Record<string, React.ReactNode> = {
+    confident: <>
+      <circle cx={el} cy={ey} r={eSize * 1.2} fill="white" />
+      <circle cx={er} cy={ey} r={eSize * 1.2} fill="white" />
+      <path d={`M${cx - s * 0.12} ${cy + s * 0.1} Q${cx} ${cy + s * 0.2} ${cx + s * 0.12} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" />
+    </>,
+    serious: <>
+      <line x1={el - eSize} y1={ey} x2={el + eSize * 1.5} y2={ey} stroke="white" strokeWidth={s * 0.03} strokeLinecap="round" />
+      <line x1={er - eSize * 1.5} y1={ey} x2={er + eSize} y2={ey} stroke="white" strokeWidth={s * 0.03} strokeLinecap="round" />
+      <line x1={cx - s * 0.08} y1={cy + s * 0.12} x2={cx + s * 0.08} y2={cy + s * 0.12} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
+    </>,
+    grin: <>
+      <circle cx={el} cy={ey} r={eSize} fill="white" />
+      <circle cx={er} cy={ey} r={eSize} fill="white" />
+      <path d={`M${cx - s * 0.14} ${cy + s * 0.06} Q${cx} ${cy + s * 0.22} ${cx + s * 0.14} ${cy + s * 0.06}`} stroke="white" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" />
+    </>,
+    wise: <>
+      <circle cx={el} cy={ey} r={eSize * 0.8} fill="white" />
+      <circle cx={er} cy={ey} r={eSize * 0.8} fill="white" />
+      <path d={`M${cx - s * 0.1} ${cy + s * 0.1} Q${cx} ${cy + s * 0.16} ${cx + s * 0.1} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+      <line x1={el - eSize * 2} y1={ey - eSize * 2} x2={el + eSize * 2} y2={ey - eSize * 1.5} stroke="white" strokeWidth={s * 0.02} strokeLinecap="round" />
+      <line x1={er - eSize * 2} y1={ey - eSize * 1.5} x2={er + eSize * 2} y2={ey - eSize * 2} stroke="white" strokeWidth={s * 0.02} strokeLinecap="round" />
+    </>,
+    smooth: <>
+      <path d={`M${el - eSize} ${ey} Q${el} ${ey - eSize * 2} ${el + eSize} ${ey}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+      <path d={`M${er - eSize} ${ey} Q${er} ${ey - eSize * 2} ${er + eSize} ${ey}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+      <path d={`M${cx - s * 0.1} ${cy + s * 0.1} Q${cx} ${cy + s * 0.16} ${cx + s * 0.1} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+    </>,
+    calm: <>
+      <line x1={el - eSize} y1={ey} x2={el + eSize} y2={ey} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
+      <line x1={er - eSize} y1={ey} x2={er + eSize} y2={ey} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
+      <path d={`M${cx - s * 0.08} ${cy + s * 0.1} Q${cx} ${cy + s * 0.15} ${cx + s * 0.08} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+    </>,
+    sharp: <>
+      <circle cx={el} cy={ey} r={eSize} fill="white" />
+      <circle cx={er} cy={ey} r={eSize} fill="white" />
+      <circle cx={el} cy={ey} r={eSize * 0.4} fill="rgba(0,0,0,.4)" />
+      <circle cx={er} cy={ey} r={eSize * 0.4} fill="rgba(0,0,0,.4)" />
+      <line x1={cx - s * 0.06} y1={cy + s * 0.12} x2={cx + s * 0.06} y2={cy + s * 0.11} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
+    </>,
+    tough: <>
+      <line x1={el - eSize * 2} y1={ey - eSize * 2.5} x2={el + eSize} y2={ey - eSize} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
+      <line x1={er - eSize} y1={ey - eSize} x2={er + eSize * 2} y2={ey - eSize * 2.5} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
+      <circle cx={el} cy={ey} r={eSize * 0.9} fill="white" />
+      <circle cx={er} cy={ey} r={eSize * 0.9} fill="white" />
+      <line x1={cx - s * 0.1} y1={cy + s * 0.12} x2={cx + s * 0.1} y2={cy + s * 0.12} stroke="white" strokeWidth={s * 0.03} strokeLinecap="round" />
+    </>,
+    creepy: <>
+      <circle cx={el} cy={ey} r={eSize * 1.4} fill="white" opacity="0.8" />
+      <circle cx={er} cy={ey} r={eSize * 1.4} fill="white" opacity="0.8" />
+      <circle cx={el} cy={ey} r={eSize * 0.5} fill="rgba(0,0,0,.5)" />
+      <circle cx={er} cy={ey} r={eSize * 0.5} fill="rgba(0,0,0,.5)" />
+      <path d={`M${cx - s * 0.1} ${cy + s * 0.12} Q${cx} ${cy + s * 0.08} ${cx + s * 0.1} ${cy + s * 0.12}`} stroke="white" strokeWidth={s * 0.02} fill="none" strokeLinecap="round" />
+    </>,
+    bright: <>
+      <path d={`M${el - eSize} ${ey + eSize * 0.5} Q${el} ${ey - eSize * 2} ${el + eSize} ${ey + eSize * 0.5}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+      <path d={`M${er - eSize} ${ey + eSize * 0.5} Q${er} ${ey - eSize * 2} ${er + eSize} ${ey + eSize * 0.5}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+      <path d={`M${cx - s * 0.12} ${cy + s * 0.06} Q${cx} ${cy + s * 0.2} ${cx + s * 0.12} ${cy + s * 0.06}`} stroke="white" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" />
+    </>,
+    warm: <>
+      <circle cx={el} cy={ey} r={eSize * 0.9} fill="white" />
+      <circle cx={er} cy={ey} r={eSize * 0.9} fill="white" />
+      <path d={`M${cx - s * 0.1} ${cy + s * 0.08} Q${cx} ${cy + s * 0.17} ${cx + s * 0.1} ${cy + s * 0.08}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
+    </>,
+  };
+
   return (
-    <button onClick={onSelect} className="relative rounded-xl text-left transition-all duration-200 cursor-pointer group" style={selected ? { background: "rgba(139,92,246,.08)", border: "2px solid rgba(139,92,246,.5)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "11px" } : { background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.06)", padding: "12px" }}>
-      <div className="flex items-start justify-between gap-2 mb-1">
-        <span className={"text-[13px] font-semibold leading-tight " + (selected ? "text-violet-400" : "text-white/75 group-hover:text-white/90")}>{v.name}</span>
-        <span onClick={onPlay} className={"flex items-center justify-center w-6 h-6 rounded-full shrink-0 cursor-pointer transition-all " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.05] text-white/40 hover:bg-white/[0.1] hover:text-white/60")}>
-          {playing ? <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
-        </span>
-      </div>
-      <div className="text-[11px] text-white/40 leading-snug">{v.style}</div>
-      <div className="text-[10px] text-white/25 mt-1">{v.accent}</div>
-      {playing && <div className="absolute bottom-0 left-3 right-3 h-[2px] rounded-full bg-violet-500" style={{ boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />}
-    </button>
+    <svg width={s} height={s} viewBox={`0 0 ${s} ${s}`} fill="none">
+      {faces[expression] || faces.calm}
+    </svg>
   );
 }
 
@@ -286,37 +373,100 @@ export default function OrderPage() {
         )}
       </div>
 
-      {/* ═══ VOICE SELECTION — FULL WIDTH ═══ */}
+      {/* ═══ VOICE SELECTION ═══ */}
       <div className="a1 glass-card p-6 mb-6">
-        <div className="flex items-center justify-between mb-5">
+        <div className="flex items-center justify-between mb-6">
           <div>
-            <h3 className="text-[14px] font-bold text-white/90">Choose your narrator</h3>
-            <p className="text-[12px] text-white/40 mt-0.5">Click a card to select, hit play to preview the voice</p>
+            <h3 className="text-[15px] font-bold text-white">Who should narrate your video?</h3>
+            <p className="text-[12px] text-white/40 mt-0.5">Each voice has its own personality. Hit play to hear them.</p>
           </div>
-          {voice && (
-            <div className="px-3 py-1.5 rounded-lg text-[12px] font-semibold text-violet-400" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.15)" }}>
-              Selected: {VOICES.find(v => v.id === voice)?.name}
-            </div>
-          )}
+          {voice && (() => {
+            const sv = VOICES.find(v => v.id === voice);
+            const av = VOICE_AVATARS[voice];
+            return sv && av ? (
+              <div className="flex items-center gap-2.5 px-3 py-1.5 rounded-lg" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.15)" }}>
+                <div className="w-5 h-5 rounded-full flex items-center justify-center" style={{ background: av.gradient }}>
+                  <AvatarFace expression={av.face} size={20} />
+                </div>
+                <span className="text-[12px] font-semibold text-violet-400">{sv.name}</span>
+              </div>
+            ) : null;
+          })()}
         </div>
 
-        {/* Male narrators — full width 4-col */}
-        <div className="text-[10px] font-bold text-white/45 uppercase tracking-wider mb-2.5">Male Narrators</div>
-        <div className="grid grid-cols-4 gap-2.5 mb-5">
-          {maleVoices.map(v => (
-            <VoiceCard key={v.id} v={v} selected={voice === v.id} playing={playingVoice === v.id} onSelect={() => setVoice(voice === v.id ? "" : v.id)} onPlay={(e) => playVoiceSample(v.id, e)} />
-          ))}
+        {/* Male narrators */}
+        <div className="text-[10px] font-bold text-white/50 uppercase tracking-wider mb-3 flex items-center gap-2">
+          <span>Male Narrators</span>
+          <div className="flex-1 h-px" style={{ background: "rgba(255,255,255,.06)" }} />
+        </div>
+        <div className="grid grid-cols-4 gap-3 mb-6">
+          {maleVoices.map(v => {
+            const sel = voice === v.id;
+            const playing = playingVoice === v.id;
+            const av = VOICE_AVATARS[v.id] || { gradient: "linear-gradient(135deg, #6B7280, #4B5563)", face: "calm", emoji: "🎤" };
+            return (
+              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className="group relative rounded-xl text-left transition-all duration-250 cursor-pointer overflow-hidden" style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 24px -4px rgba(139,92,246,.2)", padding: "11px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "12px" }}>
+                <div className="flex items-center gap-2.5 mb-2">
+                  {/* Avatar */}
+                  <div className={"shrink-0 rounded-full flex items-center justify-center transition-transform duration-200 " + (sel ? "scale-110" : "group-hover:scale-105")} style={{ width: 36, height: 36, background: av.gradient, boxShadow: sel ? `0 0 12px -2px rgba(139,92,246,.3)` : "none" }}>
+                    <AvatarFace expression={av.face} size={36} />
+                  </div>
+                  {/* Play button */}
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-1.5">
+                      <span className={"text-[13px] font-semibold truncate " + (sel ? "text-violet-400" : "text-white/80 group-hover:text-white")}>{v.name}</span>
+                      {v.id === "matt_par" && <span className="text-[9px] px-1.5 py-0.5 rounded font-bold" style={{ background: "rgba(245,158,11,.12)", color: "#FBBF24", border: "1px solid rgba(245,158,11,.15)" }}>TOP</span>}
+                    </div>
+                    <div className="text-[10px] text-white/35 truncate">{v.accent}</div>
+                  </div>
+                  <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-7 h-7 rounded-full shrink-0 cursor-pointer transition-all duration-200 " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.04] text-white/30 hover:bg-white/[0.08] hover:text-white/60 group-hover:bg-white/[0.06]")}>
+                    {playing ? <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
+                  </span>
+                </div>
+                <div className="text-[11px] text-white/35 leading-snug">{v.style}</div>
+                {/* Playing indicator */}
+                {playing && (
+                  <div className="absolute bottom-0 left-0 right-0 h-[2px]" style={{ background: "linear-gradient(90deg, transparent, #8b5cf6, transparent)", boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />
+                )}
+              </button>
+            );
+          })}
         </div>
 
-        {/* Female narrators — full width 4-col */}
-        <div className="text-[10px] font-bold text-white/45 uppercase tracking-wider mb-2.5">Female Narrators</div>
-        <div className="grid grid-cols-4 gap-2.5">
-          {femaleVoices.map(v => (
-            <VoiceCard key={v.id} v={v} selected={voice === v.id} playing={playingVoice === v.id} onSelect={() => setVoice(voice === v.id ? "" : v.id)} onPlay={(e) => playVoiceSample(v.id, e)} />
-          ))}
+        {/* Female narrators */}
+        <div className="text-[10px] font-bold text-white/50 uppercase tracking-wider mb-3 flex items-center gap-2">
+          <span>Female Narrators</span>
+          <div className="flex-1 h-px" style={{ background: "rgba(255,255,255,.06)" }} />
+        </div>
+        <div className="grid grid-cols-4 gap-3">
+          {femaleVoices.map(v => {
+            const sel = voice === v.id;
+            const playing = playingVoice === v.id;
+            const av = VOICE_AVATARS[v.id] || { gradient: "linear-gradient(135deg, #6B7280, #4B5563)", face: "calm", emoji: "🎤" };
+            return (
+              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className="group relative rounded-xl text-left transition-all duration-250 cursor-pointer overflow-hidden" style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 24px -4px rgba(139,92,246,.2)", padding: "11px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "12px" }}>
+                <div className="flex items-center gap-2.5 mb-2">
+                  <div className={"shrink-0 rounded-full flex items-center justify-center transition-transform duration-200 " + (sel ? "scale-110" : "group-hover:scale-105")} style={{ width: 36, height: 36, background: av.gradient, boxShadow: sel ? `0 0 12px -2px rgba(139,92,246,.3)` : "none" }}>
+                    <AvatarFace expression={av.face} size={36} />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <span className={"text-[13px] font-semibold truncate block " + (sel ? "text-violet-400" : "text-white/80 group-hover:text-white")}>{v.name}</span>
+                    <div className="text-[10px] text-white/35 truncate">{v.accent}</div>
+                  </div>
+                  <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-7 h-7 rounded-full shrink-0 cursor-pointer transition-all duration-200 " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.04] text-white/30 hover:bg-white/[0.08] hover:text-white/60 group-hover:bg-white/[0.06]")}>
+                    {playing ? <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
+                  </span>
+                </div>
+                <div className="text-[11px] text-white/35 leading-snug">{v.style}</div>
+                {playing && (
+                  <div className="absolute bottom-0 left-0 right-0 h-[2px]" style={{ background: "linear-gradient(90deg, transparent, #8b5cf6, transparent)", boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />
+                )}
+              </button>
+            );
+          })}
         </div>
 
-        {!voice && <p className="text-[12px] text-amber-400/70 mt-4">Please select a narrator to continue</p>}
+        {!voice && <p className="text-[12px] text-amber-400/70 mt-5">Select a narrator to continue</p>}
       </div>
 
       {/* ═══ GENERATE ═══ */}

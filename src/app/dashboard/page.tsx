@@ -124,7 +124,7 @@ export default function DashboardPage() {
         >
           <div
             className="relative rounded-xl px-7 py-6 flex items-center gap-6 overflow-hidden"
-            style={{ background: "rgba(10,10,15,.75)", backdropFilter: "blur(12px)" }}
+            style={{ background: "rgba(14,14,20,.8)" }}
           >
             {/* Icon */}
             <div
@@ -180,7 +180,7 @@ export default function DashboardPage() {
         >
           <div
             className="relative rounded-xl px-6 py-5 overflow-hidden"
-            style={{ background: "rgba(10,10,15,.82)", backdropFilter: "blur(12px)" }}
+            style={{ background: "rgba(14,14,20,.85)" }}
           >
             <div className="flex items-center gap-5">
               {/* Icon */}
@@ -271,7 +271,7 @@ export default function DashboardPage() {
               />
               <div
                 className="relative rounded-xl px-5 py-5 h-full"
-                style={{ background: "rgba(10,10,15,.7)", backdropFilter: "blur(8px)" }}
+                style={{ background: "rgba(14,14,20,.75)" }}
               >
                 <div className="text-[11px] font-semibold uppercase tracking-wider mb-3" style={{ color: "rgba(255,255,255,.8)" }}>
                   {label}
@@ -318,7 +318,7 @@ export default function DashboardPage() {
           >
             <div
               className="relative rounded-xl py-20 px-6 text-center overflow-hidden"
-              style={{ background: "rgba(10,10,15,.8)" }}
+              style={{ background: "rgba(14,14,20,.8)" }}
             >
               {/* Animated illustration */}
               <div className="relative mx-auto mb-8 w-24 h-24">

@@ -1,7 +1,7 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { SUBSCRIPTION_TIERS } from "@/lib/constants";
+import { SUBSCRIPTION_TIERS, ROI_DATA } from "@/lib/constants";
 
 function Rv({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   const r = useRef<HTMLDivElement>(null);
@@ -114,7 +114,7 @@ export default function LandingPage() {
           <p className="text-[11px] font-semibold text-violet-400 uppercase tracking-widest mb-4">Pricing</p>
           <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-4">Choose your plan</h2>
           <p className="text-zinc-400 text-[15px] max-w-[460px] mx-auto leading-relaxed">
-            Every plan includes the full engine — AI scripting, 20+ voices, cinematic visuals, thumbnails. Credits renew monthly and stack.
+            Every plan includes the full engine — AI scripting, 20+ voices, cinematic visuals, thumbnails, and a free 1-on-1 strategy session. Videos renew monthly.
           </p>
         </div>
 
@@ -126,7 +126,7 @@ export default function LandingPage() {
               <div className="absolute top-1 w-4 h-4 rounded-full bg-white transition-all duration-300" style={{ left: annual ? 24 : 4 }} />
             </button>
             <span className={`text-[13px] font-medium transition-colors duration-200 ${annual ? "text-white" : "text-zinc-500"}`}>Annual</span>
-            <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full transition-all duration-200 ${annual ? "opacity-100 text-emerald-400" : "opacity-0"}`} style={annual ? { background: "rgba(16,185,129,.1)", border: "1px solid rgba(16,185,129,.2)" } : {}}>-17%</span>
+            <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full transition-all duration-200 ${annual ? "opacity-100 text-emerald-400" : "opacity-0"}`} style={annual ? { background: "rgba(16,185,129,.1)", border: "1px solid rgba(16,185,129,.2)" } : {}}>Save ~17%</span>
           </div>
         </div>
 
@@ -147,38 +147,50 @@ export default function LandingPage() {
                     </div>
                   )}
 
-                  <div className="text-[11px] font-semibold text-zinc-500 uppercase tracking-widest mb-5 mt-1">{t.name}</div>
+                  <div className="text-[11px] font-semibold text-zinc-500 uppercase tracking-widest mb-4 mt-1">{t.name}</div>
 
+                  {/* Price */}
                   <div className="flex items-baseline gap-1.5 mb-1">
                     {annual && <span className="text-[15px] text-zinc-600 line-through">${t.price}</span>}
                     <span className="text-[42px] font-black text-white tracking-tighter" style={{ lineHeight: 1 }}>${price}</span>
                     <span className="text-[13px] text-zinc-500">/mo</span>
                   </div>
-                  <p className="text-[13px] text-zinc-400 mb-6">{t.credits} credits per month</p>
+                  <p className="text-[14px] text-zinc-400 mb-5">{t.videos} videos per month</p>
 
-                  {/* First month deal */}
-                  <div className="relative rounded-xl overflow-hidden mb-6" style={{ border: "1px solid rgba(245,158,11,.2)" }}>
-                    <div className="absolute inset-0" style={{ background: "linear-gradient(to right, rgba(245,158,11,.07), rgba(245,158,11,.03))" }} />
+                  {/* First month deal — THE MOST PROMINENT THING */}
+                  <div className="relative rounded-xl overflow-hidden mb-5" style={{ border: "1px solid rgba(245,158,11,.25)" }}>
+                    <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(245,158,11,.1), rgba(245,158,11,.04))" }} />
                     <div className="absolute inset-0 overflow-hidden rounded-xl">
-                      <div className="absolute top-0 h-full" style={{ width: "30%", background: "linear-gradient(to right, transparent, rgba(245,158,11,.06), transparent)", animation: "sweep 4s ease-in-out infinite" }} />
+                      <div className="absolute top-0 h-full" style={{ width: "30%", background: "linear-gradient(to right, transparent, rgba(245,158,11,.08), transparent)", animation: "sweep 4s ease-in-out infinite" }} />
                     </div>
-                    <div className="relative px-4 py-3">
-                      <div className="flex items-baseline gap-2 mb-0.5">
-                        <span className="text-zinc-500 text-[13px] line-through">${t.price}</span>
-                        <span className="text-amber-400 text-[24px] font-black tracking-tight">${t.firstMonthPrice}</span>
-                        <span className="text-amber-400/60 text-[12px]">first month</span>
+                    <div className="relative px-4 py-4">
+                      <div className="text-[10px] font-bold text-amber-400/70 uppercase tracking-widest mb-2">First month deal</div>
+                      <div className="flex items-baseline gap-2 mb-1.5">
+                        <span className="text-zinc-500 text-[15px] line-through">${t.price}</span>
+                        <span className="text-amber-400 text-[32px] font-black tracking-tight" style={{ lineHeight: 1 }}>${t.firstMonthPrice}</span>
                       </div>
-                      <div className="text-[12px] text-amber-400 font-bold">+ {t.firstMonthBonus} bonus credits FREE</div>
+                      <div className="text-[13px] text-amber-400 font-bold mb-1">
+                        + {t.firstMonthBonus} bonus videos FREE
+                      </div>
+                      <div className="text-[12px] text-amber-400/60">
+                        = {t.firstMonthTotal} videos your first month
+                      </div>
                     </div>
                   </div>
 
-                  <Link href="/login" className="block text-center py-3 rounded-xl text-[13px] font-semibold transition-all duration-200 mb-5 no-underline" style={pop ? {
+                  {/* Strategy session */}
+                  <div className="flex items-center gap-2 mb-5 px-1">
+                    <svg className="w-3.5 h-3.5 text-violet-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
+                    <span className="text-[12px] text-zinc-400">Free 1-on-1 strategy session <span className="text-zinc-500">($297 value)</span></span>
+                  </div>
+
+                  <Link href="/login" className="block text-center py-3 rounded-xl text-[13px] font-semibold transition-all duration-200 mb-4 no-underline" style={pop ? {
                     background: "#8b5cf6", color: "white", boxShadow: "0 4px 20px rgba(139,92,246,.2)"
                   } : {
                     border: "1px solid rgba(255,255,255,.08)", color: "#a1a1aa", background: "rgba(255,255,255,.02)"
                   }}>Get started</Link>
 
-                  <div className="text-[12px] text-zinc-500">Top-up: <span className="text-zinc-400 font-medium">${t.topUpPerCredit}/credit</span></div>
+                  <div className="text-[12px] text-zinc-500">Top-up: <span className="text-zinc-400 font-medium">${t.topUp}/video</span></div>
                 </div>
               </div>
             );
@@ -186,12 +198,78 @@ export default function LandingPage() {
         </div>
 
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-2.5 text-[13px] text-zinc-400">
-          {["AI script & voiceover","1080p 30fps render","Karaoke subtitles","AI thumbnail","10-day file hosting","All 20+ voices"].map(x=>(
+          {["AI script & voiceover","1080p 30fps render","Karaoke subtitles","AI thumbnail","10-day file hosting","All 20+ voices","Cancel anytime"].map(x=>(
             <div key={x} className="flex items-center gap-1.5">
               <svg className="w-3.5 h-3.5 text-violet-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
               {x}
             </div>
           ))}
+        </div>
+      </section>
+      </Rv>
+
+      {/* ═══ ROI SECTION ═══ */}
+      <Rv>
+      <section className="relative z-10 max-w-[1000px] mx-auto px-6 py-28">
+        <div className="text-center mb-14">
+          <p className="text-[11px] font-semibold text-violet-400 uppercase tracking-widest mb-4">Return on Investment</p>
+          <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white mb-4">Each video pays for itself</h2>
+          <p className="text-zinc-400 text-[15px] max-w-[500px] mx-auto leading-relaxed">
+            At an average YouTube RPM of $10 per 1,000 views, each video only needs about 1,600 views to cover its cost. Most faceless channels get 5,000–50,000 views per video.
+          </p>
+        </div>
+
+        {/* ROI cards */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+          {ROI_DATA.map((r) => {
+            const profitAt10k = Math.round((10000 / 1000) * 10 * r.videos - r.price);
+            return (
+              <div key={r.tier} className="rounded-2xl p-6 transition-all duration-300" style={{ border: "1px solid rgba(255,255,255,.06)", background: "rgba(255,255,255,.02)" }}>
+                <div className="text-[11px] font-semibold text-zinc-500 uppercase tracking-widest mb-4">{r.tier}</div>
+
+                {/* Break-even bar */}
+                <div className="mb-4">
+                  <div className="flex items-baseline justify-between mb-2">
+                    <span className="text-[12px] text-zinc-500">Break-even point</span>
+                    <span className="text-[13px] font-bold text-white">{r.viewsPerVideo.toLocaleString()} views</span>
+                  </div>
+                  <div className="h-2 rounded-full overflow-hidden" style={{ background: "rgba(255,255,255,.04)" }}>
+                    <div className="h-full rounded-full" style={{
+                      width: `${Math.min((r.viewsPerVideo / 5000) * 100, 100)}%`,
+                      background: "linear-gradient(90deg, #8b5cf6, #a78bfa)",
+                    }} />
+                  </div>
+                  <div className="flex justify-between mt-1.5">
+                    <span className="text-[10px] text-zinc-600">0</span>
+                    <span className="text-[10px] text-zinc-600">5,000 views/video</span>
+                  </div>
+                </div>
+
+                {/* Profit scenario */}
+                <div className="rounded-lg p-3" style={{ background: "rgba(16,185,129,.06)", border: "1px solid rgba(16,185,129,.12)" }}>
+                  <div className="text-[11px] text-zinc-500 mb-1">At 10,000 views/video</div>
+                  <div className="flex items-baseline gap-1.5">
+                    <span className="text-[22px] font-black text-emerald-400 tracking-tight" style={{ lineHeight: 1 }}>${profitAt10k.toLocaleString()}</span>
+                    <span className="text-[12px] text-emerald-400/60">profit/mo</span>
+                  </div>
+                  <div className="text-[11px] text-zinc-500 mt-1">from ${r.price} invested</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Key insight */}
+        <div className="max-w-[700px] mx-auto rounded-2xl p-8 text-center" style={{ border: "1px solid rgba(139,92,246,.12)", background: "rgba(139,92,246,.03)" }}>
+          <div className="text-[28px] md:text-[36px] font-black text-white tracking-tight mb-3" style={{ lineHeight: 1.1 }}>
+            ~1,600 views per video.
+          </div>
+          <div className="text-[15px] text-zinc-400 leading-relaxed max-w-[480px] mx-auto mb-4">
+            That&apos;s all it takes to break even on any plan. Everything after that is pure profit — and YouTube videos keep earning views for months, even years. Passive income that compounds.
+          </div>
+          <div className="text-[13px] text-zinc-500">
+            The average faceless channel gets <span className="text-white font-semibold">5,000–50,000 views</span> per video.
+          </div>
         </div>
       </section>
       </Rv>

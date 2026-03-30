@@ -24,12 +24,19 @@ export const VOICES = [
 
 export const TONES = ["Professional", "Entertaining", "Dramatic", "Casual", "Mysterious", "Motivational", "Humorous"];
 
-// Videvo subscription credit system
-// Monthly: Starter $97/3cr, Creator $197/7cr, Growth $347/15cr, Studio $597/35cr
-// First month 50% off + bonus credits
+// Videvo subscription tiers
+// "videos" everywhere on frontend, "credits" internally
 export const SUBSCRIPTION_TIERS = [
-  { id: "starter",  name: "Starter",  credits: 3,  price: 97,  annualPrice: 80,  firstMonthPrice: 49,  firstMonthBonus: 3,  topUpPerCredit: 35, whopUrl: "" },
-  { id: "creator",  name: "Creator",  credits: 7,  price: 197, annualPrice: 164, firstMonthPrice: 99,  firstMonthBonus: 5,  topUpPerCredit: 30, whopUrl: "" },
-  { id: "growth",   name: "Growth",   credits: 15, price: 347, annualPrice: 289, firstMonthPrice: 174, firstMonthBonus: 8,  topUpPerCredit: 27, whopUrl: "" },
-  { id: "studio",   name: "Studio",   credits: 35, price: 597, annualPrice: 497, firstMonthPrice: 299, firstMonthBonus: 15, topUpPerCredit: 25, whopUrl: "" },
+  { id: "starter", name: "Starter", videos: 6,  price: 97,  annualPrice: 80,  firstMonthPrice: 49,  firstMonthBonus: 4,  firstMonthTotal: 10, topUp: 25, whopUrl: "" },
+  { id: "creator", name: "Creator", videos: 14, price: 227, annualPrice: 189, firstMonthPrice: 114, firstMonthBonus: 8,  firstMonthTotal: 22, topUp: 25, whopUrl: "" },
+  { id: "growth",  name: "Growth",  videos: 28, price: 447, annualPrice: 372, firstMonthPrice: 224, firstMonthBonus: 14, firstMonthTotal: 42, topUp: 25, whopUrl: "" },
+  { id: "studio",  name: "Studio",  videos: 60, price: 897, annualPrice: 747, firstMonthPrice: 449, firstMonthBonus: 25, firstMonthTotal: 85, topUp: 25, whopUrl: "" },
+];
+
+// ROI data for landing page
+export const ROI_DATA = [
+  { tier: "Starter", price: 97,  videos: 6,  viewsToBreakEven: 9700,  viewsPerVideo: 1617 },
+  { tier: "Creator", price: 227, videos: 14, viewsToBreakEven: 22700, viewsPerVideo: 1621 },
+  { tier: "Growth",  price: 447, videos: 28, viewsToBreakEven: 44700, viewsPerVideo: 1596 },
+  { tier: "Studio",  price: 897, videos: 60, viewsToBreakEven: 89700, viewsPerVideo: 1495 },
 ];

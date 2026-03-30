@@ -19,10 +19,6 @@ export const VOICES = [
   { id: "tanya",        voiceId: "Bwff1jnzl1s94AEcntUq", name: "Tanya",              desc: "Upbeat, expressive, energetic.",                           style: "Entertainment, Social Media",     accent: "American",   gender: "female" },
   { id: "belle",        voiceId: "cNYrMw9glwJZXR8RwbuR", name: "Belle",              desc: "Warm, empathetic, friendly.",                              style: "Health, Wellness, Parenting",     accent: "American",   gender: "female" },
   { id: "casey_female", voiceId: "WzsP0bfiCpSDfNgLrUuN", name: "Casey (Female)",     desc: "Clean, crisp, friendly.",                                  style: "Education, Tutorials, General",   accent: "American",   gender: "female" },
-  { id: "jessica",      voiceId: "cgSgspJ2msm6clMCkdW9", name: "Jessica",            desc: "Warm, expressive, conversational.",                        style: "Lifestyle, Wellness",             accent: "American",   gender: "female" },
-  { id: "charlotte",    voiceId: "XB0fDUnXU5powFXDhCwa", name: "Charlotte",          desc: "Seductive, confident, clear.",                             style: "Luxury, Fashion, Premium",        accent: "British",    gender: "female" },
-  { id: "alice",        voiceId: "Xb7hH8MSUJpSbSDYk0k2", name: "Alice",              desc: "Professional, authoritative, news anchor.",                style: "Finance, Business, News",         accent: "British",    gender: "female" },
-  { id: "sarah",        voiceId: "EXAVITQu4vr4xnSDxMaL", name: "Sarah",              desc: "Soft, friendly, approachable.",                            style: "Health, Parenting, Education",    accent: "American",   gender: "female" },
 ];
 
 export const TONES = ["Professional", "Entertaining", "Dramatic", "Casual", "Mysterious", "Motivational", "Humorous"];

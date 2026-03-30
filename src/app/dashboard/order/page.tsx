@@ -21,8 +21,7 @@ const VOICE_SAMPLES: Record<string, string> = {
   carters_edge: "/voices/carters-edge.mp3", casey: "/voices/countdown-casey.mp3",
   australian: "/voices/australian-baritone.mp3", frederick: "/voices/frederick-surrey.mp3",
   ray: "/voices/ray.mp3", christina: "/voices/christina.mp3", tanya: "/voices/tanya.mp3",
-  belle: "/voices/belle.mp3", casey_female: "/voices/casey-female.mp3", jessica: "/voices/jessica.mp3",
-  charlotte: "/voices/charlotte.mp3", alice: "/voices/alice.mp3", sarah: "/voices/sarah.mp3",
+  belle: "/voices/belle.mp3", casey_female: "/voices/casey-female.mp3",
 };
 
 const BACKGROUND_THEMES = [
@@ -238,9 +237,10 @@ export default function OrderPage() {
         </div>
 
         {/* Advanced toggle */}
-        <button onClick={() => setShowAdvanced(!showAdvanced)} className="text-[12px] font-medium text-violet-400/60 hover:text-violet-400 transition-colors cursor-pointer bg-transparent border-none flex items-center gap-1.5">
+        <button onClick={() => setShowAdvanced(!showAdvanced)} className="text-[12px] font-medium text-white/50 hover:text-white/70 transition-colors cursor-pointer bg-transparent border-none flex items-center gap-1.5">
           <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={`transition-transform duration-200 ${showAdvanced ? "rotate-90" : ""}`}><path d="M3 1l4 4-4 4"/></svg>
-          {showAdvanced ? "Hide" : "Show"} advanced options
+          {showAdvanced ? "Hide options" : "Add talking points, CTA, visual theme, or your own script"}
+          {!showAdvanced && <span className="text-violet-400/60 ml-0.5">(recommended)</span>}
         </button>
 
         {showAdvanced && (

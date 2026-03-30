@@ -219,7 +219,7 @@ export default function DashboardPage() {
                 </p>
                 <p className="text-[12px] flex items-center gap-1.5" style={{ color: "rgba(255,255,255,.4)" }}>
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" strokeWidth="1.2" /><path d="M4 6l1.5 1.5L8 5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                  Join 200+ creators who&apos;ve started earning with automated YouTube channels
+                  Join 1,000+ creators who&apos;ve started earning with automated YouTube channels
                 </p>
               </div>
 
@@ -273,7 +273,7 @@ export default function DashboardPage() {
                 className="relative rounded-xl px-5 py-5 h-full"
                 style={{ background: "rgba(10,10,15,.7)", backdropFilter: "blur(8px)" }}
               >
-                <div className="text-[11px] font-semibold uppercase tracking-wider mb-3" style={{ color: "rgba(255,255,255,.5)" }}>
+                <div className="text-[11px] font-semibold uppercase tracking-wider mb-3" style={{ color: "rgba(255,255,255,.8)" }}>
                   {label}
                 </div>
                 <div className="flex items-end justify-between">
@@ -298,7 +298,7 @@ export default function DashboardPage() {
       {/* ─── RECENT ORDERS ─── */}
       <div className="a2">
         <div className="flex items-center justify-between mb-4">
-          <h2 className="text-[12px] font-semibold uppercase tracking-wider" style={{ color: "rgba(255,255,255,.5)" }}>
+          <h2 className="text-[12px] font-semibold uppercase tracking-wider" style={{ color: "rgba(255,255,255,.7)" }}>
             Recent Videos
           </h2>
           {orders.length > 5 && (

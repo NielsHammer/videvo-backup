@@ -43,22 +43,26 @@ export default function LoginPage() {
       });
       if (error) {
         setError(error.message);
-      } else {
-        if (data.user) {
-          await supabase
-            .from("profiles")
-            .update({
-              first_name: firstName.trim(),
-              last_name: lastName.trim(),
-              full_name: [firstName.trim(), lastName.trim()]
-                .filter(Boolean)
-                .join(" "),
-            })
-            .eq("id", data.user.id);
+      } else if (data.user) {
+        // Create profile row (upsert in case trigger exists)
+        const fullName = [firstName.trim(), lastName.trim()].filter(Boolean).join(" ");
+        await supabase.from("profiles").upsert({
+          id: data.user.id,
+          email,
+          first_name: firstName.trim(),
+          last_name: lastName.trim(),
+          full_name: fullName,
+          credits_remaining: 0,
+          role: "customer",
+        }, { onConflict: "id" });
+
+        // If email confirmation is disabled, user is already authenticated — go to dashboard
+        if (data.session) {
+          router.push("/dashboard");
+        } else {
+          // Email confirmation is enabled — tell user to check email
+          setMessage("Check your email for a confirmation link, then log in.");
         }
-        setMessage(
-          "Check your email for a confirmation link. Verify your email before logging in."
-        );
       }
     } else {
       const { error } = await supabase.auth.signInWithPassword({

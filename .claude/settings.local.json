@@ -50,7 +50,11 @@
       "Bash(git push:*)",
       "Bash(npm list:*)",
       "Bash(curl -s -H \"apikey: sb_publishable__I5al8mksBerEkO9CamqdA_HScPnvHA\" -H \"Authorization: Bearer sb_publishable__I5al8mksBerEkO9CamqdA_HScPnvHA\" \"https://zddrgpbcethmoevjorlo.supabase.co/rest/v1/profiles?select=*&limit=1\")",
-      "Bash(curl:*)"
+      "Bash(curl:*)",
+      "Bash(apt install:*)",
+      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres.zddrgpbcethmoevjorlo@aws-0-us-east-1.pooler.supabase.com:6543/postgres\" -c \"\nALTER TABLE profiles ADD COLUMN IF NOT EXISTS first_name text;\nALTER TABLE profiles ADD COLUMN IF NOT EXISTS last_name text;\nALTER TABLE profiles ADD COLUMN IF NOT EXISTS role text DEFAULT 'customer';\nALTER TABLE orders ADD COLUMN IF NOT EXISTS voice_id text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS voice_name text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS video_length text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS key_points text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS background_theme text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS custom_script text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS credits_used integer DEFAULT 1;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS video_url text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS thumbnail_url text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS output_dir text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS team_notes text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS revision_notes text;\nALTER TABLE orders ADD COLUMN IF NOT EXISTS order_number text;\n\" 2>&1)",
+      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres.zddrgpbcethmoevjorlo@aws-0-us-east-1.pooler.supabase.com:5432/postgres\" -c \"SELECT 1\" 2>&1)",
+      "Bash(psql:*)"
     ]
   }
 }

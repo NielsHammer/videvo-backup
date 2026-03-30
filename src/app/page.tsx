@@ -33,8 +33,8 @@ export default function LandingPage() {
         </div>
         <div className="flex items-center gap-8">
           {[
-            ["#features", "Features"],
             ["#pricing", "Pricing"],
+            ["#features", "Features"],
           ].map(([href, label]) => (
             <a
               key={href}
@@ -54,7 +54,7 @@ export default function LandingPage() {
       </nav>
 
       {/* ── HERO ── */}
-      <section className="relative z-10 max-w-[980px] mx-auto px-6 pt-28 pb-24 text-center">
+      <section className="relative z-10 max-w-[980px] mx-auto px-6 pt-28 pb-20 text-center">
         <h1 className="ani text-[clamp(36px,5vw,68px)] font-[900] leading-[1.02] tracking-[-0.04em] text-white mb-6">
           Publish-ready YouTube videos,{" "}
           <span
@@ -78,7 +78,7 @@ export default function LandingPage() {
 
         <div className="ani-2 flex items-center justify-center gap-3">
           <Link
-            href="/signup"
+            href="/login"
             className="px-7 py-3 rounded-xl bg-violet-500 hover:bg-violet-400 text-white text-sm font-semibold transition-colors shadow-[0_0_24px_rgba(139,92,246,0.25)]"
           >
             Get started
@@ -95,8 +95,7 @@ export default function LandingPage() {
           {[
             ["20+", "AI voices"],
             ["1080p", "30fps output"],
-            ["< 15 min", "generation time"],
-            ["142", "visual components"],
+            ["< 45 min", "generation time"],
           ].map(([val, label]) => (
             <div key={label} className="flex items-center gap-2">
               <span className="text-white/60 font-semibold">{val}</span>
@@ -106,191 +105,47 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ── HOW IT WORKS ── */}
-      <section id="how" className="relative z-10 max-w-[980px] mx-auto px-6 py-24">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold tracking-[-0.03em] text-white mb-4">
-          Three steps. One video.
-        </h2>
-        <p className="text-center text-white/35 mb-16 text-[15px]">
-          From idea to upload-ready in minutes, not hours.
-        </p>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {[
-            {
-              n: "01",
-              title: "Describe your video",
-              desc: "Enter a topic, pick a voice, choose a tone. Or just paste a title and let AI handle the rest.",
-            },
-            {
-              n: "02",
-              title: "AI generates everything",
-              desc: "Script, voiceover, visuals, animations, subtitles, and thumbnail -- all created automatically.",
-            },
-            {
-              n: "03",
-              title: "Download & publish",
-              desc: "Get a complete 1080p video with burned-in subtitles, ready to upload directly to YouTube.",
-            },
-          ].map((step) => (
-            <div
-              key={step.n}
-              className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-8 hover:border-violet-500/20 transition-colors"
-            >
-              <div className="text-[32px] font-black text-violet-500/30 mb-4 tracking-tighter">
-                {step.n}
-              </div>
-              <h3 className="text-[17px] font-bold text-white mb-2.5 tracking-[-0.01em]">
-                {step.title}
-              </h3>
-              <p className="text-[14px] text-white/35 leading-relaxed">
-                {step.desc}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* ── FEATURES ── */}
-      <section id="features" className="relative z-10 max-w-[980px] mx-auto px-6 py-24">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold tracking-[-0.03em] text-white mb-4">
-          Everything your video needs
-        </h2>
-        <p className="text-center text-white/35 mb-16 text-[15px]">
-          Every component of a professional YouTube video, fully automated.
-        </p>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {[
-            {
-              color: "bg-violet-500",
-              title: "AI Narration",
-              desc: "20+ premium voices powered by ElevenLabs. Natural pacing, word-level timestamps, multilingual support.",
-            },
-            {
-              color: "bg-violet-400",
-              title: "Cinematic Visuals",
-              desc: "142 animation components -- charts, timelines, comparisons, stat cards -- matched to your content automatically.",
-            },
-            {
-              color: "bg-amber-500",
-              title: "AI Thumbnails",
-              desc: "AI-generated person composited with dynamic text overlay. Click-worthy thumbnails without Photoshop.",
-            },
-            {
-              color: "bg-violet-500",
-              title: "AI Scriptwriting",
-              desc: "Claude writes engaging, structured scripts with hooks, story arcs, and calls-to-action built in.",
-            },
-            {
-              color: "bg-violet-400",
-              title: "Karaoke Subtitles",
-              desc: "Word-by-word highlighted subtitles in ASS format. Burned in, perfectly synced, zero editing needed.",
-            },
-            {
-              color: "bg-amber-500",
-              title: "Smart Storyboarding",
-              desc: "AI analyzes your script to pick the right visual for every moment -- stock footage, animations, or AI-generated images.",
-            },
-          ].map((f) => (
-            <div
-              key={f.title}
-              className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-7 hover:border-violet-500/20 transition-colors group"
-            >
-              <div
-                className={`w-2 h-2 rounded-full ${f.color} mb-5 opacity-60 group-hover:opacity-100 transition-opacity`}
-              />
-              <h3 className="text-[16px] font-bold text-white mb-2 tracking-[-0.01em]">
-                {f.title}
-              </h3>
-              <p className="text-[13.5px] text-white/35 leading-relaxed">
-                {f.desc}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* ── PIPELINE ── */}
-      <section className="relative z-10 max-w-[640px] mx-auto px-6 py-24">
-        <h2 className="text-center text-3xl md:text-4xl font-extrabold tracking-[-0.03em] text-white mb-4">
-          What happens after you click generate
-        </h2>
-        <p className="text-center text-white/35 mb-16 text-[15px]">
-          A full production pipeline runs in the background.
-        </p>
-
-        <div className="relative">
-          {/* Vertical line */}
-          <div className="absolute left-[11px] top-2 bottom-2 w-px bg-gradient-to-b from-violet-500/30 via-violet-500/10 to-transparent" />
-
-          <div className="flex flex-col gap-6">
-            {[
-              { step: "Script Generation", time: "~30s", desc: "AI writes a structured, engaging script for your topic." },
-              { step: "Voiceover", time: "~45s", desc: "Text-to-speech with word-level timestamps for precise sync." },
-              { step: "Visual Analysis", time: "~15s", desc: "AI reads the script and builds a video bible of visual rules." },
-              { step: "Storyboard", time: "~20s", desc: "Two-pass director assigns visual types to every clip window." },
-              { step: "Asset Sourcing", time: "~3 min", desc: "Stock footage, AI images, and animation data fetched in parallel." },
-              { step: "Render", time: "~5 min", desc: "Remotion compiles 1080p 30fps video from the storyboard." },
-              { step: "Subtitles", time: "~10s", desc: "ASS karaoke subtitles burned onto the video via FFmpeg." },
-              { step: "Thumbnail", time: "~30s", desc: "AI-generated person composited with text overlay." },
-            ].map((item, i) => (
-              <div key={i} className="flex items-start gap-5 pl-0.5">
-                <div className="relative flex-shrink-0 mt-1.5">
-                  <div className="w-[22px] h-[22px] rounded-full border border-violet-500/30 bg-[#09090b] flex items-center justify-center">
-                    <div className="w-2 h-2 rounded-full bg-violet-500/50" />
-                  </div>
-                </div>
-                <div className="flex-1 pb-1">
-                  <div className="flex items-baseline gap-3 mb-1">
-                    <span className="text-[15px] font-semibold text-white">{item.step}</span>
-                    <span className="text-[12px] text-white/20 font-medium">{item.time}</span>
-                  </div>
-                  <p className="text-[13px] text-white/30 leading-relaxed">{item.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ── PRICING ── */}
-      <section id="pricing" className="relative z-10 max-w-[1100px] mx-auto px-6 py-24">
+      <section id="pricing" className="relative z-10 max-w-[1100px] mx-auto px-6 pt-12 pb-28">
         <h2 className="text-center text-3xl md:text-4xl font-extrabold tracking-[-0.03em] text-white mb-4">
           Simple, transparent pricing
         </h2>
-        <p className="text-center text-white/35 mb-10 text-[15px]">
+        <p className="text-center text-white/50 mb-10 text-[15px]">
           Every plan includes the full pipeline. Pick the credits you need.
         </p>
 
-        {/* Toggle */}
-        <div className="flex items-center justify-center gap-3 mb-14">
-          <span
-            className={`text-[13px] font-medium transition-colors ${!annual ? "text-white" : "text-white/30"}`}
-          >
-            Monthly
-          </span>
-          <button
-            onClick={() => setAnnual(!annual)}
-            className={`relative w-11 h-6 rounded-full transition-colors ${annual ? "bg-violet-500" : "bg-white/10"}`}
-          >
-            <div
-              className={`absolute top-1 w-4 h-4 rounded-full bg-white transition-transform ${annual ? "left-6" : "left-1"}`}
-            />
-          </button>
-          <span
-            className={`text-[13px] font-medium transition-colors ${annual ? "text-white" : "text-white/30"}`}
-          >
-            Annual
-            <span className="ml-1.5 text-[11px] text-violet-400 font-semibold">Save ~17%</span>
-          </span>
+        {/* Toggle — fixed width container so nothing shifts */}
+        <div className="flex items-center justify-center mb-14">
+          <div className="flex items-center gap-3 w-[280px] justify-center">
+            <span
+              className={`text-[13px] font-medium transition-colors ${!annual ? "text-white" : "text-white/30"}`}
+            >
+              Monthly
+            </span>
+            <button
+              onClick={() => setAnnual(!annual)}
+              className={`relative w-11 h-6 rounded-full transition-colors shrink-0 ${annual ? "bg-violet-500" : "bg-white/10"}`}
+            >
+              <div
+                className={`absolute top-1 w-4 h-4 rounded-full bg-white transition-transform ${annual ? "left-6" : "left-1"}`}
+              />
+            </button>
+            <span
+              className={`text-[13px] font-medium transition-colors ${annual ? "text-white" : "text-white/30"}`}
+            >
+              Annual
+            </span>
+            <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded transition-opacity ${annual ? "opacity-100 text-amber-400 bg-amber-500/10" : "opacity-0"}`}>
+              -17%
+            </span>
+          </div>
         </div>
 
         {/* Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
           {SUBSCRIPTION_TIERS.map((tier) => {
             const isPopular = tier.id === "creator";
-            const monthlyPrice = annual ? tier.annualPrice : tier.price;
+            const displayPrice = annual ? tier.annualPrice : tier.price;
 
             return (
               <div
@@ -314,6 +169,7 @@ export default function LandingPage() {
                   )}
                 </div>
 
+                {/* Price display */}
                 <div className="mb-1">
                   {annual && (
                     <span className="text-[14px] text-white/25 line-through mr-2 font-medium">
@@ -321,18 +177,30 @@ export default function LandingPage() {
                     </span>
                   )}
                   <span className="text-[36px] font-black text-white tracking-tight leading-none">
-                    ${monthlyPrice}
+                    ${displayPrice}
                   </span>
                   <span className="text-[13px] text-white/25 ml-1">/mo</span>
                 </div>
 
-                <p className="text-[13px] text-white/30 mb-6">
+                <p className="text-[13px] text-white/40 mb-5">
                   {tier.credits} videos per month
                 </p>
 
+                {/* First month deal — prominent */}
+                <div className="rounded-xl bg-amber-500/[0.08] border border-amber-500/20 px-4 py-3 mb-6">
+                  <div className="flex items-baseline gap-2 mb-1">
+                    <span className="text-white/30 text-[13px] line-through">${tier.price}</span>
+                    <span className="text-amber-400 text-[22px] font-extrabold tracking-tight">${tier.firstMonthPrice}</span>
+                    <span className="text-amber-400/60 text-[12px] font-medium">first month</span>
+                  </div>
+                  <div className="text-[12px] text-amber-400/80 font-semibold">
+                    + {tier.firstMonthBonus} bonus credits FREE
+                  </div>
+                </div>
+
                 <Link
-                  href="/signup"
-                  className={`block text-center py-2.5 rounded-xl text-[13px] font-semibold transition-colors mb-6 ${
+                  href="/login"
+                  className={`block text-center py-2.5 rounded-xl text-[13px] font-semibold transition-colors mb-5 ${
                     isPopular
                       ? "bg-violet-500 hover:bg-violet-400 text-white shadow-[0_0_20px_rgba(139,92,246,0.2)]"
                       : "border border-white/[0.08] hover:border-white/[0.15] text-white/60 hover:text-white bg-white/[0.03] hover:bg-white/[0.06]"
@@ -341,25 +209,16 @@ export default function LandingPage() {
                   Get started
                 </Link>
 
-                <div className="flex flex-col gap-2.5 text-[12.5px] text-white/30">
-                  <div className="flex justify-between">
-                    <span>Top-up rate</span>
-                    <span className="text-white/50 font-medium">${tier.topUpPerCredit}/credit</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span>First month</span>
-                    <span className="text-violet-400/70 font-medium">
-                      ${tier.firstMonthPrice} + {tier.firstMonthBonus} bonus
-                    </span>
-                  </div>
+                <div className="text-[12px] text-white/30">
+                  Top-up: <span className="text-white/50 font-medium">${tier.topUpPerCredit}/credit</span>
                 </div>
               </div>
             );
           })}
         </div>
 
-        {/* Included */}
-        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 mt-12 text-[13px] text-white/25">
+        {/* Included features */}
+        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-[13px] text-white/45">
           {[
             "AI script & voiceover",
             "1080p 30fps render",
@@ -370,7 +229,7 @@ export default function LandingPage() {
           ].map((item) => (
             <div key={item} className="flex items-center gap-2">
               <svg
-                className="w-3.5 h-3.5 text-violet-500/50"
+                className="w-3.5 h-3.5 text-violet-500/60"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -384,6 +243,157 @@ export default function LandingPage() {
         </div>
       </section>
 
+      {/* ── HOW IT WORKS ── */}
+      <section id="how" className="relative z-10 max-w-[1060px] mx-auto px-6 py-28">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold tracking-[-0.03em] text-white mb-4">
+          Three steps. One video.
+        </h2>
+        <p className="text-center text-white/40 mb-16 text-[15px]">
+          From idea to upload-ready in minutes, not hours.
+        </p>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-0">
+          {[
+            {
+              n: "01",
+              title: "Describe your video",
+              desc: "Enter a topic, pick a voice, choose a tone. Or just paste a title and let AI handle the rest.",
+              color: "violet-500",
+            },
+            {
+              n: "02",
+              title: "AI generates everything",
+              desc: "Script, voiceover, visuals, animations, subtitles, and thumbnail — all created automatically in under 45 minutes.",
+              color: "violet-400",
+            },
+            {
+              n: "03",
+              title: "Download & publish",
+              desc: "Get a complete 1080p video with burned-in subtitles, ready to upload directly to YouTube.",
+              color: "amber-500",
+            },
+          ].map((step, i) => (
+            <div
+              key={step.n}
+              className="relative p-8 md:p-10 group"
+            >
+              {/* Connector line between cards */}
+              {i < 2 && (
+                <div className="hidden md:block absolute top-1/2 -right-px w-px h-16 -translate-y-1/2 bg-gradient-to-b from-transparent via-white/[0.06] to-transparent" />
+              )}
+
+              {/* Step number with glow */}
+              <div className="flex items-center gap-3 mb-6">
+                <div className={`w-10 h-10 rounded-xl bg-${step.color}/10 border border-${step.color}/20 flex items-center justify-center`}>
+                  <span className={`text-${step.color} text-[13px] font-bold`}>{step.n}</span>
+                </div>
+                {i < 2 && (
+                  <div className="hidden md:flex flex-1 items-center">
+                    <div className="flex-1 h-px bg-white/[0.04]" />
+                    <svg className="w-3 h-3 text-white/10 -ml-px" viewBox="0 0 12 12" fill="currentColor">
+                      <path d="M4 2l4 4-4 4" />
+                    </svg>
+                  </div>
+                )}
+              </div>
+
+              <h3 className="text-[18px] font-bold text-white mb-3 tracking-[-0.01em]">
+                {step.title}
+              </h3>
+              <p className="text-[14px] text-white/35 leading-relaxed">
+                {step.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        {/* Pipeline preview */}
+        <div className="mt-16 max-w-[700px] mx-auto">
+          <div className="rounded-2xl border border-white/[0.06] bg-white/[0.015] overflow-hidden">
+            <div className="px-6 py-4 border-b border-white/[0.04] flex items-center justify-between">
+              <span className="text-[13px] font-semibold text-white/50">Production Pipeline</span>
+              <span className="text-[11px] text-white/20 font-medium">~10-45 min total</span>
+            </div>
+            <div className="px-6 py-2">
+              {[
+                { step: "Script Generation", time: "~30s" },
+                { step: "Voiceover Synthesis", time: "~45s" },
+                { step: "Visual Analysis & Storyboard", time: "~35s" },
+                { step: "Asset Sourcing & AI Image Gen", time: "~3 min" },
+                { step: "Video Rendering (1080p)", time: "~5 min" },
+                { step: "Subtitle Burn & Thumbnail", time: "~1 min" },
+              ].map((item, i) => (
+                <div key={i} className="flex items-center gap-4 py-3 border-b border-white/[0.03] last:border-0">
+                  <div className="w-1.5 h-1.5 rounded-full bg-violet-500/50 shrink-0" />
+                  <span className="text-[13px] text-white/50 flex-1">{item.step}</span>
+                  <span className="text-[11px] text-white/20 font-mono">{item.time}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── FEATURES ── */}
+      <section id="features" className="relative z-10 max-w-[980px] mx-auto px-6 py-28">
+        <h2 className="text-center text-3xl md:text-4xl font-extrabold tracking-[-0.03em] text-white mb-4">
+          Everything your video needs
+        </h2>
+        <p className="text-center text-white/40 mb-16 text-[15px]">
+          Every component of a professional YouTube video, fully automated.
+        </p>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {[
+            {
+              color: "bg-violet-500",
+              title: "AI Narration",
+              desc: "20+ premium voices powered by ElevenLabs. Natural pacing, word-level timestamps, multilingual support.",
+            },
+            {
+              color: "bg-violet-400",
+              title: "Cinematic Visuals",
+              desc: "Charts, timelines, comparisons, stat cards, and more — matched to your content and synced to narration.",
+            },
+            {
+              color: "bg-amber-500",
+              title: "AI Thumbnails",
+              desc: "AI-generated person composited with dynamic text overlay. Click-worthy thumbnails without Photoshop.",
+            },
+            {
+              color: "bg-violet-500",
+              title: "AI Scriptwriting",
+              desc: "Claude writes engaging, structured scripts with hooks, story arcs, and calls-to-action built in.",
+            },
+            {
+              color: "bg-violet-400",
+              title: "Karaoke Subtitles",
+              desc: "Word-by-word highlighted subtitles in ASS format. Burned in, perfectly synced, zero editing needed.",
+            },
+            {
+              color: "bg-amber-500",
+              title: "Smart Storyboarding",
+              desc: "AI analyzes your script to pick the right visual for every moment — stock footage, animations, or AI images.",
+            },
+          ].map((f) => (
+            <div
+              key={f.title}
+              className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-7 hover:border-violet-500/20 transition-colors group"
+            >
+              <div
+                className={`w-2 h-2 rounded-full ${f.color} mb-5 opacity-60 group-hover:opacity-100 transition-opacity`}
+              />
+              <h3 className="text-[16px] font-bold text-white mb-2 tracking-[-0.01em]">
+                {f.title}
+              </h3>
+              <p className="text-[13.5px] text-white/35 leading-relaxed">
+                {f.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* ── FINAL CTA ── */}
       <section className="relative z-10 max-w-[700px] mx-auto px-6 py-32 text-center">
         <h2 className="text-3xl md:text-5xl font-[900] tracking-[-0.04em] text-white mb-6 leading-tight">
@@ -391,14 +401,14 @@ export default function LandingPage() {
           <br />
           Start publishing.
         </h2>
-        <p className="text-white/35 mb-10 text-[15px]">
+        <p className="text-white/40 mb-10 text-[15px]">
           Your next video is one prompt away.
         </p>
         <Link
-          href="/signup"
+          href="/login"
           className="inline-block px-8 py-3.5 rounded-xl bg-violet-500 hover:bg-violet-400 text-white text-sm font-semibold transition-colors shadow-[0_0_32px_rgba(139,92,246,0.25)]"
         >
-          Get started free
+          Get started
         </Link>
       </section>
 

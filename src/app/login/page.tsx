@@ -17,17 +17,27 @@ export default function LoginPage() {
   const supabase = createClient();
 
   const handleSubmit = async () => {
-    setLoading(true); setError(""); setMessage("");
+    setLoading(true);
+    setError("");
+    setMessage("");
+
     if (isSignUp) {
-      if (!firstName.trim()) { setError("Please enter your first name."); setLoading(false); return; }
+      if (!firstName.trim()) {
+        setError("Please enter your first name.");
+        setLoading(false);
+        return;
+      }
       const { data, error } = await supabase.auth.signUp({
-        email, password,
+        email,
+        password,
         options: {
           emailRedirectTo: "https://videvo.io/dashboard",
           data: {
             first_name: firstName.trim(),
             last_name: lastName.trim(),
-            full_name: [firstName.trim(), lastName.trim()].filter(Boolean).join(" "),
+            full_name: [firstName.trim(), lastName.trim()]
+              .filter(Boolean)
+              .join(" "),
           },
         },
       });
@@ -35,196 +45,209 @@ export default function LoginPage() {
         setError(error.message);
       } else {
         if (data.user) {
-          await supabase.from("profiles").update({
-            first_name: firstName.trim(),
-            last_name: lastName.trim(),
-            full_name: [firstName.trim(), lastName.trim()].filter(Boolean).join(" "),
-          }).eq("id", data.user.id);
+          await supabase
+            .from("profiles")
+            .update({
+              first_name: firstName.trim(),
+              last_name: lastName.trim(),
+              full_name: [firstName.trim(), lastName.trim()]
+                .filter(Boolean)
+                .join(" "),
+            })
+            .eq("id", data.user.id);
         }
-        setMessage("Check your email for a confirmation link! Verify your email before logging in.");
+        setMessage(
+          "Check your email for a confirmation link. Verify your email before logging in."
+        );
       }
     } else {
-      const { error } = await supabase.auth.signInWithPassword({ email, password });
+      const { error } = await supabase.auth.signInWithPassword({
+        email,
+        password,
+      });
       if (error) {
         if (error.message.includes("Email not confirmed")) {
-          setError("Please check your email and click the confirmation link before logging in.");
+          setError(
+            "Please check your email and click the confirmation link before logging in."
+          );
         } else if (error.message.includes("Invalid login credentials")) {
-          setError("Incorrect email or password. If you just signed up, check your email for a confirmation link.");
+          setError(
+            "Incorrect email or password. If you just signed up, check your email for a confirmation link."
+          );
         } else {
           setError(error.message);
         }
-      } else router.push("/dashboard");
+      } else {
+        router.push("/dashboard");
+      }
     }
     setLoading(false);
   };
 
   return (
-    <div style={{
-      minHeight: "100vh",
-      background: "#0A0A0F",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      padding: "24px",
-      fontFamily: "'Inter', sans-serif",
-      position: "relative",
-      overflow: "hidden",
-    }}>
-      {/* Background glow effects */}
-      <div style={{
-        position: "absolute", top: "-10%", left: "50%", transform: "translateX(-50%)",
-        width: "600px", height: "400px",
-        background: "radial-gradient(ellipse, rgba(124,58,237,0.12) 0%, transparent 70%)",
-        pointerEvents: "none",
-      }} />
-      <div style={{
-        position: "absolute", bottom: "0", left: "10%",
-        width: "400px", height: "300px",
-        background: "radial-gradient(ellipse, rgba(245,158,11,0.06) 0%, transparent 70%)",
-        pointerEvents: "none",
-      }} />
-
-      {/* Grid pattern overlay */}
-      <div style={{
-        position: "absolute", inset: 0,
-        backgroundImage: `linear-gradient(rgba(255,255,255,0.012) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.012) 1px, transparent 1px)`,
-        backgroundSize: "48px 48px",
-        pointerEvents: "none",
-      }} />
-
-      <div style={{ width: "100%", maxWidth: "400px", position: "relative", zIndex: 10 }}>
+    <div className="min-h-screen bg-[#09090b] flex items-center justify-center px-4 font-[Inter,system-ui,sans-serif]">
+      <div className="w-full max-w-[380px]">
         {/* Logo */}
-        <div style={{ textAlign: "center", marginBottom: "40px" }}>
-          <Link href="/">
-            <div style={{
-              display: "inline-flex", alignItems: "center", gap: "10px",
-              marginBottom: "20px",
-            }}>
-              <div style={{
-                width: "40px", height: "40px",
-                background: "linear-gradient(135deg, #7C3AED, #4F46E5)",
-                borderRadius: "10px",
-                display: "flex", alignItems: "center", justifyContent: "center",
-                fontWeight: 900, fontSize: "18px", color: "#fff",
-                boxShadow: "0 0 20px rgba(124,58,237,0.4)",
-              }}>V</div>
-              <span style={{ fontSize: "20px", fontWeight: 700, color: "#fff", letterSpacing: "-0.3px" }}>
-                Videvo
-              </span>
+        <div className="flex flex-col items-center mb-8">
+          <Link href="/" className="flex flex-col items-center gap-3 no-underline">
+            <div className="w-10 h-10 bg-violet-600 rounded-lg flex items-center justify-center text-white font-bold text-lg select-none">
+              V
             </div>
+            <span className="text-white text-[17px] font-semibold tracking-tight">
+              Videvo
+            </span>
           </Link>
-          <h1 style={{ fontSize: "24px", fontWeight: 700, color: "#fff", margin: "0 0 6px", letterSpacing: "-0.4px" }}>
-            {isSignUp ? "Create your account" : "Welcome back"}
-          </h1>
-          <p style={{ fontSize: "14px", color: "#64748b", margin: 0 }}>
-            {isSignUp ? "Start generating AI-powered videos" : "Sign in to your dashboard"}
-          </p>
         </div>
 
         {/* Card */}
-        <div style={{
-          background: "rgba(255,255,255,0.03)",
-          border: "1px solid rgba(124,58,237,0.15)",
-          borderRadius: "16px",
-          padding: "32px",
-          backdropFilter: "blur(10px)",
-        }}>
-          {error && (
-            <div style={{
-              marginBottom: "20px", padding: "12px 16px",
-              background: "rgba(239,68,68,0.08)", border: "1px solid rgba(239,68,68,0.2)",
-              borderRadius: "10px", fontSize: "13px", color: "#f87171", lineHeight: 1.5,
-            }}>{error}</div>
-          )}
-          {message && (
-            <div style={{
-              marginBottom: "20px", padding: "12px 16px",
-              background: "rgba(124,58,237,0.08)", border: "1px solid rgba(124,58,237,0.2)",
-              borderRadius: "10px", fontSize: "13px", color: "#a78bfa", lineHeight: 1.5,
-            }}>{message}</div>
-          )}
+        <div className="bg-[#111113] border border-white/[0.06] rounded-xl p-6">
+          {/* Toggle tabs */}
+          <div className="flex mb-6 bg-[#09090b] rounded-lg p-0.5">
+            <button
+              onClick={() => {
+                setIsSignUp(false);
+                setError("");
+                setMessage("");
+              }}
+              className={`flex-1 py-2 text-sm font-medium rounded-md transition-colors ${
+                !isSignUp
+                  ? "bg-[#1c1c1f] text-white"
+                  : "text-zinc-500 hover:text-zinc-400"
+              }`}
+            >
+              Sign In
+            </button>
+            <button
+              onClick={() => {
+                setIsSignUp(true);
+                setError("");
+                setMessage("");
+              }}
+              className={`flex-1 py-2 text-sm font-medium rounded-md transition-colors ${
+                isSignUp
+                  ? "bg-[#1c1c1f] text-white"
+                  : "text-zinc-500 hover:text-zinc-400"
+              }`}
+            >
+              Create Account
+            </button>
+          </div>
 
-          {isSignUp && (
-            <div style={{ display: "flex", gap: "12px", marginBottom: "16px" }}>
-              {[
-                { label: "First Name", value: firstName, set: setFirstName, placeholder: "John" },
-                { label: "Last Name", value: lastName, set: setLastName, placeholder: "Smith" },
-              ].map(({ label, value, set, placeholder }) => (
-                <div key={label} style={{ flex: 1 }}>
-                  <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#475569", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "6px" }}>{label}</label>
-                  <input
-                    type="text" value={value} placeholder={placeholder}
-                    onChange={(e) => set(e.target.value)}
-                    onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
-                    style={{
-                      width: "100%", padding: "10px 12px", boxSizing: "border-box",
-                      background: "rgba(255,255,255,0.04)", border: "1px solid rgba(124,58,237,0.15)",
-                      borderRadius: "8px", color: "#e2e8f0", fontSize: "14px", outline: "none",
-                    }}
-                  />
-                </div>
-              ))}
+          {/* Error message */}
+          {error && (
+            <div className="mb-4 px-3 py-2.5 bg-red-500/[0.07] border border-red-500/[0.12] rounded-lg text-[13px] text-red-400 leading-relaxed">
+              {error}
             </div>
           )}
 
-          <div style={{ marginBottom: "16px" }}>
-            <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#475569", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "6px" }}>Email</label>
+          {/* Success message */}
+          {message && (
+            <div className="mb-4 px-3 py-2.5 bg-violet-500/[0.07] border border-violet-500/[0.12] rounded-lg text-[13px] text-violet-400 leading-relaxed">
+              {message}
+            </div>
+          )}
+
+          {/* Name fields (sign up only) */}
+          {isSignUp && (
+            <div className="flex gap-3 mb-3">
+              <div className="flex-1">
+                <label className="block text-xs font-medium text-zinc-400 mb-1.5">
+                  First name
+                </label>
+                <input
+                  type="text"
+                  value={firstName}
+                  placeholder="Jane"
+                  onChange={(e) => setFirstName(e.target.value)}
+                  onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
+                  className="w-full px-3 py-2 bg-[#09090b] border border-white/[0.06] rounded-lg text-sm text-zinc-100 placeholder-zinc-600 outline-none focus:border-violet-500/40 focus:ring-1 focus:ring-violet-500/20 transition-colors"
+                />
+              </div>
+              <div className="flex-1">
+                <label className="block text-xs font-medium text-zinc-400 mb-1.5">
+                  Last name
+                </label>
+                <input
+                  type="text"
+                  value={lastName}
+                  placeholder="Smith"
+                  onChange={(e) => setLastName(e.target.value)}
+                  onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
+                  className="w-full px-3 py-2 bg-[#09090b] border border-white/[0.06] rounded-lg text-sm text-zinc-100 placeholder-zinc-600 outline-none focus:border-violet-500/40 focus:ring-1 focus:ring-violet-500/20 transition-colors"
+                />
+              </div>
+            </div>
+          )}
+
+          {/* Email */}
+          <div className="mb-3">
+            <label className="block text-xs font-medium text-zinc-400 mb-1.5">
+              Email
+            </label>
             <input
-              type="email" value={email} placeholder="you@example.com"
+              type="email"
+              value={email}
+              placeholder="you@example.com"
               onChange={(e) => setEmail(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
-              style={{
-                width: "100%", padding: "11px 14px", boxSizing: "border-box",
-                background: "rgba(255,255,255,0.04)", border: "1px solid rgba(124,58,237,0.15)",
-                borderRadius: "8px", color: "#e2e8f0", fontSize: "14px", outline: "none",
-              }}
+              className="w-full px-3 py-2 bg-[#09090b] border border-white/[0.06] rounded-lg text-sm text-zinc-100 placeholder-zinc-600 outline-none focus:border-violet-500/40 focus:ring-1 focus:ring-violet-500/20 transition-colors"
             />
           </div>
 
-          <div style={{ marginBottom: isSignUp ? "24px" : "8px" }}>
-            <label style={{ display: "block", fontSize: "11px", fontWeight: 600, color: "#475569", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "6px" }}>Password</label>
+          {/* Password */}
+          <div className={isSignUp ? "mb-5" : "mb-1.5"}>
+            <label className="block text-xs font-medium text-zinc-400 mb-1.5">
+              Password
+            </label>
             <input
-              type="password" value={password} placeholder="••••••••"
+              type="password"
+              value={password}
+              placeholder="••••••••"
               onChange={(e) => setPassword(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
-              style={{
-                width: "100%", padding: "11px 14px", boxSizing: "border-box",
-                background: "rgba(255,255,255,0.04)", border: "1px solid rgba(124,58,237,0.15)",
-                borderRadius: "8px", color: "#e2e8f0", fontSize: "14px", outline: "none",
-              }}
+              className="w-full px-3 py-2 bg-[#09090b] border border-white/[0.06] rounded-lg text-sm text-zinc-100 placeholder-zinc-600 outline-none focus:border-violet-500/40 focus:ring-1 focus:ring-violet-500/20 transition-colors"
             />
           </div>
 
+          {/* Forgot password */}
           {!isSignUp && (
-            <div style={{ display: "flex", justifyContent: "flex-end", marginBottom: "24px" }}>
-              <Link href="/auth/forgot-password" style={{ fontSize: "13px", color: "#7C3AED", textDecoration: "none" }}>
+            <div className="flex justify-end mb-5">
+              <Link
+                href="/auth/forgot-password"
+                className="text-[13px] text-zinc-500 hover:text-zinc-300 no-underline transition-colors"
+              >
                 Forgot password?
               </Link>
             </div>
           )}
 
+          {/* Submit */}
           <button
             onClick={handleSubmit}
             disabled={loading}
-            style={{
-              width: "100%", padding: "13px",
-              background: loading ? "rgba(124,58,237,0.5)" : "linear-gradient(135deg, #7C3AED, #4F46E5)",
-              border: "none", borderRadius: "10px",
-              fontSize: "15px", fontWeight: 700, color: "#fff",
-              cursor: loading ? "not-allowed" : "pointer",
-              boxShadow: loading ? "none" : "0 4px 20px rgba(124,58,237,0.35)",
-              transition: "all 0.2s",
-              letterSpacing: "-0.2px",
-            }}
+            className="w-full py-2.5 bg-violet-600 hover:bg-violet-500 disabled:bg-violet-600/50 disabled:cursor-not-allowed rounded-lg text-sm font-medium text-white transition-colors"
           >
-            {loading ? "Signing in..." : isSignUp ? "Create Account" : "Sign In"}
+            {loading
+              ? isSignUp
+                ? "Creating account..."
+                : "Signing in..."
+              : isSignUp
+              ? "Create Account"
+              : "Sign In"}
           </button>
 
-          <p style={{ textAlign: "center", fontSize: "13px", color: "#475569", marginTop: "20px", marginBottom: 0 }}>
-            {isSignUp ? "Already have an account? " : "Don't have an account? "}
+          {/* Toggle link */}
+          <p className="text-center text-[13px] text-zinc-500 mt-5 mb-0">
+            {isSignUp
+              ? "Already have an account? "
+              : "Don\u2019t have an account? "}
             <button
-              onClick={() => { setIsSignUp(!isSignUp); setError(""); setMessage(""); }}
-              style={{ color: "#7C3AED", background: "none", border: "none", cursor: "pointer", fontSize: "13px", fontWeight: 600, padding: 0 }}
+              onClick={() => {
+                setIsSignUp(!isSignUp);
+                setError("");
+                setMessage("");
+              }}
+              className="text-violet-400 hover:text-violet-300 bg-transparent border-none cursor-pointer text-[13px] font-medium p-0 transition-colors"
             >
               {isSignUp ? "Sign in" : "Sign up"}
             </button>

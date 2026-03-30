@@ -5,104 +5,131 @@ import { SUBSCRIPTION_TIERS } from "@/lib/constants";
 
 export default function PricingPage() {
   const [annual, setAnnual] = useState(false);
-  const [selectedTier, setSelectedTier] = useState(1); // Creator default
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center px-4 py-12" style={{ background: "#0A0A0F" }}>
-      <Link href="/dashboard" className="text-sm text-slate-500 hover:text-slate-300 mb-8">&larr; Back to Dashboard</Link>
-      <h1 className="text-3xl font-black text-white mb-2">Choose Your Plan</h1>
-      <p className="text-sm text-slate-500 mb-6">Monthly credits. Cancel anytime. Credits stack while subscribed.</p>
+    <div className="min-h-screen flex flex-col items-center px-4 py-16 bg-[#09090b]">
+      <Link
+        href="/dashboard"
+        className="text-sm text-zinc-500 hover:text-zinc-300 transition-colors mb-10"
+      >
+        Back to Dashboard
+      </Link>
+
+      <h1 className="text-3xl font-extrabold text-zinc-50 tracking-tight mb-2 ani">
+        Choose Your Plan
+      </h1>
+      <p className="text-sm text-zinc-500 mb-8 ani-1">
+        Monthly credits. Cancel anytime. Credits stack while subscribed.
+      </p>
 
       {/* Billing toggle */}
-      <div className="flex items-center gap-3 mb-8">
-        <span className={"text-sm font-medium " + (!annual ? "text-white" : "text-slate-500")}>Monthly</span>
+      <div className="flex items-center gap-3 mb-10 ani-2">
+        <span className={`text-sm font-medium ${!annual ? "text-zinc-100" : "text-zinc-500"}`}>
+          Monthly
+        </span>
         <button
           onClick={() => setAnnual(!annual)}
-          className={"relative w-12 h-6 rounded-full transition-colors cursor-pointer " + (annual ? "bg-violet-600" : "bg-white/10")}
+          className={`relative w-11 h-6 rounded-full transition-colors cursor-pointer ${
+            annual ? "bg-violet-600" : "bg-zinc-700"
+          }`}
         >
-          <div className={"absolute top-1 w-4 h-4 rounded-full bg-white transition-transform " + (annual ? "translate-x-7" : "translate-x-1")} />
+          <div
+            className={`absolute top-1 w-4 h-4 rounded-full bg-white transition-transform ${
+              annual ? "translate-x-[22px]" : "translate-x-1"
+            }`}
+          />
         </button>
-        <span className={"text-sm font-medium " + (annual ? "text-white" : "text-slate-500")}>Annual</span>
-        {annual && <span className="text-xs font-bold text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded-full">Save ~17%</span>}
+        <span className={`text-sm font-medium ${annual ? "text-zinc-100" : "text-zinc-500"}`}>
+          Annual
+        </span>
+        {annual && (
+          <span className="text-[11px] font-semibold text-amber-500 bg-amber-500/10 px-2 py-0.5 rounded-full">
+            Save ~17%
+          </span>
+        )}
       </div>
 
       {/* Tier cards */}
-      <div className="grid grid-cols-4 gap-4 max-w-[900px] w-full mb-8">
+      <div className="grid grid-cols-4 gap-4 max-w-[920px] w-full mb-10 ani-3">
         {SUBSCRIPTION_TIERS.map((tier, i) => {
-          const isSelected = selectedTier === i;
           const isPopular = i === 1;
           const price = annual ? tier.annualPrice : tier.price;
 
           return (
             <div
               key={tier.id}
-              onClick={() => setSelectedTier(i)}
-              className="cursor-pointer transition-all"
-              style={{
-                padding: "24px 20px",
-                borderRadius: "16px",
-                textAlign: "center",
-                background: isSelected ? "rgba(124,58,237,0.08)" : "rgba(255,255,255,0.02)",
-                border: isSelected ? "2px solid #7C3AED" : isPopular ? "1px solid rgba(245,158,11,0.3)" : "1px solid rgba(124,58,237,0.1)",
-                position: "relative",
-              }}
+              className={`relative rounded-xl border p-6 text-center transition-colors ${
+                isPopular
+                  ? "border-t-2 border-t-violet-500 border-x-zinc-800 border-b-zinc-800 bg-zinc-900/60"
+                  : "border-zinc-800 bg-[#09090b] hover:bg-zinc-900/40"
+              }`}
             >
-              {isPopular && (
-                <div style={{
-                  position: "absolute", top: "-10px", left: "50%", transform: "translateX(-50%)",
-                  fontSize: "9px", fontWeight: 800, color: "#fff",
-                  background: "linear-gradient(135deg, #F59E0B, #D97706)",
-                  padding: "3px 10px", borderRadius: "20px",
-                  textTransform: "uppercase", letterSpacing: "0.8px", whiteSpace: "nowrap",
-                }}>Most Popular</div>
-              )}
-              <div className="text-xs text-slate-500 uppercase tracking-wider font-bold mb-2">{tier.name}</div>
-              <div className="text-3xl font-black text-white mb-1">${price}</div>
-              <div className="text-xs text-slate-600 mb-3">/month</div>
-              <div className="text-lg font-bold text-violet-400 mb-1">{tier.credits} credits</div>
-              <div className="text-[11px] text-slate-500">per month</div>
-              <div className="mt-3 pt-3 border-t border-white/[0.05]">
-                <div className="text-[10px] text-slate-600">Top-up: ${tier.topUpPerCredit}/credit</div>
+              <div className="text-[11px] font-semibold text-zinc-500 uppercase tracking-wider mb-4">
+                {tier.name}
               </div>
+
+              <div className="mb-1">
+                {annual && (
+                  <span className="text-sm text-zinc-600 line-through mr-2">${tier.price}</span>
+                )}
+                <span className="text-3xl font-extrabold text-zinc-100">${price}</span>
+              </div>
+              <div className="text-xs text-zinc-600 mb-5">/month</div>
+
+              <div className="text-lg font-bold text-violet-400 mb-0.5">
+                {tier.credits} credits
+              </div>
+              <div className="text-[11px] text-zinc-600 mb-5">per month</div>
+
+              <div className="border-t border-zinc-800 pt-4 mb-5">
+                <div className="text-[11px] text-zinc-500">
+                  Top-up: ${tier.topUpPerCredit}/credit
+                </div>
+              </div>
+
+              <div className="text-[11px] text-amber-500/80 mb-4">
+                First month ${tier.firstMonthPrice} + {tier.firstMonthBonus} bonus credits
+              </div>
+
+              <a
+                href={tier.whopUrl || "#"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`block w-full py-2.5 rounded-lg text-sm font-semibold transition-colors ${
+                  isPopular
+                    ? "bg-violet-600 text-white hover:bg-violet-500"
+                    : "bg-zinc-800 text-zinc-300 hover:bg-zinc-700"
+                }`}
+              >
+                Get started
+              </a>
             </div>
           );
         })}
       </div>
 
-      {/* First month promo */}
-      <div className="max-w-[900px] w-full mb-6">
-        <div style={{
-          padding: "16px 24px",
-          background: "linear-gradient(135deg, rgba(245,158,11,0.08), rgba(124,58,237,0.06))",
-          border: "1px solid rgba(245,158,11,0.2)",
-          borderRadius: "12px",
-          display: "flex", alignItems: "center", justifyContent: "space-between",
-        }}>
-          <div>
-            <div className="text-sm font-bold text-amber-400">First Month: 50% Off + Bonus Credits</div>
-            <div className="text-xs text-slate-500 mt-1">
-              {SUBSCRIPTION_TIERS[selectedTier].name}: ${SUBSCRIPTION_TIERS[selectedTier].firstMonthPrice} first month + {SUBSCRIPTION_TIERS[selectedTier].firstMonthBonus} bonus credits
-            </div>
-          </div>
-          <a
-            href={SUBSCRIPTION_TIERS[selectedTier].whopUrl || "#"}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-6 py-3 rounded-xl text-sm font-bold text-white bg-gradient-to-r from-violet-600 to-indigo-600 hover:shadow-lg transition-all whitespace-nowrap"
-            style={{ boxShadow: "0 4px 20px rgba(124,58,237,0.3)" }}
-          >
-            Subscribe to {SUBSCRIPTION_TIERS[selectedTier].name} →
-          </a>
-        </div>
-      </div>
-
-      {/* Features */}
-      <div className="max-w-[900px] w-full text-center">
-        <div className="text-xs text-slate-600 mb-2">All plans include</div>
-        <div className="flex gap-4 justify-center flex-wrap text-xs text-slate-500">
-          {["AI-generated videos", "20 pro narrators", "Cinematic visuals", "Auto thumbnails", "10-day file access", "Cancel anytime"].map(f => (
-            <span key={f} className="flex items-center gap-1">
-              <span className="text-violet-400">✓</span> {f}
+      {/* Included features */}
+      <div className="max-w-[920px] w-full ani-4">
+        <div className="flex items-center justify-center gap-6 flex-wrap text-xs text-zinc-500">
+          {[
+            "AI-generated videos",
+            "20 pro narrators",
+            "Cinematic visuals",
+            "Auto thumbnails",
+            "10-day file access",
+            "Cancel anytime",
+          ].map((f) => (
+            <span key={f} className="flex items-center gap-1.5">
+              <svg
+                className="w-3.5 h-3.5 text-violet-500"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2.5}
+              >
+                <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              {f}
             </span>
           ))}
         </div>

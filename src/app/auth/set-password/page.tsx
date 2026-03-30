@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import { createClient } from "@/lib/supabase-browser";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 export default function SetPasswordPage() {
   const [password, setPassword] = useState("");
@@ -85,120 +86,59 @@ export default function SetPasswordPage() {
     setTimeout(() => router.push("/dashboard"), 1500);
   }
 
-  const inputStyle = {
-    width: "100%",
-    padding: "10px 14px",
-    background: "#111118",
-    border: "1px solid rgba(124,58,237,0.15)",
-    borderRadius: 8,
-    color: "#e2e8f0",
-    fontSize: 14,
-    boxSizing: "border-box" as const,
-    outline: "none",
-  };
-
   return (
-    <div style={{
-      minHeight: "100vh",
-      background: "#0A0A0F",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      fontFamily: "sans-serif",
-      padding: "16px",
-    }}>
-      <div style={{
-        background: "#111118",
-        border: "1px solid rgba(124,58,237,0.15)",
-        borderRadius: 16,
-        padding: "40px 36px",
-        width: "100%",
-        maxWidth: 420,
-      }}>
-        <div style={{ textAlign: "center", marginBottom: 28 }}>
-          <div style={{
-            width: 48, height: 48, borderRadius: 12,
-            background: "linear-gradient(135deg, #7C3AED, #4F46E5)",
-            display: "inline-flex", alignItems: "center", justifyContent: "center",
-            fontSize: 20, fontWeight: 900, color: "#fff", marginBottom: 16,
-          }}>V</div>
-          <h1 style={{ color: "#fff", fontSize: 24, fontWeight: 800, marginBottom: 6 }}>
+    <div className="min-h-screen bg-[#09090b] flex items-center justify-center px-4">
+      <div className="bg-[#111118] border border-white/[0.08] rounded-2xl px-9 py-10 w-full max-w-[420px]">
+        <div className="text-center mb-7">
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-violet-500 to-indigo-600 inline-flex items-center justify-center text-xl font-black text-white mb-4">
+            V
+          </div>
+          <h1 className="text-2xl font-bold text-white tracking-tight mb-1">
             Set Your Password
           </h1>
-          <p style={{ color: "#94a3b8", fontSize: 14, margin: 0 }}>
-            Welcome to Videvo! Choose a password to access your account.
+          <p className="text-slate-400 text-sm">
+            Welcome to Videvo. Choose a password to access your account.
           </p>
         </div>
 
         {tokenError && (
           <div>
-            <div style={{
-              background: "rgba(239,68,68,0.08)",
-              border: "1px solid rgba(239,68,68,0.2)",
-              borderRadius: 10,
-              padding: "16px",
-              marginBottom: 20,
-              textAlign: "center",
-            }}>
-              <div style={{ color: "#f87171", fontSize: 14, fontWeight: 600, marginBottom: 6 }}>
-                {tokenError}
-              </div>
-              <div style={{ color: "#94a3b8", fontSize: 13 }}>
-                Password reset links expire after 24 hours.
-              </div>
+            <div className="bg-red-500/[0.06] border border-red-500/15 rounded-xl p-4 mb-5 text-center">
+              <p className="text-red-400 text-sm font-semibold mb-1">{tokenError}</p>
+              <p className="text-slate-400 text-[13px]">Password reset links expire after 24 hours.</p>
             </div>
-            <a
+            <Link
               href="/auth/forgot-password"
-              style={{
-                display: "block",
-                width: "100%",
-                padding: "12px",
-                background: "linear-gradient(135deg, #7C3AED, #4F46E5)",
-                color: "#fff",
-                border: "none",
-                borderRadius: 8,
-                fontSize: 15,
-                fontWeight: 700,
-                cursor: "pointer",
-                textAlign: "center",
-                textDecoration: "none",
-                boxSizing: "border-box" as const,
-              }}
+              className="block w-full py-3 bg-violet-500 hover:bg-violet-600 text-white text-center rounded-lg text-[15px] font-bold no-underline transition-colors"
             >
               Request a New Reset Link
-            </a>
-            <p style={{ textAlign: "center", marginTop: 16, fontSize: 13, color: "#64748b" }}>
+            </Link>
+            <p className="text-center mt-4 text-[13px] text-slate-500">
               Or{" "}
-              <a href="/login" style={{ color: "#a78bfa", textDecoration: "none" }}>
+              <Link href="/login" className="text-violet-400 hover:text-violet-300 transition-colors">
                 back to login
-              </a>
+              </Link>
             </p>
           </div>
         )}
 
         {!ready && !tokenError && (
-          <div style={{ textAlign: "center", padding: "20px 0" }}>
-            <div style={{ color: "#64748b", fontSize: 14 }}>
-              Verifying your link...
-            </div>
+          <div className="text-center py-5">
+            <p className="text-slate-500 text-sm">Verifying your link...</p>
           </div>
         )}
 
         {success && (
-          <div style={{ textAlign: "center", padding: "12px 0" }}>
-            <div style={{ color: "#4ade80", fontSize: 16, fontWeight: 700, marginBottom: 6 }}>
-              Password set successfully!
-            </div>
-            <div style={{ color: "#94a3b8", fontSize: 13 }}>
-              Redirecting you to the dashboard...
-            </div>
+          <div className="text-center py-3">
+            <p className="text-emerald-400 text-base font-bold mb-1">Password set successfully</p>
+            <p className="text-slate-400 text-[13px]">Redirecting you to the dashboard...</p>
           </div>
         )}
 
         {ready && !success && (
           <>
-            <div style={{ marginBottom: 16 }}>
-              <label style={{ color: "#94a3b8", fontSize: 13, display: "block", marginBottom: 6 }}>
+            <div className="mb-4">
+              <label className="block text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1.5">
                 New Password
               </label>
               <input
@@ -207,13 +147,13 @@ export default function SetPasswordPage() {
                 onChange={e => setPassword(e.target.value)}
                 onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
                 placeholder="At least 8 characters"
-                style={inputStyle}
+                className="w-full px-3.5 py-3 rounded-lg border border-white/[0.08] bg-white/[0.03] text-slate-200 text-sm outline-none focus:border-violet-500/40 transition-colors placeholder:text-slate-600"
                 autoFocus
               />
             </div>
 
-            <div style={{ marginBottom: 24 }}>
-              <label style={{ color: "#94a3b8", fontSize: 13, display: "block", marginBottom: 6 }}>
+            <div className="mb-6">
+              <label className="block text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1.5">
                 Confirm Password
               </label>
               <input
@@ -222,20 +162,12 @@ export default function SetPasswordPage() {
                 onChange={e => setConfirm(e.target.value)}
                 onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
                 placeholder="Repeat your password"
-                style={inputStyle}
+                className="w-full px-3.5 py-3 rounded-lg border border-white/[0.08] bg-white/[0.03] text-slate-200 text-sm outline-none focus:border-violet-500/40 transition-colors placeholder:text-slate-600"
               />
             </div>
 
             {error && (
-              <div style={{
-                background: "rgba(239,68,68,0.08)",
-                border: "1px solid rgba(239,68,68,0.2)",
-                borderRadius: 8,
-                padding: "10px 14px",
-                color: "#f87171",
-                fontSize: 13,
-                marginBottom: 16,
-              }}>
+              <div className="bg-red-500/[0.06] border border-red-500/15 rounded-lg px-3.5 py-2.5 text-red-400 text-[13px] mb-4">
                 {error}
               </div>
             )}
@@ -243,26 +175,16 @@ export default function SetPasswordPage() {
             <button
               onClick={handleSubmit}
               disabled={loading}
-              style={{
-                width: "100%",
-                padding: "12px",
-                background: loading ? "#1e1e2e" : "linear-gradient(135deg, #7C3AED, #4F46E5)",
-                color: "#fff",
-                border: "none",
-                borderRadius: 8,
-                fontSize: 15,
-                fontWeight: 700,
-                cursor: loading ? "not-allowed" : "pointer",
-              }}
+              className="w-full py-3 bg-violet-500 hover:bg-violet-600 disabled:bg-white/[0.06] text-white rounded-lg text-[15px] font-bold cursor-pointer disabled:cursor-not-allowed transition-colors"
             >
-              {loading ? "Setting password..." : "Set Password & Go to Dashboard"}
+              {loading ? "Setting password..." : "Set Password"}
             </button>
 
-            <p style={{ textAlign: "center", marginTop: 16, fontSize: 13, color: "#64748b" }}>
+            <p className="text-center mt-4 text-[13px] text-slate-500">
               Having trouble?{" "}
-              <a href="/auth/forgot-password" style={{ color: "#a78bfa", textDecoration: "none" }}>
+              <Link href="/auth/forgot-password" className="text-violet-400 hover:text-violet-300 transition-colors">
                 Request a new link
-              </a>
+              </Link>
             </p>
           </>
         )}

@@ -34,7 +34,21 @@
       "Bash(echo '  grep -ri \"\"cedric\\\\|king.chuku\\\\|king_chuku\\\\|BQOei2tk6QCBMHQWPhbj\\\\|XALcFq0WF65uNKzmpcZW\"\" --include=\"\"*.ts\"\" --include=\"\"*.tsx\"\" --include=\"\"*.js\"\" --include=\"\"*.jsx\"\" --include=\"\"*.json\"\" -rn .')",
       "Read(//root/.ssh/**)",
       "Read(//root/**)",
-      "Bash(env)"
+      "Bash(env)",
+      "Bash(ssh:*)",
+      "Bash(cp /tmp/tubeautomate/src/app/admin/page.tsx /opt/videvo/frontend/src/app/admin/page.tsx)",
+      "Bash(cp /tmp/tubeautomate/src/app/guide/page.tsx /opt/videvo/frontend/src/app/guide/page.tsx)",
+      "Bash(cd:*)",
+      "Bash(cp /tmp/tubeautomate/public/voices/*.mp3 /opt/videvo/frontend/public/voices/)",
+      "Bash(cp /tmp/tubeautomate/public/*.svg /opt/videvo/frontend/public/)",
+      "Bash(cp /tmp/tubeautomate/src/app/favicon.ico /opt/videvo/frontend/src/app/)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(git mv:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(npm list:*)"
     ]
   }
 }

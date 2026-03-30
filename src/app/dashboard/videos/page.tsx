@@ -3,12 +3,12 @@ import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase-browser";
 
 const statusConfig: Record<string, { color: string; label: string; bg: string; dot: string }> = {
-  delivered:     { color: "#10b981", label: "Ready to Download", bg: "rgba(16,185,129,0.08)",  dot: "#10b981" },
-  completed:     { color: "#10b981", label: "Ready to Download", bg: "rgba(16,185,129,0.08)",  dot: "#10b981" },
-  not_satisfied: { color: "#f97316", label: "Dispute Submitted", bg: "rgba(249,115,22,0.08)",  dot: "#f97316" },
-  processing:    { color: "#7C3AED", label: "Generating Video",  bg: "rgba(124,58,237,0.08)",  dot: "#7C3AED" },
-  queued:        { color: "#475569", label: "Queued",            bg: "rgba(71,85,105,0.08)",   dot: "#475569" },
-  failed:        { color: "#ef4444", label: "Contact Support",   bg: "rgba(239,68,68,0.08)",   dot: "#ef4444" },
+  delivered:     { color: "text-emerald-400", label: "Ready to Download", bg: "bg-emerald-500/10",  dot: "bg-emerald-400" },
+  completed:     { color: "text-emerald-400", label: "Ready to Download", bg: "bg-emerald-500/10",  dot: "bg-emerald-400" },
+  not_satisfied: { color: "text-orange-400",  label: "Dispute Submitted", bg: "bg-orange-500/10",   dot: "bg-orange-400" },
+  processing:    { color: "text-violet-400",  label: "Generating Video",  bg: "bg-violet-500/10",   dot: "bg-violet-400" },
+  queued:        { color: "text-slate-400",   label: "Queued",            bg: "bg-slate-500/10",    dot: "bg-slate-400" },
+  failed:        { color: "text-red-400",     label: "Contact Support",   bg: "bg-red-500/10",     dot: "bg-red-400" },
 };
 
 export default function VideosPage() {
@@ -52,45 +52,60 @@ export default function VideosPage() {
   });
 
   if (loading) return (
-    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "50vh" }}>
-      <div style={{ width: "32px", height: "32px", border: "2px solid rgba(124,58,237,0.3)", borderTopColor: "#7C3AED", borderRadius: "50%", animation: "spin 0.8s linear infinite" }} />
+    <div className="flex items-center justify-center h-[50vh]">
+      <div className="w-8 h-8 border-2 border-violet-500/30 border-t-violet-500 rounded-full animate-spin" />
     </div>
   );
 
+  const filters = [
+    { value: "all" as const, label: "All" },
+    { value: "delivered" as const, label: "Delivered" },
+    { value: "processing" as const, label: "In Progress" },
+  ];
+
   return (
-    <div style={{ color: "#e2e8f0" }}>
-      <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", marginBottom: "28px", flexWrap: "wrap", gap: "16px" }}>
+    <div className="text-slate-200">
+      {/* Header */}
+      <div className="flex items-start justify-between mb-7 flex-wrap gap-4">
         <div>
-          <h1 style={{ fontSize: "26px", fontWeight: 800, color: "#f8fafc", margin: "0 0 4px", letterSpacing: "-0.5px" }}>My Videos</h1>
-          <p style={{ fontSize: "14px", color: "#475569", margin: 0 }}>{orders.length} video{orders.length !== 1 ? "s" : ""} total</p>
+          <h1 className="text-2xl font-bold text-white tracking-tight">My Videos</h1>
+          <p className="text-sm text-slate-500 mt-0.5">
+            {orders.length} video{orders.length !== 1 ? "s" : ""} total
+          </p>
         </div>
 
-        <div style={{ display: "flex", gap: "4px", background: "rgba(255,255,255,0.04)", border: "1px solid rgba(124,58,237,0.12)", borderRadius: "10px", padding: "4px" }}>
-          {([["all", "All"], ["delivered", "Delivered"], ["processing", "In Progress"]] as const).map(([val, lbl]) => (
-            <button key={val} onClick={() => setFilter(val)} style={{
-              padding: "6px 14px", borderRadius: "7px", border: "none",
-              background: filter === val ? "rgba(124,58,237,0.2)" : "transparent",
-              color: filter === val ? "#a78bfa" : "#64748b",
-              fontSize: "13px", fontWeight: filter === val ? 700 : 500,
-              cursor: "pointer", transition: "all 0.15s",
-            }}>{lbl}</button>
+        <div className="flex gap-0.5 bg-white/[0.03] border border-white/[0.06] rounded-lg p-1">
+          {filters.map(({ value, label }) => (
+            <button
+              key={value}
+              onClick={() => setFilter(value)}
+              className={`px-3.5 py-1.5 rounded-md text-[13px] font-medium transition-colors cursor-pointer ${
+                filter === value
+                  ? "bg-violet-500/15 text-violet-400"
+                  : "text-slate-500 hover:text-slate-300"
+              }`}
+            >
+              {label}
+            </button>
           ))}
         </div>
       </div>
 
+      {/* Empty state */}
       {filtered.length === 0 ? (
-        <div style={{
-          textAlign: "center", padding: "60px 24px",
-          background: "rgba(255,255,255,0.02)", border: "1px solid rgba(124,58,237,0.1)",
-          borderRadius: "16px",
-        }}>
-          <div style={{ fontSize: "40px", marginBottom: "12px" }}>🎬</div>
-          <div style={{ fontSize: "18px", fontWeight: 700, color: "#cbd5e1", marginBottom: "8px" }}>No videos here yet</div>
+        <div className="text-center py-16 px-6 bg-white/[0.02] border border-white/[0.06] rounded-xl">
+          <p className="text-lg font-semibold text-slate-300 mb-1">No videos here yet</p>
+          <p className="text-sm text-slate-500">Your generated videos will appear here.</p>
         </div>
       ) : (
-        <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+        <div className="flex flex-col gap-2">
           {filtered.map((order: any) => {
-            const s = statusConfig[order.status] || { color: "#475569", label: order.status, bg: "rgba(71,85,105,0.08)", dot: "#475569" };
+            const s = statusConfig[order.status] || {
+              color: "text-slate-400",
+              label: order.status,
+              bg: "bg-slate-500/10",
+              dot: "bg-slate-400",
+            };
             const isDelivered = ["delivered", "completed"].includes(order.status);
             const isExpanded = expandedOrder === order.id;
             const date = new Date(order.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
@@ -99,135 +114,108 @@ export default function VideosPage() {
             const expired = daysLeft !== null && daysLeft <= 0;
 
             return (
-              <div key={order.id} style={{
-                background: "rgba(255,255,255,0.025)",
-                border: isExpanded ? "1px solid rgba(124,58,237,0.2)" : "1px solid rgba(124,58,237,0.08)",
-                borderRadius: "14px", overflow: "hidden",
-                transition: "border-color 0.2s",
-              }}>
-                <div
-                  style={{
-                    padding: "18px 22px", display: "flex", alignItems: "center", gap: "16px",
-                    cursor: "pointer",
-                  }}
+              <div
+                key={order.id}
+                className={`bg-white/[0.025] rounded-xl border transition-colors overflow-hidden ${
+                  isExpanded ? "border-violet-500/20" : "border-white/[0.06]"
+                }`}
+              >
+                {/* Row header */}
+                <button
+                  className="w-full px-5 py-4 flex items-center gap-4 cursor-pointer text-left"
                   onClick={() => setExpandedOrder(isExpanded ? null : order.id)}
                 >
-                  <div style={{
-                    width: "8px", height: "8px", borderRadius: "50%",
-                    background: s.dot, flexShrink: 0,
-                    boxShadow: `0 0 ${isDelivered ? "8px" : "4px"} ${s.dot}`,
-                  }} />
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ fontSize: "15px", fontWeight: 600, color: "#e2e8f0", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                  <span className={`w-2 h-2 rounded-full shrink-0 ${s.dot}`}
+                    style={{ boxShadow: `0 0 ${isDelivered ? "8px" : "4px"} currentColor` }}
+                  />
+                  <div className="flex-1 min-w-0">
+                    <p className="text-[15px] font-semibold text-slate-200 truncate">
                       {order.topic}
-                    </div>
-                    <div style={{ fontSize: "12px", color: "#475569", marginTop: "2px" }}>
-                      {order.order_number} · Ordered {date}
-                    </div>
+                    </p>
+                    <p className="text-xs text-slate-500 mt-0.5">
+                      {order.order_number} -- Ordered {date}
+                    </p>
                   </div>
-                  <div style={{
-                    padding: "5px 13px", borderRadius: "20px",
-                    background: s.bg, border: `1px solid ${s.color}30`,
-                    fontSize: "12px", fontWeight: 600, color: s.color,
-                    whiteSpace: "nowrap", flexShrink: 0,
-                  }}>{s.label}</div>
+                  <span className={`px-3 py-1 rounded-full text-xs font-semibold shrink-0 border ${s.bg} ${s.color} border-current/20`}>
+                    {s.label}
+                  </span>
                   {daysLeft !== null && !expired && daysLeft <= 3 && (
-                    <div style={{
-                      padding: "4px 10px", borderRadius: "6px",
-                      background: daysLeft <= 1 ? "rgba(239,68,68,0.1)" : "rgba(249,115,22,0.1)",
-                      border: `1px solid ${daysLeft <= 1 ? "rgba(239,68,68,0.25)" : "rgba(249,115,22,0.25)"}`,
-                      fontSize: "11px", fontWeight: 600,
-                      color: daysLeft <= 1 ? "#f87171" : "#fb923c",
-                      whiteSpace: "nowrap", flexShrink: 0,
-                    }}>{daysLeft <= 0 ? "Expires today!" : `${daysLeft}d left`}</div>
+                    <span className={`px-2.5 py-1 rounded-md text-[11px] font-semibold shrink-0 ${
+                      daysLeft <= 1
+                        ? "bg-red-500/10 border border-red-500/20 text-red-400"
+                        : "bg-orange-500/10 border border-orange-500/20 text-orange-400"
+                    }`}>
+                      {daysLeft <= 0 ? "Expires today" : `${daysLeft}d left`}
+                    </span>
                   )}
-                  <div style={{
-                    fontSize: "12px", color: "#475569",
-                    transform: isExpanded ? "rotate(180deg)" : "rotate(0deg)",
-                    transition: "transform 0.2s", flexShrink: 0,
-                  }}>▼</div>
-                </div>
+                  <span className={`text-xs text-slate-500 shrink-0 transition-transform ${isExpanded ? "rotate-180" : ""}`}>
+                    &#9660;
+                  </span>
+                </button>
 
+                {/* Expanded content */}
                 {isExpanded && (
-                  <div style={{
-                    padding: "0 22px 22px",
-                    borderTop: "1px solid rgba(124,58,237,0.08)",
-                    paddingTop: "20px",
-                  }}>
+                  <div className="px-5 pb-5 pt-4 border-t border-white/[0.06]">
+                    {/* In progress state */}
                     {!isDelivered && order.status !== "not_satisfied" && order.status !== "failed" && (
-                      <div style={{
-                        padding: "16px 20px",
-                        background: "rgba(124,58,237,0.06)",
-                        border: "1px solid rgba(124,58,237,0.12)",
-                        borderRadius: "12px",
-                      }}>
-                        <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
-                          <div style={{
-                            width: "20px", height: "20px", border: "2px solid rgba(124,58,237,0.3)",
-                            borderTopColor: "#7C3AED", borderRadius: "50%",
-                            animation: "spin 0.8s linear infinite", flexShrink: 0,
-                          }} />
+                      <div className="p-4 bg-violet-500/[0.06] border border-violet-500/10 rounded-lg">
+                        <div className="flex items-center gap-3">
+                          <div className="w-5 h-5 border-2 border-violet-500/30 border-t-violet-500 rounded-full animate-spin shrink-0" />
                           <div>
-                            <div style={{ fontSize: "14px", fontWeight: 600, color: "#e2e8f0" }}>
+                            <p className="text-sm font-semibold text-slate-200">
                               {order.status === "queued" ? "Your video is in the queue" : "Generating your video now..."}
-                            </div>
-                            <div style={{ fontSize: "12px", color: "#64748b", marginTop: "2px" }}>
+                            </p>
+                            <p className="text-xs text-slate-500 mt-0.5">
                               {order.status === "queued" ? "We'll start generating it shortly." : "This typically takes 8-12 minutes."}
-                            </div>
+                            </p>
                           </div>
                         </div>
                       </div>
                     )}
 
+                    {/* Delivered state */}
                     {isDelivered && !expired && (
                       <div>
                         {daysLeft !== null && daysLeft > 0 && (
-                          <div style={{
-                            marginBottom: "16px", padding: "10px 14px",
-                            background: daysLeft <= 1 ? "rgba(239,68,68,0.08)" : daysLeft <= 3 ? "rgba(249,115,22,0.08)" : "rgba(255,255,255,0.04)",
-                            border: `1px solid ${daysLeft <= 1 ? "rgba(239,68,68,0.2)" : daysLeft <= 3 ? "rgba(249,115,22,0.2)" : "rgba(255,255,255,0.06)"}`,
-                            borderRadius: "8px", fontSize: "13px",
-                            color: daysLeft <= 1 ? "#f87171" : daysLeft <= 3 ? "#fb923c" : "#64748b",
-                          }}>
-                            {daysLeft <= 0 ? "Files expire today — download now!" : daysLeft === 1 ? "Files expire tomorrow — download now!" : `Files available for ${daysLeft} more days`}
+                          <div className={`mb-4 px-3.5 py-2.5 rounded-lg text-[13px] border ${
+                            daysLeft <= 1
+                              ? "bg-red-500/[0.06] border-red-500/15 text-red-400"
+                              : daysLeft <= 3
+                              ? "bg-orange-500/[0.06] border-orange-500/15 text-orange-400"
+                              : "bg-white/[0.03] border-white/[0.06] text-slate-500"
+                          }`}>
+                            {daysLeft <= 0 ? "Files expire today -- download now" : daysLeft === 1 ? "Files expire tomorrow -- download now" : `Files available for ${daysLeft} more days`}
                           </div>
                         )}
 
-                        <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginBottom: "20px" }}>
+                        <div className="flex flex-wrap gap-2.5 mb-5">
                           {order.video_url && (
-                            <a href={order.video_url} target="_blank" rel="noopener noreferrer" style={{
-                              display: "flex", alignItems: "center", gap: "8px",
-                              padding: "10px 18px",
-                              background: "rgba(16,185,129,0.1)", border: "1px solid rgba(16,185,129,0.25)",
-                              borderRadius: "10px", fontSize: "13px", fontWeight: 700,
-                              color: "#10b981", textDecoration: "none",
-                              boxShadow: "0 2px 8px rgba(16,185,129,0.15)",
-                            }}>
+                            <a
+                              href={order.video_url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-2 px-4 py-2.5 bg-emerald-500/10 border border-emerald-500/20 rounded-lg text-[13px] font-semibold text-emerald-400 no-underline hover:bg-emerald-500/15 transition-colors"
+                            >
                               Download Video (MP4)
                             </a>
                           )}
                           {order.thumbnail_url && (
-                            <a href={order.thumbnail_url} target="_blank" rel="noopener noreferrer" style={{
-                              display: "flex", alignItems: "center", gap: "8px",
-                              padding: "10px 18px",
-                              background: "rgba(124,58,237,0.1)", border: "1px solid rgba(124,58,237,0.25)",
-                              borderRadius: "10px", fontSize: "13px", fontWeight: 700,
-                              color: "#a78bfa", textDecoration: "none",
-                            }}>
+                            <a
+                              href={order.thumbnail_url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-2 px-4 py-2.5 bg-violet-500/10 border border-violet-500/20 rounded-lg text-[13px] font-semibold text-violet-400 no-underline hover:bg-violet-500/15 transition-colors"
+                            >
                               Thumbnail (PNG)
                             </a>
                           )}
                         </div>
 
                         {order.status !== "not_satisfied" && (
-                          <div style={{ borderTop: "1px solid rgba(124,58,237,0.08)", paddingTop: "16px" }}>
+                          <div className="border-t border-white/[0.06] pt-4">
                             <button
                               onClick={() => setDisputeOrder(order)}
-                              style={{
-                                background: "none", border: "none", padding: 0,
-                                fontSize: "12px", color: "#475569", cursor: "pointer",
-                                textDecoration: "underline", textUnderlineOffset: "3px",
-                              }}
+                              className="text-xs text-slate-500 underline underline-offset-2 hover:text-slate-300 transition-colors cursor-pointer bg-transparent border-none p-0"
                             >
                               Not satisfied with this video?
                             </button>
@@ -236,58 +224,43 @@ export default function VideosPage() {
                       </div>
                     )}
 
+                    {/* Expired state */}
                     {isDelivered && expired && (
-                      <div style={{
-                        padding: "16px", background: "rgba(255,255,255,0.03)",
-                        border: "1px solid rgba(255,255,255,0.07)", borderRadius: "10px",
-                        display: "flex", alignItems: "center", gap: "10px",
-                      }}>
-                        <span style={{ fontSize: "13px", color: "#64748b" }}>Files have expired — your order history is preserved</span>
+                      <div className="p-4 bg-white/[0.02] border border-white/[0.06] rounded-lg">
+                        <p className="text-[13px] text-slate-500">Files have expired -- your order history is preserved</p>
                       </div>
                     )}
 
+                    {/* Dispute submitted */}
                     {order.status === "not_satisfied" && (
-                      <div style={{
-                        padding: "16px 20px",
-                        background: "rgba(249,115,22,0.07)",
-                        border: "1px solid rgba(249,115,22,0.2)",
-                        borderRadius: "12px",
-                      }}>
-                        <div style={{ fontSize: "14px", fontWeight: 700, color: "#fb923c", marginBottom: "6px" }}>Dispute submitted</div>
-                        <div style={{ fontSize: "13px", color: "#94a3b8", lineHeight: 1.6 }}>
-                          We're reviewing your feedback. We'll respond within 24 hours. If approved, you'll receive 1 credit back.
-                        </div>
+                      <div className="p-4 bg-orange-500/[0.06] border border-orange-500/15 rounded-lg">
+                        <p className="text-sm font-semibold text-orange-400 mb-1">Dispute submitted</p>
+                        <p className="text-[13px] text-slate-400 leading-relaxed">
+                          We are reviewing your feedback. We will respond within 24 hours. If approved, you will receive 1 credit back.
+                        </p>
                         {order.revision_notes && (
-                          <div style={{ marginTop: "10px", fontSize: "12px", color: "#64748b", fontStyle: "italic" }}>"{order.revision_notes}"</div>
+                          <p className="mt-2.5 text-xs text-slate-500 italic">"{order.revision_notes}"</p>
                         )}
                       </div>
                     )}
 
+                    {/* Failed state */}
                     {order.status === "failed" && (
-                      <div style={{
-                        padding: "16px 20px",
-                        background: "rgba(239,68,68,0.07)",
-                        border: "1px solid rgba(239,68,68,0.2)",
-                        borderRadius: "12px",
-                      }}>
-                        <div style={{ fontSize: "14px", fontWeight: 700, color: "#f87171", marginBottom: "6px" }}>There was an issue with this order</div>
-                        <div style={{ fontSize: "13px", color: "#94a3b8" }}>
+                      <div className="p-4 bg-red-500/[0.06] border border-red-500/15 rounded-lg">
+                        <p className="text-sm font-semibold text-red-400 mb-1">There was an issue with this order</p>
+                        <p className="text-[13px] text-slate-400">
                           Please contact us at{" "}
-                          <a href="mailto:support@videvo.io" style={{ color: "#7C3AED" }}>support@videvo.io</a>
-                          {" "}and we'll sort this out.
-                        </div>
+                          <a href="mailto:support@videvo.io" className="text-violet-400 hover:text-violet-300 transition-colors">support@videvo.io</a>
+                          {" "}and we will sort this out.
+                        </p>
                       </div>
                     )}
 
+                    {/* Team notes */}
                     {order.team_notes && (
-                      <div style={{
-                        marginTop: "12px", padding: "14px 16px",
-                        background: "rgba(124,58,237,0.07)",
-                        border: "1px solid rgba(124,58,237,0.15)",
-                        borderRadius: "10px",
-                      }}>
-                        <div style={{ fontSize: "11px", fontWeight: 700, color: "#a78bfa", textTransform: "uppercase", letterSpacing: "0.06em", marginBottom: "6px" }}>Message from Videvo</div>
-                        <div style={{ fontSize: "13px", color: "#cbd5e1", lineHeight: 1.6 }}>{order.team_notes}</div>
+                      <div className="mt-3 p-3.5 bg-violet-500/[0.06] border border-violet-500/10 rounded-lg">
+                        <p className="text-[11px] font-bold text-violet-400 uppercase tracking-wider mb-1.5">Message from Videvo</p>
+                        <p className="text-[13px] text-slate-300 leading-relaxed">{order.team_notes}</p>
                       </div>
                     )}
                   </div>
@@ -300,63 +273,38 @@ export default function VideosPage() {
 
       {/* Dispute modal */}
       {disputeOrder && (
-        <div style={{
-          position: "fixed", inset: 0,
-          background: "rgba(0,0,0,0.85)", backdropFilter: "blur(6px)",
-          display: "flex", alignItems: "center", justifyContent: "center",
-          zIndex: 50, padding: "24px",
-        }}>
-          <div style={{
-            background: "#111118", border: "1px solid rgba(124,58,237,0.15)",
-            borderRadius: "18px", width: "100%", maxWidth: "480px", padding: "28px",
-          }}>
-            <div style={{ fontSize: "18px", fontWeight: 800, color: "#f8fafc", marginBottom: "4px", letterSpacing: "-0.3px" }}>
-              Report an issue
-            </div>
-            <div style={{ fontSize: "13px", color: "#475569", marginBottom: "20px" }}>{disputeOrder.order_number}</div>
+        <div className="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-50 p-6">
+          <div className="bg-[#111118] border border-white/[0.08] rounded-2xl w-full max-w-md p-7">
+            <h2 className="text-lg font-bold text-white mb-1 tracking-tight">Report an issue</h2>
+            <p className="text-[13px] text-slate-500 mb-5">{disputeOrder.order_number}</p>
 
-            <div style={{ fontSize: "14px", color: "#94a3b8", lineHeight: 1.7, marginBottom: "20px" }}>
-              Tell us what went wrong and we'll review your case within 24 hours. If the video doesn't meet quality standards, you'll receive 1 credit back.
-            </div>
+            <p className="text-sm text-slate-400 leading-relaxed mb-5">
+              Tell us what went wrong and we will review your case within 24 hours. If the video does not meet quality standards, you will receive 1 credit back.
+            </p>
 
-            <div style={{ marginBottom: "20px" }}>
-              <label style={{ display: "block", fontSize: "11px", fontWeight: 700, color: "#475569", textTransform: "uppercase", letterSpacing: "0.08em", marginBottom: "8px" }}>
-                What's the issue? <span style={{ color: "#ef4444" }}>*</span>
+            <div className="mb-5">
+              <label className="block text-[11px] font-bold text-slate-500 uppercase tracking-wider mb-2">
+                What is the issue? <span className="text-red-400">*</span>
               </label>
               <textarea
                 value={disputeNotes}
                 onChange={(e) => setDisputeNotes(e.target.value)}
                 placeholder="e.g. The topic was wrong, the quality was poor, the voice didn't match..."
-                style={{
-                  width: "100%", boxSizing: "border-box",
-                  background: "rgba(255,255,255,0.04)", border: "1px solid rgba(124,58,237,0.15)",
-                  borderRadius: "10px", padding: "12px 14px",
-                  fontSize: "14px", color: "#e2e8f0", resize: "none", height: "110px",
-                  outline: "none", lineHeight: 1.6,
-                }}
+                className="w-full bg-white/[0.03] border border-white/[0.08] rounded-lg px-3.5 py-3 text-sm text-slate-200 resize-none h-28 outline-none focus:border-violet-500/40 transition-colors placeholder:text-slate-600"
               />
             </div>
 
-            <div style={{ display: "flex", gap: "10px" }}>
+            <div className="flex gap-2.5">
               <button
                 onClick={() => { setDisputeOrder(null); setDisputeNotes(""); }}
-                style={{
-                  flex: 1, padding: "11px",
-                  background: "rgba(255,255,255,0.05)", border: "1px solid rgba(124,58,237,0.15)",
-                  borderRadius: "10px", fontSize: "14px", fontWeight: 600, color: "#94a3b8",
-                  cursor: "pointer",
-                }}
-              >Cancel</button>
+                className="flex-1 py-2.5 bg-white/[0.04] border border-white/[0.08] rounded-lg text-sm font-semibold text-slate-400 cursor-pointer hover:bg-white/[0.06] transition-colors"
+              >
+                Cancel
+              </button>
               <button
                 onClick={() => submitDispute(disputeOrder)}
                 disabled={submitting || !disputeNotes.trim()}
-                style={{
-                  flex: 2, padding: "11px",
-                  background: submitting || !disputeNotes.trim() ? "rgba(249,115,22,0.3)" : "rgba(249,115,22,0.85)",
-                  border: "none", borderRadius: "10px",
-                  fontSize: "14px", fontWeight: 700, color: "#fff",
-                  cursor: submitting || !disputeNotes.trim() ? "not-allowed" : "pointer",
-                }}
+                className="flex-[2] py-2.5 rounded-lg text-sm font-bold text-white border-none cursor-pointer transition-colors disabled:cursor-not-allowed bg-orange-500 hover:bg-orange-600 disabled:opacity-40"
               >
                 {submitting ? "Submitting..." : "Submit Dispute"}
               </button>
@@ -364,8 +312,6 @@ export default function VideosPage() {
           </div>
         </div>
       )}
-
-      <style>{`@keyframes spin { to { transform: rotate(360deg); } }`}</style>
     </div>
   );
 }

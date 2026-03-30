@@ -23,31 +23,32 @@ export default function ForgotPasswordPage() {
     setLoading(false);
   };
 
-  const ic = "w-full px-3.5 py-3 rounded-lg border border-violet-500/15 bg-[#111118] text-slate-200 text-sm outline-none focus:border-violet-500/50";
-
   return (
-    <div className="min-h-screen flex items-center justify-center px-4 relative" style={{ background: "#0A0A0F" }}>
-      <div className="absolute rounded-full blur-[100px] opacity-15 w-[400px] h-[400px] bg-violet-600 top-[10%] left-[20%]" />
-      <div className="w-full max-w-[380px] relative z-10">
+    <div className="min-h-screen flex items-center justify-center px-4 bg-[#09090b]">
+      <div className="w-full max-w-[380px]">
         <div className="text-center mb-8">
-          <Link href="/"><div className="w-12 h-12 rounded-xl bg-gradient-to-br from-violet-600 to-indigo-600 inline-flex items-center justify-center text-xl font-black text-white mb-4 shadow-lg shadow-violet-500/20">V</div></Link>
-          <h2 className="text-2xl font-bold text-slate-100">Reset your password</h2>
-          <p className="text-slate-500 text-sm mt-1">Enter your email and we'll send you a reset link</p>
+          <Link href="/">
+            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-violet-500 to-indigo-600 inline-flex items-center justify-center text-xl font-black text-white mb-4">
+              V
+            </div>
+          </Link>
+          <h1 className="text-2xl font-bold text-white tracking-tight">Reset your password</h1>
+          <p className="text-slate-500 text-sm mt-1">Enter your email and we will send you a reset link</p>
         </div>
 
         {sent ? (
           <div>
-            <div className="p-4 rounded-xl bg-violet-500/10 border border-violet-500/20 text-center mb-6">
-              <div className="text-violet-400 font-semibold text-sm mb-1">Check your email</div>
-              <div className="text-slate-400 text-[13px]">
-                If an account exists for <span className="text-slate-200">{email}</span>, you'll receive a password reset link shortly.
-              </div>
+            <div className="p-4 rounded-xl bg-violet-500/10 border border-violet-500/15 text-center mb-6">
+              <p className="text-violet-400 font-semibold text-sm mb-1">Check your email</p>
+              <p className="text-slate-400 text-[13px]">
+                If an account exists for <span className="text-slate-200">{email}</span>, you will receive a password reset link shortly.
+              </p>
             </div>
             <p className="text-center text-[13px] text-slate-500">
-              Didn't receive it?{" "}
+              Did not receive it?{" "}
               <button
                 onClick={() => { setSent(false); setEmail(""); }}
-                className="text-violet-400 hover:text-violet-300 cursor-pointer transition-colors"
+                className="text-violet-400 hover:text-violet-300 cursor-pointer transition-colors bg-transparent border-none p-0 underline underline-offset-2"
               >
                 Try again
               </button>
@@ -55,12 +56,18 @@ export default function ForgotPasswordPage() {
           </div>
         ) : (
           <>
-            {error && <div className="mb-4 p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-400 text-sm">{error}</div>}
+            {error && (
+              <div className="mb-4 p-3 rounded-lg bg-red-500/10 border border-red-500/15 text-red-400 text-sm">
+                {error}
+              </div>
+            )}
 
             <div className="mb-6">
-              <label className="block text-[11px] font-semibold text-slate-500 mb-1.5 uppercase tracking-wide">Email address</label>
+              <label className="block text-[11px] font-semibold text-slate-500 mb-1.5 uppercase tracking-wider">
+                Email address
+              </label>
               <input
-                className={ic}
+                className="w-full px-3.5 py-3 rounded-lg border border-white/[0.08] bg-white/[0.03] text-slate-200 text-sm outline-none focus:border-violet-500/40 transition-colors placeholder:text-slate-600"
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
@@ -73,7 +80,7 @@ export default function ForgotPasswordPage() {
             <button
               onClick={handleSubmit}
               disabled={loading}
-              className="w-full py-3.5 rounded-lg text-[15px] font-bold bg-gradient-to-r from-violet-600 to-indigo-600 text-white disabled:opacity-50 cursor-pointer hover:shadow-lg transition-all"
+              className="w-full py-3 rounded-lg text-[15px] font-bold bg-violet-500 hover:bg-violet-600 text-white disabled:opacity-50 cursor-pointer transition-colors"
             >
               {loading ? "Sending..." : "Send Reset Link"}
             </button>

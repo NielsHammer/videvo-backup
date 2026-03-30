@@ -41,108 +41,160 @@ const BACKGROUND_THEMES = [
 
 const CHARS_PER_CREDIT = 7500;
 
-// Each voice gets a unique avatar: gradient colors + facial expression via SVG
-const VOICE_AVATARS: Record<string, { gradient: string; face: string; emoji: string }> = {
-  matt_par:     { gradient: "linear-gradient(135deg, #F59E0B, #D97706)", face: "confident", emoji: "🔥" },
-  heisenberg:   { gradient: "linear-gradient(135deg, #1E40AF, #1E3A5F)", face: "serious", emoji: "🎩" },
-  charles:      { gradient: "linear-gradient(135deg, #7C3AED, #5B21B6)", face: "grin", emoji: "⚡" },
-  frank:        { gradient: "linear-gradient(135deg, #92400E, #78350F)", face: "wise", emoji: "🧠" },
-  archer:       { gradient: "linear-gradient(135deg, #065F46, #064E3B)", face: "smooth", emoji: "📖" },
-  brian_nguyen: { gradient: "linear-gradient(135deg, #0E7490, #155E75)", face: "calm", emoji: "🧘" },
-  drew:         { gradient: "linear-gradient(135deg, #EA580C, #C2410C)", face: "grin", emoji: "🍕" },
-  aaron:        { gradient: "linear-gradient(135deg, #2563EB, #1D4ED8)", face: "sharp", emoji: "🤖" },
-  daniel:       { gradient: "linear-gradient(135deg, #0891B2, #0E7490)", face: "calm", emoji: "📚" },
-  carters_edge: { gradient: "linear-gradient(135deg, #991B1B, #7F1D1D)", face: "tough", emoji: "💪" },
-  casey:        { gradient: "linear-gradient(135deg, #DC2626, #B91C1C)", face: "grin", emoji: "🎙️" },
-  australian:   { gradient: "linear-gradient(135deg, #059669, #047857)", face: "calm", emoji: "🦘" },
-  frederick:    { gradient: "linear-gradient(135deg, #4338CA, #3730A3)", face: "serious", emoji: "🎓" },
-  ray:          { gradient: "linear-gradient(135deg, #374151, #1F2937)", face: "creepy", emoji: "👻" },
-  christina:    { gradient: "linear-gradient(135deg, #DB2777, #BE185D)", face: "bright", emoji: "✨" },
-  tanya:        { gradient: "linear-gradient(135deg, #E11D48, #BE123C)", face: "grin", emoji: "🎬" },
-  belle:        { gradient: "linear-gradient(135deg, #D946EF, #A21CAF)", face: "warm", emoji: "💜" },
-  casey_female: { gradient: "linear-gradient(135deg, #6366F1, #4F46E5)", face: "bright", emoji: "🎯" },
+// Unique character avatar per voice — each is a distinct cartoon character
+const VOICE_AVATARS: Record<string, { bg: string; icon: (s: number) => React.ReactNode }> = {
+  // Matt Par — crown king, gold (best performer)
+  matt_par: { bg: "linear-gradient(135deg, #F59E0B, #B45309)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <path d="M7 11l3-5 4 3 4-3 3 5v7H7v-7z" fill="rgba(255,255,255,.85)" />
+    <circle cx="11" cy="14" r="1" fill="#B45309" /><circle cx="17" cy="14" r="1" fill="#B45309" />
+    <path d="M12 17q2 1.5 4 0" stroke="#B45309" strokeWidth=".8" fill="none" strokeLinecap="round" />
+    <path d="M9 8l2-4 3 2.5 3-2.5 2 4" stroke="rgba(255,255,255,.9)" strokeWidth="1" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+  </svg> },
+  // Heisenberg — fedora hat, shades (authority)
+  heisenberg: { bg: "linear-gradient(135deg, #1E3A5F, #0F172A)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <rect x="7" y="16" width="14" height="6" rx="3" fill="rgba(255,255,255,.8)" />
+    <rect x="9" y="12" width="4" height="2.5" rx="1" fill="rgba(255,255,255,.7)" /><rect x="15" y="12" width="4" height="2.5" rx="1" fill="rgba(255,255,255,.7)" />
+    <line x1="13" y1="13" x2="15" y2="13" stroke="rgba(255,255,255,.5)" strokeWidth=".7" />
+    <path d="M12 19.5q2 1 4 0" stroke="#1E3A5F" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M5 11h18l-1-2H6l-1 2z" fill="rgba(255,255,255,.7)" /><rect x="6" y="8" width="16" height="3" rx="1" fill="rgba(255,255,255,.6)" />
+  </svg> },
+  // Charles — slick mic guy, violet (commercial energy)
+  charles: { bg: "linear-gradient(135deg, #7C3AED, #4C1D95)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="6" fill="rgba(255,255,255,.8)" />
+    <circle cx="12" cy="13" r=".9" fill="#4C1D95" /><circle cx="16" cy="13" r=".9" fill="#4C1D95" />
+    <path d="M12 16q2 1.8 4 0" stroke="#4C1D95" strokeWidth=".8" fill="none" strokeLinecap="round" />
+    <path d="M9 9q2-2 5-1" stroke="rgba(255,255,255,.6)" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+    <line x1="20" y1="17" x2="22" y2="22" stroke="rgba(255,255,255,.5)" strokeWidth="1.2" strokeLinecap="round" />
+    <circle cx="22" cy="23" r="1.5" stroke="rgba(255,255,255,.5)" strokeWidth=".8" fill="none" />
+  </svg> },
+  // Frank — wise beard man (mentor)
+  frank: { bg: "linear-gradient(135deg, #92400E, #451A03)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="12" r="5.5" fill="rgba(255,255,255,.8)" />
+    <circle cx="12" cy="11" r=".8" fill="#451A03" /><circle cx="16" cy="11" r=".8" fill="#451A03" />
+    <path d="M12 14q2 1 4 0" stroke="#451A03" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M10 16q1 5 4 5.5q3-.5 4-5.5" fill="rgba(255,255,255,.5)" />
+    <line x1="11" y1="9.5" x2="13" y2="10.2" stroke="#451A03" strokeWidth=".6" strokeLinecap="round" />
+    <line x1="17" y1="10.2" x2="15" y2="9.5" stroke="#451A03" strokeWidth=".6" strokeLinecap="round" />
+  </svg> },
+  // Archer — bow tie storyteller
+  archer: { bg: "linear-gradient(135deg, #065F46, #022C22)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="13" r="5.5" fill="rgba(255,255,255,.8)" />
+    <path d="M11.5 12q.5-1.5 1 0" stroke="#022C22" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M15.5 12q.5-1.5 1 0" stroke="#022C22" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M12.5 15q1.5 1 3 0" stroke="#022C22" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M11 19l3 1.5 3-1.5" fill="rgba(255,255,255,.6)" /><path d="M14 20.5v2" stroke="rgba(255,255,255,.4)" strokeWidth=".8" />
+    <path d="M10 8q4-3 8 0" stroke="rgba(255,255,255,.5)" strokeWidth="1" fill="none" strokeLinecap="round" />
+  </svg> },
+  // Brian — headphones chill guy
+  brian_nguyen: { bg: "linear-gradient(135deg, #0E7490, #0C4A6E)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="5" fill="rgba(255,255,255,.8)" />
+    <line x1="11.5" y1="13.5" x2="13" y2="13.5" stroke="#0C4A6E" strokeWidth=".8" strokeLinecap="round" />
+    <line x1="15" y1="13.5" x2="16.5" y2="13.5" stroke="#0C4A6E" strokeWidth=".8" strokeLinecap="round" />
+    <path d="M12.5 16q1.5 1 3 0" stroke="#0C4A6E" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M8 11a6 6 0 0 1 12 0" stroke="rgba(255,255,255,.6)" strokeWidth="1.5" fill="none" strokeLinecap="round" />
+    <rect x="6" y="11" width="3" height="4" rx="1" fill="rgba(255,255,255,.5)" />
+    <rect x="19" y="11" width="3" height="4" rx="1" fill="rgba(255,255,255,.5)" />
+  </svg> },
+  // Drew — chef hat (food/travel)
+  drew: { bg: "linear-gradient(135deg, #EA580C, #7C2D12)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="15" r="5" fill="rgba(255,255,255,.8)" />
+    <circle cx="12" cy="14" r=".9" fill="#7C2D12" /><circle cx="16" cy="14" r=".9" fill="#7C2D12" />
+    <path d="M11.5 17q2.5 2 5 0" stroke="#7C2D12" strokeWidth=".8" fill="none" strokeLinecap="round" />
+    <ellipse cx="14" cy="8" rx="4" ry="3" fill="rgba(255,255,255,.6)" />
+    <rect x="10" y="10" width="8" height="1.5" rx=".5" fill="rgba(255,255,255,.5)" />
+  </svg> },
+  // Aaron — robot/circuit (tech AI)
+  aaron: { bg: "linear-gradient(135deg, #2563EB, #1E3A8A)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <rect x="9" y="10" width="10" height="9" rx="2" fill="rgba(255,255,255,.8)" />
+    <rect x="11" y="12.5" width="2" height="2" rx=".5" fill="#1E3A8A" /><rect x="15" y="12.5" width="2" height="2" rx=".5" fill="#1E3A8A" />
+    <line x1="12" y1="17" x2="16" y2="17" stroke="#1E3A8A" strokeWidth=".8" strokeLinecap="round" />
+    <line x1="14" y1="7" x2="14" y2="10" stroke="rgba(255,255,255,.5)" strokeWidth=".8" /><circle cx="14" cy="6.5" r="1" fill="rgba(255,255,255,.5)" />
+    <rect x="7" y="13" width="2" height="3" rx=".5" fill="rgba(255,255,255,.4)" />
+    <rect x="19" y="13" width="2" height="3" rx=".5" fill="rgba(255,255,255,.4)" />
+  </svg> },
+  // Daniel — glasses teacher
+  daniel: { bg: "linear-gradient(135deg, #0891B2, #164E63)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="5.5" fill="rgba(255,255,255,.8)" />
+    <circle cx="11.5" cy="13" r="2" stroke="#164E63" strokeWidth=".8" fill="none" /><circle cx="16.5" cy="13" r="2" stroke="#164E63" strokeWidth=".8" fill="none" />
+    <line x1="13.5" y1="13" x2="14.5" y2="13" stroke="#164E63" strokeWidth=".6" />
+    <circle cx="11.5" cy="13" r=".6" fill="#164E63" /><circle cx="16.5" cy="13" r=".6" fill="#164E63" />
+    <path d="M12.5 16.5q1.5 .8 3 0" stroke="#164E63" strokeWidth=".6" fill="none" strokeLinecap="round" />
+  </svg> },
+  // Carter — bandana tough guy
+  carters_edge: { bg: "linear-gradient(135deg, #991B1B, #450A0A)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="5.5" fill="rgba(255,255,255,.8)" />
+    <line x1="10.5" y1="11" x2="12.5" y2="12.5" stroke="#450A0A" strokeWidth=".8" strokeLinecap="round" />
+    <line x1="17.5" y1="11" x2="15.5" y2="12.5" stroke="#450A0A" strokeWidth=".8" strokeLinecap="round" />
+    <circle cx="12" cy="13.5" r=".8" fill="#450A0A" /><circle cx="16" cy="13.5" r=".8" fill="#450A0A" />
+    <line x1="12" y1="16.5" x2="16" y2="16.5" stroke="#450A0A" strokeWidth=".9" strokeLinecap="round" />
+    <path d="M8 10.5h12l-.5-1.5H8.5l-.5 1.5z" fill="rgba(255,255,255,.55)" />
+  </svg> },
+  // Casey — retro mic DJ
+  casey: { bg: "linear-gradient(135deg, #DC2626, #7F1D1D)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="13" r="5" fill="rgba(255,255,255,.8)" />
+    <circle cx="12" cy="12" r=".8" fill="#7F1D1D" /><circle cx="16" cy="12" r=".8" fill="#7F1D1D" />
+    <path d="M11.5 15q2.5 2.5 5 0" stroke="#7F1D1D" strokeWidth=".8" fill="none" strokeLinecap="round" />
+    <rect x="8" y="7" width="5" height="3" rx="1" fill="rgba(255,255,255,.5)" />
+    <rect x="15" y="7" width="5" height="3" rx="1" fill="rgba(255,255,255,.5)" />
+  </svg> },
+  // Australian — outback hat
+  australian: { bg: "linear-gradient(135deg, #059669, #064E3B)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="15" r="5" fill="rgba(255,255,255,.8)" />
+    <line x1="11.5" y1="14.5" x2="13" y2="14.5" stroke="#064E3B" strokeWidth=".7" strokeLinecap="round" />
+    <line x1="15" y1="14.5" x2="16.5" y2="14.5" stroke="#064E3B" strokeWidth=".7" strokeLinecap="round" />
+    <path d="M12.5 17q1.5 .8 3 0" stroke="#064E3B" strokeWidth=".6" fill="none" strokeLinecap="round" />
+    <path d="M6 11h16l-2-1H8l-2 1z" fill="rgba(255,255,255,.5)" />
+    <path d="M9 10q5-4 10 0" fill="rgba(255,255,255,.55)" />
+  </svg> },
+  // Frederick — monocle + mustache (British)
+  frederick: { bg: "linear-gradient(135deg, #4338CA, #312E81)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="5.5" fill="rgba(255,255,255,.8)" />
+    <circle cx="16" cy="12.5" r="2" stroke="#312E81" strokeWidth=".8" fill="none" />
+    <line x1="18" y1="12" x2="20" y2="10" stroke="#312E81" strokeWidth=".6" strokeLinecap="round" />
+    <circle cx="11.5" cy="12.5" r=".7" fill="#312E81" />
+    <path d="M11 16q1.5.5 3 0q1.5-.5 3 0" stroke="#312E81" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M10 8q4-2 8 0" stroke="rgba(255,255,255,.4)" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+  </svg> },
+  // Ray — hoodie creepy (horror)
+  ray: { bg: "linear-gradient(135deg, #374151, #111827)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <path d="M8 10q6-4 12 0v10q-6 3-12 0v-10z" fill="rgba(255,255,255,.6)" />
+    <circle cx="11.5" cy="14" r="1.5" fill="rgba(255,255,255,.9)" /><circle cx="16.5" cy="14" r="1.5" fill="rgba(255,255,255,.9)" />
+    <circle cx="11.5" cy="14" r=".5" fill="#111827" /><circle cx="16.5" cy="14" r=".5" fill="#111827" />
+    <path d="M12.5 18q1.5-.8 3 0" stroke="rgba(255,255,255,.7)" strokeWidth=".6" fill="none" strokeLinecap="round" />
+  </svg> },
+  // Christina — sparkle star energy
+  christina: { bg: "linear-gradient(135deg, #DB2777, #831843)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="5" fill="rgba(255,255,255,.8)" />
+    <path d="M11 12.5q.5-1.5 1.5 0" stroke="#831843" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M15.5 12.5q.5-1.5 1.5 0" stroke="#831843" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M11.5 16q2.5 2 5 0" stroke="#831843" strokeWidth=".8" fill="none" strokeLinecap="round" />
+    <path d="M7 8l1 2-2 .5 2 .5-1 2 1.5-1.5 1 2 .5-2 2 1-1.5-1.5z" fill="rgba(255,255,255,.5)" />
+    <path d="M20 7l.7 1.3-1.3.3 1.3.4-.7 1.3 1-1 .7 1.3.3-1.3 1.3.7-1-1z" fill="rgba(255,255,255,.4)" />
+  </svg> },
+  // Tanya — star sunglasses (entertainment)
+  tanya: { bg: "linear-gradient(135deg, #E11D48, #881337)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="5" fill="rgba(255,255,255,.8)" />
+    <path d="M9 12.5h4l-2-2z" fill="#881337" /><path d="M15 12.5h4l-2-2z" fill="#881337" />
+    <path d="M12 16.5q2 1.5 4 0" stroke="#881337" strokeWidth=".8" fill="none" strokeLinecap="round" />
+    <path d="M10 8q1-1.5 4-1q3-.5 4 1" stroke="rgba(255,255,255,.45)" strokeWidth="1.2" fill="none" strokeLinecap="round" />
+  </svg> },
+  // Belle — flower crown (warm/wellness)
+  belle: { bg: "linear-gradient(135deg, #D946EF, #701A75)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="15" r="5" fill="rgba(255,255,255,.8)" />
+    <circle cx="12.5" cy="14" r=".7" fill="#701A75" /><circle cx="15.5" cy="14" r=".7" fill="#701A75" />
+    <path d="M12.5 17q1.5 1 3 0" stroke="#701A75" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <circle cx="10" cy="9" r="1.5" fill="rgba(255,255,255,.45)" /><circle cx="14" cy="8" r="1.5" fill="rgba(255,255,255,.5)" /><circle cx="18" cy="9" r="1.5" fill="rgba(255,255,255,.45)" />
+    <circle cx="12" cy="8.5" r="1" fill="rgba(255,255,255,.35)" /><circle cx="16" cy="8.5" r="1" fill="rgba(255,255,255,.35)" />
+  </svg> },
+  // Casey Female — target/precision (clean & crisp)
+  casey_female: { bg: "linear-gradient(135deg, #6366F1, #3730A3)", icon: (s) => <svg width={s} height={s} viewBox="0 0 28 28" fill="none">
+    <circle cx="14" cy="14" r="5" fill="rgba(255,255,255,.8)" />
+    <circle cx="12" cy="13" r=".7" fill="#3730A3" /><circle cx="16" cy="13" r=".7" fill="#3730A3" />
+    <path d="M12 16q2 1.2 4 0" stroke="#3730A3" strokeWidth=".7" fill="none" strokeLinecap="round" />
+    <path d="M9 9q2-1 5-1q3 0 5 1" stroke="rgba(255,255,255,.5)" strokeWidth="1" fill="none" strokeLinecap="round" />
+    <circle cx="20" cy="8" r="2.5" stroke="rgba(255,255,255,.4)" strokeWidth=".7" fill="none" /><circle cx="20" cy="8" r="1" stroke="rgba(255,255,255,.35)" strokeWidth=".5" fill="none" /><circle cx="20" cy="8" r=".3" fill="rgba(255,255,255,.5)" />
+  </svg> },
 };
-
-// Simple SVG face expressions
-function AvatarFace({ expression, size = 36 }: { expression: string; size?: number }) {
-  const s = size;
-  const cx = s / 2, cy = s / 2;
-  // Eye positions
-  const el = cx - s * 0.15, er = cx + s * 0.15, ey = cy - s * 0.05;
-  const eSize = s * 0.04;
-
-  const faces: Record<string, React.ReactNode> = {
-    confident: <>
-      <circle cx={el} cy={ey} r={eSize * 1.2} fill="white" />
-      <circle cx={er} cy={ey} r={eSize * 1.2} fill="white" />
-      <path d={`M${cx - s * 0.12} ${cy + s * 0.1} Q${cx} ${cy + s * 0.2} ${cx + s * 0.12} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" />
-    </>,
-    serious: <>
-      <line x1={el - eSize} y1={ey} x2={el + eSize * 1.5} y2={ey} stroke="white" strokeWidth={s * 0.03} strokeLinecap="round" />
-      <line x1={er - eSize * 1.5} y1={ey} x2={er + eSize} y2={ey} stroke="white" strokeWidth={s * 0.03} strokeLinecap="round" />
-      <line x1={cx - s * 0.08} y1={cy + s * 0.12} x2={cx + s * 0.08} y2={cy + s * 0.12} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
-    </>,
-    grin: <>
-      <circle cx={el} cy={ey} r={eSize} fill="white" />
-      <circle cx={er} cy={ey} r={eSize} fill="white" />
-      <path d={`M${cx - s * 0.14} ${cy + s * 0.06} Q${cx} ${cy + s * 0.22} ${cx + s * 0.14} ${cy + s * 0.06}`} stroke="white" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" />
-    </>,
-    wise: <>
-      <circle cx={el} cy={ey} r={eSize * 0.8} fill="white" />
-      <circle cx={er} cy={ey} r={eSize * 0.8} fill="white" />
-      <path d={`M${cx - s * 0.1} ${cy + s * 0.1} Q${cx} ${cy + s * 0.16} ${cx + s * 0.1} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-      <line x1={el - eSize * 2} y1={ey - eSize * 2} x2={el + eSize * 2} y2={ey - eSize * 1.5} stroke="white" strokeWidth={s * 0.02} strokeLinecap="round" />
-      <line x1={er - eSize * 2} y1={ey - eSize * 1.5} x2={er + eSize * 2} y2={ey - eSize * 2} stroke="white" strokeWidth={s * 0.02} strokeLinecap="round" />
-    </>,
-    smooth: <>
-      <path d={`M${el - eSize} ${ey} Q${el} ${ey - eSize * 2} ${el + eSize} ${ey}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-      <path d={`M${er - eSize} ${ey} Q${er} ${ey - eSize * 2} ${er + eSize} ${ey}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-      <path d={`M${cx - s * 0.1} ${cy + s * 0.1} Q${cx} ${cy + s * 0.16} ${cx + s * 0.1} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-    </>,
-    calm: <>
-      <line x1={el - eSize} y1={ey} x2={el + eSize} y2={ey} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
-      <line x1={er - eSize} y1={ey} x2={er + eSize} y2={ey} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
-      <path d={`M${cx - s * 0.08} ${cy + s * 0.1} Q${cx} ${cy + s * 0.15} ${cx + s * 0.08} ${cy + s * 0.1}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-    </>,
-    sharp: <>
-      <circle cx={el} cy={ey} r={eSize} fill="white" />
-      <circle cx={er} cy={ey} r={eSize} fill="white" />
-      <circle cx={el} cy={ey} r={eSize * 0.4} fill="rgba(0,0,0,.4)" />
-      <circle cx={er} cy={ey} r={eSize * 0.4} fill="rgba(0,0,0,.4)" />
-      <line x1={cx - s * 0.06} y1={cy + s * 0.12} x2={cx + s * 0.06} y2={cy + s * 0.11} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
-    </>,
-    tough: <>
-      <line x1={el - eSize * 2} y1={ey - eSize * 2.5} x2={el + eSize} y2={ey - eSize} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
-      <line x1={er - eSize} y1={ey - eSize} x2={er + eSize * 2} y2={ey - eSize * 2.5} stroke="white" strokeWidth={s * 0.025} strokeLinecap="round" />
-      <circle cx={el} cy={ey} r={eSize * 0.9} fill="white" />
-      <circle cx={er} cy={ey} r={eSize * 0.9} fill="white" />
-      <line x1={cx - s * 0.1} y1={cy + s * 0.12} x2={cx + s * 0.1} y2={cy + s * 0.12} stroke="white" strokeWidth={s * 0.03} strokeLinecap="round" />
-    </>,
-    creepy: <>
-      <circle cx={el} cy={ey} r={eSize * 1.4} fill="white" opacity="0.8" />
-      <circle cx={er} cy={ey} r={eSize * 1.4} fill="white" opacity="0.8" />
-      <circle cx={el} cy={ey} r={eSize * 0.5} fill="rgba(0,0,0,.5)" />
-      <circle cx={er} cy={ey} r={eSize * 0.5} fill="rgba(0,0,0,.5)" />
-      <path d={`M${cx - s * 0.1} ${cy + s * 0.12} Q${cx} ${cy + s * 0.08} ${cx + s * 0.1} ${cy + s * 0.12}`} stroke="white" strokeWidth={s * 0.02} fill="none" strokeLinecap="round" />
-    </>,
-    bright: <>
-      <path d={`M${el - eSize} ${ey + eSize * 0.5} Q${el} ${ey - eSize * 2} ${el + eSize} ${ey + eSize * 0.5}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-      <path d={`M${er - eSize} ${ey + eSize * 0.5} Q${er} ${ey - eSize * 2} ${er + eSize} ${ey + eSize * 0.5}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-      <path d={`M${cx - s * 0.12} ${cy + s * 0.06} Q${cx} ${cy + s * 0.2} ${cx + s * 0.12} ${cy + s * 0.06}`} stroke="white" strokeWidth={s * 0.03} fill="none" strokeLinecap="round" />
-    </>,
-    warm: <>
-      <circle cx={el} cy={ey} r={eSize * 0.9} fill="white" />
-      <circle cx={er} cy={ey} r={eSize * 0.9} fill="white" />
-      <path d={`M${cx - s * 0.1} ${cy + s * 0.08} Q${cx} ${cy + s * 0.17} ${cx + s * 0.1} ${cy + s * 0.08}`} stroke="white" strokeWidth={s * 0.025} fill="none" strokeLinecap="round" />
-    </>,
-  };
-
-  return (
-    <svg width={s} height={s} viewBox={`0 0 ${s} ${s}`} fill="none">
-      {faces[expression] || faces.calm}
-    </svg>
-  );
-}
 
 export default function OrderPage() {
   const [topic, setTopic] = useState("");
@@ -384,9 +436,9 @@ export default function OrderPage() {
             const sv = VOICES.find(v => v.id === voice);
             const av = VOICE_AVATARS[voice];
             return sv && av ? (
-              <div className="flex items-center gap-2.5 px-3 py-1.5 rounded-lg" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.15)" }}>
-                <div className="w-5 h-5 rounded-full flex items-center justify-center" style={{ background: av.gradient }}>
-                  <AvatarFace expression={av.face} size={20} />
+              <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-lg" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.15)" }}>
+                <div className="w-5 h-5 rounded-full flex items-center justify-center overflow-hidden" style={{ background: av.bg }}>
+                  {av.icon(20)}
                 </div>
                 <span className="text-[12px] font-semibold text-violet-400">{sv.name}</span>
               </div>
@@ -399,35 +451,29 @@ export default function OrderPage() {
           <span>Male Narrators</span>
           <div className="flex-1 h-px" style={{ background: "rgba(255,255,255,.06)" }} />
         </div>
-        <div className="grid grid-cols-4 gap-3 mb-6">
+        <div className="grid grid-cols-4 gap-2.5 mb-5">
           {maleVoices.map(v => {
             const sel = voice === v.id;
             const playing = playingVoice === v.id;
-            const av = VOICE_AVATARS[v.id] || { gradient: "linear-gradient(135deg, #6B7280, #4B5563)", face: "calm", emoji: "🎤" };
+            const av = VOICE_AVATARS[v.id];
             return (
-              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className="group relative rounded-xl text-left transition-all duration-250 cursor-pointer overflow-hidden" style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 24px -4px rgba(139,92,246,.2)", padding: "11px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "12px" }}>
-                <div className="flex items-center gap-2.5 mb-2">
-                  {/* Avatar */}
-                  <div className={"shrink-0 rounded-full flex items-center justify-center transition-transform duration-200 " + (sel ? "scale-110" : "group-hover:scale-105")} style={{ width: 36, height: 36, background: av.gradient, boxShadow: sel ? `0 0 12px -2px rgba(139,92,246,.3)` : "none" }}>
-                    <AvatarFace expression={av.face} size={36} />
+              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className={`voice-card group relative rounded-xl text-left transition-all duration-200 cursor-pointer overflow-hidden ${sel ? "selected" : ""}`} style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "9px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "10px" }}>
+                <div className="flex items-center gap-2">
+                  <div className="voice-avatar shrink-0 rounded-full flex items-center justify-center" style={{ width: 28, height: 28, background: av?.bg || "linear-gradient(135deg,#6B7280,#4B5563)" }}>
+                    {av?.icon(28)}
                   </div>
-                  {/* Play button */}
                   <div className="flex-1 min-w-0">
-                    <div className="flex items-center gap-1.5">
-                      <span className={"text-[13px] font-semibold truncate " + (sel ? "text-violet-400" : "text-white/80 group-hover:text-white")}>{v.name}</span>
-                      {v.id === "matt_par" && <span className="text-[9px] px-1.5 py-0.5 rounded font-bold" style={{ background: "rgba(245,158,11,.12)", color: "#FBBF24", border: "1px solid rgba(245,158,11,.15)" }}>TOP</span>}
+                    <div className="flex items-center gap-1">
+                      <span className={"text-[12px] font-semibold truncate " + (sel ? "text-violet-400" : "text-white/80 group-hover:text-white")}>{v.name}</span>
+                      {v.id === "matt_par" && <span className="text-[8px] px-1 py-px rounded font-bold" style={{ background: "rgba(245,158,11,.12)", color: "#FBBF24", border: "1px solid rgba(245,158,11,.15)" }}>TOP</span>}
                     </div>
-                    <div className="text-[10px] text-white/35 truncate">{v.accent}</div>
+                    <div className="text-[10px] text-white/35 truncate">{v.style}</div>
                   </div>
-                  <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-7 h-7 rounded-full shrink-0 cursor-pointer transition-all duration-200 " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.04] text-white/30 hover:bg-white/[0.08] hover:text-white/60 group-hover:bg-white/[0.06]")}>
-                    {playing ? <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
+                  <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-6 h-6 rounded-full shrink-0 cursor-pointer transition-all duration-200 " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.04] text-white/25 hover:bg-white/[0.08] hover:text-white/55")}>
+                    {playing ? <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
                   </span>
                 </div>
-                <div className="text-[11px] text-white/35 leading-snug">{v.style}</div>
-                {/* Playing indicator */}
-                {playing && (
-                  <div className="absolute bottom-0 left-0 right-0 h-[2px]" style={{ background: "linear-gradient(90deg, transparent, #8b5cf6, transparent)", boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />
-                )}
+                {playing && <div className="absolute bottom-0 left-0 right-0 h-[2px]" style={{ background: "linear-gradient(90deg, transparent, #8b5cf6, transparent)", boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />}
               </button>
             );
           })}
@@ -438,29 +484,26 @@ export default function OrderPage() {
           <span>Female Narrators</span>
           <div className="flex-1 h-px" style={{ background: "rgba(255,255,255,.06)" }} />
         </div>
-        <div className="grid grid-cols-4 gap-3">
+        <div className="grid grid-cols-4 gap-2.5">
           {femaleVoices.map(v => {
             const sel = voice === v.id;
             const playing = playingVoice === v.id;
-            const av = VOICE_AVATARS[v.id] || { gradient: "linear-gradient(135deg, #6B7280, #4B5563)", face: "calm", emoji: "🎤" };
+            const av = VOICE_AVATARS[v.id];
             return (
-              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className="group relative rounded-xl text-left transition-all duration-250 cursor-pointer overflow-hidden" style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 24px -4px rgba(139,92,246,.2)", padding: "11px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "12px" }}>
-                <div className="flex items-center gap-2.5 mb-2">
-                  <div className={"shrink-0 rounded-full flex items-center justify-center transition-transform duration-200 " + (sel ? "scale-110" : "group-hover:scale-105")} style={{ width: 36, height: 36, background: av.gradient, boxShadow: sel ? `0 0 12px -2px rgba(139,92,246,.3)` : "none" }}>
-                    <AvatarFace expression={av.face} size={36} />
+              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className={`voice-card group relative rounded-xl text-left transition-all duration-200 cursor-pointer overflow-hidden ${sel ? "selected" : ""}`} style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "9px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "10px" }}>
+                <div className="flex items-center gap-2">
+                  <div className="voice-avatar shrink-0 rounded-full flex items-center justify-center" style={{ width: 28, height: 28, background: av?.bg || "linear-gradient(135deg,#6B7280,#4B5563)" }}>
+                    {av?.icon(28)}
                   </div>
                   <div className="flex-1 min-w-0">
-                    <span className={"text-[13px] font-semibold truncate block " + (sel ? "text-violet-400" : "text-white/80 group-hover:text-white")}>{v.name}</span>
-                    <div className="text-[10px] text-white/35 truncate">{v.accent}</div>
+                    <span className={"text-[12px] font-semibold truncate block " + (sel ? "text-violet-400" : "text-white/80 group-hover:text-white")}>{v.name}</span>
+                    <div className="text-[10px] text-white/35 truncate">{v.style}</div>
                   </div>
-                  <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-7 h-7 rounded-full shrink-0 cursor-pointer transition-all duration-200 " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.04] text-white/30 hover:bg-white/[0.08] hover:text-white/60 group-hover:bg-white/[0.06]")}>
-                    {playing ? <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
+                  <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-6 h-6 rounded-full shrink-0 cursor-pointer transition-all duration-200 " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.04] text-white/25 hover:bg-white/[0.08] hover:text-white/55")}>
+                    {playing ? <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
                   </span>
                 </div>
-                <div className="text-[11px] text-white/35 leading-snug">{v.style}</div>
-                {playing && (
-                  <div className="absolute bottom-0 left-0 right-0 h-[2px]" style={{ background: "linear-gradient(90deg, transparent, #8b5cf6, transparent)", boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />
-                )}
+                {playing && <div className="absolute bottom-0 left-0 right-0 h-[2px]" style={{ background: "linear-gradient(90deg, transparent, #8b5cf6, transparent)", boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />}
               </button>
             );
           })}

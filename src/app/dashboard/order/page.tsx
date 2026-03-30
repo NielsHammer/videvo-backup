@@ -42,6 +42,22 @@ const BACKGROUND_THEMES = [
 
 const CHARS_PER_CREDIT = 7500;
 
+function VoiceCard({ v, selected, playing, onSelect, onPlay }: { v: any; selected: boolean; playing: boolean; onSelect: () => void; onPlay: (e: React.MouseEvent) => void }) {
+  return (
+    <button onClick={onSelect} className="relative rounded-xl text-left transition-all duration-200 cursor-pointer group" style={selected ? { background: "rgba(139,92,246,.08)", border: "2px solid rgba(139,92,246,.5)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "11px" } : { background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.06)", padding: "12px" }}>
+      <div className="flex items-start justify-between gap-2 mb-1">
+        <span className={"text-[13px] font-semibold leading-tight " + (selected ? "text-violet-400" : "text-white/75 group-hover:text-white/90")}>{v.name}</span>
+        <span onClick={onPlay} className={"flex items-center justify-center w-6 h-6 rounded-full shrink-0 cursor-pointer transition-all " + (playing ? "bg-violet-500 text-white scale-110" : "bg-white/[0.05] text-white/40 hover:bg-white/[0.1] hover:text-white/60")}>
+          {playing ? <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
+        </span>
+      </div>
+      <div className="text-[11px] text-white/40 leading-snug">{v.style}</div>
+      <div className="text-[10px] text-white/25 mt-1">{v.accent}</div>
+      {playing && <div className="absolute bottom-0 left-3 right-3 h-[2px] rounded-full bg-violet-500" style={{ boxShadow: "0 0 8px rgba(139,92,246,.5)" }} />}
+    </button>
+  );
+}
+
 export default function OrderPage() {
   const [topic, setTopic] = useState("");
   const [niche, setNiche] = useState("");
@@ -125,7 +141,6 @@ export default function OrderPage() {
 
   const eff = useOwnScript && scriptLength > 0 ? requiredCredits : credits;
 
-  /* ── Success ── */
   if (submitted) return (
     <div className="flex items-center justify-center min-h-[60vh]">
       <div className="text-center max-w-md a0">
@@ -139,7 +154,6 @@ export default function OrderPage() {
     </div>
   );
 
-  /* ── No credits ── */
   if (availableCredits !== null && availableCredits === 0) return (
     <div className="flex items-center justify-center min-h-[60vh]">
       <div className="text-center max-w-sm a0">
@@ -164,24 +178,23 @@ export default function OrderPage() {
   const charPct = useOwnScript && scriptLength > 0 ? Math.min((scriptLength / maxChars) * 100, 100) : 0;
   const maleVoices = VOICES.filter(v => v.gender === "male");
   const femaleVoices = VOICES.filter(v => v.gender === "female");
-  const selectedVoice = VOICES.find(v => v.id === voice);
 
   return (
-    <div className="max-w-[800px] mx-auto">
-      {/* ═══ HERO HEADER ═══ */}
+    <div>
+      {/* ═══ HEADER ═══ */}
       <div className="text-center mb-10 a0">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full mb-5 text-[12px] font-semibold" style={{ background: "rgba(139,92,246,.1)", border: "1px solid rgba(139,92,246,.15)", color: "#a78bfa" }}>
           <span className="w-1.5 h-1.5 rounded-full bg-violet-400 animate-pulse" />
           {availableCredits} video{availableCredits !== 1 ? "s" : ""} remaining
         </div>
         <h1 className="text-3xl font-extrabold text-white tracking-tight mb-2">What video should we create?</h1>
-        <p className="text-[15px] text-white/45">Enter your idea below. Our AI handles everything else.</p>
+        <p className="text-[15px] text-white/45">Describe your video, pick a voice, and let our AI do the rest.</p>
       </div>
 
-      {/* ═══ MAIN TOPIC — BIG SEARCH BAR ═══ */}
-      <div className="a0 mb-8">
+      {/* ═══ TOPIC — HERO INPUT ═══ */}
+      <div className="a0 mb-6 max-w-[700px] mx-auto">
         <div className="relative">
-          <div className="absolute left-5 top-1/2 -translate-y-1/2 text-violet-400/60">
+          <div className="absolute left-5 top-1/2 -translate-y-1/2 text-violet-400/50">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l1.5 3.2 3.5.5-2.5 2.5.6 3.5L12 11l-3.1 1.7.6-3.5L7 6.7l3.5-.5L12 3z" fill="currentColor" opacity="0.7"/></svg>
           </div>
           <input
@@ -189,7 +202,7 @@ export default function OrderPage() {
             style={{
               background: "rgba(14,14,20,.8)",
               border: topic ? "1px solid rgba(139,92,246,.3)" : "1px solid rgba(255,255,255,.06)",
-              boxShadow: topic ? "0 0 40px -8px rgba(139,92,246,.15), inset 0 0 0 1px rgba(139,92,246,.1)" : "0 0 0 0 transparent",
+              boxShadow: topic ? "0 0 40px -8px rgba(139,92,246,.12)" : "none",
             }}
             value={topic}
             onChange={(e) => setTopic(e.target.value)}
@@ -198,50 +211,45 @@ export default function OrderPage() {
         </div>
       </div>
 
-      {/* ═══ TWO-COLUMN: DETAILS + VOICE ═══ */}
-      <div className="grid grid-cols-5 gap-5 mb-8 a1">
-        {/* LEFT: Details (3 cols) */}
-        <div className="col-span-3 glass-card p-5">
-          <h3 className="text-[13px] font-bold text-white/80 uppercase tracking-wider mb-4">Video Details</h3>
-
-          <div className="grid grid-cols-2 gap-3 mb-4">
-            <div>
-              <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Channel Niche <span className="text-red-400">*</span></label>
-              <input className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 outline-none transition-all" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={niche} onChange={(e) => setNiche(e.target.value)} placeholder="Finance for millennials" />
-            </div>
-            <div>
-              <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Tone <span className="text-red-400">*</span></label>
-              <select className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 outline-none appearance-none cursor-pointer transition-all" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={tone} onChange={(e) => setTone(e.target.value)}>
-                <option value="" style={{ background: "#111118" }}>Select...</option>
-                {TONES.map(t => <option key={t} value={t} style={{ background: "#111118" }}>{t}</option>)}
-              </select>
-            </div>
+      {/* ═══ DETAILS ROW ═══ */}
+      <div className="a1 glass-card p-5 mb-6 max-w-[700px] mx-auto">
+        <div className="grid grid-cols-3 gap-3 mb-4">
+          <div>
+            <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Channel Niche <span className="text-red-400">*</span></label>
+            <input className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 outline-none transition-all" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={niche} onChange={(e) => setNiche(e.target.value)} placeholder="Finance for millennials" />
           </div>
-
-          {/* Length */}
-          <div className="mb-4">
-            <label className="block text-[11px] font-semibold text-white/60 mb-2">Length</label>
+          <div>
+            <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Tone <span className="text-red-400">*</span></label>
+            <select className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 outline-none appearance-none cursor-pointer transition-all" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={tone} onChange={(e) => setTone(e.target.value)}>
+              <option value="" style={{ background: "#111118" }}>Select...</option>
+              {TONES.map(t => <option key={t} value={t} style={{ background: "#111118" }}>{t}</option>)}
+            </select>
+          </div>
+          <div>
+            <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Length</label>
             <div className="flex gap-2">
               {lengths.map(l => (
-                <button key={l.n} onClick={() => setCredits(l.n)} className="flex-1 py-2.5 rounded-lg text-[13px] font-semibold transition-all duration-200 cursor-pointer" style={credits === l.n ? { background: "rgba(139,92,246,.12)", border: "1px solid rgba(139,92,246,.3)", color: "#a78bfa", boxShadow: "0 0 12px -3px rgba(139,92,246,.15)" } : { background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.06)", color: "rgba(255,255,255,.55)" }}>
+                <button key={l.n} onClick={() => setCredits(l.n)} className="flex-1 py-2.5 rounded-lg text-[13px] font-semibold transition-all duration-200 cursor-pointer" style={credits === l.n ? { background: "rgba(139,92,246,.12)", border: "1px solid rgba(139,92,246,.3)", color: "#a78bfa" } : { background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.06)", color: "rgba(255,255,255,.55)" }}>
                   {l.label}
                 </button>
               ))}
             </div>
           </div>
+        </div>
 
-          {/* Advanced toggle */}
-          <button onClick={() => setShowAdvanced(!showAdvanced)} className="text-[12px] font-medium text-violet-400/70 hover:text-violet-400 transition-colors cursor-pointer bg-transparent border-none flex items-center gap-1.5">
-            <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={`transition-transform duration-200 ${showAdvanced ? "rotate-90" : ""}`}><path d="M3 1l4 4-4 4"/></svg>
-            {showAdvanced ? "Hide" : "Show"} advanced options
-          </button>
+        {/* Advanced toggle */}
+        <button onClick={() => setShowAdvanced(!showAdvanced)} className="text-[12px] font-medium text-violet-400/60 hover:text-violet-400 transition-colors cursor-pointer bg-transparent border-none flex items-center gap-1.5">
+          <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={`transition-transform duration-200 ${showAdvanced ? "rotate-90" : ""}`}><path d="M3 1l4 4-4 4"/></svg>
+          {showAdvanced ? "Hide" : "Show"} advanced options
+        </button>
 
-          {showAdvanced && (
-            <div className="mt-4 pt-4 space-y-4" style={{ borderTop: "1px solid rgba(255,255,255,.04)" }}>
-              <div>
-                <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Key Points <span className="text-white/30 font-normal">(optional)</span></label>
-                <textarea className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 outline-none transition-all min-h-[64px] resize-y" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={keyPoints} onChange={(e) => setKeyPoints(e.target.value)} placeholder="Specific facts or angles..." />
-              </div>
+        {showAdvanced && (
+          <div className="mt-4 pt-4 grid grid-cols-2 gap-3" style={{ borderTop: "1px solid rgba(255,255,255,.04)" }}>
+            <div>
+              <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Key Points <span className="text-white/30 font-normal">(optional)</span></label>
+              <textarea className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 outline-none transition-all min-h-[64px] resize-y" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={keyPoints} onChange={(e) => setKeyPoints(e.target.value)} placeholder="Specific facts or angles..." />
+            </div>
+            <div className="space-y-3">
               <div>
                 <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Call to Action <span className="text-white/30 font-normal">(optional)</span></label>
                 <input className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 outline-none transition-all" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={ctaText} onChange={(e) => setCtaText(e.target.value)} placeholder="Subscribe and hit the bell" />
@@ -252,96 +260,67 @@ export default function OrderPage() {
                   {BACKGROUND_THEMES.map(t => <option key={t.value} value={t.value} style={{ background: "#111118" }}>{t.label}</option>)}
                 </select>
               </div>
-              <div>
-                <div className="flex items-center gap-3 mb-2">
-                  <label className="text-[11px] font-semibold text-white/60">Use own script</label>
-                  <button onClick={() => setUseOwnScript(!useOwnScript)} className={"relative w-9 h-5 rounded-full transition-colors cursor-pointer " + (useOwnScript ? "bg-violet-500" : "bg-white/[0.1]")}>
-                    <div className={"absolute top-0.5 w-4 h-4 rounded-full bg-white transition-transform " + (useOwnScript ? "translate-x-[18px]" : "translate-x-0.5")} />
-                  </button>
-                </div>
-                {useOwnScript && (
-                  <div>
-                    <textarea className={"w-full px-3 py-2.5 rounded-lg text-[12px] text-white/90 placeholder-white/20 outline-none transition-all min-h-[100px] resize-y font-mono " + (scriptOverLimit ? "border-red-500/40" : "")} style={{ background: "rgba(255,255,255,.03)", border: `1px solid ${scriptOverLimit ? "rgba(239,68,68,.3)" : "rgba(255,255,255,.06)"}` }} value={customScript} onChange={(e) => setCustomScript(e.target.value)} placeholder="Paste script..." />
-                    <div className="mt-1.5 flex justify-between text-[11px] text-white/40">
-                      <span>{scriptWords} words | {scriptLength}/{maxChars} chars{estMinutes > 0 ? ` | ~${estMinutes} min` : ""}</span>
-                      <span className={scriptOverLimit ? "text-red-400" : ""}>{credits} video{credits > 1 ? "s" : ""} max</span>
-                    </div>
-                    {scriptOverLimit && <p className="text-[11px] text-red-400 mt-1">{requiredCredits <= availableCredits ? `Auto-uses ${requiredCredits} videos.` : "Script too long. Shorten it."}</p>}
-                    <div className="h-1 rounded-full bg-white/[0.03] overflow-hidden mt-1.5">
-                      <div className={"h-full rounded-full transition-all " + (scriptOverLimit ? "bg-red-500" : charPct > 80 ? "bg-amber-500" : "bg-violet-500")} style={{ width: Math.min(charPct, 100) + "%" }} />
-                    </div>
-                  </div>
-                )}
+            </div>
+            <div className="col-span-2">
+              <div className="flex items-center gap-3 mb-2">
+                <label className="text-[11px] font-semibold text-white/60">Use own script</label>
+                <button onClick={() => setUseOwnScript(!useOwnScript)} className={"relative w-9 h-5 rounded-full transition-colors cursor-pointer " + (useOwnScript ? "bg-violet-500" : "bg-white/[0.1]")}>
+                  <div className={"absolute top-0.5 w-4 h-4 rounded-full bg-white transition-transform " + (useOwnScript ? "translate-x-[18px]" : "translate-x-0.5")} />
+                </button>
               </div>
-            </div>
-          )}
-        </div>
-
-        {/* RIGHT: Voice selection (2 cols) */}
-        <div className="col-span-2 glass-card p-5">
-          <h3 className="text-[13px] font-bold text-white/80 uppercase tracking-wider mb-1">Narrator</h3>
-          <p className="text-[11px] text-white/40 mb-4">Tap to select, click play to preview</p>
-
-          {/* Selected voice preview */}
-          {selectedVoice && (
-            <div className="mb-4 p-3 rounded-lg" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.15)" }}>
-              <div className="text-[12px] font-bold text-violet-400">{selectedVoice.name}</div>
-              <div className="text-[11px] text-white/50 mt-0.5">{selectedVoice.desc}</div>
-            </div>
-          )}
-
-          <div className="space-y-3 max-h-[420px] overflow-y-auto pr-1" style={{ scrollbarWidth: "thin" }}>
-            {/* Male */}
-            <div className="text-[10px] font-bold text-white/45 uppercase tracking-wider">Male</div>
-            <div className="grid grid-cols-2 gap-1.5">
-              {maleVoices.map(v => {
-                const playing = playingVoice === v.id;
-                const sel = voice === v.id;
-                return (
-                  <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className="relative px-2.5 py-2 rounded-lg text-left transition-all duration-200 cursor-pointer" style={sel ? { background: "rgba(139,92,246,.1)", border: "1px solid rgba(139,92,246,.4)", boxShadow: "0 0 15px -4px rgba(139,92,246,.2)" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.05)" }}>
-                    <div className="flex items-center justify-between">
-                      <span className={"text-[11px] font-semibold truncate " + (sel ? "text-violet-400" : "text-white/70")}>{v.name}</span>
-                      {VOICE_SAMPLES[v.id] && (
-                        <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-4 h-4 rounded-full shrink-0 cursor-pointer transition-all ml-1 " + (playing ? "bg-violet-500 text-white" : "bg-white/[0.06] text-white/40 hover:bg-white/[0.1]")}>
-                          {playing ? <svg width="6" height="6" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="6" height="6" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
-                        </span>
-                      )}
-                    </div>
-                    {playing && <div className="absolute bottom-0 left-1.5 right-1.5 h-[2px] rounded-full bg-violet-500" style={{ boxShadow: "0 0 6px rgba(139,92,246,.5)" }} />}
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Female */}
-            <div className="text-[10px] font-bold text-white/45 uppercase tracking-wider pt-1">Female</div>
-            <div className="grid grid-cols-2 gap-1.5">
-              {femaleVoices.map(v => {
-                const playing = playingVoice === v.id;
-                const sel = voice === v.id;
-                return (
-                  <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className="relative px-2.5 py-2 rounded-lg text-left transition-all duration-200 cursor-pointer" style={sel ? { background: "rgba(139,92,246,.1)", border: "1px solid rgba(139,92,246,.4)", boxShadow: "0 0 15px -4px rgba(139,92,246,.2)" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.05)" }}>
-                    <div className="flex items-center justify-between">
-                      <span className={"text-[11px] font-semibold truncate " + (sel ? "text-violet-400" : "text-white/70")}>{v.name}</span>
-                      {VOICE_SAMPLES[v.id] && (
-                        <span onClick={(e) => playVoiceSample(v.id, e)} className={"flex items-center justify-center w-4 h-4 rounded-full shrink-0 cursor-pointer transition-all ml-1 " + (playing ? "bg-violet-500 text-white" : "bg-white/[0.06] text-white/40 hover:bg-white/[0.1]")}>
-                          {playing ? <svg width="6" height="6" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg> : <svg width="6" height="6" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>}
-                        </span>
-                      )}
-                    </div>
-                    {playing && <div className="absolute bottom-0 left-1.5 right-1.5 h-[2px] rounded-full bg-violet-500" style={{ boxShadow: "0 0 6px rgba(139,92,246,.5)" }} />}
-                  </button>
-                );
-              })}
+              {useOwnScript && (
+                <div>
+                  <textarea className={"w-full px-3 py-2.5 rounded-lg text-[12px] text-white/90 placeholder-white/20 outline-none transition-all min-h-[100px] resize-y font-mono"} style={{ background: "rgba(255,255,255,.03)", border: `1px solid ${scriptOverLimit ? "rgba(239,68,68,.3)" : "rgba(255,255,255,.06)"}` }} value={customScript} onChange={(e) => setCustomScript(e.target.value)} placeholder="Paste script..." />
+                  <div className="mt-1.5 flex justify-between text-[11px] text-white/40">
+                    <span>{scriptWords} words | {scriptLength}/{maxChars} chars{estMinutes > 0 ? ` | ~${estMinutes} min` : ""}</span>
+                    <span className={scriptOverLimit ? "text-red-400" : ""}>{credits} video{credits > 1 ? "s" : ""} max</span>
+                  </div>
+                  {scriptOverLimit && <p className="text-[11px] text-red-400 mt-1">{requiredCredits <= availableCredits ? `Auto-uses ${requiredCredits} videos.` : "Script too long."}</p>}
+                  <div className="h-1 rounded-full bg-white/[0.03] overflow-hidden mt-1.5">
+                    <div className={"h-full rounded-full transition-all " + (scriptOverLimit ? "bg-red-500" : charPct > 80 ? "bg-amber-500" : "bg-violet-500")} style={{ width: Math.min(charPct, 100) + "%" }} />
+                  </div>
+                </div>
+              )}
             </div>
           </div>
-
-          {!voice && <p className="text-[11px] text-amber-400/70 mt-3">Select a narrator to continue</p>}
-        </div>
+        )}
       </div>
 
-      {/* ═══ GENERATE BUTTON ═══ */}
-      <div className="a2">
+      {/* ═══ VOICE SELECTION — FULL WIDTH ═══ */}
+      <div className="a1 glass-card p-6 mb-6">
+        <div className="flex items-center justify-between mb-5">
+          <div>
+            <h3 className="text-[14px] font-bold text-white/90">Choose your narrator</h3>
+            <p className="text-[12px] text-white/40 mt-0.5">Click a card to select, hit play to preview the voice</p>
+          </div>
+          {voice && (
+            <div className="px-3 py-1.5 rounded-lg text-[12px] font-semibold text-violet-400" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.15)" }}>
+              Selected: {VOICES.find(v => v.id === voice)?.name}
+            </div>
+          )}
+        </div>
+
+        {/* Male narrators — full width 4-col */}
+        <div className="text-[10px] font-bold text-white/45 uppercase tracking-wider mb-2.5">Male Narrators</div>
+        <div className="grid grid-cols-4 gap-2.5 mb-5">
+          {maleVoices.map(v => (
+            <VoiceCard key={v.id} v={v} selected={voice === v.id} playing={playingVoice === v.id} onSelect={() => setVoice(voice === v.id ? "" : v.id)} onPlay={(e) => playVoiceSample(v.id, e)} />
+          ))}
+        </div>
+
+        {/* Female narrators — full width 4-col */}
+        <div className="text-[10px] font-bold text-white/45 uppercase tracking-wider mb-2.5">Female Narrators</div>
+        <div className="grid grid-cols-4 gap-2.5">
+          {femaleVoices.map(v => (
+            <VoiceCard key={v.id} v={v} selected={voice === v.id} playing={playingVoice === v.id} onSelect={() => setVoice(voice === v.id ? "" : v.id)} onPlay={(e) => playVoiceSample(v.id, e)} />
+          ))}
+        </div>
+
+        {!voice && <p className="text-[12px] text-amber-400/70 mt-4">Please select a narrator to continue</p>}
+      </div>
+
+      {/* ═══ GENERATE ═══ */}
+      <div className="a2 max-w-[700px] mx-auto">
         {error && (
           <div className="mb-4 flex items-start gap-3 p-3.5 rounded-lg" style={{ background: "rgba(239,68,68,.06)", border: "1px solid rgba(239,68,68,.15)" }}>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f87171" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
@@ -352,7 +331,7 @@ export default function OrderPage() {
         <button
           onClick={handleSubmit}
           disabled={loading || !voice || !topic || !niche || !tone || (useOwnScript && scriptOverLimit && requiredCredits > availableCredits)}
-          className="w-full py-4.5 rounded-xl text-[15px] font-bold text-white transition-all duration-300 cursor-pointer disabled:cursor-not-allowed disabled:opacity-30"
+          className="w-full rounded-xl text-[15px] font-bold text-white transition-all duration-300 cursor-pointer disabled:cursor-not-allowed disabled:opacity-30"
           style={{
             padding: "18px",
             background: loading ? "rgba(139,92,246,.3)" : "linear-gradient(135deg, #7C3AED, #6D28D9, #5B21B6)",

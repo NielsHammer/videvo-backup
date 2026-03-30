@@ -48,31 +48,77 @@ export default function DashboardShell({ children }: { children: React.ReactNode
 
   return (
     <div className="flex min-h-screen bg-[#0A0A0F] font-sans text-white">
-      {/* ═══ ANIMATED BACKGROUND ═══ */}
-      <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden" style={{ willChange: "auto" }}>
+      {/* ═══ ANIMATED BACKGROUND — YouTube money-making vibes ═══ */}
+      <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
         {/* Drifting grid */}
         <div className="absolute" style={{ inset: "-80px", animation: "grid-drift 30s linear infinite", willChange: "transform" }}>
           <div className="absolute inset-0" style={{
-            backgroundImage: "linear-gradient(rgba(139,92,246,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(139,92,246,.05) 1px, transparent 1px)",
+            backgroundImage: "linear-gradient(rgba(139,92,246,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(139,92,246,.04) 1px, transparent 1px)",
             backgroundSize: "64px 64px",
             animation: "pulse-grid 8s ease-in-out infinite",
           }} />
         </div>
 
-        {/* Light sweep across the grid */}
-        <div className="absolute" style={{
-          width: "300px", height: "600px", top: "-100px", left: "-150px",
-          background: "linear-gradient(135deg, transparent, rgba(139,92,246,.04), transparent)",
-          animation: "light-sweep 12s linear infinite",
-          willChange: "transform",
-        }} />
+        {/* Light sweep */}
+        <div className="absolute" style={{ width: 300, height: 600, top: -100, left: -150, background: "linear-gradient(135deg, transparent, rgba(139,92,246,.035), transparent)", animation: "light-sweep 14s linear infinite", willChange: "transform" }} />
 
-        {/* Floating orbs — GPU-accelerated with will-change */}
-        <div className="absolute" style={{ top: "-10%", left: "20%", width: 800, height: 800, borderRadius: "50%", opacity: 0.07, background: "radial-gradient(circle, #7c3aed, transparent 55%)", animation: "orb-float-1 20s ease-in-out infinite", willChange: "transform" }} />
-        <div className="absolute" style={{ top: "40%", right: "-5%", width: 600, height: 600, borderRadius: "50%", opacity: 0.05, background: "radial-gradient(circle, #4f46e5, transparent 55%)", animation: "orb-float-2 25s ease-in-out infinite", willChange: "transform" }} />
-        <div className="absolute" style={{ bottom: "-5%", left: "40%", width: 500, height: 500, borderRadius: "50%", opacity: 0.04, background: "radial-gradient(circle, #6d28d9, transparent 55%)", animation: "orb-float-3 18s ease-in-out infinite", willChange: "transform" }} />
-        {/* Warm amber accent orb */}
-        <div className="absolute" style={{ top: "60%", left: "10%", width: 400, height: 400, borderRadius: "50%", opacity: 0.025, background: "radial-gradient(circle, #f59e0b, transparent 55%)", animation: "orb-float-2 22s ease-in-out infinite reverse", willChange: "transform" }} />
+        {/* Soft color orbs */}
+        <div className="absolute" style={{ top: "-8%", left: "25%", width: 700, height: 700, borderRadius: "50%", opacity: 0.06, background: "radial-gradient(circle, #7c3aed, transparent 55%)", animation: "orb-float-1 22s ease-in-out infinite", willChange: "transform" }} />
+        <div className="absolute" style={{ top: "50%", right: "-3%", width: 500, height: 500, borderRadius: "50%", opacity: 0.04, background: "radial-gradient(circle, #4f46e5, transparent 55%)", animation: "orb-float-2 28s ease-in-out infinite", willChange: "transform" }} />
+        <div className="absolute" style={{ bottom: "10%", left: "5%", width: 350, height: 350, borderRadius: "50%", opacity: 0.025, background: "radial-gradient(circle, #f59e0b, transparent 55%)", animation: "orb-float-3 20s ease-in-out infinite", willChange: "transform" }} />
+
+        {/* ── Floating YouTube-themed icons (very subtle) ── */}
+
+        {/* Play button */}
+        <svg style={{ position: "absolute", top: "12%", left: "65%", opacity: 0.04, animation: "yt-float-1 16s ease-in-out infinite", willChange: "transform" }} width="48" height="48" viewBox="0 0 48 48" fill="none">
+          <rect x="2" y="8" width="44" height="32" rx="6" stroke="rgba(139,92,246,1)" strokeWidth="1.5" />
+          <path d="M20 16l12 8-12 8V16z" fill="rgba(139,92,246,.6)" />
+        </svg>
+
+        {/* Subscriber bell */}
+        <svg style={{ position: "absolute", top: "35%", right: "12%", opacity: 0.035, animation: "yt-float-2 20s ease-in-out infinite", willChange: "transform" }} width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <path d="M16 4c-4 0-8 3-8 8v6l-2 2v1h20v-1l-2-2v-6c0-5-4-8-8-8z" stroke="rgba(245,158,11,1)" strokeWidth="1.2" />
+          <circle cx="16" cy="28" r="2" fill="rgba(245,158,11,.5)" />
+        </svg>
+
+        {/* Trending arrow */}
+        <svg style={{ position: "absolute", bottom: "25%", left: "18%", opacity: 0.035, animation: "yt-float-3 18s ease-in-out infinite", willChange: "transform" }} width="44" height="44" viewBox="0 0 44 44" fill="none">
+          <polyline points="4,34 14,20 22,26 40,8" stroke="rgba(16,185,129,.7)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+          <polyline points="30,8 40,8 40,18" stroke="rgba(16,185,129,.7)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        </svg>
+
+        {/* Dollar / revenue */}
+        <svg style={{ position: "absolute", top: "60%", left: "55%", opacity: 0.03, animation: "yt-float-1 24s ease-in-out infinite reverse", willChange: "transform" }} width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="15" stroke="rgba(245,158,11,.7)" strokeWidth="1.2" />
+          <text x="18" y="23" textAnchor="middle" fill="rgba(245,158,11,.5)" fontSize="16" fontWeight="700">$</text>
+        </svg>
+
+        {/* Views counter */}
+        <svg style={{ position: "absolute", top: "18%", left: "35%", opacity: 0.03, animation: "yt-float-2 22s ease-in-out infinite", willChange: "transform" }} width="40" height="24" viewBox="0 0 40 24" fill="none">
+          <rect x="1" y="1" width="38" height="22" rx="4" stroke="rgba(139,92,246,.6)" strokeWidth="1" />
+          <text x="20" y="16" textAnchor="middle" fill="rgba(139,92,246,.35)" fontSize="10" fontWeight="600">124K</text>
+        </svg>
+
+        {/* Thumbs up */}
+        <svg style={{ position: "absolute", bottom: "35%", right: "22%", opacity: 0.03, animation: "yt-float-3 17s ease-in-out infinite reverse", willChange: "transform" }} width="30" height="30" viewBox="0 0 24 24" fill="none">
+          <path d="M7 22V11M2 13v7a2 2 0 002 2h10.5a2.5 2.5 0 002.4-1.8l1.5-6A2.5 2.5 0 0016 11h-4V5a3 3 0 00-3-3l-1 5H7" stroke="rgba(139,92,246,.6)" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+
+        {/* Small play triangles scattered */}
+        <svg style={{ position: "absolute", top: "75%", left: "42%", opacity: 0.025, animation: "yt-float-1 19s ease-in-out infinite", willChange: "transform" }} width="20" height="20" viewBox="0 0 20 20" fill="rgba(139,92,246,.4)">
+          <polygon points="4,2 18,10 4,18" />
+        </svg>
+        <svg style={{ position: "absolute", top: "8%", right: "30%", opacity: 0.02, animation: "yt-float-2 25s ease-in-out infinite reverse", willChange: "transform" }} width="16" height="16" viewBox="0 0 20 20" fill="rgba(245,158,11,.3)">
+          <polygon points="4,2 18,10 4,18" />
+        </svg>
+
+        {/* Revenue ticker text */}
+        <div style={{ position: "absolute", top: "45%", left: "8%", opacity: 0.04, animation: "revenue-tick 8s ease-in-out infinite", willChange: "opacity", fontSize: "11px", fontWeight: 700, color: "rgba(16,185,129,.8)", fontFamily: "monospace", letterSpacing: "1px" }}>
+          +$47.20
+        </div>
+        <div style={{ position: "absolute", bottom: "15%", right: "15%", opacity: 0.035, animation: "sub-count 6s ease-in-out infinite", willChange: "opacity", fontSize: "10px", fontWeight: 700, color: "rgba(239,68,68,.6)", fontFamily: "monospace" }}>
+          +1 subscriber
+        </div>
 
         {/* Vignette */}
         <div className="absolute inset-0" style={{ background: "radial-gradient(ellipse at 50% 30%, transparent 40%, rgba(10,10,15,0.9) 100%)" }} />

@@ -105,6 +105,32 @@ body {
   100% { left: calc(100% - 8px); }
 }
 
+/* ═══ YOUTUBE FLOATING ICONS ═══ */
+@keyframes yt-float-1 {
+  0%   { transform: translate3d(0,0,0) rotate(0deg); }
+  50%  { transform: translate3d(15px,-25px,0) rotate(3deg); }
+  100% { transform: translate3d(0,0,0) rotate(0deg); }
+}
+@keyframes yt-float-2 {
+  0%   { transform: translate3d(0,0,0) rotate(0deg); }
+  33%  { transform: translate3d(-20px,15px,0) rotate(-2deg); }
+  66%  { transform: translate3d(10px,-10px,0) rotate(2deg); }
+  100% { transform: translate3d(0,0,0) rotate(0deg); }
+}
+@keyframes yt-float-3 {
+  0%   { transform: translate3d(0,0,0) rotate(0deg); }
+  50%  { transform: translate3d(-12px,-18px,0) rotate(-3deg); }
+  100% { transform: translate3d(0,0,0) rotate(0deg); }
+}
+@keyframes revenue-tick {
+  0%,90%,100% { opacity: .04; }
+  95%         { opacity: .08; }
+}
+@keyframes sub-count {
+  0%,85%,100% { opacity: .035; }
+  90%         { opacity: .07; }
+}
+
 /* ═══ GLASS CARD — no backdrop-filter (perf), uses solid bg ═══ */
 .glass-card {
   background: rgba(14,14,20,.75);

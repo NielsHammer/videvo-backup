@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pm2 logs:*)",
+      "Bash(grep -r \"start_time\\\\|end_time\" /opt/videoforge/src --include=*.js --include=*.jsx --include=*.ts --include=*.tsx)",
+      "Bash(node --check src/director.js)",
+      "Bash(node --check src/remotion/VideoComposition.jsx)",
+      "Bash(npx -y acorn-jsx --ecma2020 src/remotion/VideoComposition.jsx)",
+      "Bash(node:*)",
+      "Bash(pm2 restart:*)",
+      "Bash(tmux -V)",
+      "Bash(/tmp/check_pos.md:*)",
+      "Read(//tmp/**)",
+      "Bash(/tmp/quick_answers.txt:*)",
+      "Bash(source /opt/videoforge/.env)",
+      "Bash(ls /opt/videoforge/.env*)",
+      "Bash(ls -la /opt/videoforge/scripts/*.txt)",
+      "Bash(ls /opt/videoforge/output/order-d0cd3232-eb1f-4875-998b-2f1fcb24b6b9/*.mp4)",
+      "Bash(ls /opt/videoforge/output/order-d0cd3232-eb1f-4875-998b-2f1fcb24b6b9/*.ass)",
+      "Bash(fc-list)",
+      "Bash(grep -l SUPABASE /opt/videoforge/*.env /opt/videoforge/.env*)",
+      "Bash(grep -r \"staticFile\\\\|fallback\\\\|placeholder\\\\|default.*image\\\\|img\\\\[0\\\\]\\\\|imagePaths\\\\[0\\\\]\" /opt/videoforge/src/remotion --include=*.jsx)",
+      "Bash(grep:*)",
+      "Bash(find /opt/videoforge -maxdepth 2 -name *.cjs -o -name *test*.js -o -name *test*.cjs)",
+      "Bash(ls:*)",
+      "Bash(find /opt -type f \\\\\\(-name *.tsx -o -name *.jsx -o -name *.html \\\\\\))",
+      "Bash(/dev/null --include=\"*.js\" --include=\"*.json\" --include=\"*.ts\" --include=\"*.tsx\" -n)",
+      "Bash(/dev/null -n)",
+      "Bash(git config:*)",
+      "Bash(find / -name .git -type d)",
+      "Bash(xargs -I {} bash -c \"cd {} && git remote -v 2>/dev/null | head -5\")",
+      "Bash(gh repo:*)",
+      "Bash(git clone:*)",
+      "Bash(echo '  grep -ri \"\"cedric\\\\|king.chuku\\\\|king_chuku\\\\|BQOei2tk6QCBMHQWPhbj\\\\|XALcFq0WF65uNKzmpcZW\"\" --include=\"\"*.ts\"\" --include=\"\"*.tsx\"\" --include=\"\"*.js\"\" --include=\"\"*.jsx\"\" --include=\"\"*.json\"\" -rn .')",
+      "Read(//root/.ssh/**)",
+      "Read(//root/**)",
+      "Bash(env)"
+    ]
+  }
+}

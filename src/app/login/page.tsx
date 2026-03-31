@@ -56,6 +56,17 @@ export default function LoginPage() {
           role: "customer",
         }, { onConflict: "id" });
 
+        // Attribute referral if cookie exists
+        const refMatch = document.cookie.match(/(?:^|;\s*)ref=([^;]+)/);
+        if (refMatch) {
+          fetch("/api/affiliate-signup", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ referral_code: refMatch[1], user_id: data.user.id }),
+          }).catch(() => {});
+          document.cookie = "ref=; path=/; max-age=0"; // clear
+        }
+
         // If email confirmation is disabled, user is already authenticated — go to dashboard
         if (data.session) {
           router.push("/dashboard");

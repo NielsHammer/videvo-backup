@@ -20,6 +20,11 @@ const NAV = [
     label: "New Video",
     icon: <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="8" cy="8" r="6"/><path d="M8 5.5v5M5.5 8h5"/></svg>,
   },
+  {
+    href: "/dashboard/affiliate",
+    label: "Affiliate",
+    icon: <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M6.5 9a3.5 3.5 0 005.28.38l2.1-2.1a3.5 3.5 0 00-4.95-4.95L7.88 3.38" /><path d="M9.5 7a3.5 3.5 0 00-5.28-.38l-2.1 2.1a3.5 3.5 0 004.95 4.95l1.05-1.05" /></svg>,
+  },
 ];
 
 export default function DashboardShell({ children }: { children: React.ReactNode }) {

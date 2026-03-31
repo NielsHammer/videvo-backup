@@ -76,7 +76,12 @@
       "Bash(pm2 status:*)",
       "Bash(source /opt/videvo/.env.local)",
       "Bash(source /opt/videvo/.env)",
-      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres.zddrgpbcethmoevjorlo@aws-0-us-east-1.pooler.supabase.com:6543/postgres\" -c \"SELECT id, status, video_url IS NOT NULL as has_video, thumbnail_url IS NOT NULL as has_thumb, expires_at FROM orders ORDER BY created_at DESC LIMIT 3;\" 2>&1)"
+      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres.zddrgpbcethmoevjorlo@aws-0-us-east-1.pooler.supabase.com:6543/postgres\" -c \"SELECT id, status, video_url IS NOT NULL as has_video, thumbnail_url IS NOT NULL as has_thumb, expires_at FROM orders ORDER BY created_at DESC LIMIT 3;\" 2>&1)",
+      "Bash(find /opt/videvo/src -type f \\\\\\(-name *.ts -o -name *.tsx -o -name *.js \\\\\\))",
+      "Bash(find /opt/videvo/src -name *auth* -o -name *signup* -o -name *register*)",
+      "Bash(find /opt/videvo -name *.js -type f ! -path */node_modules/*)",
+      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres.zddrgpbcethmoevjorlo@aws-0-us-east-1.pooler.supabase.com:5432/postgres\" -c \"ALTER TABLE affiliates ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'pending'; ALTER TABLE affiliates ADD COLUMN IF NOT EXISTS created_at timestamptz DEFAULT now\\(\\); UPDATE affiliates SET status = 'approved' WHERE status = 'pending' AND total_clicks > 0;\" 2>&1)",
+      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres:xtx6APF1rnw-vcn*qyg@db.zddrgpbcethmoevjorlo.supabase.co:5432/postgres\" -c \"\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'pending';\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS created_at timestamptz DEFAULT now\\(\\);\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS application_note text;\nUPDATE affiliates SET status = 'approved' WHERE status = 'pending' AND total_clicks > 0;\n\" 2>&1)"
     ]
   },
   "hooks": {

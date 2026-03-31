@@ -945,7 +945,7 @@ export default function AdminPage() {
           <div style={{ animation: "fadeIn 0.3s ease" }}>
             <div style={{ marginBottom: "20px" }}>
               <h2 style={{ fontSize: "18px", fontWeight: 800, color: "#f8fafc", margin: "0 0 4px", letterSpacing: "-0.3px" }}>Affiliates</h2>
-              <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.4)", margin: 0 }}>Read-only overview of affiliate performance.</p>
+              <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.4)", margin: 0 }}>Manage affiliate applications and performance.</p>
             </div>
 
             <div style={glassCard({ overflow: "hidden" })}>
@@ -953,45 +953,73 @@ export default function AdminPage() {
                 <thead>
                   <tr>
                     <th style={tableHeaderStyle}>User</th>
-                    <th style={tableHeaderStyle}>Referral Code</th>
+                    <th style={tableHeaderStyle}>Status</th>
+                    <th style={tableHeaderStyle}>Code</th>
                     <th style={tableHeaderStyle}>Clicks</th>
                     <th style={tableHeaderStyle}>Signups</th>
                     <th style={tableHeaderStyle}>Revenue</th>
                     <th style={tableHeaderStyle}>Commission</th>
-                    <th style={tableHeaderStyle}>Joined</th>
+                    <th style={tableHeaderStyle}>Actions</th>
                   </tr>
                 </thead>
                 <tbody>
-                  {affiliates.map(a => (
-                    <tr key={a.id}>
-                      <td style={tableCellStyle}>
-                        <span style={{ fontWeight: 600, color: "#f8fafc" }}>
-                          {a.profiles?.full_name || a.profiles?.email || "—"}
-                        </span>
-                      </td>
-                      <td style={tableCellStyle}>
-                        <span style={{ fontFamily: "monospace", color: "#a78bfa", fontSize: "12px" }}>{a.referral_code}</span>
-                      </td>
-                      <td style={tableCellStyle}>{a.total_clicks || 0}</td>
-                      <td style={tableCellStyle}>{a.total_signups || 0}</td>
-                      <td style={tableCellStyle}>
-                        <span style={{ color: "#10b981", fontWeight: 700 }}>${(a.total_revenue || 0).toLocaleString()}</span>
-                      </td>
-                      <td style={tableCellStyle}>
-                        <span style={{ color: "#f59e0b", fontWeight: 700 }}>${(a.total_commission || 0).toLocaleString()}</span>
-                      </td>
-                      <td style={tableCellStyle}>
-                        <span style={{ color: "rgba(255,255,255,0.5)", fontSize: "12px" }}>
-                          {a.created_at ? new Date(a.created_at).toLocaleDateString() : "—"}
-                        </span>
-                      </td>
-                    </tr>
-                  ))}
+                  {affiliates.map(a => {
+                    const statusColor = a.status === "approved" ? "green" : a.status === "pending" ? "amber" : "red";
+                    return (
+                      <tr key={a.id}>
+                        <td style={tableCellStyle}>
+                          <div>
+                            <span style={{ fontWeight: 600, color: "#f8fafc", display: "block" }}>
+                              {a.profiles?.full_name || "—"}
+                            </span>
+                            <span style={{ fontSize: "11px", color: "rgba(255,255,255,0.35)" }}>{a.profiles?.email}</span>
+                            {a.application_note && (
+                              <span style={{ display: "block", fontSize: "11px", color: "rgba(255,255,255,0.25)", marginTop: "2px", fontStyle: "italic" }}>
+                                &ldquo;{a.application_note.slice(0, 80)}{a.application_note.length > 80 ? "..." : ""}&rdquo;
+                              </span>
+                            )}
+                          </div>
+                        </td>
+                        <td style={tableCellStyle}><Pill color={statusColor}>{a.status}</Pill></td>
+                        <td style={tableCellStyle}>
+                          <span style={{ fontFamily: "monospace", color: "#a78bfa", fontSize: "12px" }}>{a.referral_code}</span>
+                        </td>
+                        <td style={tableCellStyle}>{a.total_clicks || 0}</td>
+                        <td style={tableCellStyle}>{a.total_signups || 0}</td>
+                        <td style={tableCellStyle}>
+                          <span style={{ color: "#10b981", fontWeight: 700 }}>${(a.total_revenue || 0).toLocaleString()}</span>
+                        </td>
+                        <td style={tableCellStyle}>
+                          <span style={{ color: "#f59e0b", fontWeight: 700 }}>${(a.total_commission || 0).toLocaleString()}</span>
+                        </td>
+                        <td style={tableCellStyle}>
+                          <div style={{ display: "flex", gap: "6px" }}>
+                            {a.status !== "approved" && (
+                              <button
+                                onClick={async () => { await supabase.from("affiliates").update({ status: "approved" }).eq("id", a.id); flash(`Approved ${a.profiles?.full_name || a.referral_code}`); await loadData(); }}
+                                style={{ padding: "4px 12px", borderRadius: "6px", fontSize: "11px", fontWeight: 700, color: "#10b981", background: "rgba(16,185,129,0.1)", border: "1px solid rgba(16,185,129,0.2)", cursor: "pointer" }}
+                              >
+                                Approve
+                              </button>
+                            )}
+                            {a.status !== "denied" && (
+                              <button
+                                onClick={async () => { await supabase.from("affiliates").update({ status: "denied" }).eq("id", a.id); flash(`Denied ${a.profiles?.full_name || a.referral_code}`); await loadData(); }}
+                                style={{ padding: "4px 12px", borderRadius: "6px", fontSize: "11px", fontWeight: 700, color: "#ef4444", background: "rgba(239,68,68,0.1)", border: "1px solid rgba(239,68,68,0.2)", cursor: "pointer" }}
+                              >
+                                Deny
+                              </button>
+                            )}
+                          </div>
+                        </td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
               {affiliates.length === 0 && (
                 <div style={{ textAlign: "center", padding: "40px", color: "rgba(255,255,255,0.3)", fontSize: "13px" }}>
-                  No affiliates yet
+                  No affiliate applications yet
                 </div>
               )}
             </div>

@@ -156,82 +156,46 @@ export function VideoDetail({ order, onClose, onUpdate }: { order: any; onClose:
                 )}
               </div>
 
-              {/* Right: Compact actions panel */}
-              <div className="w-[240px] shrink-0 border-l overflow-y-auto p-3 flex flex-col gap-2" style={{ borderColor: "rgba(255,255,255,.04)", background: "rgba(10,10,15,.5)" }}>
+              {/* Right: Actions — fixed height, no scroll */}
+              <div className="w-[220px] shrink-0 border-l p-3 flex flex-col justify-center gap-2" style={{ borderColor: "rgba(255,255,255,.04)", background: "rgba(10,10,15,.5)" }}>
                 {videoUrl && (
-                  <a href={videoUrl} download className="group flex items-center gap-2.5 px-3 py-2.5 rounded-lg no-underline transition-all" style={{ background: "rgba(16,185,129,.04)", border: "1px solid rgba(16,185,129,.08)" }}>
-                    <div className="w-8 h-8 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(16,185,129,.12)" }}>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg>
+                  <a href={videoUrl} download className="group flex items-center gap-2.5 px-3 py-2 rounded-lg no-underline transition-all" style={{ background: "rgba(16,185,129,.04)", border: "1px solid rgba(16,185,129,.08)" }}>
+                    <div className="w-7 h-7 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(16,185,129,.12)" }}>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg>
                     </div>
-                    <div>
-                      <p className="text-[12px] font-bold text-emerald-400">Download Video</p>
-                      <p className="text-[9px] text-white/20">MP4 · 1080p</p>
-                    </div>
+                    <span className="text-[12px] font-bold text-emerald-400">Download Video</span>
                   </a>
                 )}
                 {thumbUrl && (
-                  <a href={thumbUrl} download className="group flex items-center gap-2.5 px-3 py-2.5 rounded-lg no-underline transition-all" style={{ background: "rgba(139,92,246,.04)", border: "1px solid rgba(139,92,246,.08)" }}>
-                    <div className="w-8 h-8 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(139,92,246,.12)" }}>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" strokeWidth="2.5" strokeLinecap="round"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><path d="M21 15l-5-5L5 21" /></svg>
+                  <a href={thumbUrl} download className="group flex items-center gap-2.5 px-3 py-2 rounded-lg no-underline transition-all" style={{ background: "rgba(139,92,246,.04)", border: "1px solid rgba(139,92,246,.08)" }}>
+                    <div className="w-7 h-7 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(139,92,246,.12)" }}>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" strokeWidth="2.5" strokeLinecap="round"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><path d="M21 15l-5-5L5 21" /></svg>
                     </div>
-                    <div>
-                      <p className="text-[12px] font-bold text-violet-400">Thumbnail</p>
-                      <p className="text-[9px] text-white/20">PNG</p>
-                    </div>
+                    <span className="text-[12px] font-bold text-violet-400">Thumbnail</span>
                   </a>
                 )}
                 {guideUrl && (
-                  <button onClick={() => setShowGuide(!showGuide)} className="group flex items-center gap-2.5 px-3 py-2.5 rounded-lg cursor-pointer transition-all text-left" style={{ background: showGuide ? "rgba(245,158,11,.08)" : "rgba(245,158,11,.04)", border: `1px solid rgba(245,158,11,${showGuide ? ".15" : ".08"})` }}>
-                    <div className="w-8 h-8 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(245,158,11,.12)" }}>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" strokeWidth="2.5" strokeLinecap="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" /><polyline points="14 2 14 8 20 8" /></svg>
+                  <button onClick={() => setShowGuide(!showGuide)} className="group flex items-center gap-2.5 px-3 py-2 rounded-lg cursor-pointer transition-all text-left" style={{ background: showGuide ? "rgba(245,158,11,.08)" : "rgba(245,158,11,.04)", border: `1px solid rgba(245,158,11,${showGuide ? ".15" : ".08"})` }}>
+                    <div className="w-7 h-7 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(245,158,11,.12)" }}>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" strokeWidth="2.5" strokeLinecap="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" /><polyline points="14 2 14 8 20 8" /></svg>
                     </div>
-                    <div>
-                      <p className="text-[12px] font-bold text-amber-400">Upload Guide</p>
-                      <p className="text-[9px] text-white/20">Title · Desc · Tags</p>
-                    </div>
+                    <span className="text-[12px] font-bold text-amber-400">Upload Guide</span>
                   </button>
                 )}
                 {subtitlesUrl && (
-                  <a href={subtitlesUrl} download className="group flex items-center gap-2.5 px-3 py-2.5 rounded-lg no-underline transition-all" style={{ background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.04)" }}>
-                    <div className="w-8 h-8 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(255,255,255,.04)" }}>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.4)" strokeWidth="2.5" strokeLinecap="round"><rect x="1" y="4" width="22" height="16" rx="2" /><path d="M6 15h4M14 15h4" /></svg>
+                  <a href={subtitlesUrl} download className="group flex items-center gap-2.5 px-3 py-2 rounded-lg no-underline transition-all" style={{ background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.04)" }}>
+                    <div className="w-7 h-7 rounded-md flex items-center justify-center shrink-0 transition-transform group-hover:scale-110" style={{ background: "rgba(255,255,255,.04)" }}>
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.4)" strokeWidth="2.5" strokeLinecap="round"><rect x="1" y="4" width="22" height="16" rx="2" /><path d="M6 15h4M14 15h4" /></svg>
                     </div>
-                    <div>
-                      <p className="text-[12px] font-bold text-white/50">Subtitles</p>
-                      <p className="text-[9px] text-white/20">ASS</p>
-                    </div>
+                    <span className="text-[12px] font-bold text-white/50">Subtitles</span>
                   </a>
                 )}
-
-                {/* Mini thumbnail */}
-                {thumbUrl && (
-                  <div className="mt-1">
-                    <p className="text-[9px] font-bold text-white/25 uppercase tracking-wider mb-1.5">Thumbnail</p>
-                    <div className="rounded-md overflow-hidden" style={{ border: "1px solid rgba(255,255,255,.04)" }}>
-                      <img src={thumbUrl} alt="" className="w-full block" loading="lazy" />
-                    </div>
-                  </div>
+                {order.status !== "not_satisfied" && (
+                  <button onClick={() => setDisputeMode(true)} className="text-[10px] text-white/15 hover:text-white/30 transition-colors cursor-pointer bg-transparent border-none mt-1">Not satisfied?</button>
                 )}
-
-                {/* Dispute — pushed to bottom */}
-                <div className="mt-auto pt-3" style={{ borderTop: "1px solid rgba(255,255,255,.03)" }}>
-                  {order.status === "not_satisfied" ? (
-                    <div className="p-2.5 rounded-md" style={{ background: "rgba(249,115,22,.04)", border: "1px solid rgba(249,115,22,.08)" }}>
-                      <p className="text-[10px] font-semibold text-orange-400">Dispute submitted</p>
-                      <p className="text-[10px] text-white/35 mt-0.5">We&apos;ll respond within 24h.</p>
-                    </div>
-                  ) : !disputeMode ? (
-                    <button onClick={() => setDisputeMode(true)} className="text-[10px] text-white/15 hover:text-white/35 transition-colors cursor-pointer bg-transparent border-none underline underline-offset-2">Not satisfied?</button>
-                  ) : (
-                    <div>
-                      <textarea value={disputeNotes} onChange={(e) => setDisputeNotes(e.target.value)} placeholder="What went wrong?" className="w-full px-2.5 py-2 rounded-md text-[11px] text-white/85 placeholder-white/20 resize-none h-16 outline-none mb-2" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.05)" }} />
-                      <div className="flex gap-1.5">
-                        <button onClick={() => setDisputeMode(false)} className="flex-1 py-1.5 rounded-md text-[10px] font-medium text-white/35 cursor-pointer bg-transparent" style={{ border: "1px solid rgba(255,255,255,.05)" }}>Cancel</button>
-                        <button onClick={submitDispute} disabled={submitting || !disputeNotes.trim()} className="flex-1 py-1.5 rounded-md text-[10px] font-bold text-white bg-orange-500 disabled:opacity-40 cursor-pointer border-none">{submitting ? "..." : "Submit"}</button>
-                      </div>
-                    </div>
-                  )}
-                </div>
+                {order.status === "not_satisfied" && (
+                  <p className="text-[10px] text-orange-400/70 mt-1">Dispute submitted — we&apos;ll respond within 24h</p>
+                )}
               </div>
             </div>
           )}
@@ -268,6 +232,19 @@ export function VideoDetail({ order, onClose, onUpdate }: { order: any; onClose:
               </div>
             </div>
             <iframe src={guideUrl} className="w-full border-none" style={{ height: "calc(40vh - 30px)", background: "#f5f5f7" }} title="Upload Guide" />
+          </div>
+        )}
+        {/* Dispute modal */}
+        {disputeMode && (
+          <div className="absolute inset-0 z-30 flex items-center justify-center" style={{ background: "rgba(0,0,0,.6)" }}>
+            <div className="w-full max-w-sm mx-4 p-5 rounded-xl" style={{ background: "rgba(17,17,24,.98)", border: "1px solid rgba(255,255,255,.08)" }}>
+              <h3 className="text-[14px] font-bold text-white mb-3">Report an issue</h3>
+              <textarea value={disputeNotes} onChange={(e) => setDisputeNotes(e.target.value)} placeholder="Tell us what went wrong..." className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 resize-none h-24 outline-none mb-3" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} />
+              <div className="flex gap-2">
+                <button onClick={() => { setDisputeMode(false); setDisputeNotes(""); }} className="flex-1 py-2 rounded-lg text-[12px] font-medium text-white/40 cursor-pointer bg-transparent" style={{ border: "1px solid rgba(255,255,255,.06)" }}>Cancel</button>
+                <button onClick={submitDispute} disabled={submitting || !disputeNotes.trim()} className="flex-1 py-2 rounded-lg text-[12px] font-bold text-white bg-orange-500 hover:bg-orange-600 disabled:opacity-40 cursor-pointer border-none">{submitting ? "Submitting..." : "Submit"}</button>
+              </div>
+            </div>
           </div>
         )}
       </div>

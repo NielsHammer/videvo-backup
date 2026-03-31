@@ -84,11 +84,18 @@ function CopyButton({ text, label }: { text: string; label: string }) {
   );
 }
 
+function useCopy() {
+  const [copied, setCopied] = useState<string | null>(null);
+  const copy = (key: string, text: string) => { navigator.clipboard.writeText(text); setCopied(key); setTimeout(() => setCopied(null), 2000); };
+  return { copied, copy };
+}
+
 export function VideoDetail({ order, onClose, onUpdate }: { order: any; onClose: () => void; onUpdate?: (o: any) => void }) {
   const [disputeMode, setDisputeMode] = useState(false);
   const [disputeNotes, setDisputeNotes] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [guide, setGuide] = useState<{ title: string; description: string; tags: string[] } | null>(null);
+  const { copied, copy } = useCopy();
   const supabase = createClient();
 
   const isReady = ["delivered", "completed"].includes(order.status);
@@ -205,49 +212,70 @@ export function VideoDetail({ order, onClose, onUpdate }: { order: any; onClose:
                   )}
                 </div>
 
-                {/* Guide — 3 clean columns */}
+                {/* Guide — 3 bold clickable columns */}
                 {guide && (
                   <div className="grid grid-cols-3 gap-3">
                     {/* Title */}
-                    <div className="rounded-xl p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
-                      <div className="flex items-center justify-between mb-2">
-                        <div className="flex items-center gap-1.5">
-                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><path d="M4 7V4h16v3" /><path d="M9 20h6" /><path d="M12 4v16" /></svg>
-                          <span className="text-[10px] font-bold text-white/40 uppercase tracking-wider">Title</span>
+                    <button
+                      onClick={() => copy("title", guide.title)}
+                      className="group rounded-xl p-4 text-left cursor-pointer transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
+                      style={{ background: copied === "title" ? "linear-gradient(135deg, rgba(52,211,153,.12), rgba(52,211,153,.05))" : "linear-gradient(135deg, rgba(139,92,246,.1), rgba(139,92,246,.04))", border: `1px solid ${copied === "title" ? "rgba(52,211,153,.25)" : "rgba(139,92,246,.2)"}` }}
+                    >
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background: copied === "title" ? "rgba(52,211,153,.2)" : "rgba(139,92,246,.15)" }}>
+                          {copied === "title"
+                            ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round"><polyline points="20 6 9 17 4 12" /></svg>
+                            : <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><path d="M4 7V4h16v3" /><path d="M9 20h6" /><path d="M12 4v16" /></svg>
+                          }
                         </div>
-                        <CopyButton text={guide.title} label="Copy" />
+                        <span className={`text-[13px] font-bold ${copied === "title" ? "text-emerald-300" : "text-violet-300"}`}>{copied === "title" ? "Copied!" : "Title"}</span>
                       </div>
-                      <p className="text-[12px] text-white/75 leading-relaxed line-clamp-2">{guide.title}</p>
-                    </div>
+                      <p className="text-[14px] font-semibold text-white/90 leading-snug line-clamp-2">{guide.title}</p>
+                      <p className={`text-[10px] mt-2 font-semibold transition-colors ${copied === "title" ? "text-emerald-400/70" : "text-violet-400/40 group-hover:text-violet-400/70"}`}>{copied === "title" ? "Paste in YouTube title field" : "Click to copy"}</p>
+                    </button>
 
                     {/* Description */}
-                    <div className="rounded-xl p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
-                      <div className="flex items-center justify-between mb-2">
-                        <div className="flex items-center gap-1.5">
-                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><path d="M17 6H3" /><path d="M21 12H3" /><path d="M15.5 18H3" /></svg>
-                          <span className="text-[10px] font-bold text-white/40 uppercase tracking-wider">Description</span>
+                    <button
+                      onClick={() => copy("desc", guide.description)}
+                      className="group rounded-xl p-4 text-left cursor-pointer transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
+                      style={{ background: copied === "desc" ? "linear-gradient(135deg, rgba(52,211,153,.12), rgba(52,211,153,.05))" : "linear-gradient(135deg, rgba(16,185,129,.1), rgba(16,185,129,.04))", border: `1px solid ${copied === "desc" ? "rgba(52,211,153,.25)" : "rgba(16,185,129,.2)"}` }}
+                    >
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background: copied === "desc" ? "rgba(52,211,153,.2)" : "rgba(16,185,129,.15)" }}>
+                          {copied === "desc"
+                            ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round"><polyline points="20 6 9 17 4 12" /></svg>
+                            : <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2" strokeLinecap="round"><path d="M17 6H3" /><path d="M21 12H3" /><path d="M15.5 18H3" /></svg>
+                          }
                         </div>
-                        <CopyButton text={guide.description} label="Copy" />
+                        <span className={`text-[13px] font-bold ${copied === "desc" ? "text-emerald-300" : "text-emerald-300"}`}>{copied === "desc" ? "Copied!" : "Description"}</span>
                       </div>
-                      <p className="text-[11px] text-white/50 leading-relaxed line-clamp-3">{guide.description}</p>
-                    </div>
+                      <p className="text-[12px] text-white/60 leading-relaxed line-clamp-3">{guide.description}</p>
+                      <p className={`text-[10px] mt-2 font-semibold transition-colors ${copied === "desc" ? "text-emerald-400/70" : "text-emerald-400/40 group-hover:text-emerald-400/70"}`}>{copied === "desc" ? "Paste in YouTube description field" : "Click to copy"}</p>
+                    </button>
 
                     {/* Tags */}
-                    <div className="rounded-xl p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
-                      <div className="flex items-center justify-between mb-2">
-                        <div className="flex items-center gap-1.5">
-                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z" /><circle cx="7" cy="7" r="1" fill="#a78bfa" /></svg>
-                          <span className="text-[10px] font-bold text-white/40 uppercase tracking-wider">Tags</span>
+                    <button
+                      onClick={() => copy("tags", guide.tags.join(", "))}
+                      className="group rounded-xl p-4 text-left cursor-pointer transition-all duration-200 hover:scale-[1.02] active:scale-[0.98]"
+                      style={{ background: copied === "tags" ? "linear-gradient(135deg, rgba(52,211,153,.12), rgba(52,211,153,.05))" : "linear-gradient(135deg, rgba(245,158,11,.1), rgba(245,158,11,.04))", border: `1px solid ${copied === "tags" ? "rgba(52,211,153,.25)" : "rgba(245,158,11,.2)"}` }}
+                    >
+                      <div className="flex items-center gap-2 mb-2">
+                        <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background: copied === "tags" ? "rgba(52,211,153,.2)" : "rgba(245,158,11,.15)" }}>
+                          {copied === "tags"
+                            ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round"><polyline points="20 6 9 17 4 12" /></svg>
+                            : <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" strokeWidth="2" strokeLinecap="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z" /><circle cx="7" cy="7" r="1" fill="#fbbf24" /></svg>
+                          }
                         </div>
-                        <CopyButton text={guide.tags.join(", ")} label="Copy All" />
+                        <span className={`text-[13px] font-bold ${copied === "tags" ? "text-emerald-300" : "text-amber-300"}`}>{copied === "tags" ? "Copied!" : "Tags"}</span>
                       </div>
-                      <div className="flex flex-wrap gap-1">
-                        {guide.tags.slice(0, 8).map((tag, i) => (
-                          <span key={i} className="px-2 py-0.5 rounded-full text-[9px] font-medium text-violet-300/60" style={{ background: "rgba(139,92,246,.08)" }}>{tag}</span>
+                      <div className="flex flex-wrap gap-1.5">
+                        {guide.tags.slice(0, 6).map((tag, i) => (
+                          <span key={i} className="px-2.5 py-1 rounded-full text-[10px] font-semibold text-amber-200/70" style={{ background: "rgba(245,158,11,.1)" }}>{tag}</span>
                         ))}
-                        {guide.tags.length > 8 && <span className="px-2 py-0.5 text-[9px] text-white/25">+{guide.tags.length - 8}</span>}
+                        {guide.tags.length > 6 && <span className="px-2.5 py-1 text-[10px] text-white/30 font-medium">+{guide.tags.length - 6} more</span>}
                       </div>
-                    </div>
+                      <p className={`text-[10px] mt-2 font-semibold transition-colors ${copied === "tags" ? "text-emerald-400/70" : "text-amber-400/40 group-hover:text-amber-400/70"}`}>{copied === "tags" ? "Paste in YouTube tags field" : "Click to copy all"}</p>
+                    </button>
                   </div>
                 )}
               </div>

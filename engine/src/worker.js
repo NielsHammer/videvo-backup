@@ -13,7 +13,7 @@ const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.en
 const POLL_INTERVAL = 30000;
 const MAX_CONCURRENT_JOBS = 2; // max simultaneous video renders to protect VPS memory
 let activeJobs = 0;
-const STUCK_INTERVAL = 30 * 60 * 1000;
+const STUCK_INTERVAL = 5 * 60 * 1000; // check every 5 min
 const VIDEOFORGE_DIR = '/opt/videvo/engine';
 const OUTPUT_DIR = path.join(VIDEOFORGE_DIR, 'output');
 const OUTPUT_BASE = path.join(VIDEOFORGE_DIR, 'output');
@@ -447,7 +447,10 @@ async function recoverStuckOrders() {
     if (data && data.length > 0) {
       for (const o of data) {
         const stuckMs = Date.now() - new Date(o.updated_at).getTime();
-        if (stuckMs < 3 * 60 * 60 * 1000) { log(`  Order still active (${Math.round(stuckMs/60000)} min) — skipping`); continue; }
+        // On startup, activeJobs is 0 — any "processing" order is orphaned from a previous worker instance
+        // During normal operation, allow 45 min before considering stuck (videos take ~15 min max)
+        const threshold = activeJobs === 0 ? 2 * 60 * 1000 : 45 * 60 * 1000; // 2 min on startup, 45 min otherwise
+        if (stuckMs < threshold) { log(`  Order still active (${Math.round(stuckMs/60000)} min) — skipping`); continue; }
         deleteOutputFolder(o.id);
         await supabase.from('orders')
           .update({ status: 'queued', video_url: null, thumbnail_url: null, output_dir: null })
@@ -466,7 +469,7 @@ async function recoverStuckOrders() {
 }
 
 log('VideoForge Worker v6 started');
-log(`Polling every ${POLL_INTERVAL / 1000}s | Stuck check every 30 min`);
+log(`Polling every ${POLL_INTERVAL / 1000}s | Stuck check every 5 min`);
 log('Checking for stuck orders on startup...');
 
 recoverStuckOrders().then(() => {

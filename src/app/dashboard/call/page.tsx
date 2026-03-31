@@ -44,7 +44,7 @@ export default function StrategyCallPage() {
         </div>
         <h2 className="text-2xl font-bold text-white mb-2">Strategy call completed</h2>
         <p className="text-[14px] text-white/50 mb-2">Your 2 bonus videos have been added to your account.</p>
-        <p className="text-[12px] text-white/30 mb-6">One strategy call per client. You can always purchase more videos or upgrade your plan.</p>
+        <p className="text-[12px] text-white/30 mb-6">One strategy call per account. You can always purchase more videos or upgrade your plan.</p>
         <div className="flex gap-3 justify-center">
           <Link href="/dashboard/order" className="px-6 py-2.5 rounded-lg text-sm font-semibold text-white no-underline" style={{ background: "linear-gradient(135deg, #7C3AED, #6D28D9)" }}>Create a Video</Link>
           <Link href="/dashboard" className="px-5 py-2.5 rounded-lg text-sm font-medium text-white/60 no-underline border border-white/[0.08]">Dashboard</Link>
@@ -114,7 +114,7 @@ export default function StrategyCallPage() {
       </div>
 
       {/* Fine print */}
-      <p className="text-[11px] text-white/20 text-center mt-4">One strategy call per client. 2 video credits are added automatically after you attend the call.</p>
+      <p className="text-[11px] text-white/20 text-center mt-4">One strategy call per account. 2 video credits are added automatically after you attend the call.</p>
     </div>
   );
 }

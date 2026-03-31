@@ -238,7 +238,7 @@ export default function DashboardPage() {
                 </p>
                 <p className="text-[12px] flex items-center gap-1.5" style={{ color: "rgba(255,255,255,.4)" }}>
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" strokeWidth="1.2" /><path d="M4 6l1.5 1.5L8 5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                  One call per client &middot; 2 free videos credited after attending
+                  One call per account &middot; 2 free videos credited after attending
                 </p>
               </div>
 

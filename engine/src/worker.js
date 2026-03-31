@@ -212,13 +212,13 @@ async function regenerateThumbnail(order) {
 
 async function processOrder(order) {
   const {
-    id: orderId, topic, script_upload, tone, voice_id, admin_notes, video_length,
-    key_points, cta_text, background_theme, channel_niche, niche  // order form fields
+    id: orderId, topic, custom_script, tone, voice_id, admin_notes, video_length,
+    key_points, cta, background_theme, niche  // order form fields
   } = order;
 
   log(`Processing order ${orderId}: "${topic}"`);
   if (key_points)       log(`  Key points: ${key_points.slice(0, 80)}...`);
-  if (cta_text)         log(`  CTA: ${cta_text}`);
+  if (cta)              log(`  CTA: ${cta}`);
   if (background_theme) log(`  Theme: ${background_theme}`);
 
   const keepVoice = !!(admin_notes && /keep voice|same voice|reuse voice|don.t redo voice|voice is fine|voice is good/i.test(admin_notes));
@@ -229,12 +229,12 @@ async function processOrder(order) {
   try {
     let scriptPath;
 
-    if (script_upload) {
-      log('  Using uploaded script...');
-      const { data, error } = await supabase.storage.from('scripts').download(script_upload);
-      if (error) throw new Error(`Script download: ${error.message}`);
-      scriptPath = path.join(VIDEOFORGE_DIR, 'scripts', `order-${orderId}.txt`);
-      fs.writeFileSync(scriptPath, await data.text());
+    if (custom_script) {
+      log('  Using user-provided script...');
+      const scriptsDir = path.join(VIDEOFORGE_DIR, 'scripts');
+      fs.mkdirSync(scriptsDir, { recursive: true });
+      scriptPath = path.join(scriptsDir, `order-${orderId}.txt`);
+      fs.writeFileSync(scriptPath, custom_script);
     } else {
       log('  Generating script...');
       const toneMap = {
@@ -255,18 +255,18 @@ async function processOrder(order) {
       };
       const duration = durationMap[(video_length || '').toLowerCase()] || '10';
 
-      // Write key_points + cta_text to a sidecar JSON file.
+      // Write key_points + cta to a sidecar JSON file.
       // Using a file instead of CLI args avoids shell-escaping nightmares
       // with multi-line text, quotes, and special characters from order forms.
       const scriptsDir = path.join(VIDEOFORGE_DIR, 'scripts');
       const extrasPath = path.join(scriptsDir, `order-${orderId}-extras.json`);
-      const hasExtras = !!(key_points || cta_text);
+      const hasExtras = !!(key_points || cta);
 
       if (hasExtras) {
         const extras = {};
         if (key_points)    extras.keyPoints = key_points;
-        if (cta_text)      extras.ctaText   = cta_text;
-        if (channel_niche) extras.niche     = channel_niche;
+        if (cta)      extras.ctaText   = cta;
+        if (niche) extras.niche     = niche;
         fs.mkdirSync(scriptsDir, { recursive: true }); // ensure dir exists before writing
         fs.writeFileSync(extrasPath, JSON.stringify(extras));
         log('  Extras file written');
@@ -308,14 +308,14 @@ async function processOrder(order) {
     const themeFlag = background_theme ? ` --theme ${background_theme}` : '';
 
     // Write full order brief to sidecar JSON — avoids shell-escaping issues with
-    // key_points/cta_text which can contain quotes, newlines, special chars
+    // key_points/cta which can contain quotes, newlines, special chars
     const briefPath = path.join(VIDEOFORGE_DIR, 'scripts', `order-${orderId}-brief.json`);
     const orderBriefData = {
       topic:           topic           || '',
-      niche:           channel_niche || niche || '',
+      niche:           niche || '',
       tone:            tone            || '',
       keyPoints:       key_points      || '',
-      callToAction:    cta_text        || '',
+      callToAction:    cta        || '',
       narrator:        voice_id        || '',
       videoLength:     video_length    || '',
       backgroundStyle: background_theme|| '',

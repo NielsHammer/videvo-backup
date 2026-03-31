@@ -154,8 +154,8 @@ export function VideoDetail({ order, onClose, onUpdate }: { order: any; onClose:
           </div>
         </div>
 
-        {/* Content — fills remaining space, no scroll needed */}
-        <div className="flex-1 min-h-0 flex">
+        {/* Content — fills remaining space */}
+        <div className="flex-1 min-h-0 flex flex-col">
           {/* PROCESSING */}
           {isProcessing && (
             <div className="flex-1 flex flex-col items-center justify-center text-center px-6">

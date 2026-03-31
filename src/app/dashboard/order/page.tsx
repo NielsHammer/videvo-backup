@@ -211,7 +211,9 @@ export default function OrderPage() {
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
+  const [missing, setMissing] = useState<Set<string>>(new Set());
   const [playingVoice, setPlayingVoice] = useState<string | null>(null);
+  const topicRef = useRef<HTMLInputElement | null>(null);
   const [showAdvanced, setShowAdvanced] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const router = useRouter();
@@ -254,7 +256,17 @@ export default function OrderPage() {
   };
 
   const handleSubmit = async () => {
-    if (!topic || !niche || !tone || !voice) { setError("Please fill in all required fields and choose a narrator."); return; }
+    const m = new Set<string>();
+    if (!topic) m.add("topic");
+    if (!niche) m.add("niche");
+    if (!tone) m.add("tone");
+    if (!voice) m.add("voice");
+    if (m.size > 0) {
+      setMissing(m);
+      setTimeout(() => setMissing(new Set()), 2500);
+      if (m.has("topic") && topicRef.current) { topicRef.current.focus(); topicRef.current.scrollIntoView({ behavior: "smooth", block: "center" }); }
+      return;
+    }
     const eff = useOwnScript && scriptLength > 0 ? requiredCredits : credits;
     if (availableCredits !== null && eff > availableCredits) { setError(`You need ${eff} video${eff > 1 ? "s" : ""} but only have ${availableCredits}.`); return; }
     setLoading(true); setError("");
@@ -378,34 +390,42 @@ export default function OrderPage() {
 
       {/* ═══ TOPIC — HERO INPUT ═══ */}
       <div className="a0 mb-6 max-w-[700px] mx-auto">
-        <div className="relative">
+        <label className="block text-[12px] font-bold text-white/50 mb-2 ml-1">
+          Video Title <span className="text-red-400">*</span>
+          <span className="text-white/25 font-medium ml-1">— What should your video be about?</span>
+        </label>
+        <div className={`relative ${missing.has("topic") ? "field-shake" : ""}`}>
           <div className="absolute left-5 top-1/2 -translate-y-1/2 text-violet-400/50">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l1.5 3.2 3.5.5-2.5 2.5.6 3.5L12 11l-3.1 1.7.6-3.5L7 6.7l3.5-.5L12 3z" fill="currentColor" opacity="0.7"/></svg>
           </div>
           <input
-            className="w-full pl-14 pr-5 py-5 rounded-2xl text-[17px] font-medium text-white placeholder-white/20 outline-none transition-all duration-300"
+            ref={topicRef}
+            className="w-full pl-14 pr-5 py-5 rounded-2xl text-[17px] font-medium text-white placeholder-white/25 outline-none transition-all duration-300"
             style={{
               background: "rgba(14,14,20,.8)",
-              border: topic ? "1px solid rgba(139,92,246,.3)" : "1px solid rgba(255,255,255,.06)",
-              boxShadow: topic ? "0 0 40px -8px rgba(139,92,246,.12)" : "none",
+              border: missing.has("topic") ? "1px solid rgba(239,68,68,.5)" : topic ? "1px solid rgba(139,92,246,.3)" : "1px solid rgba(255,255,255,.06)",
+              boxShadow: missing.has("topic") ? "0 0 30px -8px rgba(239,68,68,.2)" : topic ? "0 0 40px -8px rgba(139,92,246,.12)" : "none",
             }}
             value={topic}
-            onChange={(e) => setTopic(e.target.value)}
-            placeholder="e.g. Why Most Millionaires Wake Up at 5AM"
+            onChange={(e) => { setTopic(e.target.value); setMissing(prev => { const n = new Set(prev); n.delete("topic"); return n; }); }}
+            placeholder="Enter your video title — e.g. Why Most Millionaires Wake Up at 5AM"
           />
+          {missing.has("topic") && (
+            <p className="absolute -bottom-5 left-2 text-[11px] font-semibold text-red-400">Please enter a video title</p>
+          )}
         </div>
       </div>
 
       {/* ═══ DETAILS ROW ═══ */}
       <div className="a1 glass-card p-5 mb-6 max-w-[700px] mx-auto">
         <div className="grid grid-cols-3 gap-3 mb-4">
-          <div>
-            <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Channel Niche <span className="text-red-400">*</span></label>
-            <input className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 outline-none transition-all" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={niche} onChange={(e) => setNiche(e.target.value)} placeholder="Finance for millennials" />
+          <div className={missing.has("niche") ? "field-shake" : ""}>
+            <label className={`block text-[11px] font-semibold mb-1.5 ${missing.has("niche") ? "text-red-400" : "text-white/60"}`}>Channel Niche <span className="text-red-400">*</span></label>
+            <input className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 placeholder-white/20 outline-none transition-all" style={{ background: "rgba(255,255,255,.03)", border: missing.has("niche") ? "1px solid rgba(239,68,68,.4)" : "1px solid rgba(255,255,255,.06)" }} value={niche} onChange={(e) => { setNiche(e.target.value); setMissing(prev => { const n = new Set(prev); n.delete("niche"); return n; }); }} placeholder="Finance for millennials" />
           </div>
-          <div>
-            <label className="block text-[11px] font-semibold text-white/60 mb-1.5">Tone <span className="text-red-400">*</span></label>
-            <select className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 outline-none appearance-none cursor-pointer transition-all" style={{ background: "rgba(255,255,255,.03)", border: "1px solid rgba(255,255,255,.06)" }} value={tone} onChange={(e) => setTone(e.target.value)}>
+          <div className={missing.has("tone") ? "field-shake" : ""}>
+            <label className={`block text-[11px] font-semibold mb-1.5 ${missing.has("tone") ? "text-red-400" : "text-white/60"}`}>Tone <span className="text-red-400">*</span></label>
+            <select className="w-full px-3 py-2.5 rounded-lg text-[13px] text-white/90 outline-none appearance-none cursor-pointer transition-all" style={{ background: "rgba(255,255,255,.03)", border: missing.has("tone") ? "1px solid rgba(239,68,68,.4)" : "1px solid rgba(255,255,255,.06)" }} value={tone} onChange={(e) => { setTone(e.target.value); setMissing(prev => { const n = new Set(prev); n.delete("tone"); return n; }); }}>
               <option value="" style={{ background: "#111118" }}>Select...</option>
               {TONES.map(t => <option key={t} value={t} style={{ background: "#111118" }}>{t}</option>)}
             </select>
@@ -494,8 +514,8 @@ export default function OrderPage() {
         </div>
 
         {/* Male narrators */}
-        <div className="text-[10px] font-bold text-white/50 uppercase tracking-wider mb-3 flex items-center gap-2">
-          <span>Male Narrators</span>
+        <div className={`text-[10px] font-bold uppercase tracking-wider mb-3 flex items-center gap-2 ${missing.has("voice") ? "text-red-400" : "text-white/50"}`}>
+          <span>Male Narrators {missing.has("voice") && "— Please select a narrator"}</span>
           <div className="flex-1 h-px" style={{ background: "rgba(255,255,255,.06)" }} />
         </div>
         <div className="grid grid-cols-4 gap-2.5 mb-5">
@@ -504,7 +524,7 @@ export default function OrderPage() {
             const playing = playingVoice === v.id;
             const av = VOICE_AVATARS[v.id];
             return (
-              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className={`voice-card group relative rounded-xl text-left transition-all duration-200 cursor-pointer overflow-hidden ${sel ? "selected" : ""}`} style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "9px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "10px" }}>
+              <button key={v.id} onClick={() => { setVoice(voice === v.id ? "" : v.id); setMissing(prev => { const n = new Set(prev); n.delete("voice"); return n; }); }} className={`voice-card group relative rounded-xl text-left transition-all duration-200 cursor-pointer overflow-hidden ${sel ? "selected" : ""}`} style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "9px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "10px" }}>
                 <div className="flex items-center gap-2">
                   <div className="voice-avatar shrink-0 rounded-full flex items-center justify-center" style={{ width: 28, height: 28, background: av?.bg || "linear-gradient(135deg,#6B7280,#4B5563)" }}>
                     {av?.icon(28)}
@@ -537,7 +557,7 @@ export default function OrderPage() {
             const playing = playingVoice === v.id;
             const av = VOICE_AVATARS[v.id];
             return (
-              <button key={v.id} onClick={() => setVoice(voice === v.id ? "" : v.id)} className={`voice-card group relative rounded-xl text-left transition-all duration-200 cursor-pointer overflow-hidden ${sel ? "selected" : ""}`} style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "9px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "10px" }}>
+              <button key={v.id} onClick={() => { setVoice(voice === v.id ? "" : v.id); setMissing(prev => { const n = new Set(prev); n.delete("voice"); return n; }); }} className={`voice-card group relative rounded-xl text-left transition-all duration-200 cursor-pointer overflow-hidden ${sel ? "selected" : ""}`} style={sel ? { background: "rgba(139,92,246,.06)", border: "2px solid rgba(139,92,246,.45)", boxShadow: "0 0 20px -4px rgba(139,92,246,.2)", padding: "9px" } : { background: "rgba(255,255,255,.015)", border: "1px solid rgba(255,255,255,.06)", padding: "10px" }}>
                 <div className="flex items-center gap-2">
                   <div className="voice-avatar shrink-0 rounded-full flex items-center justify-center" style={{ width: 28, height: 28, background: av?.bg || "linear-gradient(135deg,#6B7280,#4B5563)" }}>
                     {av?.icon(28)}
@@ -570,13 +590,14 @@ export default function OrderPage() {
 
         <button
           onClick={handleSubmit}
-          disabled={loading || !voice || !topic || !niche || !tone || (useOwnScript && scriptOverLimit && requiredCredits > availableCredits)}
-          className="w-full rounded-xl text-[15px] font-bold text-white transition-all duration-300 cursor-pointer disabled:cursor-not-allowed disabled:opacity-30"
+          disabled={loading}
+          className="w-full rounded-xl text-[15px] font-bold text-white transition-all duration-300 cursor-pointer disabled:cursor-not-allowed"
           style={{
             padding: "18px",
             background: loading ? "rgba(139,92,246,.3)" : "linear-gradient(135deg, #7C3AED, #6D28D9, #5B21B6)",
             boxShadow: loading ? "none" : "0 0 40px -8px rgba(139,92,246,.35), 0 0 0 1px rgba(139,92,246,.25)",
-            animation: !loading && voice && topic ? "cta-pulse 3s ease-in-out infinite" : "none",
+            opacity: loading ? 0.5 : (!topic || !niche || !tone || !voice) ? 0.7 : 1,
+            animation: !loading && voice && topic && niche && tone ? "cta-pulse 3s ease-in-out infinite" : "none",
           }}
         >
           {loading ? (

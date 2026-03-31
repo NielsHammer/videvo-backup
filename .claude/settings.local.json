@@ -1,26 +1,4 @@
 {
-  "hooks": {
-    "PreCompact": [
-      {
-        "hooks": [
-          {
-            "type": "prompt",
-            "prompt": "IMPORTANT: Context is about to be compacted. Before continuing, save a session log to /root/.claude/projects/-opt-videvo/memory/sessions/ with today's date (YYYY-MM-DD_session-N.md). Include: what was worked on, commits made, current status, and what's next. Check MEMORY.md for the latest session number today and increment it. Update MEMORY.md index too."
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "prompt",
-            "prompt": "Before ending, save a session log to /root/.claude/projects/-opt-videvo/memory/sessions/ with today's date (YYYY-MM-DD_session-N.md). Include: what was worked on, commits made, current status, and what's next. Update MEMORY.md index too."
-          }
-        ]
-      }
-    ]
-  },
   "permissions": {
     "allow": [
       "Bash(pm2 logs:*)",
@@ -95,7 +73,32 @@
       "Bash(find /opt/videvo/engine/src -type f \\\\\\(-name *.ts -o -name *.tsx \\\\\\))",
       "Bash(find /opt/videvo/engine/output/order-* -type f)",
       "Bash(python3:*)",
-      "Bash(pm2 status:*)"
+      "Bash(pm2 status:*)",
+      "Bash(source /opt/videvo/.env.local)",
+      "Bash(source /opt/videvo/.env)",
+      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres.zddrgpbcethmoevjorlo@aws-0-us-east-1.pooler.supabase.com:6543/postgres\" -c \"SELECT id, status, video_url IS NOT NULL as has_video, thumbnail_url IS NOT NULL as has_thumb, expires_at FROM orders ORDER BY created_at DESC LIMIT 3;\" 2>&1)"
+    ]
+  },
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "IMPORTANT: Context is about to be compacted. Before continuing, save a session log to /root/.claude/projects/-opt-videvo/memory/sessions/ with today's date (YYYY-MM-DD_session-N.md). Include: what was worked on, commits made, current status, and what's next. Check MEMORY.md for the latest session number today and increment it. Update MEMORY.md index too."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Before ending, save a session log to /root/.claude/projects/-opt-videvo/memory/sessions/ with today's date (YYYY-MM-DD_session-N.md). Include: what was worked on, commits made, current status, and what's next. Update MEMORY.md index too."
+          }
+        ]
+      }
     ]
   }
 }

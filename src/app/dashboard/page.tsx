@@ -88,10 +88,23 @@ export default function DashboardPage() {
   }
 
   const stats = [
-    { value: credits, label: "Videos Available", accent: "violet", link: credits <= 2 ? "/pricing" : undefined, linkText: "Get more" },
-    { value: completed, label: "Completed", accent: "emerald" },
-    { value: inProgress, label: "Generating", accent: "amber" },
-    { value: orders.length, label: "Total Videos", accent: "slate" },
+    {
+      value: credits, label: "Videos Available", accent: "violet",
+      link: credits <= 2 ? "/pricing" : undefined, linkText: "Get more",
+      icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="10" /><polygon points="10 8 16 12 10 16 10 8" fill="rgba(139,92,246,.4)" stroke="none" /></svg>,
+    },
+    {
+      value: completed, label: "Completed", accent: "emerald",
+      icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2" strokeLinecap="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>,
+    },
+    {
+      value: inProgress, label: "Generating", accent: "amber",
+      icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" strokeWidth="2" strokeLinecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" /></svg>,
+    },
+    {
+      value: orders.length, label: "Total Videos", accent: "slate",
+      icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" strokeWidth="2" strokeLinecap="round"><rect x="2" y="3" width="20" height="14" rx="2" /><path d="M8 21h8" /><path d="M12 17v4" /></svg>,
+    },
   ];
 
   const accentMap: Record<string, { border: string; glow: string }> = {
@@ -257,7 +270,7 @@ export default function DashboardPage() {
 
       {/* ─── STATS GRID ─── */}
       <div className="a1 grid grid-cols-4 gap-3 mb-8">
-        {stats.map(({ value, label, accent, link, linkText }) => {
+        {stats.map(({ value, label, accent, link, linkText, icon }) => {
           const a = accentMap[accent];
           return (
             <div
@@ -275,8 +288,13 @@ export default function DashboardPage() {
                 className="relative rounded-xl px-5 py-5 h-full"
                 style={{ background: "rgba(14,14,20,.75)" }}
               >
-                <div className="text-[11px] font-semibold uppercase tracking-wider mb-3" style={{ color: "rgba(255,255,255,.8)" }}>
-                  {label}
+                <div className="flex items-center gap-2 mb-3">
+                  <div className="w-7 h-7 rounded-lg flex items-center justify-center" style={{ background: `${a.glow}` }}>
+                    {icon}
+                  </div>
+                  <span className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: "rgba(255,255,255,.8)" }}>
+                    {label}
+                  </span>
                 </div>
                 <div className="flex items-end justify-between">
                   <span className="text-3xl font-extrabold tracking-tight text-white tabular-nums">

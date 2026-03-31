@@ -162,86 +162,41 @@ export function VideoDetail({ order, onClose, onUpdate }: { order: any; onClose:
             </div>
           )}
 
-          {/* DELIVERED — video left, upload guide right */}
+          {/* DELIVERED — video top, guide bottom */}
           {isReady && !expired && (
-            <div className="flex-1 flex min-h-0">
-              {/* Left: Video player */}
-              <div className="flex-1 min-w-0 flex flex-col p-3">
+            <div className="flex-1 flex flex-col min-h-0">
+              {/* Video player — takes ~60% height */}
+              <div className="flex-1 min-h-0 px-4 pt-3 pb-2">
                 {videoUrl ? (
-                  <div className="flex-1 min-h-0 rounded-lg overflow-hidden" style={{ background: "#000", border: "1px solid rgba(255,255,255,.04)" }}>
+                  <div className="h-full rounded-xl overflow-hidden" style={{ background: "#000", border: "1px solid rgba(255,255,255,.04)" }}>
                     <video controls preload="metadata" poster={thumbUrl || undefined} className="w-full h-full object-contain" style={{ background: "#000" }}>
                       <source src={videoUrl} type="video/mp4" />
                     </video>
                   </div>
                 ) : (
-                  <div className="flex-1 rounded-lg flex items-center justify-center" style={{ background: "rgba(0,0,0,.3)" }}>
+                  <div className="h-full rounded-xl flex items-center justify-center" style={{ background: "rgba(0,0,0,.3)" }}>
                     <p className="text-white/30 text-sm">Video unavailable</p>
                   </div>
                 )}
               </div>
 
-              {/* Right: Downloads + Upload Guide */}
-              <div className="w-[340px] shrink-0 border-l flex flex-col min-h-0" style={{ borderColor: "rgba(255,255,255,.04)", background: "rgba(10,10,15,.5)" }}>
-                {/* Downloads row */}
-                <div className="shrink-0 flex gap-2 p-3 pb-0">
+              {/* Bottom strip — downloads + guide in 3 columns */}
+              <div className="shrink-0 px-4 pb-3">
+                {/* Downloads + dispute row */}
+                <div className="flex items-center gap-3 mb-2.5">
                   {videoUrl && (
-                    <a href={videoUrl} download className="group flex items-center gap-2 px-3 py-2 rounded-lg no-underline transition-all flex-1" style={{ background: "rgba(16,185,129,.04)", border: "1px solid rgba(16,185,129,.08)" }}>
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg>
-                      <span className="text-[11px] font-bold text-emerald-400">Video</span>
+                    <a href={videoUrl} download className="group flex items-center gap-2 px-4 py-2 rounded-lg no-underline transition-all" style={{ background: "rgba(16,185,129,.06)", border: "1px solid rgba(16,185,129,.12)" }}>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" /></svg>
+                      <span className="text-[12px] font-bold text-emerald-400">Download Video</span>
                     </a>
                   )}
                   {thumbUrl && (
-                    <a href={thumbUrl} download className="group flex items-center gap-2 px-3 py-2 rounded-lg no-underline transition-all flex-1" style={{ background: "rgba(139,92,246,.04)", border: "1px solid rgba(139,92,246,.08)" }}>
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" strokeWidth="2.5" strokeLinecap="round"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><path d="M21 15l-5-5L5 21" /></svg>
-                      <span className="text-[11px] font-bold text-violet-400">Thumbnail</span>
+                    <a href={thumbUrl} download className="group flex items-center gap-2 px-4 py-2 rounded-lg no-underline transition-all" style={{ background: "rgba(139,92,246,.06)", border: "1px solid rgba(139,92,246,.12)" }}>
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" strokeWidth="2.5" strokeLinecap="round"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><path d="M21 15l-5-5L5 21" /></svg>
+                      <span className="text-[12px] font-bold text-violet-400">Download Thumbnail</span>
                     </a>
                   )}
-                </div>
-
-                {/* Upload Guide content */}
-                {guide ? (
-                  <div className="flex-1 min-h-0 overflow-y-auto p-3 flex flex-col gap-2.5" style={{ scrollbarWidth: "thin", scrollbarColor: "rgba(255,255,255,.08) transparent" }}>
-                    <p className="text-[9px] font-bold text-white/25 uppercase tracking-wider">Upload Guide</p>
-
-                    {/* Title */}
-                    <div className="rounded-lg p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
-                      <div className="flex items-center justify-between mb-1.5">
-                        <span className="text-[9px] font-bold text-violet-400/60 uppercase tracking-wider">Title</span>
-                        <CopyButton text={guide.title} label="Copy" />
-                      </div>
-                      <p className="text-[12px] text-white/80 leading-relaxed">{guide.title}</p>
-                    </div>
-
-                    {/* Description */}
-                    <div className="rounded-lg p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
-                      <div className="flex items-center justify-between mb-1.5">
-                        <span className="text-[9px] font-bold text-violet-400/60 uppercase tracking-wider">Description</span>
-                        <CopyButton text={guide.description} label="Copy" />
-                      </div>
-                      <p className="text-[11px] text-white/60 leading-relaxed max-h-[18vh] overflow-y-auto" style={{ scrollbarWidth: "thin", scrollbarColor: "rgba(255,255,255,.06) transparent" }}>{guide.description}</p>
-                    </div>
-
-                    {/* Tags */}
-                    <div className="rounded-lg p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="text-[9px] font-bold text-violet-400/60 uppercase tracking-wider">Tags</span>
-                        <CopyButton text={guide.tags.join(", ")} label="Copy All" />
-                      </div>
-                      <div className="flex flex-wrap gap-1.5">
-                        {guide.tags.map((tag, i) => (
-                          <span key={i} className="px-2 py-0.5 rounded-full text-[10px] font-medium text-violet-300/70" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.1)" }}>{tag}</span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                ) : (
-                  <div className="flex-1 flex items-center justify-center">
-                    <p className="text-[11px] text-white/20">Loading guide...</p>
-                  </div>
-                )}
-
-                {/* Dispute — bottom */}
-                <div className="shrink-0 px-3 pb-3 pt-1">
+                  <div className="flex-1" />
                   {order.status !== "not_satisfied" && (
                     <button onClick={() => setDisputeMode(true)} className="text-[10px] text-white/15 hover:text-white/30 transition-colors cursor-pointer bg-transparent border-none">Not satisfied?</button>
                   )}
@@ -249,6 +204,52 @@ export function VideoDetail({ order, onClose, onUpdate }: { order: any; onClose:
                     <p className="text-[10px] text-orange-400/70">Dispute submitted — we&apos;ll respond within 24h</p>
                   )}
                 </div>
+
+                {/* Guide — 3 clean columns */}
+                {guide && (
+                  <div className="grid grid-cols-3 gap-3">
+                    {/* Title */}
+                    <div className="rounded-xl p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
+                      <div className="flex items-center justify-between mb-2">
+                        <div className="flex items-center gap-1.5">
+                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><path d="M4 7V4h16v3" /><path d="M9 20h6" /><path d="M12 4v16" /></svg>
+                          <span className="text-[10px] font-bold text-white/40 uppercase tracking-wider">Title</span>
+                        </div>
+                        <CopyButton text={guide.title} label="Copy" />
+                      </div>
+                      <p className="text-[12px] text-white/75 leading-relaxed line-clamp-2">{guide.title}</p>
+                    </div>
+
+                    {/* Description */}
+                    <div className="rounded-xl p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
+                      <div className="flex items-center justify-between mb-2">
+                        <div className="flex items-center gap-1.5">
+                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><path d="M17 6H3" /><path d="M21 12H3" /><path d="M15.5 18H3" /></svg>
+                          <span className="text-[10px] font-bold text-white/40 uppercase tracking-wider">Description</span>
+                        </div>
+                        <CopyButton text={guide.description} label="Copy" />
+                      </div>
+                      <p className="text-[11px] text-white/50 leading-relaxed line-clamp-3">{guide.description}</p>
+                    </div>
+
+                    {/* Tags */}
+                    <div className="rounded-xl p-3" style={{ background: "rgba(255,255,255,.02)", border: "1px solid rgba(255,255,255,.04)" }}>
+                      <div className="flex items-center justify-between mb-2">
+                        <div className="flex items-center gap-1.5">
+                          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" strokeWidth="2" strokeLinecap="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z" /><circle cx="7" cy="7" r="1" fill="#a78bfa" /></svg>
+                          <span className="text-[10px] font-bold text-white/40 uppercase tracking-wider">Tags</span>
+                        </div>
+                        <CopyButton text={guide.tags.join(", ")} label="Copy All" />
+                      </div>
+                      <div className="flex flex-wrap gap-1">
+                        {guide.tags.slice(0, 8).map((tag, i) => (
+                          <span key={i} className="px-2 py-0.5 rounded-full text-[9px] font-medium text-violet-300/60" style={{ background: "rgba(139,92,246,.08)" }}>{tag}</span>
+                        ))}
+                        {guide.tags.length > 8 && <span className="px-2 py-0.5 text-[9px] text-white/25">+{guide.tags.length - 8}</span>}
+                      </div>
+                    </div>
+                  </div>
+                )}
               </div>
             </div>
           )}

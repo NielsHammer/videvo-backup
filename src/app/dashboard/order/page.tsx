@@ -281,28 +281,75 @@ export default function OrderPage() {
 
   if (submitted) return (
     <div className="flex items-center justify-center min-h-[60vh]">
-      <div className="text-center max-w-md a0">
-        <div className="mx-auto mb-6 w-20 h-20 rounded-2xl flex items-center justify-center" style={{ background: "linear-gradient(135deg, rgba(16,185,129,.15), rgba(16,185,129,.08))", border: "1px solid rgba(16,185,129,.2)" }}>
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      <div className="text-center max-w-md relative">
+        {/* Confetti particles */}
+        <div className="absolute inset-0 pointer-events-none overflow-hidden">
+          {[...Array(12)].map((_, i) => (
+            <div
+              key={i}
+              className="absolute w-2 h-2 rounded-full"
+              style={{
+                left: `${15 + Math.random() * 70}%`,
+                top: `${10 + Math.random() * 30}%`,
+                background: ["#a78bfa", "#34d399", "#fbbf24", "#f472b6", "#60a5fa", "#fb923c"][i % 6],
+                animation: `confetti-fall ${1.5 + Math.random() * 1.5}s ease-out ${i * 0.1}s both`,
+              }}
+            />
+          ))}
         </div>
-        <h2 className="text-2xl font-bold text-white mb-2">Your video is being created</h2>
-        <p className="text-[14px] text-white/55 mb-8 leading-relaxed">Our AI engine is writing the script, generating voiceover, creating visuals, and assembling your video. This typically takes 8-15 minutes.</p>
-        <button onClick={() => router.push("/dashboard")} className="px-8 py-3 rounded-xl text-[14px] font-semibold text-white transition-all cursor-pointer" style={{ background: "linear-gradient(135deg, #7C3AED, #6D28D9)", boxShadow: "0 0 20px -4px rgba(139,92,246,.3)" }}>Back to Dashboard</button>
+
+        {/* Star burst behind icon */}
+        <div className="relative mx-auto mb-6 w-24 h-24">
+          <div className="absolute inset-0 rounded-full" style={{ animation: "star-burst 1.2s ease-out both", background: "radial-gradient(circle, rgba(139,92,246,.3), transparent 70%)" }} />
+          <div className="absolute inset-0 rounded-full" style={{ animation: "star-burst 1.5s ease-out .2s both", background: "radial-gradient(circle, rgba(52,211,153,.2), transparent 70%)" }} />
+          <div
+            className="absolute inset-2 rounded-2xl flex items-center justify-center"
+            style={{ background: "linear-gradient(135deg, rgba(16,185,129,.2), rgba(139,92,246,.15))", border: "1px solid rgba(16,185,129,.25)", animation: "reward-pop .6s cubic-bezier(.16,1,.3,1) .1s both" }}
+          >
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#34d399" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-white mb-2" style={{ animation: "reward-pop .5s cubic-bezier(.16,1,.3,1) .3s both" }}>Your video is being created!</h2>
+        <p className="text-[14px] text-white/55 mb-8 leading-relaxed" style={{ animation: "reward-pop .5s cubic-bezier(.16,1,.3,1) .4s both" }}>Our AI engine is writing the script, generating voiceover, creating visuals, and assembling your video. This typically takes 8-15 minutes.</p>
+        <button onClick={() => router.push("/dashboard")} className="px-8 py-3 rounded-xl text-[14px] font-semibold text-white transition-all cursor-pointer" style={{ background: "linear-gradient(135deg, #7C3AED, #6D28D9)", boxShadow: "0 0 20px -4px rgba(139,92,246,.3)", animation: "reward-pop .5s cubic-bezier(.16,1,.3,1) .5s both" }}>Back to Dashboard</button>
       </div>
     </div>
   );
 
   if (availableCredits !== null && availableCredits === 0) return (
     <div className="flex items-center justify-center min-h-[60vh]">
-      <div className="text-center max-w-sm a0">
+      <div className="text-center max-w-md a0">
         <div className="mx-auto mb-5 w-16 h-16 rounded-2xl flex items-center justify-center" style={{ background: "rgba(139,92,246,.08)", border: "1px solid rgba(139,92,246,.15)" }}>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
         </div>
         <h2 className="text-xl font-bold text-white mb-1.5">No Videos Available</h2>
-        <p className="text-sm text-white/55 mb-6">Get a plan to start creating videos.</p>
-        <div className="flex gap-3 justify-center">
-          <Link href="/pricing" className="px-6 py-2.5 rounded-lg text-sm font-semibold text-white transition-all" style={{ background: "linear-gradient(135deg, #7C3AED, #6D28D9)" }}>View Plans</Link>
+        <p className="text-sm text-white/55 mb-6">Get a plan or earn free videos with a strategy call.</p>
+        <div className="flex gap-3 justify-center mb-8">
+          <Link href="/pricing" className="px-6 py-2.5 rounded-lg text-sm font-semibold text-white no-underline transition-all" style={{ background: "linear-gradient(135deg, #7C3AED, #6D28D9)" }}>View Plans</Link>
           <button onClick={() => router.push("/dashboard")} className="px-5 py-2.5 rounded-lg text-sm font-medium text-white/60 border border-white/[0.08] hover:border-white/[0.12] transition-colors cursor-pointer">Back</button>
+        </div>
+
+        {/* Strategy call CTA */}
+        <div className="rounded-xl p-5 text-left" style={{ background: "linear-gradient(135deg, rgba(245,158,11,.08), rgba(245,158,11,.03))", border: "1px solid rgba(245,158,11,.2)" }}>
+          <div className="flex items-center gap-3">
+            <div className="shrink-0 w-11 h-11 rounded-xl flex items-center justify-center" style={{ background: "rgba(245,158,11,.15)" }}>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M20 12v10H4V12" stroke="#FBBF24" strokeWidth="2" strokeLinecap="round" />
+                <path d="M2 7h20v5H2z" stroke="#FBBF24" strokeWidth="2" strokeLinecap="round" />
+                <path d="M12 22V7" stroke="#FBBF24" strokeWidth="2" />
+                <path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z" stroke="#FBBF24" strokeWidth="2" />
+                <path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z" stroke="#FBBF24" strokeWidth="2" />
+              </svg>
+            </div>
+            <div className="flex-1">
+              <p className="text-[14px] font-bold text-white">Get 2 free videos</p>
+              <p className="text-[12px] text-white/50">Book a free 30-min strategy call. Show up and we&apos;ll credit 2 videos to your account.</p>
+            </div>
+            <Link href="/dashboard/call" className="shrink-0 px-4 py-2 rounded-lg text-[12px] font-bold text-black no-underline" style={{ background: "linear-gradient(135deg, #F59E0B, #FBBF24)" }}>
+              Book call
+            </Link>
+          </div>
         </div>
       </div>
     </div>

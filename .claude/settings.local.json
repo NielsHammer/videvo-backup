@@ -1,4 +1,26 @@
 {
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "IMPORTANT: Context is about to be compacted. Before continuing, save a session log to /root/.claude/projects/-opt-videvo/memory/sessions/ with today's date (YYYY-MM-DD_session-N.md). Include: what was worked on, commits made, current status, and what's next. Check MEMORY.md for the latest session number today and increment it. Update MEMORY.md index too."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Before ending, save a session log to /root/.claude/projects/-opt-videvo/memory/sessions/ with today's date (YYYY-MM-DD_session-N.md). Include: what was worked on, commits made, current status, and what's next. Update MEMORY.md index too."
+          }
+        ]
+      }
+    ]
+  },
   "permissions": {
     "allow": [
       "Bash(pm2 logs:*)",
@@ -72,7 +94,8 @@
       "Bash(ldd /opt/videvo/engine/node_modules/.remotion/chrome-headless-shell/linux64/chrome-headless-shell-linux64/chrome-headless-shell)",
       "Bash(find /opt/videvo/engine/src -type f \\\\\\(-name *.ts -o -name *.tsx \\\\\\))",
       "Bash(find /opt/videvo/engine/output/order-* -type f)",
-      "Bash(python3:*)"
+      "Bash(python3:*)",
+      "Bash(pm2 status:*)"
     ]
   }
 }

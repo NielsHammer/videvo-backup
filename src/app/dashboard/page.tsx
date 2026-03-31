@@ -207,8 +207,12 @@ export default function DashboardPage() {
                   boxShadow: "0 0 20px -4px rgba(245,158,11,.2)",
                 }}
               >
-                <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
-                  <path d="M11 2l2.1 4.3 4.7.7-3.4 3.3.8 4.7L11 12.8 6.8 15l.8-4.7L4.2 7l4.7-.7L11 2z" fill="#F59E0B" opacity="0.9" />
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M20 12v10H4V12" stroke="#FBBF24" strokeWidth="2" strokeLinecap="round" />
+                  <path d="M2 7h20v5H2z" stroke="#FBBF24" strokeWidth="2" strokeLinecap="round" />
+                  <path d="M12 22V7" stroke="#FBBF24" strokeWidth="2" />
+                  <path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z" stroke="#FBBF24" strokeWidth="2" />
+                  <path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z" stroke="#FBBF24" strokeWidth="2" />
                 </svg>
               </div>
 
@@ -216,7 +220,7 @@ export default function DashboardPage() {
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2.5 mb-1">
                   <p className="text-[15px] font-bold text-white">
-                    Free 1-on-1 Strategy Call
+                    Free Strategy Call + 2 Bonus Videos
                   </p>
                   <span
                     className="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider"
@@ -230,19 +234,17 @@ export default function DashboardPage() {
                   </span>
                 </div>
                 <p className="text-[13px] mb-2" style={{ color: "rgba(255,255,255,.6)" }}>
-                  Learn how to build <span className="font-semibold text-amber-400">$5,000/month passive income</span> with YouTube automation. We&apos;ll map out your exact strategy, niche, and content plan.
+                  Book a free 30-min session where we map out your <span className="font-semibold text-amber-400">YouTube passive income strategy</span>. Show up and receive <span className="font-semibold text-amber-400">2 free videos</span> as a thank you.
                 </p>
                 <p className="text-[12px] flex items-center gap-1.5" style={{ color: "rgba(255,255,255,.4)" }}>
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" strokeWidth="1.2" /><path d="M4 6l1.5 1.5L8 5" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                  Join 1,000+ creators who&apos;ve started earning with automated YouTube channels
+                  One call per client &middot; 2 free videos credited after attending
                 </p>
               </div>
 
               {/* CTA Button */}
-              <a
-                href="https://calendly.com/videvo/strategy"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/dashboard/call"
                 className="shrink-0 px-5 py-2.5 rounded-lg text-[13px] font-bold text-black no-underline transition-all duration-200 hover:brightness-110"
                 style={{
                   background: "linear-gradient(135deg, #F59E0B, #FBBF24)",
@@ -250,15 +252,15 @@ export default function DashboardPage() {
                 }}
               >
                 Book free call
-              </a>
+              </Link>
             </div>
 
-            {/* Limited spots badge */}
+            {/* Badge */}
             <div
               className="absolute top-3 right-3 px-2 py-0.5 rounded text-[10px] font-semibold"
               style={{ background: "rgba(245,158,11,.1)", color: "rgba(251,191,36,.7)", border: "1px solid rgba(245,158,11,.12)" }}
             >
-              Limited spots
+              2 free videos
             </div>
 
             {/* Decorative glows */}

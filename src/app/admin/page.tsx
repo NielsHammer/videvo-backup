@@ -211,6 +211,19 @@ export default function AdminPage() {
   /* ── Update call status ── */
   const updateCallStatus = async (userId: string, field: string, value: boolean) => {
     await supabase.from("profiles").update({ [field]: value }).eq("id", userId);
+    // Auto-grant 2 credits when marking as attended
+    if (field === "implementation_call_attended" && value === true) {
+      const { data: p } = await supabase.from("profiles").select("credits_remaining, implementation_call_attended").eq("id", userId).single();
+      if (p && !p.implementation_call_attended) {
+        // Credit was just set above, now add 2 videos
+        await supabase.from("profiles").update({ credits_remaining: (p.credits_remaining || 0) + 2 }).eq("id", userId);
+        await supabase.from("credit_logs").insert({ user_id: userId, amount: 2, type: "strategy_call_bonus", description: "2 free videos for attending strategy call" });
+        flash(`Marked attended + granted 2 free videos`);
+        await logAction("grant_call_credits", `Granted 2 free videos for attending strategy call`, userId);
+        await loadData();
+        return;
+      }
+    }
     await logAction("update_call_status", `Set ${field} = ${value} for user ${userId}`, userId);
     flash(`Updated ${field.replace(/_/g, " ")}`);
     await loadData();

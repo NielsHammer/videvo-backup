@@ -2,6 +2,7 @@
 import { useEffect, useState, useRef } from "react";
 import { createClient } from "@/lib/supabase-browser";
 import Link from "next/link";
+import { VideoCard, VideoDetail } from "./videos/page";
 
 const statusConfig: Record<string, { label: string; dot: string; badge: string }> = {
   delivered:     { label: "Ready",      dot: "bg-emerald-500", badge: "border-emerald-500/20 bg-emerald-500/[0.08] text-emerald-400" },
@@ -71,9 +72,10 @@ export default function DashboardPage() {
     load();
   }, []);
 
+  const [selectedOrder, setSelectedOrder] = useState<any>(null);
   const completed = orders.filter((o: any) => ["completed", "delivered"].includes(o.status)).length;
   const inProgress = orders.filter((o: any) => ["queued", "processing"].includes(o.status)).length;
-  const recentOrders = orders.slice(0, 5);
+  const recentOrders = orders.slice(0, 6);
   const greeting = getGreeting();
   const hasCredits = credits > 0;
 
@@ -295,139 +297,51 @@ export default function DashboardPage() {
         })}
       </div>
 
-      {/* ─── RECENT ORDERS ─── */}
+      {/* ─── RECENT VIDEOS (card grid) ─── */}
       <div className="a2">
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-[12px] font-semibold uppercase tracking-wider" style={{ color: "rgba(255,255,255,.7)" }}>
             Recent Videos
           </h2>
-          {orders.length > 5 && (
-            <Link
-              href="/dashboard/videos"
-              className="text-[12px] font-medium text-violet-400 hover:text-violet-300 transition-colors"
-            >
-              View all
+          {orders.length > 6 && (
+            <Link href="/dashboard/videos" className="text-[12px] font-medium text-violet-400 hover:text-violet-300 transition-colors">
+              View all →
             </Link>
           )}
         </div>
 
         {orders.length === 0 ? (
-          <div
-            className="relative overflow-hidden rounded-xl p-[1px]"
-            style={{ background: "linear-gradient(135deg, rgba(139,92,246,.2), rgba(79,70,229,.1), rgba(139,92,246,.15))" }}
-          >
-            <div
-              className="relative rounded-xl py-20 px-6 text-center overflow-hidden"
-              style={{ background: "rgba(14,14,20,.8)" }}
-            >
-              {/* Animated illustration */}
-              <div className="relative mx-auto mb-8 w-24 h-24">
-                <div
-                  className="absolute inset-0 rounded-2xl"
-                  style={{
-                    background: "linear-gradient(135deg, rgba(139,92,246,.2), rgba(79,70,229,.15))",
-                    border: "1px solid rgba(139,92,246,.15)",
-                    animation: "float-y 4s ease-in-out infinite",
-                  }}
-                />
-                <div
-                  className="absolute inset-2 rounded-xl flex items-center justify-center"
-                  style={{ background: "linear-gradient(135deg, rgba(139,92,246,.12), rgba(79,70,229,.08))" }}
-                >
-                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none" className="text-violet-400">
-                    <rect x="4" y="6" width="24" height="20" rx="3" stroke="currentColor" strokeWidth="1.5" />
-                    <path d="M13 12l7 4-7 4V12z" fill="currentColor" opacity="0.6" />
-                  </svg>
-                </div>
-                <div
-                  className="absolute w-2 h-2 rounded-full"
-                  style={{
-                    background: "linear-gradient(135deg, #8b5cf6, #f59e0b)",
-                    top: "-4px",
-                    left: "50%",
-                    animation: "orbit 6s linear infinite",
-                    transformOrigin: "0 56px",
-                  }}
-                />
-                <div className="absolute -inset-8 rounded-full" style={{ background: "radial-gradient(circle, rgba(139,92,246,.12), transparent 60%)" }} />
-              </div>
-
-              <h3 className="text-xl font-bold text-white mb-2 tracking-tight">
-                No videos yet
-              </h3>
-              <p className="text-[14px] max-w-sm mx-auto mb-8 leading-relaxed" style={{ color: "rgba(255,255,255,.5)" }}>
-                Your generated videos will show up here. Use the Create button above to get started!
-              </p>
-
-              <Link
-                href="/dashboard/order"
-                className="group relative inline-flex items-center gap-2 px-7 py-3 rounded-xl text-[14px] font-semibold text-white no-underline transition-all duration-300"
-                style={{
-                  background: "linear-gradient(135deg, #7C3AED, #6D28D9)",
-                  boxShadow: "0 0 30px -4px rgba(139,92,246,.4), 0 0 0 1px rgba(139,92,246,.3)",
-                  animation: "cta-pulse 3s ease-in-out infinite",
-                }}
-              >
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                  <path d="M8 3v10M3 8h10" />
-                </svg>
-                Generate your first video
-              </Link>
-
-              <div className="absolute top-8 left-[20%] w-1 h-1 rounded-full bg-violet-500/30" style={{ animation: "float-y 5s ease-in-out infinite" }} />
-              <div className="absolute top-16 right-[25%] w-1.5 h-1.5 rounded-full bg-indigo-500/20" style={{ animation: "float-y 7s ease-in-out infinite reverse" }} />
-              <div className="absolute bottom-12 left-[35%] w-1 h-1 rounded-full bg-amber-500/20" style={{ animation: "float-y 6s ease-in-out infinite" }} />
-            </div>
+          <div className="text-center py-16 px-6 rounded-2xl" style={{ background: "rgba(14,14,20,.5)", border: "1px solid rgba(255,255,255,.04)" }}>
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" className="mx-auto mb-4 text-white/10">
+              <rect x="4" y="8" width="32" height="24" rx="5" stroke="currentColor" strokeWidth="1.5" />
+              <path d="M17 14l8 6-8 6V14z" fill="currentColor" />
+            </svg>
+            <h3 className="text-[16px] font-bold text-white mb-1">No videos yet</h3>
+            <p className="text-[13px] text-white/40 mb-5">Create your first video and it will appear here</p>
+            <Link href="/dashboard/order" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-[13px] font-semibold text-white no-underline" style={{ background: "linear-gradient(135deg, #7C3AED, #6D28D9)" }}>
+              Create Video
+            </Link>
           </div>
         ) : (
-          <div
-            className="rounded-xl overflow-hidden p-[1px]"
-            style={{ background: "linear-gradient(180deg, rgba(139,92,246,.1), rgba(255,255,255,.03))" }}
-          >
-            <div className="rounded-xl overflow-hidden">
-              {recentOrders.map((order: any, i: number) => {
-                const s = statusConfig[order.status] || fallbackStatus;
-                const isDelivered = ["delivered", "completed"].includes(order.status);
-                const date = new Date(order.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric" });
-                const thumbMatch = order.thumbnail_url?.match(/\/output\/(.+)$/);
-                const thumb = thumbMatch ? `/api/files?path=output/${thumbMatch[1]}` : null;
-
-                return (
-                  <Link
-                    key={order.id}
-                    href="/dashboard/videos"
-                    className="flex items-center gap-4 px-5 py-3 transition-all duration-200 hover:bg-white/[0.02] no-underline"
-                    style={{
-                      background: "rgba(14,14,20,.7)",
-                      borderBottom: i < recentOrders.length - 1 ? "1px solid rgba(255,255,255,.04)" : "none",
-                    }}
-                  >
-                    {/* Mini thumbnail */}
-                    <div className="shrink-0 w-16 h-9 rounded-md overflow-hidden" style={{ background: "rgba(0,0,0,.3)", border: "1px solid rgba(255,255,255,.04)" }}>
-                      {isDelivered && thumb ? (
-                        <img src={thumb} alt="" className="w-full h-full object-cover" loading="lazy" />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center">
-                          {["queued","processing"].includes(order.status) ? (
-                            <div className="w-4 h-4 border border-violet-500/30 border-t-violet-500 rounded-full animate-spin" />
-                          ) : (
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.15)" strokeWidth="2"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M10 9l5 3-5 3V9z" fill="rgba(255,255,255,.08)" /></svg>
-                          )}
-                        </div>
-                      )}
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <p className="text-[14px] font-medium text-white/90 truncate">{order.topic}</p>
-                      <p className="text-[12px] mt-0.5" style={{ color: "rgba(255,255,255,.35)" }}>{order.order_number} · {date}</p>
-                    </div>
-                    <span className={`text-[11px] font-semibold px-2.5 py-1 rounded-full border shrink-0 ${s.badge}`}>{s.label}</span>
-                  </Link>
-                );
-              })}
-            </div>
+          <div className="grid grid-cols-3 gap-4">
+            {recentOrders.map((order: any, i: number) => (
+              <VideoCard key={order.id} order={order} onClick={() => setSelectedOrder(order)} index={i} />
+            ))}
           </div>
         )}
       </div>
+
+      {/* Video detail overlay */}
+      {selectedOrder && (
+        <VideoDetail
+          order={selectedOrder}
+          onClose={() => setSelectedOrder(null)}
+          onUpdate={(updated) => {
+            setOrders(prev => prev.map(o => o.id === updated.id ? updated : o));
+            setSelectedOrder(updated);
+          }}
+        />
+      )}
     </div>
   );
 }

@@ -197,23 +197,57 @@ export default function DashboardPage() {
             className="relative rounded-xl px-6 py-5 overflow-hidden"
             style={{ background: "rgba(14,14,20,.85)" }}
           >
-            <div className="flex items-center gap-5">
-              {/* Icon */}
-              <div
-                className="shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
-                style={{
-                  background: "linear-gradient(135deg, rgba(245,158,11,.2), rgba(251,191,36,.15))",
-                  border: "1px solid rgba(245,158,11,.25)",
-                  boxShadow: "0 0 20px -4px rgba(245,158,11,.2)",
-                }}
-              >
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                  <path d="M20 12v10H4V12" stroke="#FBBF24" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M2 7h20v5H2z" stroke="#FBBF24" strokeWidth="2" strokeLinecap="round" />
-                  <path d="M12 22V7" stroke="#FBBF24" strokeWidth="2" />
-                  <path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z" stroke="#FBBF24" strokeWidth="2" />
-                  <path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z" stroke="#FBBF24" strokeWidth="2" />
-                </svg>
+            <div className="flex items-center gap-5 group/banner">
+              {/* Animated gift icon */}
+              <div className="shrink-0 w-14 h-14 relative">
+                {/* Sparkles — hidden by default, show on hover */}
+                {[...Array(6)].map((_, i) => (
+                  <div
+                    key={i}
+                    className="absolute w-1.5 h-1.5 rounded-full opacity-0 group-hover/banner:opacity-100"
+                    style={{
+                      background: ["#FBBF24", "#F59E0B", "#a78bfa", "#34d399", "#fb923c", "#f472b6"][i],
+                      left: `${20 + [0, 60, 10, 50, -5, 65][i]}%`,
+                      top: `${[0, 5, 40, 35, 15, 20][i]}%`,
+                      animation: `float-up-fade 1s ease-out ${i * 0.1}s infinite`,
+                      animationPlayState: "paused",
+                    }}
+                  />
+                ))}
+                <style>{`.group\\/banner:hover .sparkle-play { animation-play-state: running !important; }`}</style>
+                {/* Gift box base */}
+                <div
+                  className="absolute bottom-0 left-1/2 -translate-x-1/2 w-11 h-8 rounded-lg transition-all duration-300 group-hover/banner:scale-110"
+                  style={{
+                    background: "linear-gradient(135deg, rgba(245,158,11,.25), rgba(251,191,36,.2))",
+                    border: "1px solid rgba(245,158,11,.3)",
+                    boxShadow: "0 0 20px -4px rgba(245,158,11,.2)",
+                  }}
+                >
+                  {/* Ribbon vertical */}
+                  <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[3px] rounded-full" style={{ background: "rgba(251,191,36,.5)" }} />
+                </div>
+                {/* Gift lid — lifts on hover */}
+                <div
+                  className="absolute bottom-6 left-1/2 -translate-x-1/2 w-12 h-4 rounded-md transition-all duration-500 ease-out group-hover/banner:-translate-y-3 group-hover/banner:rotate-[-6deg]"
+                  style={{
+                    background: "linear-gradient(135deg, rgba(245,158,11,.35), rgba(251,191,36,.25))",
+                    border: "1px solid rgba(245,158,11,.4)",
+                  }}
+                >
+                  {/* Ribbon bow */}
+                  <div className="absolute -top-1.5 left-1/2 -translate-x-1/2 w-5 h-3 rounded-full" style={{ background: "rgba(251,191,36,.4)", border: "1px solid rgba(251,191,36,.5)" }} />
+                </div>
+                {/* Stars that pop out on hover */}
+                <div className="absolute top-0 left-1 opacity-0 group-hover/banner:opacity-100 transition-all duration-500 group-hover/banner:-translate-y-1 group-hover/banner:-translate-x-1">
+                  <svg width="10" height="10" viewBox="0 0 10 10"><polygon points="5,0 6,3.5 10,4 7,6.5 8,10 5,8 2,10 3,6.5 0,4 4,3.5" fill="#FBBF24" /></svg>
+                </div>
+                <div className="absolute top-1 right-0 opacity-0 group-hover/banner:opacity-100 transition-all duration-500 delay-100 group-hover/banner:-translate-y-2 group-hover/banner:translate-x-1">
+                  <svg width="8" height="8" viewBox="0 0 10 10"><polygon points="5,0 6,3.5 10,4 7,6.5 8,10 5,8 2,10 3,6.5 0,4 4,3.5" fill="#a78bfa" /></svg>
+                </div>
+                <div className="absolute top-3 right-1 opacity-0 group-hover/banner:opacity-100 transition-all duration-700 delay-200 group-hover/banner:-translate-y-1 group-hover/banner:translate-x-2">
+                  <svg width="6" height="6" viewBox="0 0 10 10"><polygon points="5,0 6,3.5 10,4 7,6.5 8,10 5,8 2,10 3,6.5 0,4 4,3.5" fill="#34d399" /></svg>
+                </div>
               </div>
 
               {/* Content */}

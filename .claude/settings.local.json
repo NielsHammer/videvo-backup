@@ -61,7 +61,18 @@
       "Bash(pm2 save:*)",
       "Bash(npx next:*)",
       "Bash(xxd)",
-      "Bash(pm2 show:*)"
+      "Bash(pm2 show:*)",
+      "Bash(strace -p 47448 -e trace=write -s 200)",
+      "Bash(timeout 10 head -30)",
+      "Bash(apt-get update:*)",
+      "Bash(apt-get install:*)",
+      "Bash(/opt/videvo/engine/node_modules/.remotion/chrome-headless-shell/linux64/chrome-headless-shell-linux64/chrome-headless-shell --version 2>&1)",
+      "Bash(ffmpeg -version)",
+      "Bash(npx puppeteer:*)",
+      "Bash(ldd /opt/videvo/engine/node_modules/.remotion/chrome-headless-shell/linux64/chrome-headless-shell-linux64/chrome-headless-shell)",
+      "Bash(find /opt/videvo/engine/src -type f \\\\\\(-name *.ts -o -name *.tsx \\\\\\))",
+      "Bash(find /opt/videvo/engine/output/order-* -type f)",
+      "Bash(python3:*)"
     ]
   }
 }

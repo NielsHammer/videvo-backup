@@ -388,46 +388,40 @@ export default function DashboardPage() {
               {recentOrders.map((order: any, i: number) => {
                 const s = statusConfig[order.status] || fallbackStatus;
                 const isDelivered = ["delivered", "completed"].includes(order.status);
-                const date = new Date(order.created_at).toLocaleDateString("en-US", {
-                  month: "short",
-                  day: "numeric",
-                });
+                const date = new Date(order.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+                const thumbMatch = order.thumbnail_url?.match(/\/output\/(.+)$/);
+                const thumb = thumbMatch ? `/api/files?path=output/${thumbMatch[1]}` : null;
 
                 return (
-                  <div
+                  <Link
                     key={order.id}
-                    className="flex items-center gap-4 px-5 py-3.5 transition-all duration-200 hover:bg-white/[0.02]"
+                    href="/dashboard/videos"
+                    className="flex items-center gap-4 px-5 py-3 transition-all duration-200 hover:bg-white/[0.02] no-underline"
                     style={{
-                      background: "rgba(10,10,15,.7)",
+                      background: "rgba(14,14,20,.7)",
                       borderBottom: i < recentOrders.length - 1 ? "1px solid rgba(255,255,255,.04)" : "none",
                     }}
                   >
-                    <span
-                      className={`w-2 h-2 rounded-full shrink-0 ${s.dot}`}
-                      style={{ boxShadow: "0 0 8px currentColor" }}
-                    />
-                    <div className="flex-1 min-w-0">
-                      <p className="text-[14px] font-medium text-white/90 truncate">
-                        {order.topic}
-                      </p>
-                      <p className="text-[12px] mt-0.5" style={{ color: "rgba(255,255,255,.4)" }}>
-                        {order.order_number} -- {date}
-                      </p>
+                    {/* Mini thumbnail */}
+                    <div className="shrink-0 w-16 h-9 rounded-md overflow-hidden" style={{ background: "rgba(0,0,0,.3)", border: "1px solid rgba(255,255,255,.04)" }}>
+                      {isDelivered && thumb ? (
+                        <img src={thumb} alt="" className="w-full h-full object-cover" loading="lazy" />
+                      ) : (
+                        <div className="w-full h-full flex items-center justify-center">
+                          {["queued","processing"].includes(order.status) ? (
+                            <div className="w-4 h-4 border border-violet-500/30 border-t-violet-500 rounded-full animate-spin" />
+                          ) : (
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.15)" strokeWidth="2"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M10 9l5 3-5 3V9z" fill="rgba(255,255,255,.08)" /></svg>
+                          )}
+                        </div>
+                      )}
                     </div>
-                    <span
-                      className={`text-[11px] font-semibold px-2.5 py-1 rounded-full border shrink-0 ${s.badge}`}
-                    >
-                      {s.label}
-                    </span>
-                    {isDelivered && (
-                      <Link
-                        href="/dashboard/videos"
-                        className="text-[12px] font-semibold text-emerald-400 hover:text-emerald-300 transition-colors shrink-0"
-                      >
-                        Download
-                      </Link>
-                    )}
-                  </div>
+                    <div className="flex-1 min-w-0">
+                      <p className="text-[14px] font-medium text-white/90 truncate">{order.topic}</p>
+                      <p className="text-[12px] mt-0.5" style={{ color: "rgba(255,255,255,.35)" }}>{order.order_number} · {date}</p>
+                    </div>
+                    <span className={`text-[11px] font-semibold px-2.5 py-1 rounded-full border shrink-0 ${s.badge}`}>{s.label}</span>
+                  </Link>
                 );
               })}
             </div>

@@ -19,8 +19,12 @@ const STATUS: Record<string, { label: string; color: string; glow: string }> = {
 };
 
 export function VideoCard({ order, onClick, index = 0 }: { order: any; onClick: () => void; index?: number }) {
-  const st = STATUS[order.status] || { label: order.status, color: "#a1a1aa", glow: "161,161,170" };
-  const isReady = ["delivered", "completed"].includes(order.status);
+  const expiresAt = order.expires_at ? new Date(order.expires_at) : null;
+  const expired = expiresAt ? expiresAt.getTime() <= Date.now() : false;
+  const st = expired
+    ? { label: "Expired", color: "#71717a", glow: "113,113,122" }
+    : STATUS[order.status] || { label: order.status, color: "#a1a1aa", glow: "161,161,170" };
+  const isReady = ["delivered", "completed"].includes(order.status) && !expired;
   const isProcessing = ["queued", "processing"].includes(order.status);
   const thumb = proxyUrl(order.thumbnail_url);
   const date = new Date(order.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric" });
@@ -32,7 +36,14 @@ export function VideoCard({ order, onClick, index = 0 }: { order: any; onClick: 
       style={{ animation: `up .5s cubic-bezier(.16,1,.3,1) ${index * 0.06}s both`, background: "rgba(14,14,20,.8)", border: "1px solid rgba(255,255,255,.05)" }}
     >
       <div className="relative aspect-video w-full overflow-hidden" style={{ background: "#0a0a0f" }}>
-        {isReady && thumb ? (
+        {expired && thumb ? (
+          <>
+            <img src={thumb} alt="" className="w-full h-full object-cover opacity-30 grayscale" loading="lazy" />
+            <div className="absolute inset-0 flex flex-col items-center justify-center">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.25)" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg>
+            </div>
+          </>
+        ) : isReady && thumb ? (
           <img src={thumb} alt="" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" />
         ) : isProcessing ? (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-3">

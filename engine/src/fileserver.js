@@ -9,7 +9,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const VIDEOFORGE_DIR = '/opt/videvo/engine';
 const PORT = 3001;
 
-const SUPABASE_URL = 'https://fhrznlqtnjgyzpvthyyl.supabase.co';
+const SUPABASE_URL = process.env.SUPABASE_URL || 'https://zddrgpbcethmoevjorlo.supabase.co';
 const supabase = process.env.SUPABASE_SERVICE_ROLE_KEY
   ? createClient(SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY)
   : null;

@@ -9,13 +9,12 @@ dotenv.config({ path: path.resolve('/opt/videvo/.env') });
 
 const anthropic = new Anthropic();
 
-const SUPABASE_URL = 'https://fhrznlqtnjgyzpvthyyl.supabase.co';
+const SUPABASE_URL = process.env.SUPABASE_URL || 'https://zddrgpbcethmoevjorlo.supabase.co';
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
 const POLL_INTERVAL = 30000;
 const MAX_CONCURRENT_JOBS = 2; // max simultaneous video renders to protect VPS memory
 let activeJobs = 0;
 const STUCK_INTERVAL = 30 * 60 * 1000;
-const MAX_STUCK_RETRIES = 3; // max times stuck recovery will requeue before giving up
 const VIDEOFORGE_DIR = '/opt/videvo/engine';
 const OUTPUT_DIR = path.join(VIDEOFORGE_DIR, 'output');
 const OUTPUT_BASE = path.join(VIDEOFORGE_DIR, 'output');
@@ -494,7 +493,7 @@ async function recoverStuckOrders() {
   try {
     const { data, error } = await supabase
       .from('orders')
-      .select('id, topic, updated_at, retry_count, skip_review')
+      .select('id, topic, updated_at')
       .eq('status', 'processing');
 
     if (error) { log(`Recovery check failed: ${error.message}`); return; }
@@ -504,18 +503,17 @@ async function recoverStuckOrders() {
         const stuckMs = Date.now() - new Date(o.updated_at).getTime();
         if (stuckMs < 2.5 * 60 * 60 * 1000) { log(`  Order still active (${Math.round(stuckMs/60000)} min) — skipping`); continue; }
 
-        // If final.mp4 exists, the video is done — rescue it instead of wiping
+        // If final.mp4 exists, the video is done — rescue it
         const outputDir = path.join(OUTPUT_BASE, `order-${o.id}`);
         const finalMp4 = path.join(outputDir, 'final.mp4');
         if (fs.existsSync(finalMp4)) {
-          log(`  Stuck order "${o.topic}" has final.mp4 — rescuing to review`);
+          log(`  Stuck order "${o.topic}" has final.mp4 — rescuing to delivered`);
           const baseUrl = `http://157.180.124.232:3001/output/order-${o.id}`;
           const thumbFile = path.join(outputDir, 'thumbnail.png');
           const thumbUrl = fs.existsSync(thumbFile) ? `${baseUrl}/thumbnail.png` : null;
           const expiresAt = new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString();
-          const finalStatus = o.skip_review ? 'delivered' : 'review';
           await supabase.from('orders').update({
-            status: finalStatus,
+            status: 'delivered',
             video_url: `${baseUrl}/final.mp4`,
             thumbnail_url: thumbUrl,
             output_dir: `order-${o.id}`,
@@ -525,23 +523,12 @@ async function recoverStuckOrders() {
           continue;
         }
 
-        // Check retry limit
-        const retries = (o.retry_count || 0) + 1;
-        if (retries > MAX_STUCK_RETRIES) {
-          log(`  Stuck order "${o.topic}" exceeded ${MAX_STUCK_RETRIES} retries — marking as failed`);
-          await supabase.from('orders').update({
-            status: 'failed',
-            admin_notes: `Failed after ${MAX_STUCK_RETRIES} stuck recoveries`,
-            retry_count: retries,
-          }).eq('id', o.id);
-          continue;
-        }
-
-        deleteOutputFolder(o.id);
-        await supabase.from('orders')
-          .update({ status: 'queued', video_url: null, thumbnail_url: null, output_dir: null, retry_count: retries })
-          .eq('id', o.id);
-        log(`  Recovered stuck order: "${o.topic}" → re-queued (retry ${retries}/${MAX_STUCK_RETRIES})`);
+        // No requeue — stuck orders without a finished video stay failed
+        log(`  Stuck order "${o.topic}" — marking as failed`);
+        await supabase.from('orders').update({
+          status: 'failed',
+          admin_notes: 'Failed — stuck in processing with no completed video',
+        }).eq('id', o.id);
       }
     } else {
       log('  No stuck orders found.');

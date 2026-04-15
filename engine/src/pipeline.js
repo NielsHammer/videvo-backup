@@ -3,7 +3,7 @@ import path from "path";
 import { execSync } from "child_process";
 import ora from "ora";
 import chalk from "chalk";
-import { generateVoiceoverWithTimestamps, getVoiceId, getAutoVoice, generateWithFallback } from "./elevenlabs.js";
+import { generateVoiceoverWithTimestamps, getVoiceId, getAutoVoice, generateWithFallback, analyzePacing } from "./elevenlabs.js";
 import { enhanceScript } from "./script-enhancer.js";
 import { getAudioDuration } from "./ffmpeg.js";
 import { createStoryboard } from "./director.js";
@@ -13,7 +13,7 @@ import { searchWebImage, isWebSearchAvailable } from "./web-images.js";
 import { detectMood, selectMusicTrack } from "./music.js";
 import { renderWithRemotion } from "./remotion-renderer.js";
 import axios from "axios";
-import { generateThumbnail } from "./thumbnail.js";
+import { generateThumbnailV3 } from "./thumbnail-v3.js";
 import { pickThemeForTopic } from "./theme-picker.js";
 
 const CUTOUT_STYLES = [];
@@ -81,6 +81,9 @@ async function craftAIPrompt(basicPrompt, clip, scriptText, eraContext = "", tot
     narratedSentence.toLowerCase().includes(m.moment.toLowerCase().slice(0, 25))
   );
 
+  // Use clip.text as highest-priority narrator text (always set by director), then extracted sentence
+  const narratorText = narratedSentence || clip.text || basicPrompt;
+
   try {
     const response = await axios.post(
       "https://api.anthropic.com/v1/messages",
@@ -89,47 +92,63 @@ async function craftAIPrompt(basicPrompt, clip, scriptText, eraContext = "", tot
         max_tokens: 250,
         messages: [{
           role: "user",
-          content: `You are generating ONE image prompt for a specific moment in a YouTube video.
-Read all context carefully before deciding what to show.
+          content: `You are generating ONE image prompt for a specific moment (${clipStart.toFixed(1)}s-${clipEnd.toFixed(1)}s) in a YouTube video.
 
 VIDEO TITLE: "${videoTopic || ""}"
 
-VIDEO CONTEXT (visual world of this video):
+VIDEO CONTEXT:
 ${bibleLines || "Infer the visual world from the video title."}
 
 POSITION IN VIDEO: ${position}
-${sentenceBefore && sentenceBefore !== narratedSentence ? 'JUST SAID: "' + sentenceBefore.slice(0, 100) + '"' : ""}
-NARRATOR SAYS NOW: "${narratedSentence || clip.text || basicPrompt}"
-${sentenceAfter && sentenceAfter !== narratedSentence ? 'COMING NEXT: "' + sentenceAfter.slice(0, 100) + '"' : ""}
+${sentenceBefore && sentenceBefore !== narratorText ? 'JUST SAID: "' + sentenceBefore.slice(0, 120) + '"' : ""}
+NARRATOR SAYS NOW (${clipStart.toFixed(1)}s): "${narratorText}"
+${sentenceAfter && sentenceAfter !== narratorText ? 'COMING NEXT: "' + sentenceAfter.slice(0, 120) + '"' : ""}
 ${keyMoment ? 'DIRECTOR NOTE: Show "' + keyMoment.visual_description + '"' : ""}
 
-You are writing a prompt for Flux Pro (AI image generator). Your output goes DIRECTLY to Flux as-is. Write it as a detailed DSLR photograph description.
+STEP 1 — DECIDE WHAT TO SHOW:
+Read the narrator's sentence. What SPECIFIC real-world scene would a documentary camera be filming right now?
+- If narrator says "wall sit exercise" → show a wall sit (back against wall, legs at 90 degrees), NOT a squat
+- If narrator says "Krakow's medieval architecture" → show Krakow's Old Town Square specifically, NOT a generic European city
+- If narrator says "getting enough sleep" → show a person sleeping in a dark bedroom, NOT someone at a gym
+- If narrator says "Colombia offers affordable healthcare" → show a Colombian hospital or clinic, NOT coffee beans or jungle
+The image must show the EXACT subject of the narrator's words. Ask: would a viewer see this image and immediately know what the narrator is talking about?
 
-WHAT TO SHOW: The SPECIFIC thing the narrator describes RIGHT NOW.
+STEP 2 — WRITE THE FLUX PROMPT:
+You are writing a prompt for Flux Pro (AI image generator). Your output goes DIRECTLY to Flux as-is.
 
-HOW FLUX WORKS — you MUST follow these:
-- Flux renders EXACTLY what you describe. If you write "person in gym" → you get a generic fitness model. If you write "close-up of chalked hands gripping a barbell, low angle from floor level" → you get that specific shot.
-- Flux IGNORES negative words. "not muscular" → generates muscular. ONLY write what you WANT to see.
-- You MUST specify: camera angle, framing (close-up/wide/overhead), specific details of the scene, and end with "DSLR photograph, [lens], natural lighting"
-- VARY your framing across prompts: close-ups, overhead flat-lays, low angles, detail shots, wide establishing shots, macro details
+HOW FLUX WORKS:
+- Flux renders EXACTLY what you describe — be specific or you get generic stock-photo results
+- Flux IGNORES negative words. "not muscular" → generates muscular. ONLY describe what you WANT
+- You MUST specify: camera angle, framing, specific scene details, end with "DSLR photograph, [lens], [lighting]"
 
-${niche === 'horror' || niche === 'true_crime' ? `STYLE: Low-key lighting, deep shadows, atmospheric tension, muted desaturated colors, real locations with natural wear` : niche === 'luxury' || niche === 'wealth' ? `STYLE: Clean polished aesthetic, real environments, warm natural lighting, editorial magazine quality` : `STYLE: Documentary photography. Ordinary people with average builds in everyday clothing. Often a close-up or detail shot is better than showing a full person.`}
+FRAMING PRIORITY (pick the best for this scene):
+1. OBJECT/DETAIL SHOTS (safest, most realistic): close-up of hands doing something, overhead flat-lay of objects, macro detail of a specific item — no human face needed
+2. ENVIRONMENT/PLACE SHOTS: wide establishing shot of a location, architectural detail, landscape, interior — no people needed
+3. BACK/OVER-SHOULDER VIEWS: person seen from behind or side, silhouette, partial body — avoids face generation issues
+4. FULL PERSON SHOTS (use sparingly): only when the narrator specifically describes a person's action and you cannot show it any other way
 
-EXAMPLES OF GOOD vs BAD PROMPTS:
-BAD: "Person performing deadlift in a gym, proper form" → Flux generates generic shredded fitness model
-GOOD: "Low angle from floor level, barbell mid-deadlift with 45lb plates, worn rubber gym flooring, blue training shoes, overhead fluorescent lights. DSLR photograph, 24mm wide angle, available gym lighting."
+${niche === 'horror' || niche === 'true_crime' ? `STYLE: Low-key lighting, deep shadows, atmospheric tension, muted desaturated colors, real locations with natural wear` : niche === 'luxury' || niche === 'wealth' ? `STYLE: Clean polished aesthetic, real environments, warm natural lighting, editorial magazine quality` : `STYLE: Documentary photography, real-world environments, natural imperfections, available lighting`}
 
-BAD: "Person doing meal prep in kitchen" → Flux generates stock photo model in pristine kitchen
-GOOD: "Overhead flat-lay of meal prep containers on wooden countertop: grilled chicken, brown rice, steamed broccoli, measuring cups. Cutting board with fresh vegetables. DSLR photograph, top-down angle, soft window light."
+EXAMPLES:
+Narrator: "Getting enough sleep is critical" →
+"Dark bedroom at night, person sleeping under white duvet, bedside clock showing 10:30pm, soft moonlight through curtains, peaceful atmosphere. DSLR photograph, 35mm lens, low available light."
 
-BAD: "Glute muscles being worked" → Flux generates exaggerated anatomy
-GOOD: "Side view of hip thrust exercise, barbell across hips, gym bench, weight plates on rubber floor, training shoes visible. DSLR photograph, 50mm lens, eye-level side angle, natural gym lighting."
+Narrator: "Krakow has stunning medieval architecture" →
+"Wide view of Krakow Old Town main square, St. Mary's Basilica gothic towers, cobblestone plaza, European tourists, warm golden hour light. DSLR photograph, 24mm wide angle, natural evening light."
 
-- Match the visual world above (era, setting, tone)
-- 35-55 words, zero text/watermarks
-- End every prompt with camera/lens/lighting specs
+Narrator: "Your body stores fat differently in each area" →
+"Close-up of measuring tape wrapped around midsection, casual workout clothes, neutral gym background slightly blurred. DSLR photograph, 85mm portrait lens, soft studio lighting."
 
-Return ONLY the image prompt.`
+Narrator: "The Roman Empire was crumbling from within" →
+"Ancient Roman ruins at dusk, crumbling marble columns, overgrown with ivy, dramatic sky, archaeological site. DSLR photograph, 16mm ultra-wide, golden hour side lighting."
+
+RULES:
+- 40-60 words describing ONE specific photograph
+- Zero text, writing, watermarks, logos, signs with words — nothing readable in the image
+- End with camera/lens/lighting specs
+- The average person looking at this image should NOT be able to tell it's AI-generated
+
+Return ONLY the image prompt, nothing else.`
         }]
       },
       {
@@ -207,7 +226,22 @@ export async function generateVideo(scriptPath, options) {
     const existingVideo = path.join(outputDir, 'final.mp4');
     if (fs.existsSync(existingVideo)) {
       const thumbTitle = projectName.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-      await generateThumbnail(outputDir, thumbTitle, 'default');
+      // Read order brief for niche/tone if available
+      let briefNiche = '', briefTone = '';
+      if (options.briefFile && fs.existsSync(options.briefFile)) {
+        try {
+          const brief = JSON.parse(fs.readFileSync(options.briefFile, 'utf-8'));
+          briefNiche = brief.niche || '';
+          briefTone = brief.tone || '';
+        } catch (e) { /* use defaults */ }
+      }
+      await generateThumbnailV3({
+        outputDir,
+        title: thumbTitle,
+        scriptText: scriptText,
+        niche: briefNiche || options.topic || '',
+        tone: briefTone || ''
+      });
       console.log(chalk.green.bold('\n✅ Thumbnail regenerated!'));
     } else {
       throw new Error('No existing final.mp4 found — cannot regenerate thumbnail without a video');
@@ -237,7 +271,31 @@ export async function generateVideo(scriptPath, options) {
     cachedEnhanced = cached.enhancedScript || null;
     s.succeed(`Voiceover: cached (${totalDuration.toFixed(1)}s, ${wordTimestamps.length} words)`);
   } else {
-    const enhancedScript = enhanceScript(scriptText, mood || "default");
+    // Analyze pacing — Claude decides optimal speed/style for THIS specific video
+    // Read brief file early if available so Claude gets full context
+    let pacingNiche = options.niche || process.env.ORDER_NICHE || "";
+    let pacingTone = options.tone || process.env.ORDER_TONE || "";
+    if (!pacingNiche && options.briefFile && fs.existsSync(options.briefFile)) {
+      try {
+        const earlyBrief = JSON.parse(fs.readFileSync(options.briefFile, "utf-8"));
+        pacingNiche = earlyBrief.niche || "";
+        pacingTone = pacingTone || earlyBrief.tone || "";
+      } catch {}
+    }
+    // v2 override: allow pipeline-v2 to force a specific pacing and skip the
+    // SSML break enhancer (which otherwise causes perceived speed changes).
+    if (options.forcePacing) {
+      // analyzePacing caches its result in module state; set directly
+      const { setPacingOverride } = await import('./elevenlabs.js');
+      if (setPacingOverride) setPacingOverride(options.forcePacing);
+      console.log(chalk.cyan(`  🧠 v2 forcePacing active: speed=${options.forcePacing.speed} stability=${options.forcePacing.stability}`));
+    } else {
+      await analyzePacing(pacingNiche, options.topic || "", pacingTone, scriptText.slice(0, 500));
+    }
+    // SSML enhancer disabled — it added <break> tags that were stripped by ttsChunk
+    // anyway, and paragraph newlines caused dead-air gaps. Whitespace is now collapsed
+    // in generateVoiceoverWithTimestamps; punctuation drives natural pacing.
+    const enhancedScript = scriptText;
     const s = ora("Generating voiceover with timestamps...").start();
     const result = await generateVoiceoverWithTimestamps(enhancedScript, voiceId, audioPath);
     wordTimestamps = result.words;
@@ -289,8 +347,41 @@ export async function generateVideo(scriptPath, options) {
     }
   }
 
-  const storyboardResult = await createStoryboard(storyboardScript, wordTimestamps, totalDuration, contentMode, options.topic || "", options.theme || "blue_grid", orderBrief);
+  // v2 injection point — if a storyboardAdapter callback is provided, use it
+  // instead of the rule-based createStoryboard. The adapter receives the voiced
+  // script + word timestamps and returns { clips, videoBible } in the same shape.
+  let storyboardResult;
+  if (typeof options.storyboardAdapter === 'function') {
+    console.log(chalk.cyan('  🧠 v2 storyboardAdapter active — skipping createStoryboard'));
+    storyboardResult = await options.storyboardAdapter({
+      scriptText: storyboardScript,
+      wordTimestamps,
+      totalDuration,
+      topic: options.topic || '',
+      orderBrief,
+    });
+  } else {
+    storyboardResult = await createStoryboard(storyboardScript, wordTimestamps, totalDuration, contentMode, options.topic || "", options.theme || "blue_grid", orderBrief);
+  }
   const clips = storyboardResult.clips || storyboardResult; // backward compat if bible failed
+
+  // v2 iter 11: mix transition SFX into the voiceover track based on scene
+  // boundaries. Writes a new audio file; the merge step picks it up.
+  if (options.storyboardAdapter) {
+    try {
+      const { insertTransitionSfx } = await import('./v2/transition-sfx.js');
+      const sfxAudioPath = path.join(assetsDir, 'voiceover-with-sfx.m4a');
+      const result = await insertTransitionSfx(audioPath, sfxAudioPath, clips);
+      if (result.inserted > 0 && fs.existsSync(sfxAudioPath)) {
+        // Replace the audioPath variable by writing the SFX-enriched track
+        // over the original. The existing merge uses audioPath unchanged.
+        fs.copyFileSync(sfxAudioPath, audioPath);
+        console.log(chalk.cyan(`  🎵 ${result.inserted} transition SFX mixed into voiceover`));
+      }
+    } catch (err) {
+      console.log(chalk.yellow(`  ⚠️  transition SFX mix skipped: ${err.message}`));
+    }
+  }
 
   const numReveals = clips.filter(c => c.visual_type === "number_reveal").length;
   const comparisons = clips.filter(c => c.visual_type === "comparison").length;
@@ -346,6 +437,18 @@ export async function generateVideo(scriptPath, options) {
     // Batch 3 animations (no image needed)
     "highlight_build","count_up","neon_sign","reaction_face",
     "thumbs_up","side_by_side","youtube_progress","warning_siren",
+    // Batch 6 — v2 branded mockups (no image needed)
+    "youtube_dashboard","youtube_channel_page","youtube_video_page","youtube_comments",
+    "elevenlabs_voices","chatgpt_chat","fiverr_gig","notion_page","canva_editor",
+    "google_docs","gmail_inbox","slack_channel","script_typing",
+    // Batch 7 — v2 stock trading mockups (no image needed)
+    "forex_pair","tradingview_chart","pnl_ledger",
+    // Batch 8 — v2 elegant statement layouts (no image needed)
+    "handwritten_note","spotlight_statement","stacked_quote","minimal_centered","cinematic_text","elegant_accent",
+    // Batch 9 — v2 variety expansion (no image needed)
+    "gauge_meter","ranking_list","comparison_table","definition_card","price_tag",
+    "funnel_chart_v2","pyramid_stack","calendar_date","warning_alert","scale_balance",
+    "countdown_timer_v2","roadmap_journey","review_stars","notification_stack","boarding_pass","passport_stamp_v2",
     // NOTE: quote_overlay, overlay_caption, polaroid_stack are NOT here
     // — they render over fetched images and need the pipeline to fetch them
   ];
@@ -393,6 +496,13 @@ export async function generateVideo(scriptPath, options) {
       continue;
     }
 
+    // v2: if the clip already has an imagePath set (e.g. web_screenshot
+    // captured by the adapter), skip the fetch pipeline entirely.
+    if (clip.imagePath && fs.existsSync(clip.imagePath)) {
+      console.log(chalk.gray(`  📸 clip ${i + 1}: using pre-captured image ${path.basename(clip.imagePath)}`));
+      continue;
+    }
+
     // Feature 6: CTA image matching — override search query with CTA text for CTA clips
     if (
       clip.cta_text ||
@@ -404,13 +514,16 @@ export async function generateVideo(scriptPath, options) {
       clip.visual_type = clip.visual_type === 'ai_image' ? 'ai_image' : 'stock';
     }
 
-    // FIX D: If search query is < 4 words, it's too vague — rebuild from narrated sentence.
-    // "doctor" → "doctor examining patient reviewing red meat nutrition study, medical office"
-    // Fires for stock AND web_image clips — any image search needs a specific query.
+    // FIX D: If search query is < 5 words or looks like word salad, rebuild from narrated sentence.
+    // Catches both too-short queries ("doctor") and nonsensical ones ("void challenge everything thought")
+    const queryWords = (clip.search_query || "").split(/\s+/).filter(Boolean);
+    const isWordSalad = queryWords.length >= 4 && !queryWords.some(w =>
+      /person|man|woman|people|place|city|country|building|room|office|gym|street|house|home|car|food|water|money|phone|doctor|hospital|school|beach|ocean|mountain|forest|sitting|standing|walking|running|holding|wearing|exercise|workout|sleep|cook|travel|work|study|read|write|drive|fly|swim|climb|dance|fight|shop|market|church|temple|park|garden|river|lake|island|bridge|castle|tower|museum|library|stadium|airport|station|hotel|restaurant|cafe|bar|kitchen|bedroom|bathroom|living|desk|chair|table|bed|door|window|wall|floor|ancient|medieval|modern|rural|urban|tropical|military|medical|political/i.test(w)
+    );
     if (
       (clip.visual_type === "stock" || clip.visual_type === "web_image") &&
       clip.text &&
-      (clip.search_query || "").split(/\s+/).filter(Boolean).length < 4
+      (queryWords.length < 5 || isWordSalad)
     ) {
       try {
         const qResp = await axios.post(
@@ -425,19 +538,23 @@ Narrator says: "${clip.text.slice(0, 150)}"
 ${(isHistoricalEra && videoBible.era_specific) ? `ERA: ${videoBible.era_specific} — period-accurate only, no modern elements` : ""}
 ${videoBible.required_visual_style ? `STYLE: ${videoBible.required_visual_style}` : ""}
 
-Write a 5-8 word image search query showing what a viewer SEES while hearing this.
-Be specific about the EXACT scene — the specific exercise, food, place, or action described.
-Good: "person performing barbell deadlift gym proper form" (not "gym exercise")
-Good: "ancient roman senate debate marble columns dramatic" (not "roman")
-Good: "doctor reviewing nutrition research red meat study" (not "doctor")
-BAD: "person working out fitness" or "shredded bodybuilder gym" — too generic
-Return ONLY the search query.`
+Write a 6-10 word image search query showing what a documentary camera would film while the narrator says this.
+Describe the SPECIFIC scene — who is in it, what they're doing, where they are.
+Good: "person performing wall sit exercise against gym wall legs bent"
+Good: "woman sleeping peacefully in dark bedroom nighttime rest"
+Good: "aerial view krakow poland old town medieval architecture square"
+Good: "colombian hospital modern healthcare facility doctor patient"
+Good: "person meal prepping containers chicken rice broccoli kitchen"
+BAD: "fitness health body" — too generic, no specific scene
+BAD: "void challenge everything thought knew" — word salad from transcript
+BAD: "travel adventure culture" — abstract concepts, not a filmable scene
+Return ONLY the search query, nothing else.`
             }],
           },
           { headers: { "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" }, timeout: 8000 }
         );
         const newQ = qResp.data.content[0].text.trim().replace(/['"]/g, "").slice(0, 100);
-        if (newQ.split(/\s+/).length >= 3) {
+        if (newQ.split(/\s+/).length >= 4) {
           clip.search_query = (isHistoricalEra && imagePrefix)
             ? `${imagePrefix} ${newQ}`
             : newQ;
@@ -527,7 +644,11 @@ Return ONLY the search query.`
 
       // Route 1: ai_image → Claude refines prompt → Fal.ai (always fresh)
       if (clip.visual_type === "ai_image" && clip.ai_prompt) {
-        const detailedPrompt = await craftAIPrompt(clip.ai_prompt, clip, scriptText, "", totalDuration, wordTimestamps, options.topic || "", videoBible, i, clips.length, orderBrief.niche);
+        // v2 clips ship with a fully-crafted bible-aware prompt. Skip the
+        // generic craftAIPrompt rewrite which tends to add "cinematic" filler.
+        const detailedPrompt = clip._v2_use_prompt_verbatim
+          ? clip.ai_prompt
+          : await craftAIPrompt(clip.ai_prompt, clip, scriptText, "", totalDuration, wordTimestamps, options.topic || "", videoBible, i, clips.length, orderBrief.niche);
         await generateAIImage(detailedPrompt, aiPath);
         fixImageRotation(aiPath);
         clip.imagePath = aiPath;
@@ -537,9 +658,61 @@ Return ONLY the search query.`
         continue;
       }
 
-      // Route 2: stock → Pexels (skip for historical eras — Pexels returns modern photos)
-      let pexelsOk = false;
-      if (!isHistoricalEra) {
+      // Route 2: stock → Brave+Claude (semantic ranking) first, Pexels as fallback
+      // Brave+Claude picks the most relevant image from 10 candidates using semantic matching.
+      // Pexels picks randomly from top 6 — much higher chance of irrelevant footage.
+      let imageFound = false;
+
+      // Step 2a: Try Brave+Claude ranked search (best relevance)
+      if (webImageAvailable && !imageFound) {
+        try {
+          const braveQuery = (isHistoricalEra && imagePrefix)
+            ? `${imagePrefix} ${clip.search_query}`
+            : clip.search_query;
+          // Pass narrator text as context so Claude can match semantically
+          const sceneCtx = {
+            ...clip,
+            narration_segment: clip.text || clip.sentence || "",
+            era: videoBible.era_specific || "",
+          };
+          await searchWebImage(braveQuery, webPath, sceneCtx);
+          if (isValidImageFile(webPath) && !isImageDuplicate(webPath)) {
+            fixImageRotation(webPath);
+            clip.imagePath = webPath;
+            clip.isCutout = false;
+            imageFound = true;
+            markImageUsed(webPath);
+            // Multi-image b-roll for Brave
+            if (clip.search_queries && clip.search_queries.length > 1) {
+              clip.imagePaths = [webPath];
+              const panelHashesB = new Set([getImageFingerprint(webPath)].filter(Boolean));
+              for (let qi = 1; qi < Math.min(clip.search_queries.length, 4); qi++) {
+                const extraWebPath2 = path.join(assetsDir, `${baseName}-web-broll-${qi}.jpg`);
+                try {
+                  const eraQ2 = (isHistoricalEra && imagePrefix)
+                    ? `${imagePrefix} ${clip.search_queries[qi]}`
+                    : clip.search_queries[qi];
+                  await searchWebImage(eraQ2, extraWebPath2, sceneCtx);
+                  if (isValidImageFile(extraWebPath2)) {
+                    const hash = getImageFingerprint(extraWebPath2);
+                    if (hash && panelHashesB.has(hash)) { try { fs.unlinkSync(extraWebPath2); } catch {} continue; }
+                    if (isImageDuplicate(extraWebPath2)) { try { fs.unlinkSync(extraWebPath2); } catch {} continue; }
+                    fixImageRotation(extraWebPath2);
+                    panelHashesB.add(hash);
+                    markImageUsed(extraWebPath2);
+                    clip.imagePaths.push(extraWebPath2);
+                  }
+                } catch {}
+                if (clip.imagePaths.length >= 3) break;
+              }
+            }
+            s.succeed(`Clip ${i + 1}: 🌐 web image ${clip.display_style}${clip.imagePaths ? ` (b-roll: ${clip.imagePaths.length})` : ''}`);
+          }
+        } catch {}
+      }
+
+      // Step 2b: Brave failed → try Pexels (skip for historical eras — Pexels returns modern photos)
+      if (!imageFound && !isHistoricalEra) {
         try {
           await fetchPhoto(clip.search_query, photoPath);
           if (isValidImageFile(photoPath)) {
@@ -547,11 +720,9 @@ Return ONLY the search query.`
               fixImageRotation(photoPath);
               clip.imagePath = photoPath;
               clip.isCutout = false;
-              pexelsOk = true;
+              imageFound = true;
               markImageUsed(photoPath);
-              // Multi-image b-roll: fetch additional search_queries if provided
-              // FIX 1a: deduplicate each panel image against all previous ones (path + content hash).
-              // Without this, two different queries can return the same Pexels photo → duplicate panels.
+              // Multi-image b-roll from Pexels
               if (clip.search_queries && clip.search_queries.length > 1) {
                 clip.imagePaths = [photoPath];
                 const panelHashes = new Set([getImageFingerprint(photoPath)].filter(Boolean));
@@ -561,51 +732,26 @@ Return ONLY the search query.`
                     await fetchPhoto(clip.search_queries[qi], extraPath);
                     if (isValidImageFile(extraPath)) {
                       const hash = getImageFingerprint(extraPath);
-                      // Skip if same content as any panel already added
-                      if (hash && panelHashes.has(hash)) {
-                        fs.unlinkSync(extraPath);
-                        continue;
-                      }
-                      // Skip if same content as any image in this whole video
-                      if (isImageDuplicate(extraPath)) {
-                        fs.unlinkSync(extraPath);
-                        continue;
-                      }
+                      if (hash && panelHashes.has(hash)) { fs.unlinkSync(extraPath); continue; }
+                      if (isImageDuplicate(extraPath)) { fs.unlinkSync(extraPath); continue; }
                       fixImageRotation(extraPath);
                       panelHashes.add(hash);
                       markImageUsed(extraPath);
                       clip.imagePaths.push(extraPath);
                     }
                   } catch {}
-                  // Stop once we have 3 unique panels
                   if (clip.imagePaths.length >= 3) break;
                 }
               }
-              s.succeed(`Clip ${i + 1}: 📷 ${clip.display_style}${clip.imagePaths ? ` (b-roll: ${clip.imagePaths.length})` : ''}`);
+              s.succeed(`Clip ${i + 1}: 📷 pexels ${clip.display_style}${clip.imagePaths ? ` (b-roll: ${clip.imagePaths.length})` : ''}`);
             }
           }
         } catch {}
-      } else {
-        // Historical era: try Brave first with era-aware query
-        const historicalQuery = imagePrefix ? `${imagePrefix} ${clip.search_query}` : clip.search_query;
-        if (webImageAvailable) {
-          try {
-            await searchWebImage(historicalQuery, webPath, { ...clip, era: videoBible.era_specific });
-            if (isValidImageFile(webPath) && !isImageDuplicate(webPath)) {
-              fixImageRotation(webPath);
-              clip.imagePath = webPath;
-              clip.isCutout = false;
-              pexelsOk = true;
-              markImageUsed(webPath);
-              s.succeed(`Clip ${i + 1}: 🌐 historical web image ${clip.display_style}`);
-            }
-          } catch {}
-        }
       }
 
-      // Route 3: Pexels/Brave failed or era mismatch → AI generates period-accurate image
-      if (!pexelsOk) {
-        s.text = `Clip ${i + 1}: ${isHistoricalEra ? "Historical AI" : "Pexels miss"} → generating...`;
+      // Route 3: Both failed → AI generates with full narrator context
+      if (!imageFound) {
+        s.text = `Clip ${i + 1}: ${isHistoricalEra ? "Historical AI" : "Search miss"} → generating...`;
         const clipText = clip.text || clip.sentence || clip.search_query || "";
         const basePrompt = isHistoricalEra
           ? `${videoBible.era_specific || videoEra} historical photograph: ${clip.search_query || clipText}. Period-accurate, natural textures, documentary quality.`
@@ -617,7 +763,7 @@ Return ONLY the search query.`
         clip.isCutout = false;
         clip.visual_type = "ai_image";
         markImageUsed(aiPath);
-        s.succeed(`Clip ${i + 1}: AI fallback 🎨 ${clip.display_style}`);
+        s.succeed(`Clip ${i + 1}: AI 🎨 ${clip.display_style}`);
       }
 
     } catch {
@@ -758,12 +904,17 @@ Return ONLY the search query.`
 
   const elapsed = ((Date.now() - startTime) / 1000 / 60).toFixed(1);
 
-  // --- STEP 6: Generate Thumbnail ---
-  console.log(chalk.blue("\nGenerating thumbnail...\n"));
+  // --- STEP 6: Generate Thumbnail (v3 — freeform HTML/CSS + hook brainstormer) ---
+  console.log(chalk.blue("\nGenerating thumbnail (v3)...\n"));
   try {
     const thumbTitle = projectName.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
-    const thumbTopic = options.topic || projectName.replace(/-/g, " ");
-    await generateThumbnail(outputDir, thumbTitle, thumbTopic);
+    await generateThumbnailV3({
+      outputDir,
+      title: thumbTitle,
+      scriptText: scriptText,
+      niche: orderBrief.niche || options.topic || '',
+      tone: orderBrief.tone || ''
+    });
     console.log(chalk.green("  ✅ Thumbnail saved!"));
   } catch (thumbErr) {
     console.log(chalk.yellow("  ⚠️ Thumbnail skipped: " + thumbErr.message));
@@ -823,8 +974,19 @@ async function mergeAudioVideoSimple(videoPath, audioPath, outputPath, musicPath
 function generateSRT(wordTimestamps, outputPath) {
   if (!wordTimestamps || wordTimestamps.length === 0) return null;
 
+  // v2 cleanup: strip em-dashes and other chars that look ugly in subs.
+  // Em-dashes get converted to a space so the karaoke timing still works.
+  const cleanWord = (w) => {
+    return String(w)
+      .replace(/[\u2014\u2013]/g, '') // em dash, en dash
+      .replace(/[\u2018\u2019]/g, "'") // curly single
+      .replace(/[\u201C\u201D]/g, '"') // curly double
+      .replace(/\u2026/g, '...') // ellipsis
+      .trim();
+  };
+
   // Use ASS karaoke format — one phrase line stays on screen,
-  // current word highlights yellow as spoken. No flickering.
+  // current word highlights as spoken. No flickering.
   const toASSTime = (s) => {
     const h = Math.floor(s / 3600);
     const m = Math.floor((s % 3600) / 60);
@@ -838,11 +1000,14 @@ function generateSRT(wordTimestamps, outputPath) {
   const PHRASE_SIZE = 4; // 4 words max — prevents line wrapping on narrow screens
   const phrases = [];
   let phraseBuffer = [];
-  
+
   for (let i = 0; i < wordTimestamps.length; i++) {
-    const w = wordTimestamps[i];
+    const raw = wordTimestamps[i];
+    const cleaned = cleanWord(raw.word);
+    if (!cleaned) continue; // skip words that became empty after stripping em-dashes
+    const w = { ...raw, word: cleaned };
     phraseBuffer.push(w);
-    
+
     // Check if this word ends a sentence or phrase is full
     const endsPhrase = phraseBuffer.length >= PHRASE_SIZE;
     const endsSentence = /[.!?]$/.test(w.word.trim());
@@ -873,7 +1038,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Montserrat SemiBold,58,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0.5,0,1,3.5,2,2,80,80,50,1
+Style: Default,Montserrat Bold,62,&H00FFFFFF,&H00FFE866,&H00000000,&HA0000000,-1,0,0,0,100,100,0.8,0,1,5,3,2,80,80,50,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

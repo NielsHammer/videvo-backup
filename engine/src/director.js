@@ -29,7 +29,9 @@ const NICHE_BUDGETS = {
 };
 
 // Extract meaningful search keywords from any narrator sentence — NEVER use generic/clickbait fallbacks
-const STOP_WORDS = new Set(["the","and","but","for","with","this","that","have","from","they","their","you","was","are","were","has","not","can","will","just","very","also","more","most","when","where","what","how","who","its","been","your","about","into","here","there","than","then","only","some","like","over","such","much","many","would","could","should","does","each","every","well","really","being","these","those","them","other","after","before","between","through","during","because","while","since","until","still","even","both","same","another","which","might","going","come","make","know","take","want","thing","things","people","time","way","year","years","day","days","one","two","three","four","five","six","seven","eight","nine","ten"]);
+const STOP_WORDS = new Set(["the","and","but","for","with","this","that","have","from","they","their","you","was","are","were","has","not","can","will","just","very","also","more","most","when","where","what","how","who","its","been","your","about","into","here","there","than","then","only","some","like","over","such","much","many","would","could","should","does","each","every","well","really","being","these","those","them","other","after","before","between","through","during","because","while","since","until","still","even","both","same","another","which","might","going","come","make","know","take","want","thing","things","time","way","year","years","day","days","one","two","three","four","five","six","seven","eight","nine","ten","number","let","talk","look","actually","point","something","everything","nothing","someone","anyone","everyone","already","getting","doing","having","saying","told","says","said","think","thought","means","mean","called","right","start","keep","put","set","show","turn","find","give","tell","ask","try","need","seem","help","feel","leave","call","use","end","last","next","didn","don","isn","aren","wasn","won","couldn","wouldn","doesn","hadn","haven","mustn","needn","shan"]);
+// Visual-priority words — nouns/adjectives that describe what you'd SEE in an image
+const VISUAL_WORDS = new Set(["person","man","woman","girl","boy","people","crowd","group","doctor","patient","athlete","worker","soldier","teacher","student","chef","driver","farmer","scientist","artist","musician","dancer","runner","swimmer","fighter","elderly","young","tall","sitting","standing","walking","running","jumping","holding","wearing","carrying","eating","drinking","sleeping","cooking","reading","writing","working","exercising","training","lifting","stretching","climbing","swimming","cycling","boxing","yoga","meditation","gym","kitchen","office","hospital","school","classroom","bedroom","bathroom","garden","park","forest","mountain","ocean","beach","river","lake","desert","city","street","road","bridge","building","house","apartment","castle","church","temple","market","restaurant","bar","cafe","stadium","airport","station","car","bus","train","plane","bicycle","boat","ship","food","meal","fruit","vegetable","meat","fish","bread","rice","coffee","tea","water","wine","beer","money","cash","coin","gold","silver","phone","computer","laptop","tablet","camera","television","book","newspaper","magazine","letter","pen","clock","mirror","chair","table","desk","bed","door","window","wall","floor","roof","stairs","sunset","sunrise","rain","snow","storm","fire","smoke","light","shadow","dark","bright","red","blue","green","white","black","golden","ancient","medieval","modern","tropical","arctic","rural","urban","military","medical","surgical","political","religious","industrial","agricultural","commercial","residential","underwater","aerial","panoramic","closeup","portrait","landscape","silhouette","reflection"]);
 function queryFromSentence(sentence, biblePrefix) {
   const words = (sentence || "").replace(/[^a-zA-Z\s]/g, " ").split(/\s+/)
     .filter(w => w.length > 2 && !STOP_WORDS.has(w.toLowerCase()))
@@ -37,9 +39,30 @@ function queryFromSentence(sentence, biblePrefix) {
   // Deduplicate while preserving order
   const seen = new Set();
   const unique = words.filter(w => { if (seen.has(w)) return false; seen.add(w); return true; });
-  const keywords = unique.slice(0, 6).join(" ");
+  // Prioritize visual/concrete words (nouns, adjectives) over abstract ones
+  const visual = unique.filter(w => VISUAL_WORDS.has(w));
+  const rest = unique.filter(w => !VISUAL_WORDS.has(w));
+  // Take up to 4 visual words + 4 context words = richer query
+  const combined = [...visual.slice(0, 4), ...rest.slice(0, 4)];
+  const keywords = combined.slice(0, 8).join(" ");
   if (biblePrefix && keywords) return `${biblePrefix} ${keywords}`;
   return keywords || (sentence || "").slice(0, 60).trim();
+}
+
+// Sanitize Unicode characters that render as garbled text in video overlays
+function sanitizeText(text) {
+  if (!text) return "";
+  return text
+    .replace(/[\u2018\u2019\u201A\u201B]/g, "'")   // smart single quotes → ASCII
+    .replace(/[\u201C\u201D\u201E\u201F]/g, '"')    // smart double quotes → ASCII
+    .replace(/[\u2013\u2014]/g, "-")                 // em/en dash → hyphen
+    .replace(/\u2026/g, "...")                        // ellipsis → three dots
+    .replace(/[\u00A0]/g, " ")                        // non-breaking space → regular space
+    .replace(/[\u2022\u2023\u25E6\u2043\u2219]/g, "-") // fancy bullets → hyphen
+    .replace(/[\u00B0]/g, " degrees")                 // degree symbol → word
+    .replace(/[^\x20-\x7E\n]/g, "")                  // strip any remaining non-ASCII
+    .replace(/\s+/g, " ")                             // collapse whitespace
+    .trim();
 }
 
 // ─── SENTENCE PARSER ─────────────────────────────────────────────────────────
@@ -68,6 +91,26 @@ function buildSentenceWindows(wordTimestamps, scriptText, totalDuration) {
   const sentences = [];
   let wordIdx = 0;
 
+  // Helper: normalize a word for matching (lowercase, strip punctuation, first 4 chars)
+  const norm = w => (w || "").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 4);
+  // Helper: count how many sentence words match in a timestamp range (multi-word confidence)
+  const countMatches = (sentWords, tsStart, tsEnd) => {
+    let matches = 0;
+    let tsIdx = tsStart;
+    for (const sw of sentWords) {
+      const target = norm(sw);
+      if (!target || target.length < 2) continue;
+      for (let j = tsIdx; j < Math.min(tsIdx + 5, tsEnd); j++) {
+        if (j < filteredTimestamps.length && norm(filteredTimestamps[j].word).startsWith(target)) {
+          matches++;
+          tsIdx = j + 1;
+          break;
+        }
+      }
+    }
+    return matches;
+  };
+
   for (const sentence of rawSentences) {
     const sentenceWords = sentence
       .replace(/[^a-zA-Z0-9\s\']/g, " ")
@@ -77,28 +120,52 @@ function buildSentenceWindows(wordTimestamps, scriptText, totalDuration) {
     if (sentenceWords.length === 0) continue;
     if (wordIdx >= filteredTimestamps.length) break;
 
-    // Search up to 40 words ahead (was 20 — increased for better drift tolerance)
-    let startWordIdx = wordIdx;
-    const firstWord = sentenceWords[0].toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 4);
+    // Multi-word alignment: try each candidate start position and pick the one
+    // where the most sentence words match in sequence (not just the first word)
+    const firstWord = norm(sentenceWords[0]);
+    const searchLimit = Math.min(wordIdx + 40, filteredTimestamps.length);
+    let bestStartIdx = wordIdx;
+    let bestScore = -1;
 
-    for (let i = wordIdx; i < Math.min(wordIdx + 40, filteredTimestamps.length); i++) {
-      if (filteredTimestamps[i].word.toLowerCase().replace(/[^a-z0-9]/g, "").startsWith(firstWord)) {
-        startWordIdx = i;
-        break;
+    // Collect all candidate start positions where the first word matches
+    const candidates = [];
+    for (let i = wordIdx; i < searchLimit; i++) {
+      if (norm(filteredTimestamps[i].word).startsWith(firstWord)) {
+        candidates.push(i);
+      }
+    }
+    // If no first-word match, try second word as fallback anchor
+    if (candidates.length === 0 && sentenceWords.length > 1) {
+      const secondWord = norm(sentenceWords[1]);
+      for (let i = wordIdx; i < searchLimit; i++) {
+        if (norm(filteredTimestamps[i].word).startsWith(secondWord)) {
+          candidates.push(Math.max(wordIdx, i - 1)); // start one before the second word
+        }
+      }
+    }
+    if (candidates.length === 0) candidates.push(wordIdx); // absolute fallback
+
+    // Score each candidate by how many words from the sentence match in sequence
+    const checkWords = sentenceWords.slice(0, Math.min(sentenceWords.length, 8)); // check first 8 words
+    for (const candidateStart of candidates) {
+      const rangeEnd = Math.min(candidateStart + sentenceWords.length + 10, filteredTimestamps.length);
+      const score = countMatches(checkWords, candidateStart, rangeEnd);
+      if (score > bestScore) {
+        bestScore = score;
+        bestStartIdx = candidateStart;
       }
     }
 
-    // FIX 2: Search for last word with larger buffer (+20 instead of +8).
-    // Small buffer caused sync gaps on long sentences — real last word was outside search window.
-    // Also: take the LAST matching occurrence (scan backward from searchEnd), not the first.
-    // The last word of a sentence is near the end of the sentence in the timestamp stream.
-    const lastWord = sentenceWords[sentenceWords.length - 1].toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 4);
+    let startWordIdx = bestStartIdx;
+
+    // Find last word — search from startWordIdx with larger buffer
+    const lastWord = norm(sentenceWords[sentenceWords.length - 1]);
     let endWordIdx = startWordIdx;
     const searchEnd = Math.min(startWordIdx + sentenceWords.length + 20, filteredTimestamps.length);
 
     // Scan forward and keep the LAST match (most accurate end time)
     for (let i = startWordIdx; i < searchEnd; i++) {
-      if (filteredTimestamps[i].word.toLowerCase().replace(/[^a-z0-9]/g, "").startsWith(lastWord)) {
+      if (norm(filteredTimestamps[i].word).startsWith(lastWord)) {
         endWordIdx = i; // keep updating — we want the last match
       }
     }
@@ -142,7 +209,7 @@ function groupSentencesIntoClips(sentences, minDur = 3.0, maxDur = 7.5) {
 
   for (const sent of sentences) {
     if (!buffer) {
-      buffer = { ...sent, sentences: [sent.text] };
+      buffer = { ...sent, sentences: [sent.text], sentenceTimings: [{ text: sent.text, start: sent.start, end: sent.end }] };
       continue;
     }
 
@@ -152,11 +219,12 @@ function groupSentencesIntoClips(sentences, minDur = 3.0, maxDur = 7.5) {
         end: sent.end,
         text: buffer.text + " " + sent.text,
         sentences: [...buffer.sentences, sent.text],
+        sentenceTimings: [...buffer.sentenceTimings, { text: sent.text, start: sent.start, end: sent.end }],
         wordCount: buffer.wordCount + sent.wordCount,
       };
     } else {
       clips.push(buffer);
-      buffer = { ...sent, sentences: [sent.text] };
+      buffer = { ...sent, sentences: [sent.text], sentenceTimings: [{ text: sent.text, start: sent.start, end: sent.end }] };
     }
   }
   if (buffer) clips.push(buffer);
@@ -264,17 +332,28 @@ ${videoBible.image_search_prefix ? `IMAGE PREFIX: All image searches must start 
 ${videoBible.preferred_components?.length ? `PREFERRED COMPONENTS FOR THIS VIDEO: ${videoBible.preferred_components.join(", ")}` : ""}
 ${videoBible.banned_components?.length ? `BANNED COMPONENTS FOR THIS VIDEO: ${videoBible.banned_components.join(", ")} — do NOT use these` : ""}
 
-TARGET MIX for ${total} total clips:
-- ${stockTarget} clips → "stock" (real images only)
-- ${animTarget} clips → "animation" (text/motion graphics)
-- ${splitTarget} clips → "split" (image + panel side by side)
-- ${infraTarget} clips → "infographic" (data charts/stats)
+DECISION FRAMEWORK — for each clip, ask: "How is this sentence BEST represented visually?"
+- If the narrator describes a SCENE, PLACE, PERSON, or ACTION → use "stock" (real photograph)
+- If the narrator cites a SPECIFIC NUMBER, PERCENTAGE, or DOLLAR AMOUNT → use "animation" or "infographic" to display that data
+- If the narrator COMPARES two things directly → use "animation" (before_after, compare_reveal, etc.)
+- If the narrator LISTS items or steps → use "animation" (checkmark_build, bullet_list, etc.)
+- If NOTHING in the sentence is better shown as data/graphics → use "stock"
+
+DO NOT force animations or infographics where a real image would be better.
+A sentence like "the market dropped sharply last Tuesday" is best shown as a stock photo of a trading floor or red stock charts — NOT as a random animation.
+Only use animations/infographics when the narrator's exact words contain data that would be MORE impactful as a graphic than as an image.
+
+ROUGH GUIDE (not a hard target — let the content decide):
+- ~${stockTarget} clips → "stock" (real images)
+- ~${animTarget} clips → "animation" (only when data/comparisons/lists are spoken)
+- ~${splitTarget} clips → "split" (image + data panel)
+- ~${infraTarget} clips → "infographic" (only when multiple data points are cited)
 
 CLIP WINDOWS:
 ${windowList}
 
 ════════════════════════════════════════════
-ANIMATION TYPES — pick the BEST fit per sentence:
+ANIMATION TYPES — ONLY use when the sentence content genuinely fits:
 ════════════════════════════════════════════
 
 IMPACT TEXT (use when narrator makes a bold statement):
@@ -437,14 +516,14 @@ ${nicheInfo.niche === "creator" ? "- CREATOR: Prioritize instagram_post, youtube
 ${nicheInfo.niche === "tech" ? "- TECH: Prioritize code_terminal, data_stream, zoom_stat, bold_claim, vs_card, loading_bar, speed_meter, google_search, stat_comparison, big_number, step_reveal." : ""}
 ${nicheInfo.niche === "luxury" ? "- LUXURY: Prioritize net_worth_reveal, zoom_stat, vs_card, bold_claim, stamp_reveal, big_number, stat_comparison, person_profile, before_after, pull_quote, roi_calculator." : ""}
 
-CRITICAL DISTRIBUTION RULES:
-1. Clip 0 MUST be "animation" — most dramatic type for opening line
-2. Clip 1 should also be "animation" or "infographic" — no stock in first 2 clips
+CRITICAL RULES:
+1. Clip 0: use "animation" ONLY if opening line contains a stat or data — otherwise "stock" is fine
 2. First 3 clips: NEVER "fullscreen", NEVER "split"
-3. Every 5 consecutive clips must have at least 2 non-stock
-4. NEVER bunch animations at the end — spread throughout
-5. "fullscreen" display: max 2 times total, only after position 4
-6. Choose animation type based on what the SENTENCE IS ACTUALLY SAYING — don't pick money_counter for a sentence with no money, don't pick before_after for a sentence with no transformation
+3. Spread animations throughout — don't bunch them all together
+4. "fullscreen" display: max 2 times total, only after position 4
+5. NEVER use an animation/infographic for a sentence that doesn't contain specific data, numbers, comparisons, or lists
+6. When in doubt, use "stock" — a relevant real image is always better than a forced animation
+7. Choose animation type based on what the SENTENCE IS ACTUALLY SAYING — don't pick money_counter for a sentence with no money, don't pick before_after for a sentence with no transformation
 
 Return ONLY a JSON array of ${total} objects:
 [{"i":0,"category":"animation","type":"spotlight_stat","display":"framed"},...]
@@ -648,24 +727,36 @@ export async function createStoryboard(scriptText, wordTimestamps, totalDuration
       const hasList = /first|second|third|step|,.*,/.test(lower);
 
       // Smart replacement: pick the best non-text animation for this sentence
+      // Use generateAnimationData for proper data extraction instead of ad-hoc slicing
       if (hasNumber && !clip.animation_data) {
         clip.visual_type = 'spotlight_stat';
-        const num = sentence.match(/\d+/);
-        const pct = sentence.match(/(\d+)\s*%/);
-        clip.animation_data = { value: pct ? pct[1] + '%' : (num ? num[0] : '?'), label: keyWords.toLowerCase().slice(0, 40), context: '' };
-      } else if (hasComparison && !clip.animation_data) {
-        clip.visual_type = 'before_after';
-        const halves = sentence.split(/but|vs|versus|instead|while/i);
-        clip.animation_data = { before: (halves[0] || '').trim().slice(0, 25), after: (halves[1] || sentence).trim().slice(0, 25), label: keyWords.toLowerCase().slice(0, 30) };
-      } else if (hasList && !clip.animation_data) {
-        clip.visual_type = 'checkmark_build';
-        const items = sentence.split(/[,;]/).map(s => s.trim()).filter(s => s.length > 8).slice(0, 4);
-        if (items.length >= 2) {
-          clip.animation_data = { items, title: '' };
-        } else {
+        clip.animation_data = generateAnimationData('spotlight_stat', sentence);
+        if (!clip.animation_data) {
           clip.visual_type = 'stock';
           clip.search_query = queryFromSentence(sentence, biblePrefix);
-          clip.animation_data = null;
+        }
+      } else if (hasComparison && !clip.animation_data) {
+        clip.visual_type = 'before_after';
+        clip.animation_data = generateAnimationData('before_after', sentence);
+        if (!clip.animation_data) {
+          // before_after requires transformation language — try compare_reveal instead
+          clip.visual_type = 'compare_reveal';
+          clip.animation_data = generateAnimationData('compare_reveal', sentence);
+        }
+        if (!clip.animation_data) {
+          clip.visual_type = 'stock';
+          clip.search_query = queryFromSentence(sentence, biblePrefix);
+        }
+      } else if (hasList && !clip.animation_data) {
+        clip.visual_type = 'checkmark_build';
+        clip.animation_data = generateAnimationData('checkmark_build', sentence);
+        if (!clip.animation_data) {
+          clip.visual_type = 'bullet_list';
+          clip.animation_data = generateAnimationData('bullet_list', sentence);
+        }
+        if (!clip.animation_data) {
+          clip.visual_type = 'stock';
+          clip.search_query = queryFromSentence(sentence, biblePrefix);
         }
       } else {
         // Default: stock with contextual search query
@@ -675,6 +766,83 @@ export async function createStoryboard(scriptText, wordTimestamps, totalDuration
       }
     }
   }
+  // ─── ANIMATION TIMING ALIGNMENT ──────────────────────────────────────────────
+  // Problem: a clip window covering sentences A+B (3.0s-8.5s) gets an animation
+  // for a stat in sentence B. The animation plays at 3.0s but the narrator says
+  // the stat at 5.2s → viewer sees "$47,000" 2+ seconds before hearing it.
+  //
+  // Fix: for multi-sentence windows with animations, find which sentence the
+  // animation data belongs to and split the clip so the animation aligns to it.
+  const alignedClips = [];
+  for (let ci = 0; ci < allClips.length; ci++) {
+    const clip = allClips[ci];
+    const isAnim = clip.visual_type && clip.visual_type !== 'stock' && clip.visual_type !== 'ai_image' && clip.visual_type !== 'web_image';
+    const timings = clip._sentenceTimings; // carried from the window
+
+    if (!isAnim || !timings || timings.length <= 1 || !clip.animation_data) {
+      alignedClips.push(clip);
+      continue;
+    }
+
+    // Find which sentence the animation's key data comes from
+    // Check animation_data for distinctive values (numbers, labels, text)
+    const animStr = JSON.stringify(clip.animation_data).toLowerCase();
+    let matchIdx = 0; // default to first sentence
+
+    // Extract distinctive tokens from animation data to match against sentences
+    const animNumbers = animStr.match(/\d+/g) || [];
+    const animTokens = animStr.replace(/[^a-z\s]/g, ' ').split(/\s+/).filter(w => w.length > 4);
+
+    for (let si = 0; si < timings.length; si++) {
+      const sentLower = timings[si].text.toLowerCase();
+      // Check if this sentence contains the numbers/tokens from the animation
+      const numMatch = animNumbers.filter(n => sentLower.includes(n)).length;
+      const tokenMatch = animTokens.filter(t => sentLower.includes(t)).length;
+      if (numMatch > 0 || tokenMatch >= 2) {
+        matchIdx = si;
+        break; // take first sentence that matches
+      }
+    }
+
+    if (matchIdx === 0) {
+      // Animation matches first sentence — already aligned, no split needed
+      alignedClips.push(clip);
+      continue;
+    }
+
+    // Split: sentences 0..matchIdx-1 become stock, sentence matchIdx+ becomes animation
+    const splitTime = timings[matchIdx].start;
+    if (splitTime - clip.start_time >= 1.5 && clip.end_time - splitTime >= 1.5) {
+      // Stock clip for the lead-in sentences
+      const leadText = timings.slice(0, matchIdx).map(t => t.text).join(' ');
+      alignedClips.push({
+        ...clip,
+        end_time: splitTime,
+        visual_type: 'stock',
+        display_style: 'framed',
+        search_query: queryFromSentence(leadText, videoBible?.image_search_prefix || ''),
+        text: leadText,
+        animation_data: null,
+        chart_data: null,
+        number_data: null,
+        _sentenceTimings: timings.slice(0, matchIdx),
+      });
+      // Animation clip aligned to its source sentence
+      alignedClips.push({
+        ...clip,
+        start_time: splitTime,
+        text: timings.slice(matchIdx).map(t => t.text).join(' '),
+        _sentenceTimings: timings.slice(matchIdx),
+      });
+      // console.log(chalk.gray(`  ⏱ Aligned ${clip.visual_type} from ${clip.start_time.toFixed(1)}s → ${splitTime.toFixed(1)}s`));
+    } else {
+      // Split would create too-short clips — keep as-is
+      alignedClips.push(clip);
+    }
+  }
+  allClips.length = 0;
+  allClips.push(...alignedClips);
+
   let finalClips = applyPostProcessing(allClips, totalDuration, scriptText, nicheInfo, videoBible);
 
   console.log(chalk.gray(`  Storyboard: ${finalClips.length} clips`));
@@ -818,6 +986,16 @@ function generateAnimationData(type, sentence) {
     return labelWords.slice(0, maxWords).join(" ");
   };
 
+  // Helper: truncate string at word boundary (never cuts mid-word)
+  const truncateAtWord = (str, maxLen) => {
+    if (!str) return "";
+    const s = sanitizeText(str.trim());
+    if (s.length <= maxLen) return s;
+    const cut = s.slice(0, maxLen);
+    const lastSpace = cut.lastIndexOf(" ");
+    return lastSpace > maxLen * 0.4 ? cut.slice(0, lastSpace) : cut;
+  };
+
   switch (type) {
     case "kinetic_text_banned": {
       const truncated = new Set(["wasn","didn","don","can","won","isn","aren","couldn","shouldn","wouldn","doesn","hadn","haven","mustn","needn","shan","let"]);
@@ -851,7 +1029,7 @@ function generateAnimationData(type, sentence) {
       if (/^\d+\./i.test(sentence.trim())) return null;
       // Only for genuine danger/mistake/warning sentences
       if (!/warn|danger|risk|mistake|wrong|avoid|never|stop|careful|trap|lie|myth|broke/.test(sentence.toLowerCase())) return null;
-      return { headline: "WARNING", body: sentence.slice(0, 60), icon: "⚠️", color: "#ef4444" };
+      return { headline: "WARNING", body: truncateAtWord(sentence, 60), icon: "⚠️", color: "#ef4444" };
     case "neon_sign": return { text: key.slice(0, 2).join(" ") || "THE TRUTH", subtitle: key[2] || "" };
     case "typewriter_reveal": return null; // banned
     case "glitch_text": return { text: key.slice(0, 2).join(" ") || "HACKED", subtitle: "" };
@@ -861,7 +1039,7 @@ function generateAnimationData(type, sentence) {
       if (/^trap (one|two|three|four|five)/i.test(sentence.trim())) return null;
       if (!numbers[0] && !/shocking|study|research|discover|reveal|scientists|experts|found/.test(sentence.toLowerCase())) return null;
       if (sentence.length < 20) return null;
-      return { headline: sentence.slice(0, 55).toUpperCase(), subtext: sentence.slice(55, 100), ticker: "DEVELOPING STORY • MORE TO COME" };
+      return { headline: truncateAtWord(sentence, 55).toUpperCase(), subtext: truncateAtWord(sentence.slice(Math.min(55, sentence.length)), 50), ticker: "DEVELOPING STORY • MORE TO COME" };
     case "highlight_build": {
       // Only for sentences with 2+ comma-separated items or list structure
       const parts = sentence.split(/[,;]/).map(s => s.trim()).filter(s => s.length > 8);
@@ -882,7 +1060,7 @@ function generateAnimationData(type, sentence) {
       if (!/from.*to|was.*now|before.*after|used to|instead|switch|changed|transform/.test(s)) return null;
       const fromMatch = sentence.match(/from\s+([^,]+)\s+to\s+([^,.]+)/i);
       return fromMatch
-        ? { before: fromMatch[1].trim().slice(0, 20), after: fromMatch[2].trim().slice(0, 20), label: key.slice(0, 3).join(" ").toLowerCase() }
+        ? { before: truncateAtWord(fromMatch[1], 25), after: truncateAtWord(fromMatch[2], 25), label: shortLabel(sentence, 3) }
         : { before: key[0] || "Before", after: key[1] || "After", label: key.slice(2, 5).join(" ").toLowerCase() };
     }
     case "percent_fill":
@@ -909,12 +1087,12 @@ function generateAnimationData(type, sentence) {
         labelA = key[0] || "OPTION A"; labelB = key[1] || "OPTION B";
         if (numbers[0]) { scoreA = String(numbers[0]); scoreB = numbers[1] ? String(numbers[1]) : "—"; }
       }
-      return { items: [{ label: labelA, score: scoreA, description: sentence.slice(0, 30), icon: "❌" }, { label: labelB, score: scoreB, description: sentence.slice(30, 60), icon: "✅" }], title: key.slice(2, 5).join(" ") || "The Difference", winner: 1 };
+      return { items: [{ label: labelA, score: scoreA, description: truncateAtWord(sentence, 30), icon: "❌" }, { label: labelB, score: scoreB, description: truncateAtWord(sentence.slice(Math.min(30, sentence.length)), 30), icon: "✅" }], title: key.slice(2, 5).join(" ") || "The Difference", winner: 1 };
     }
     case "side_by_side": {
       // Only for clear two-sided comparisons
       if (!/vs|versus|compared|while|or|either/.test(sentence.toLowerCase())) return null;
-      return { left: key[0] || "BEFORE", right: key[1] || "AFTER", leftSub: numbers[0] ? String(numbers[0]) : sentence.slice(0, 20), rightSub: numbers[1] ? String(numbers[1]) : sentence.slice(20, 40), vs: true, leftColor: "#ef4444", rightColor: "#22c55e" };
+      return { left: key[0] || "BEFORE", right: key[1] || "AFTER", leftSub: numbers[0] ? String(numbers[0]) : truncateAtWord(sentence, 25), rightSub: numbers[1] ? String(numbers[1]) : truncateAtWord(sentence.slice(Math.min(25, sentence.length)), 25), vs: true, leftColor: "#ef4444", rightColor: "#22c55e" };
     }
     case "icon_burst": {
       if (key.length < 3) return null;
@@ -924,7 +1102,7 @@ function generateAnimationData(type, sentence) {
     case "lightbulb_moment":
       // Only for insight/idea/tip sentences
       if (!/tip|insight|key|secret|trick|truth|real|actually|important|crucial|realize|discover/.test(sentence.toLowerCase())) return null;
-      return { text: sentence.slice(0, 50), subtext: key.slice(0, 3).join(" ") };
+      return { text: truncateAtWord(sentence, 50), subtext: key.slice(0, 3).join(" ") };
     case "rocket_launch":
       // Only for growth/success/momentum sentences
       if (!/grow|rise|launch|build|start|success|momentum|explode|scale|compound|wealth|rich/.test(sentence.toLowerCase())) return null;
@@ -932,11 +1110,11 @@ function generateAnimationData(type, sentence) {
     case "tweet_card":
       // Only for quotable claims (short, punchy sentences)
       if (sentence.length > 120 || sentence.length < 20) return null;
-      return { handle: "@viewer", text: sentence.slice(0, 100), likes: `${Math.floor(Math.random() * 90 + 10)}.${Math.floor(Math.random() * 9)}K`, retweets: `${Math.floor(Math.random() * 20 + 5)}.${Math.floor(Math.random() * 9)}K` };
+      return { handle: "@viewer", text: truncateAtWord(sanitizeText(sentence), 100), likes: `${Math.floor(Math.random() * 90 + 10)}.${Math.floor(Math.random() * 9)}K`, retweets: `${Math.floor(Math.random() * 20 + 5)}.${Math.floor(Math.random() * 9)}K` };
     case "phone_screen":
       // Only for social/creator topics
       if (!/social|follow|subscriber|view|post|content|platform|app|notification|viral/.test(sentence.toLowerCase())) return null;
-      return { app: "instagram", notification: sentence.slice(0, 50), metric: numbers[0] ? `${numbers[0]}K` : "10.2K" };
+      return { app: "instagram", notification: truncateAtWord(sentence, 50), metric: numbers[0] ? `${numbers[0]}K` : "10.2K" };
     case "word_scatter":
       // Works for most sentences with enough key words
       if (key.length < 4) return null;
@@ -953,7 +1131,7 @@ function generateAnimationData(type, sentence) {
     // ─── BATCH 4 TYPES ────────────────────────────────────────────────────────
     case "pull_quote":
       if (sentence.length < 15) return null;
-      return { quote: sentence.slice(0, 120), attribution: "" };
+      return { quote: truncateAtWord(sentence, 120), attribution: "" };
     case "big_number":
       if (!numbers[0] || numbers[0] < 5) return null;
       return { value: pct ? pct[1] + "%" : (money ? money[0] : String(numbers[0])), label: key.slice(0, 4).join(" ").toLowerCase(), context: "", prefix: "", suffix: "" };
@@ -971,7 +1149,7 @@ function generateAnimationData(type, sentence) {
     case "myth_fact": {
       if (!/think|believe|wrong|myth|actually|truth|real|but|however/.test(sentence.toLowerCase())) return null;
       const halves = sentence.split(/but|however|actually|in reality/i);
-      return { myth: (halves[0] || sentence.slice(0, 50)).trim(), fact: (halves[1] || sentence.slice(50, 100)).trim(), label: "MYTH BUSTED" };
+      return { myth: truncateAtWord(halves[0] || sentence, 60), fact: truncateAtWord(halves[1] || sentence, 60), label: "MYTH BUSTED" };
     }
     case "step_reveal": {
       const parts = sentence.split(/[,;]|first|second|third|then|next|finally/i).map(s => s.trim()).filter(s => s.length > 8).slice(0, 4);
@@ -981,7 +1159,7 @@ function generateAnimationData(type, sentence) {
     case "pro_con": {
       const halves = sentence.split(/but|however|although|while|whereas|yet/i);
       if (halves.length < 2) return null;
-      return { title: "The Trade-off", pros: [halves[0].trim().slice(0, 60)], cons: [halves[1].trim().slice(0, 60)] };
+      return { title: "The Trade-off", pros: [truncateAtWord(halves[0], 60)], cons: [truncateAtWord(halves[1], 60)] };
     }
     case "score_card": {
       const gradeMap = { great: "A", good: "B", average: "C", bad: "D", terrible: "F", failing: "F", worst: "F", poor: "D", excellent: "A" };
@@ -989,16 +1167,16 @@ function generateAnimationData(type, sentence) {
       if (!match) return null; // don't show score_card without a clear grade context
       const grade = gradeMap[match];
       const isGood = grade <= "B";
-      return { grade, label: key.slice(0, 3).join(" "), subtitle: sentence.slice(0, 50), color: isGood ? "#22c55e" : "#ef4444" };
+      return { grade, label: key.slice(0, 3).join(" "), subtitle: truncateAtWord(sentence, 50), color: isGood ? "#22c55e" : "#ef4444" };
     }
     case "mindset_shift": {
       const halves = sentence.split(/but|instead|rather|however|not.*but/i);
       if (halves.length < 2) return null;
-      return { old: halves[0].trim().slice(0, 60), new: halves[1].trim().slice(0, 60), label: "THE SHIFT" };
+      return { old: truncateAtWord(halves[0], 60), new: truncateAtWord(halves[1], 60), label: "THE SHIFT" };
     }
     case "alert_banner":
       if (!/warn|danger|risk|mistake|wrong|avoid|never|critical|important/.test(sentence.toLowerCase())) return null;
-      return { type: "danger", title: "CRITICAL MISTAKE", body: sentence.slice(0, 80), stat: "", icon: "🚨" };
+      return { type: "danger", title: "CRITICAL MISTAKE", body: truncateAtWord(sentence, 80), stat: "", icon: "🚨" };
     case "three_points": {
       const parts = sentence.split(/[,;]/).map(s => s.trim()).filter(s => s.length > 8).slice(0, 3);
       if (parts.length < 3) return null;
@@ -1007,20 +1185,20 @@ function generateAnimationData(type, sentence) {
     }
     case "rule_card":
       if (!/rule|law|principle|step|tip|key|secret/.test(sentence.toLowerCase())) return null;
-      return { number: "Key Rule", name: key.slice(0, 2).join(" "), description: sentence.slice(0, 80), icon: "💡" };
+      return { number: "Key Rule", name: key.slice(0, 2).join(" "), description: truncateAtWord(sentence, 80), icon: "💡" };
     case "loading_bar":
       if (!pct && !numbers[0]) return null;
       return { label: key.slice(0, 5).join(" ").toLowerCase(), value: parseInt(pct?.[1]) || numbers[0] || 73, suffix: "%", color: "#ef4444", subtitle: "" };
     case "vote_bar":
       if (!pct && !numbers[0]) return null;
-      return { question: sentence.slice(0, 80), options: [{ label: "Yes", pct: parseInt(pct?.[1]) || numbers[0] || 73, winner: true }, { label: "No", pct: 100 - (parseInt(pct?.[1]) || numbers[0] || 73) }] };
+      return { question: truncateAtWord(sentence, 80), options: [{ label: "Yes", pct: parseInt(pct?.[1]) || numbers[0] || 73, winner: true }, { label: "No", pct: 100 - (parseInt(pct?.[1]) || numbers[0] || 73) }] };
     case "news_headline":
       if (!numbers[0] && !/reveal|shocking|truth|secret|discover/.test(sentence.toLowerCase())) return null;
-      return { outlet: "BREAKING NEWS", headline: sentence.slice(0, 70), subtext: key.slice(0, 4).join(" "), date: String(new Date().getFullYear()) };
+      return { outlet: "BREAKING NEWS", headline: truncateAtWord(sentence, 70), subtext: key.slice(0, 4).join(" "), date: String(new Date().getFullYear()) };
     case "conversation_bubble": {
       const halves = sentence.split(/but|while|whereas|vs|versus/i);
       if (halves.length < 2) return null;
-      return { exchanges: [{ speaker: "Most People", text: halves[0].trim().slice(0, 60), side: "left" }, { speaker: "The Wealthy", text: halves[1].trim().slice(0, 60), side: "right" }] };
+      return { exchanges: [{ speaker: "Most People", text: truncateAtWord(halves[0], 60), side: "left" }, { speaker: "The Wealthy", text: truncateAtWord(halves[1], 60), side: "right" }] };
     }
     case "stacked_bar":
       if (numbers.length < 2) return null;
@@ -1052,17 +1230,17 @@ function pickIconForSentence(sentence) {
 // ─── PASS 2: ASSIGN VISUAL DETAILS ───────────────────────────────────────────
 async function directClipWindows(windows, planChunk, scriptText, isFirst, isLast, nicheInfo, themeHints, budget, topic, theme, isHorror, videoBible = {}) {
 
-  // Build window reference showing each window + its REQUIRED TYPE (explicit, not just a hint)
+  // Build window reference showing each window + suggested type from pre-flight
+  // Animations are SUGGESTED, not forced — Claude should override to stock if content doesn't fit
   const windowRef = windows.map((w, i) => {
     const plan = planChunk[i] || {};
     const dur = (w.end - w.start).toFixed(1);
     const cat = plan.category || "stock";
     const type = plan.type || "stock";
-    // Make the instruction crystal clear based on category
     let instruction;
     if (cat === "stock") instruction = `USE: stock | display: ${plan.display || "framed"}`;
-    else if (cat === "animation") instruction = `REQUIRED_TYPE: ${type} | MUST have animation_data for ${type}`;
-    else if (cat === "infographic") instruction = `REQUIRED_TYPE: ${type} | MUST have chart_data or number_data for ${type}`;
+    else if (cat === "animation") instruction = `SUGGESTED: ${type} — but ONLY use if this sentence contains data/numbers/comparisons that fit ${type}. If not, use stock instead.`;
+    else if (cat === "infographic") instruction = `SUGGESTED: ${type} — but ONLY use if this sentence cites specific data points. If not, use stock instead.`;
     else if (cat === "split") instruction = `USE: stock | display: ${plan.display || "split_left"} | add panel_icon`;
     else instruction = `USE: ${type}`;
     return `[${i}] ${w.start.toFixed(2)}s-${w.end.toFixed(2)}s (${dur}s) | NARRATOR SAYS: "${w.text}" | ${instruction}`;
@@ -1138,10 +1316,13 @@ IMAGE STYLE: ${nicheInfo.imageStyle}
 THEME PREFERRED: ${themeHints.prefer.join(", ")}
 ${bibleContext ? `\nVIDEO CONTEXT (visual world of this video):\n${bibleContext}\n` : ""}
 
-Each clip window below has a REQUIRED_TYPE. You MUST use exactly that type — do NOT substitute kinetic_text or stock unless the window explicitly says to use them.
+Each clip window has a SUGGESTED type from pre-flight planning. You should use the suggested type IF the narrator's sentence genuinely contains data/numbers/comparisons that fit. If not, override to "stock" with a specific search query — a relevant real image is ALWAYS better than a forced animation.
+
 start_time and end_time are FIXED — do not change them.
 
 CRITICAL RULES:
+0. RELEVANCE OVER QUOTAS — never use an animation or infographic just because the plan says to. Ask: "Does this sentence contain specific data, a number, a comparison, or a list?" If NO → use stock. A sentence like "the economy is struggling" is NOT a stat — it's a stock photo of a struggling business or empty store.
+
 1. PERMANENTLY BANNED — never use these under any circumstances:
    kinetic_text, typewriter_reveal, neon_sign, glitch_text, news_breaking,
    word_scatter, news_headline, bold_claim, text_flash, overlay_caption,
@@ -1183,12 +1364,21 @@ ${scriptText}
 ═══ HOW TO FILL EACH TYPE ═══
 
 STOCK (category: stock):
-- search_query: MUST be a LITERAL visual of what the narrator is saying in that exact window
+- search_query: MUST be a LITERAL visual of what the narrator is saying in that exact window.
+  Ask yourself: "If I paused the video here, what SPECIFIC image would be on screen?"
+  The query must describe a CONCRETE scene — a person doing something, a place, an object, an action.
   Example: narrator says "A man hiding behind a hedge in the dark" → search_query: "shadowy figure hiding behind hedge at night dark"
   Example: narrator says "The Roman emperor stood before his army" → search_query: "roman emperor standing before army ancient rome"
   Example: narrator says "She walked into the empty house" → search_query: "woman entering empty dark house interior"
-  WRONG: generic topic keywords like "horror dark atmospheric" or "history ancient scene"
-  RIGHT: literal translation of the exact sentence into a visual description
+  Example: narrator says "Your body burns fat differently in each area" → search_query: "person exercising fitness body composition workout"
+  Example: narrator says "The wall sit targets your quads and glutes" → search_query: "person performing wall sit exercise against wall legs bent"
+  Example: narrator says "Getting enough sleep is critical for recovery" → search_query: "person sleeping peacefully dark bedroom rest recovery"
+  Example: narrator says "Colombia offers affordable healthcare" → search_query: "colombia hospital healthcare modern medical facility"
+  Example: narrator says "Krakow has beautiful medieval architecture" → search_query: "krakow poland medieval old town architecture historic buildings"
+  WRONG: generic topic keywords like "horror dark atmospheric" or "travel adventure culture" or "fitness health body"
+  WRONG: word salad from the sentence like "void challenge everything thought knew out"
+  RIGHT: literal translation of the exact sentence into a SPECIFIC visual scene description (6-12 words)
+  MINIMUM: every search_query must be at least 6 words describing a specific visual scene
 - search_queries: if clip is 5s+, add 2-3 different angles as array ["query1","query2","query3"]
 - display_style: use the PLAN display ("framed", "fullscreen", "split_left", "split_right")
 - panel_icon: for split layouts — one emoji matching the moment (🚀💰🧠🔥⚡🎯💡📈🏆✅😤🎭💪😱) or null
@@ -1277,21 +1467,44 @@ Return ONLY valid JSON array:
 }
 
 // ─── PARSE JSON ───────────────────────────────────────────────────────────────
+// Recursively sanitize all string values in an object (fixes Unicode garbling from Claude responses)
+function sanitizeStringsDeep(obj) {
+  if (!obj || typeof obj !== "object") return obj;
+  if (Array.isArray(obj)) return obj.map(sanitizeStringsDeep);
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) {
+    out[k] = typeof v === "string" ? sanitizeText(v) : sanitizeStringsDeep(v);
+  }
+  return out;
+}
+
 function parseClipsJSON(content) {
   let str = content.trim()
     .replace(/^```(?:json)?\s*/gm, "").replace(/```\s*$/gm, "").trim();
-  try { return JSON.parse(str); } catch {}
-  const m = str.match(/\[\s*\{[\s\S]*\}\s*\]/);
-  if (m) { try { return JSON.parse(m[0]); } catch {} }
-  const lastBrace = str.lastIndexOf("}");
-  if (lastBrace > 0) {
-    let truncated = str.slice(0, lastBrace + 1);
-    if (!truncated.trim().endsWith("]")) truncated += "]";
-    const arrStart = truncated.indexOf("[");
-    if (arrStart >= 0) truncated = truncated.slice(arrStart);
-    try { return JSON.parse(truncated); } catch {}
+  let parsed;
+  try { parsed = JSON.parse(str); } catch {}
+  if (!parsed) {
+    const m = str.match(/\[\s*\{[\s\S]*\}\s*\]/);
+    if (m) { try { parsed = JSON.parse(m[0]); } catch {} }
   }
-  throw new Error("Could not parse director storyboard JSON");
+  if (!parsed) {
+    const lastBrace = str.lastIndexOf("}");
+    if (lastBrace > 0) {
+      let truncated = str.slice(0, lastBrace + 1);
+      if (!truncated.trim().endsWith("]")) truncated += "]";
+      const arrStart = truncated.indexOf("[");
+      if (arrStart >= 0) truncated = truncated.slice(arrStart);
+      try { parsed = JSON.parse(truncated); } catch {}
+    }
+  }
+  if (!parsed) throw new Error("Could not parse director storyboard JSON");
+  // Sanitize all string fields to prevent garbled Unicode in rendered text
+  return parsed.map(clip => {
+    if (clip.animation_data) clip.animation_data = sanitizeStringsDeep(clip.animation_data);
+    if (clip.chart_data) clip.chart_data = sanitizeStringsDeep(clip.chart_data);
+    if (clip.number_data) clip.number_data = sanitizeStringsDeep(clip.number_data);
+    return clip;
+  });
 }
 
 // ─── VALIDATE AND SYNC CLIPS TO WINDOWS ──────────────────────────────────────
@@ -1369,6 +1582,8 @@ function validateAndSyncClips(clips, windows, nicheInfo, videoBible = {}) {
     clip.subtitle_words = [];
     // FIX A: carry the narrated sentence onto every clip object.
     if (window.text && !clip.text) clip.text = window.text;
+    // Carry sentence-level timings for animation alignment
+    if (window.sentenceTimings) clip._sentenceTimings = window.sentenceTimings;
 
     // FIX E: If video bible has a key_visual_moment matching this sentence,
     // use its search_query directly — highest quality, director-approved
@@ -1534,10 +1749,10 @@ function validateAndSyncClips(clips, windows, nicheInfo, videoBible = {}) {
         rescued = { icons: ["💰","📈","🧠","⚡","🎯"], label: words.slice(0,2).join(" "), style: "burst" };
       } else if (["alert_banner"].includes(type) && sentence.length > 10) {
         rescued = type === "alert_banner"
-          ? { headline: "WARNING", body: sentence.slice(0, 60), icon: "⚠️", color: "#ef4444" }
-          : { type: "danger", title: "CRITICAL MISTAKE", body: sentence.slice(0, 80), stat: "", icon: "🚨" };
+          ? { headline: "WARNING", body: truncateAtWord(sentence, 60), icon: "⚠️", color: "#ef4444" }
+          : { type: "danger", title: "CRITICAL MISTAKE", body: truncateAtWord(sentence, 80), stat: "", icon: "🚨" };
       } else if (["tweet_card"].includes(type) && sentence.length >= 15 && sentence.length <= 120) {
-        rescued = { handle: "@viewer", text: sentence.slice(0, 100), likes: "12.4K", retweets: "3.1K" };
+        rescued = { handle: "@viewer", text: truncateAtWord(sanitizeText(sentence), 100), likes: "12.4K", retweets: "3.1K" };
       } else if (["myth_fact"].includes(type) && sentence.length > 10) {
         const halves = sentence.split(/but|however|actually/i);
         rescued = { myth: halves[0].trim().slice(0,60), fact: (halves[1]||sentence).trim().slice(0,60), label: "MYTH BUSTED" };

@@ -24,11 +24,16 @@ import chalk from "chalk";
  * @returns {string} Enhanced script with SSML breaks
  */
 export function enhanceScript(scriptText, mood = "default") {
-  // Simple: only short paragraph breaks to avoid ElevenLabs hissing/slow-pace glitches
-  const enhanced = scriptText.replace(/\n\n+/g, ' <break time="0.4s" />\n\n');
+  // Only add paragraph breaks — consistent, predictable pacing.
+  // Full mood-based breaks (intro, dramatic, question, closing) caused uneven speed
+  // because ElevenLabs inserts literal silence gaps that make the voiceover feel
+  // like it's changing speed throughout the video. The speed parameter handles pacing.
+  const pauses = getPauseDurations(mood);
+  const enhanced = addParagraphBreaks(scriptText, pauses.paragraphBreak);
+
   const breakCount = (enhanced.match(/<break/g) || []).length;
   if (breakCount > 0) {
-    console.log(chalk.blue(`✨ Script enhanced: ${breakCount} paragraph pauses added`));
+    console.log(chalk.blue(`✨ Script enhanced (${mood}): ${breakCount} paragraph pauses`));
   }
   return enhanced;
 }

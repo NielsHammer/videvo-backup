@@ -182,34 +182,22 @@ export async function getVoiceId(voiceNameOrId) {
  * Generate voiceover for ENTIRE script at once, with word-level timestamps.
  * Uses ElevenLabs /with-timestamps endpoint for precise word sync.
  */
-// Split text into chunks at paragraph boundaries, max ~4500 chars each
+// Split text into chunks at sentence boundaries, max ~4500 chars each.
+// Text is already whitespace-collapsed (no \n\n), so we split on sentences.
 function chunkText(text, maxChars = 4500) {
-  const paragraphs = text.split(/\n\n+/);
+  if (text.length <= maxChars) return [text];
+  const sentences = text.split(/(?<=[.!?])\s+/);
   const chunks = [];
   let current = "";
-  for (const para of paragraphs) {
-    if (current.length + para.length + 2 > maxChars && current.length > 0) {
+  for (const s of sentences) {
+    if (current.length + s.length + 1 > maxChars && current.length > 0) {
       chunks.push(current.trim());
       current = "";
     }
-    current += (current ? "\n\n" : "") + para;
+    current += (current ? " " : "") + s;
   }
   if (current.trim()) chunks.push(current.trim());
-  const final = [];
-  for (const chunk of chunks) {
-    if (chunk.length <= maxChars) { final.push(chunk); continue; }
-    const sentences = chunk.split(/(?<=[.!?])\s+/);
-    let sub = "";
-    for (const s of sentences) {
-      if (sub.length + s.length + 1 > maxChars && sub.length > 0) {
-        final.push(sub.trim());
-        sub = "";
-      }
-      sub += (sub ? " " : "") + s;
-    }
-    if (sub.trim()) final.push(sub.trim());
-  }
-  return final;
+  return chunks;
 }
 
 function parseWordsFromAlignment(data, timeOffset = 0) {
@@ -239,19 +227,122 @@ function parseWordsFromAlignment(data, timeOffset = 0) {
   return words;
 }
 
-async function ttsChunk(rawText, voiceId) {
+// ═══════════════════════════════════════════
+// PACING: Claude decides per-video voice settings
+// ═══════════════════════════════════════════
+// Speed: 0.85 (slow) → 1.0 (normal) → 1.15 (fast) — safe range for ElevenLabs v2
+// Stability: 0.3 (very expressive) → 0.7 (very consistent)
+// Style: 0.1 (flat) → 0.6 (very expressive)
+
+let _currentPacing = null;
+
+/**
+ * v2 override hook — pipeline-v2 calls this to force specific pacing settings
+ * instead of letting analyzePacing decide per-video. Used for consistency across
+ * v2 runs where we already know the target tone from the script arc.
+ */
+export function setPacingOverride(pacing) {
+  _currentPacing = {
+    speed: Math.max(0.85, Math.min(1.15, parseFloat(pacing.speed) || 1.0)),
+    stability: Math.max(0.35, Math.min(0.65, parseFloat(pacing.stability) || 0.55)),
+    style: Math.max(0.15, Math.min(0.55, parseFloat(pacing.style) || 0.35)),
+    label: pacing.label || 'v2-forced pacing',
+  };
+  return _currentPacing;
+}
+
+export async function analyzePacing(niche, topic, tone, scriptPreview) {
+  try {
+    const resp = await axios.post(
+      "https://api.anthropic.com/v1/messages",
+      {
+        model: "claude-sonnet-4-20250514",
+        max_tokens: 150,
+        messages: [{
+          role: "user",
+          content: `You are setting the voiceover pacing for a YouTube video. Decide the optimal speed and delivery style based on this specific video — not generic niche rules.
+
+VIDEO TOPIC: "${topic || "unknown"}"
+CHANNEL NICHE: ${niche || "general"}
+REQUESTED TONE: ${tone || "not specified"}
+SCRIPT PREVIEW: "${(scriptPreview || "").slice(0, 300)}"
+
+Think about what pacing a top YouTube creator would use for THIS specific video:
+- A horror story about a haunted house → slow, deliberate, building tension (0.85-0.90)
+- A finance news video about a market crash → urgent, punchy, fast-paced (1.05-1.10)
+- A retirement planning guide → calm, trustworthy, measured (0.95-1.00)
+- A "top 10 craziest moments" → high energy, rapid-fire (1.08-1.12)
+- A documentary about ancient Rome → authoritative, steady, cinematic (0.90-0.95)
+- A meditation/wellness guide → very slow, calming, peaceful (0.85-0.90)
+
+Return ONLY a JSON object, nothing else:
+{"speed": NUMBER, "stability": NUMBER, "style": NUMBER, "label": "2-4 word description"}
+
+speed: 0.85-1.15 (how fast the narrator speaks)
+stability: 0.35-0.65 (lower = more expressive, higher = more consistent)
+style: 0.15-0.55 (emotional intensity — low for educational, high for entertainment)`
+        }]
+      },
+      {
+        headers: { "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+        timeout: 10000,
+      }
+    );
+
+    const text = resp.data.content[0].text.trim();
+    const jsonMatch = text.match(/\{[\s\S]*\}/);
+    if (jsonMatch) {
+      const parsed = JSON.parse(jsonMatch[0]);
+      const pacing = {
+        speed: Math.max(0.85, Math.min(1.15, parseFloat(parsed.speed) || 1.0)),
+        stability: Math.max(0.35, Math.min(0.65, parseFloat(parsed.stability) || 0.50)),
+        style: Math.max(0.15, Math.min(0.55, parseFloat(parsed.style) || 0.35)),
+        label: parsed.label || "custom pacing",
+      };
+      console.log(chalk.blue(`🎙️  Pacing (Claude): ${pacing.label} (speed=${pacing.speed}, stability=${pacing.stability}, style=${pacing.style})`));
+      _currentPacing = pacing;
+      return pacing;
+    }
+  } catch (err) {
+    console.log(chalk.yellow(`  Pacing analysis failed (${err.message}), using defaults`));
+  }
+
+  // Fallback — neutral defaults
+  const fallback = { speed: 1.0, stability: 0.50, style: 0.35, label: "natural, conversational" };
+  console.log(chalk.blue(`🎙️  Pacing (default): ${fallback.label}`));
+  _currentPacing = fallback;
+  return fallback;
+}
+
+async function ttsChunk(rawText, voiceId, { previousText, nextText } = {}) {
   // Strip SSML tags before sending - ElevenLabs multilingual v2 can glitch on them
   const text = rawText.replace(/<break\s[^>]*\/>/g, ' ').replace(/<break\/>/g, ' ').replace(/<[^>]+>/g, '').replace(/  +/g, ' ').trim();
+  // Use analyzed pacing or defaults
+  const pacing = _currentPacing || NICHE_PACING.default;
+
+  const body = {
+    text,
+    model_id: "eleven_multilingual_v2",
+    voice_settings: {
+      stability: pacing.stability,
+      similarity_boost: 0.78,     // strong voice character without artifacts
+      style: pacing.style,
+      use_speaker_boost: true,    // 3D audio enhancement for clarity
+    },
+    speed: pacing.speed,           // ElevenLabs v2 speed control (0.7-1.3)
+  };
+
+  // Chunk continuity: send surrounding text so ElevenLabs maintains natural
+  // prosody across chunk boundaries instead of start/stop cadence per chunk
+  if (previousText) body.previous_text = previousText;
+  if (nextText) body.next_text = nextText;
+
   // Retry up to 3 times on rate limit or server error
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       const r = await axios.post(
         `${API_BASE}/text-to-speech/${voiceId}/with-timestamps`,
-        {
-          text,
-          model_id: "eleven_multilingual_v2",
-    
-        },
+        body,
         { headers: { "xi-api-key": process.env.ELEVENLABS_API_KEY, "Content-Type": "application/json" }, timeout: 60000 } // 60s per chunk
       );
       return r.data;
@@ -270,6 +361,10 @@ async function ttsChunk(rawText, voiceId) {
 
 export async function generateVoiceoverWithTimestamps(text, voiceId, outputPath) {
   text = text.replace(/\*\*([^*]+)\*\*/g,"$1").replace(/\*([^*]+)\*/g,"$1").replace(/^#{1,6}\s+/gm,"").replace(/^---+$/gm,"").replace(/^\s*[-*+]\s+/gm,"").replace(/\n{3,}/g,"\n\n").trim();
+  // Collapse paragraph breaks to single spaces — ElevenLabs interprets \n\n as long
+  // dead-air silence gaps. Punctuation (. , — ? !) gives the model enough cues for
+  // natural breathing pauses without inserting seconds of nothing.
+  text = text.replace(/\n\n+/g, ' ').replace(/\n/g, ' ').replace(/  +/g, ' ').trim();
   const chunks = chunkText(text);
 
   if (chunks.length === 1) {
@@ -289,7 +384,10 @@ export async function generateVoiceoverWithTimestamps(text, voiceId, outputPath)
 
   for (let i = 0; i < chunks.length; i++) {
     console.log(chalk.gray(`  Chunk ${i + 1}/${chunks.length} (${chunks[i].length} chars)...`));
-    const data = await ttsChunk(chunks[i], voiceId);
+    // Send surrounding chunk text for prosody continuity across boundaries
+    const previousText = i > 0 ? chunks[i - 1].slice(-1000) : undefined;
+    const nextText = i < chunks.length - 1 ? chunks[i + 1].slice(0, 1000) : undefined;
+    const data = await ttsChunk(chunks[i], voiceId, { previousText, nextText });
     const buf = Buffer.from(data.audio_base64, "base64");
     audioBuffers.push(buf);
     const words = parseWordsFromAlignment(data, timeOffset);
@@ -359,8 +457,10 @@ export async function generateVoiceoverWithTimestamps(text, voiceId, outputPath)
       // Fall back to single-pass if JSON parse fails — still better than per-chunk
     }
 
-    // Step 3: Apply normalization with measured values
-    execSync(`ffmpeg -y -i "${rawConcatPath}" -af "${loudnormFilter}" -acodec libmp3lame -b:a 192k "${outputPath}"`, { stdio: 'pipe', timeout: 120000 });
+    // Step 3: Apply normalization with measured values + voice clarity EQ
+    // EQ: gentle high-pass at 80Hz (remove rumble), presence boost at 3kHz, air at 8kHz, de-ess at 6kHz
+    const voiceEQ = "highpass=f=80,equalizer=f=3000:t=q:w=1.2:g=2.5,equalizer=f=8000:t=q:w=1.5:g=1.5,equalizer=f=6000:t=q:w=2.0:g=-1.5";
+    execSync(`ffmpeg -y -i "${rawConcatPath}" -af "${voiceEQ},${loudnormFilter}" -acodec libmp3lame -b:a 192k "${outputPath}"`, { stdio: 'pipe', timeout: 120000 });
     try { fs.unlinkSync(rawConcatPath); } catch(e) {}
   } catch (e) {
     execSync(`ffmpeg -y -f concat -safe 0 -i "${listPath}" -c copy "${outputPath}"`, { stdio: 'pipe', timeout: 120000 });

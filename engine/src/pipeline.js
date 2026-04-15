@@ -1076,7 +1076,7 @@ async function burnSubtitles(videoPath, srtPath, outputPath) {
     // MarginV=60 — above the bottom edge
     const escapedAss = srtPath.replace(/:/g, '\\:');
     execSync(
-      `ffmpeg -y -i "${videoPath}" -vf "ass='${escapedAss}'" -c:a copy "${outputPath}"`,
+      `ffmpeg -y -i "${videoPath}" -vf "ass='${escapedAss}'" -c:a copy -movflags +faststart "${outputPath}"`,
       { stdio: 'pipe', timeout: 1800000 }
     );
     s.succeed('Subtitles burned');

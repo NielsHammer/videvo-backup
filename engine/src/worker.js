@@ -203,7 +203,7 @@ async function regenerateThumbnail(order) {
     const thumbUrl = fs.existsSync(thumbFile) ? `${baseUrl}/thumbnail.png?t=${Date.now()}` : null;
 
     await supabase.from('orders').update({
-      status: 'review',
+      status: 'delivered',
       thumbnail_url: thumbUrl,
       thumbnail_action: null,
       admin_notes: null,
@@ -219,7 +219,7 @@ async function regenerateThumbnail(order) {
       log(`  Restored previous thumbnail for ${orderId}`);
     }
     await supabase.from('orders').update({
-      status: 'review',
+      status: 'delivered',
       thumbnail_action: null,
       admin_notes: `Thumbnail regen failed: ${err.message}`
     }).eq('id', orderId);
@@ -229,7 +229,7 @@ async function regenerateThumbnail(order) {
 async function processOrder(order) {
   const {
     id: orderId, topic, script_upload, tone, voice_id, admin_notes, video_length,
-    key_points, cta_text, background_theme, channel_niche, niche, skip_review  // order form fields
+    key_points, cta_text, background_theme, channel_niche, niche  // order form fields
   } = order;
 
   log(`Processing order ${orderId}: "${topic}"`);
@@ -369,7 +369,7 @@ async function processOrder(order) {
     const thumbUrl = fs.existsSync(thumbFile) ? `${baseUrl}/thumbnail.png` : null;
 
     const expiresAt = new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString();
-    const finalStatus = skip_review ? 'delivered' : 'review';
+    const finalStatus = 'delivered';
     await supabase.from('orders').update({
       status: finalStatus,
       video_url: `${baseUrl}/final.mp4`,
@@ -379,18 +379,18 @@ async function processOrder(order) {
       admin_notes: null,
     }).eq('id', orderId);
 
-    log(`  Order ${orderId} complete — ${skip_review ? 'skip_review enabled, auto-delivered.' : 'ready for admin review.'}`);
+    log(`  Order ${orderId} complete — delivered.`);
   } catch (err) {
     // Safety net: if the video is fully rendered, don't mark as failed
     const outputDirName = `order-${orderId}`;
     const finalMp4 = path.join(OUTPUT_BASE, outputDirName, 'final.mp4');
     if (fs.existsSync(finalMp4)) {
-      log(`  Order ${orderId} hit error but final.mp4 exists — marking as review (error was: ${err.message})`);
+      log(`  Order ${orderId} hit error but final.mp4 exists — marking as delivered (error was: ${err.message})`);
       const baseUrl = `http://157.180.124.232:3001/output/${outputDirName}`;
       const thumbFile = path.join(OUTPUT_BASE, outputDirName, 'thumbnail.png');
       const thumbUrl = fs.existsSync(thumbFile) ? `${baseUrl}/thumbnail.png` : null;
       const expiresAt = new Date(Date.now() + 10 * 24 * 60 * 60 * 1000).toISOString();
-      const finalStatus = skip_review ? 'delivered' : 'review';
+      const finalStatus = 'delivered';
       await supabase.from('orders').update({
         status: finalStatus,
         video_url: `${baseUrl}/final.mp4`,

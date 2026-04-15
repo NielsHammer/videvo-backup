@@ -13,7 +13,7 @@ import { searchWebImage, isWebSearchAvailable } from "./web-images.js";
 import { detectMood, selectMusicTrack } from "./music.js";
 import { renderWithRemotion } from "./remotion-renderer.js";
 import axios from "axios";
-import { generateThumbnailV3 } from "./thumbnail-v3.js";
+import { generateThumbnailV3, closeBrowser } from "./thumbnail-v3.js";
 import { pickThemeForTopic } from "./theme-picker.js";
 
 const CUTOUT_STYLES = [];
@@ -918,6 +918,8 @@ Return ONLY the search query, nothing else.`
     console.log(chalk.green("  ✅ Thumbnail saved!"));
   } catch (thumbErr) {
     console.log(chalk.yellow("  ⚠️ Thumbnail skipped: " + thumbErr.message));
+  } finally {
+    await closeBrowser();
   }
 
   console.log(chalk.green.bold("\n✅ Video complete!"));

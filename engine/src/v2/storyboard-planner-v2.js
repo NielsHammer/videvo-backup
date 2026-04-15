@@ -65,18 +65,24 @@ function parseJson(text, debugLabel = 'planner') {
     // Lenient recovery: strip trailing commas before } or ]
     const sanitized = candidate
       .replace(/,(\s*[}\]])/g, '$1')
-      // Common issue: model emits a stray line-break inside a string literal
-      // that isn't followed by an escape — collapse bare CRLF inside strings
-      // (heuristic, safe for our use case since data strings are short).
       .replace(/\n/g, ' ');
     try {
       return JSON.parse(sanitized);
-    } catch (err2) {
+    } catch (_err2) {
+      // Truncation recovery: if the response was cut off mid-array, salvage
+      // complete objects by wrapping in [] and trimming the incomplete tail
+      const truncated = sanitized.replace(/,\s*\{[^}]*$/, '');
+      const wrapped = truncated.startsWith('[') ? truncated + ']' : '[' + truncated + ']';
+      try {
+        const result = JSON.parse(wrapped);
+        if (Array.isArray(result) && result.length > 0) return result;
+      } catch {}
+
       const dump = `/tmp/v2-parse-fail-${debugLabel}-${Date.now()}.txt`;
       try {
-        fs.writeFileSync(dump, `=== RAW TEXT ===\n${text}\n\n=== EXTRACTED CANDIDATE ===\n${candidate}\n\n=== SANITIZED ===\n${sanitized}\n\n=== ERROR ===\n${err2.message}`);
+        fs.writeFileSync(dump, `=== RAW TEXT ===\n${text}\n\n=== EXTRACTED CANDIDATE ===\n${candidate}\n\n=== SANITIZED ===\n${sanitized}\n\n=== ERROR ===\n${_err2.message}`);
       } catch {}
-      throw new Error(`JSON parse failed (${debugLabel}): ${err2.message}. Raw+debug dumped to ${dump}`);
+      throw new Error(`JSON parse failed (${debugLabel}): ${_err2.message}. Raw+debug dumped to ${dump}`);
     }
   }
 }
@@ -148,10 +154,14 @@ Rules on your output:
 
 This is your only job in this step — do not plan visuals yet. Return only the array.`;
 
+  // Scale max_tokens to script length — each scene is ~150 tokens, plus overhead
+  const estimatedTokens = Math.ceil(targetSceneCount * 160) + 1000;
+  const maxTokens = Math.max(8000, Math.min(estimatedTokens, 16000));
+
   const t0 = Date.now();
   const response = await anthropic.messages.create({
     model: MODEL,
-    max_tokens: 6000,
+    max_tokens: maxTokens,
     messages: [{ role: 'user', content: prompt }],
   });
   const elapsedMs = Date.now() - t0;

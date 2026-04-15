@@ -45,6 +45,8 @@ export async function renderWithRemotion(clips, wordTimestamps, totalDuration, o
   await renderMedia({
     composition, serveUrl: bundleLocation, codec: "h264", outputLocation: outputPath,
     inputProps,
+    chromiumOptions: {},
+    ffmpegOverride: ({ args }) => [...args, '-g', '30', '-keyint_min', '30'],
     onProgress: ({ progress }) => {
       const pct = Math.round(progress * 100);
       if (pct > lastPct + 4) { spinner3.text = `Rendering: ${pct}%`; lastPct = pct; }

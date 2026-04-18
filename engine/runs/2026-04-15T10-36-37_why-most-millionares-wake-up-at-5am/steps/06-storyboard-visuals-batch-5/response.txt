@@ -1,0 +1,162 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 48,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Wide shot looking up at a single lit window in a dark residential building, pre-dawn, city street below empty and silent, amber warm glow spilling from one room against a black sky, all surrounding windows dark, shot from sidewalk level, shallow depth of field on the building facade, intimate and quietly triumphant"
+      },
+      "ai_prompt": "Wide shot looking up at a single lit window in a dark residential building, pre-dawn, city street below empty and silent, amber warm glow spilling from one room against a black sky, all surrounding windows dark, shot from sidewalk level, intimate and quietly triumphant",
+      "reasoning": "The 'yours — nobody else is awake' moment calls for the hero image from the visual bible — the lone lit window in a dark city — rendered as a slow Ken-Burns zoom to let the claim breathe and feel earned; this is a hero-importance scene and the slow zoom carries the weight.",
+      "ledger_summary": "Scene 48: ai_image_fullscreen_zoom — single lit window in dark building from sidewalk, amber glow, all others dark, 'these hours are yours' reveal beat."
+    },
+    {
+      "scene_index": 49,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "Nobody can schedule a meeting at 5:15 AM.",
+        "accent_word": "Nobody"
+      },
+      "fit_proof": "The narration's entire point is the single blunt fact 'nobody can schedule a meeting at five-fifteen AM' — minimal_centered puts that one stark sentence alone on screen with maximum whitespace, making the impossibility feel like a law of physics rather than an observation.",
+      "reasoning": "Short, declarative, stat-beat scene — the sentence IS the visual; bold centered text with 'Nobody' in accent color gives it the quiet force the tone requires without decorating what needs no decoration.",
+      "ledger_summary": "Scene 49: minimal_centered — 'Nobody can schedule a meeting at 5:15 AM,' accent on 'Nobody,' stark ownership claim."
+    },
+    {
+      "scene_index": 50,
+      "menu_key": "notification_stack",
+      "data": {
+        "notifications": [
+          {
+            "icon": "🔴",
+            "title": "URGENT: Need this by EOD",
+            "text": "Actually due next week.",
+            "time": "8:47 AM"
+          },
+          {
+            "icon": "🔴",
+            "title": "Quick question — won't take long",
+            "text": "Turns into a 40-minute call.",
+            "time": "9:12 AM"
+          },
+          {
+            "icon": "🔴",
+            "title": "Can you jump on a quick sync?",
+            "text": "Not urgent. Never is.",
+            "time": "9:31 AM"
+          }
+        ]
+      },
+      "fit_proof": "The narration specifically calls out 'urgent requests that aren't actually urgent' — notification_stack visualizes exactly that pattern: interruptions cascading in, each labeled with the contradiction between how they feel and what they actually are, making the invisible tax visible.",
+      "reasoning": "After two text-heavy scenes, a graphic component breaks the pattern; the notification stack is the perfect vehicle for 'urgent requests that aren't actually urgent' because the irony can be built directly into the card text.",
+      "ledger_summary": "Scene 50: notification_stack — three fake-urgent interruptions with ironic subtexts, visualizing the stolen-time argument."
+    },
+    {
+      "scene_index": 51,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Wide editorial establishing shot of a Seattle tech office building exterior at dusk, glass and steel facade lit from inside with cool blue-white fluorescent light, overcast Pacific Northwest sky, a lone figure visible through a ground-floor window at a desk surrounded by papers, urban street in foreground, documentary realism"
+      },
+      "ai_prompt": "Wide editorial establishing shot of a Seattle tech office building exterior at dusk, glass and steel facade lit from inside with cool blue-white fluorescent light, overcast Pacific Northwest sky, a lone figure visible through a ground-floor window at a desk surrounded by papers, urban street in foreground, documentary realism",
+      "reasoning": "Lisa's introduction needs a grounding establishing shot — the magazine editorial frame gives her story the same journalistic weight as Marcus and Sarah's openers, and a wide Seattle exterior immediately places the viewer in her world before we go intimate.",
+      "ledger_summary": "Scene 51: ai_image_magazine — Seattle tech office building exterior, dusk, lone figure visible at desk, Lisa Park introduction establishing shot."
+    },
+    {
+      "scene_index": 52,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "Close portrait of a woman in her mid-thirties at a desk covered in stacked documents and deadline calendars, cool fluorescent office light, exhausted but focused expression, one hand pressed to her temple, shallow depth of field, documentary intimacy, no devices visible",
+        "panel_stat": {
+          "value": "60+",
+          "label": "Hours Every Week"
+        }
+      },
+      "ai_prompt": "Close portrait of a woman in her mid-thirties at a desk covered in stacked documents and deadline calendars, cool fluorescent office light, exhausted but focused expression, one hand pressed to her temple, shallow depth of field, documentary intimacy, no devices visible",
+      "reasoning": "The narration gives a concrete number — 'sixty-hour weeks' — and pairs it with Lisa's emotional state of losing control; a split-right-stat pairs her portrait with that number so the exhaustion has a measurable weight behind it.",
+      "ledger_summary": "Scene 52: ai_image_split_right_stat — Lisa portrait exhausted at deadline-covered desk, stat '60+' / 'Hours Every Week,' emotional setup for her arc."
+    },
+    {
+      "scene_index": 53,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Woman in her mid-thirties sitting alone at a kitchen table at five in the morning, warm amber lamp the only light source, hands wrapped around a coffee mug, eyes open and calm — not working, just present — dark window behind her, the world outside completely still, warm intimate atmosphere, documentary realism, no devices"
+      },
+      "ai_prompt": "Woman in her mid-thirties sitting alone at a kitchen table at five in the morning, warm amber lamp the only light source, hands wrapped around a coffee mug, eyes open and calm — not working, just present — dark window behind her, the world outside completely still, warm intimate atmosphere, documentary realism, no devices",
+      "reasoning": "This is a hero-importance reveal scene — Lisa's motivation is 'not to work more, but to remember what choosing felt like' — fullscreen with no frame lets the warmth and stillness of that reclaimed moment fill the entire screen without editorial distance.",
+      "ledger_summary": "Scene 53: ai_image_fullscreen — Lisa at kitchen table 5 AM, amber lamp, hands on coffee, still and present, 'choosing how to spend time' reveal beat."
+    },
+    {
+      "scene_index": 54,
+      "menu_key": "handwritten_note",
+      "data": {
+        "text": "Those first weeks were brutal. Her body fought her. Her mind felt foggy.",
+        "signature": "Week one. Week two."
+      },
+      "fit_proof": "The narration is a personal, confessional account of physical struggle — 'her body fought her, her mind felt foggy' — handwritten_note renders this in the intimate, journal-like aesthetic that matches the subjective, interior quality of these early-morning diary entries; it also gives a graphic break after two consecutive image scenes.",
+      "reasoning": "After three images in a row, a handwritten note breaks the visual rhythm and frames Lisa's brutal early weeks as a personal journal entry — the right register for a turning-point hardship beat.",
+      "ledger_summary": "Scene 54: handwritten_note — 'Those first weeks were brutal. Her body fought her. Her mind felt foggy.' signed 'Week one. Week two.' — Lisa's transition pain."
+    },
+    {
+      "scene_index": 55,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "But something shifted around week three.",
+        "subtext": ""
+      },
+      "reasoning": "This is a hero-importance reveal scene in 1.9 seconds — cinematic letterbox with a single slow line is the only treatment that holds that breath and lets the turn land with full dramatic weight before the payoff arrives in the next scene.",
+      "ledger_summary": "Scene 55: cinematic_text — 'But something shifted around week three.' — single-line letterbox pivot, Lisa's turning point declared."
+    },
+    {
+      "scene_index": 56,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "Close overhead shot of a kitchen table surface at dawn, an open spiral notebook filled with handwritten notes and diagrams, a highlighted finance textbook open beside it, warm amber lamp light catching the paper texture, a pencil resting mid-page, steam from a coffee cup just visible at the edge of frame, no devices, quiet focused atmosphere"
+      },
+      "ai_prompt": "Close overhead shot of a kitchen table surface at dawn, an open spiral notebook filled with handwritten notes and diagrams, a highlighted finance textbook open beside it, warm amber lamp light catching the paper texture, a pencil resting mid-page, steam from a coffee cup just visible at the edge of frame, no devices, quiet focused atmosphere",
+      "reasoning": "The narration describes Lisa using early hours to learn skills her job wouldn't teach — a clean framed overhead of books, notes, and coffee embodies that self-directed learning moment without over-dramatizing it; framed gives breathing room after the cinematic letterbox.",
+      "ledger_summary": "Scene 56: ai_image_framed — overhead kitchen table, open notebook and finance textbook, amber lamp, pre-dawn self-directed learning, Lisa's skill-building beat."
+    },
+    {
+      "scene_index": 57,
+      "menu_key": "checkmark_build",
+      "data": {
+        "title": "Skills She Taught Herself",
+        "items": [
+          "Financial planning",
+          "Investment strategy",
+          "How to spot good business opportunities"
+        ]
+      },
+      "fit_proof": "The narration lists exactly three specific skills Lisa learned — 'financial planning, investment strategy, how to spot good business opportunities' — checkmark_build renders all three appearing in sequence, giving each item its own moment of arrival exactly as the narration names them.",
+      "reasoning": "Three named skills in a list-format narration call for a building checklist — it's the cleanest way to land each item as a deliberate choice and creates a satisfying visual accumulation before the payoff of what those skills produced.",
+      "ledger_summary": "Scene 57: checkmark_build — three Lisa skills: financial planning, investment strategy, spot business opportunities — building list, pre-dawn learning catalog."
+    },
+    {
+      "scene_index": 58,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Portrait of a person's hands holding a phone showing a subscribe button, warm amber background, shallow depth of field, intimate and direct, the gesture feels deliberate and calm, documentary photography style, no visible text or UI on the screen surface"
+      },
+      "ai_prompt": "Portrait of a person's hands holding a phone showing a subscribe button, warm amber background, shallow depth of field, intimate and direct, the gesture feels deliberate and calm, documentary photography style, no visible text or UI on the screen surface",
+      "reasoning": "Subscription CTAs are connective tissue — a circular portrait frame of hands holding a phone keeps the visual world warm and on-brand while signaling a gentle pause in the narrative without a jarring tonal shift.",
+      "ledger_summary": "Scene 58: ai_image_circular — hands holding phone toward viewer, warm amber, subscribe CTA visual, connective interstitial treatment."
+    },
+    {
+      "scene_index": 59,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "These patterns repeat",
+          "across every industry.",
+          "You won't want to miss",
+          "what we uncover next."
+        ],
+        "attribution": ""
+      },
+      "fit_proof": "The closing connective narration is a promise statement that works as a multi-line rhetorical flourish — 'these patterns repeat across every industry, you won't want to miss what we uncover next' — stacked_quote cascades those lines in as a deliberate call-to-continue, giving forward momentum without relying on another image at the batch's close.",
+      "reasoning": "Ending the batch with a graphic text treatment after the circular image maintains variety and gives the section-closing CTA narration a visual form that feels intentional rather than transitional — the cascade in of lines creates mild forward urgency.",
+      "ledger_summary": "Scene 59: stacked_quote — four-line cascade 'These patterns repeat / across every industry / You won't want to miss / what we uncover next' — connective forward-momentum close."
+    }
+  ]
+}
+```

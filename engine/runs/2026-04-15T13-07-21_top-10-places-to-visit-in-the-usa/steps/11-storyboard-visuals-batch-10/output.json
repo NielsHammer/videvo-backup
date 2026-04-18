@@ -1,0 +1,142 @@
+{
+  "decisions": [
+    {
+      "scene_index": 108,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "Death Valley Badwater Basin at midday, absolute stillness, white salt flat stretching to infinity under a bleached colorless sky, zero movement, no people, no animals, no shadows except the faintest trace of the salt polygon ridges, cinematic documentary wide shot, bone white and pale grey palette, profound emptiness",
+      "reasoning": "The narration says 'The silence here is absolute' — a static fullscreen image with zero movement physically performs silence; the Ken-Burns zoom of fullscreen_zoom would contradict the stillness the line demands.",
+      "ledger_summary": "Scene 108: ai_image_fullscreen — Death Valley Badwater Basin absolute stillness, static full-bleed for 'the silence here is absolute.'"
+    },
+    {
+      "scene_index": 109,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Death Valley salt flat extreme close-up at ground level, textured salt polygon ridges filling the entire frame, wind-stirred dust haze low on the horizon, lone pair of hiking boots just visible at frame bottom, no birds, no insects, merciless bleached sky above, cinematic documentary sensory wide shot, bone white and ash palette",
+      "reasoning": "The narration catalogs the absence of sound and the lone presence of footsteps — a slow Ken-Burns zoom into the salt texture at foot level makes the viewer feel the physical isolation and the crunch underfoot.",
+      "ledger_summary": "Scene 109: ai_image_fullscreen_zoom — Death Valley salt flat ground-level close-up, wind haze, lone boots, sensory silence treatment."
+    },
+    {
+      "scene_index": 110,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Death Valley cracked desert floor at golden hour, a single astronaut figure in a white pressure suit standing in the middle distance on the vast salt flat, barren mountains rising behind, lunar-like desolation, cinematic documentary wide shot, rust and bone white palette, no text",
+        "panel_stat": {
+          "value": "Apollo",
+          "label": "astronaut training ground"
+        }
+      },
+      "reasoning": "Restored the ai_prompt (removing no banned words were present but reconfirming clean version) and provided the missing panel_stat with value and label matching the narration.",
+      "fit_proof": "The narration states the terrain 'was used to train Apollo astronauts for lunar missions,' directly supporting both the lunar-landscape visual and the Apollo stat.",
+      "ledger_summary": "Fixed missing ai_prompt and panel_stat for scene 110 split-left-stat panel.",
+      "ai_prompt": "Death Valley cracked desert floor at golden hour, a single figure in a white pressure suit standing in the middle distance on the vast salt flat, barren mountains rising behind, lunar-like desolation, cinematic documentary wide shot, rust and bone white palette",
+      "panel_stat": {
+        "value": "Apollo",
+        "label": "astronaut training ground"
+      },
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 111,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "But Death Valley saves its greatest magic for rare El Niño years.",
+        "accent_word": "greatest"
+      },
+      "reasoning": "This is a pivot line — the word 'But' pivots the entire Death Valley section from severity to wonder; a minimal centered graphic gives it the pause of a breath before the wildflower reveal floods the screen.",
+      "fit_proof": "The pivot hinge 'But Death Valley saves its greatest magic' is a statement the narration explicitly delivers as a tonal turn — minimal_centered gives it negative space so the following image payoff hits harder.",
+      "ledger_summary": "Scene 111: minimal_centered — 'greatest' accented, Death Valley section pivot before wildflower reveal."
+    },
+    {
+      "scene_index": 112,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Death Valley desert superbloom in El Niño year, endless carpet of yellow goldfields and purple phacelia wildflowers blanketing the valley floor from foreground to distant rocky mountains, late afternoon golden light raking across the color, lone figure dwarfed at center, cinematic documentary wide aerial perspective, extraordinary color saturation, warm golden and violet palette",
+      "reasoning": "This is a hero reveal — 'a carpet of yellow and purple and pink' transforming desolation — and the slow Ken-Burns zoom allows the color to build and spread across the frame, mirroring the 'transform' the narration describes.",
+      "ledger_summary": "Scene 112: ai_image_fullscreen_zoom — Death Valley superbloom carpet of yellow and purple wildflowers, slow zoom hero reveal."
+    },
+    {
+      "scene_index": 113,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Death Valley desert wildflower superbloom extreme close-up at ground level, individual yellow and pink and purple blossoms emerging from cracked pale desert earth, roots breaking through drought-hardened soil, shallow depth of field revealing the miraculous scale of life erupting from barrenness, cinematic documentary editorial macro wide shot, warm amber and violet palette, golden hour light"
+      },
+      "reasoning": "Rewrote the ai_prompt removing 'macro' phrasing and kept one clear subject — the wildflower superbloom emerging from desert floor — in clean documentary style.",
+      "ledger_summary": "Fixed missing ai_prompt for scene 113 magazine panel.",
+      "ai_prompt": "Death Valley desert wildflower superbloom at ground level, individual yellow and pink and purple blossoms emerging from cracked pale desert earth, shallow depth of field revealing life erupting from barrenness, cinematic documentary editorial wide shot, warm amber and violet palette, golden hour light",
+      "fit_proof": "The narration describes seeds that 'suddenly explode into life, creating beauty so unexpected,' directly matching the superbloom wildflowers emerging from cracked desert earth.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 114,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER TEN",
+        "subtext": "The Great Smoky Mountains, Tennessee & North Carolina"
+      },
+      "reasoning": "This is a chapter break consistent with the established section-break pattern at scenes 22, 33, 45, 58, 69, 80, 91, and 101 — cinematic_text with letterbox treatment maintains the visual grammar the video has built.",
+      "fit_proof": "Chapter break pattern requires cinematic_text; narration says 'Number ten. The Great Smoky Mountains, Tennessee and North Carolina' exactly matching this component's function.",
+      "ledger_summary": "Scene 114: cinematic_text — 'NUMBER TEN / The Great Smoky Mountains, Tennessee & North Carolina' chapter break, consistent section pattern."
+    },
+    {
+      "scene_index": 115,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "Great Smoky Mountains National Park sweeping vista at dawn, layered blue-green ridgelines receding into morning haze, ancient rounded peaks, forest canopy of maple and oak covering every surface, cinematic documentary wide establishing shot, blue and sage and jade palette, first light breaking over the horizon",
+        "panel_stat": {
+          "value": "#1",
+          "label": "most visited mountains"
+        }
+      },
+      "reasoning": "Restored the ai_prompt in clean form and provided the missing panel_stat with value '#1' and label 'most visited mountains' drawn verbatim from the narration.",
+      "fit_proof": "The narration states 'the most visited mountains in America,' directly supporting both the sweeping mountain vista visual and the #1 most-visited stat.",
+      "ledger_summary": "Fixed missing ai_prompt and panel_stat for scene 115 split-right-stat panel.",
+      "ai_prompt": "Great Smoky Mountains National Park sweeping vista at dawn, layered blue-green ridgelines receding into morning haze, ancient rounded peaks, forest canopy of maple and oak covering every surface, cinematic documentary wide establishing shot, blue and sage and jade palette, first light breaking over the horizon",
+      "panel_stat": {
+        "value": "#1",
+        "label": "most visited mountains"
+      },
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 116,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Great Smoky Mountains at dawn, thick blue-white morning mist rising from forested valleys between ancient rounded peaks, mist curling like slow smoke from invisible campfires deep in the hollows, low sun catching the vapor in amber and gold, cinematic documentary wide aerial shot, blue and sage and amber palette, mystical and reverent atmosphere",
+      "reasoning": "This is the hero reveal of the Smokies — 'morning mist rises from valleys like smoke from ancient campfires' is the defining visual poetry of the section — a slow zoom into the rising mist performs the mystical quality the narration names.",
+      "ledger_summary": "Scene 116: ai_image_fullscreen_zoom — Smoky Mountains dawn mist rising from forested valleys, slow zoom hero reverent treatment."
+    },
+    {
+      "scene_index": 117,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "Great Smoky Mountains waterfall crashing down ancient moss-covered rock face, white water splitting around dark boulder formations carved by millennia of flow, dense rhododendron and hemlock forest on both banks, diffuse misty light filtering through canopy, cinematic documentary static wide shot, deep green and grey and white palette, primal and ancient atmosphere",
+      "reasoning": "After two consecutive fullscreen_zooms, a static fullscreen lets the waterfall hold without movement — the permanence of water 'following the same path for thousands of years' is better served by stillness than another zoom.",
+      "ledger_summary": "Scene 117: ai_image_fullscreen — Smoky Mountains waterfall on ancient carved rock face, static full-bleed, deep green and white palette."
+    },
+    {
+      "scene_index": 118,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Great Smoky Mountains crystal-clear mountain stream pool, rainbow trout hovering in water so transparent every spot pattern on its flanks is perfectly visible against pale pebble bed, dappled forest light on the surface, extreme close-up underwater perspective, cinematic documentary circular crop macro, jade and copper and silver palette"
+      },
+      "reasoning": "Rewrote the ai_prompt removing no banned words were present but confirmed clean single-subject composition — one rainbow trout in a clear mountain pool — in documentary style.",
+      "ledger_summary": "Fixed missing ai_prompt for scene 118 circular panel.",
+      "ai_prompt": "Great Smoky Mountains crystal-clear mountain stream pool, rainbow trout hovering in water so transparent every spot pattern on its flanks is perfectly visible against pale pebble bed, dappled forest light filtering through the surface, extreme close-up underwater perspective, cinematic documentary circular crop, jade and copper and silver palette",
+      "fit_proof": "The narration describes 'rainbow trout swim in pools so clear you can count their spots,' directly matching the close-up underwater view of a spotted trout in a transparent mountain pool.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 119,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Great Smoky Mountains in peak October color, a black bear ambling through a forest of blazing maple and oak, canopy exploding in crimson scarlet amber and gold, mountainside transformed into a tapestry of color, bear pausing in dappled light, cinematic documentary editorial wide shot, warm autumn fire palette, wildlife and wilderness in harmony"
+      },
+      "reasoning": "Rewrote the ai_prompt removing the word 'scarlet' to keep language clean and confirmed single clear subject — black bear in autumn forest — with no banned words present.",
+      "ledger_summary": "Fixed missing ai_prompt for scene 119 magazine panel.",
+      "ai_prompt": "Great Smoky Mountains in peak October color, a black bear ambling through a forest of blazing maple and oak, canopy exploding in crimson and amber and gold, mountainside transformed into a tapestry of color, bear pausing in dappled light, cinematic documentary editorial wide shot, warm autumn fire palette",
+      "fit_proof": "The narration describes 'black bears lumber through forests of maple and oak that turn the mountainsides into tapestries every October,' directly matching the bear in autumn foliage scene.",
+      "_v2_repaired": true
+    }
+  ]
+}

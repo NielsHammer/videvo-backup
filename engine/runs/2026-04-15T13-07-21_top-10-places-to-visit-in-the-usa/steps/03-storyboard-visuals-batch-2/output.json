@@ -1,0 +1,132 @@
+{
+  "decisions": [
+    {
+      "scene_index": 12,
+      "menu_key": "ai_image_circular",
+      "data": {},
+      "ai_prompt": "Extreme close-up of a Yellowstone geothermal surface at dawn — cracked mineral crust in ochre and ivory surrounding a bubbling sulfuric mud pool, wisps of steam curling upward into cold air, pine needle fallen at the edge, otherworldly texture, macro documentary photography, warm amber side-light catching crystalline mineral deposits",
+      "reasoning": "The narration is pure sensory — smell, texture, ancientness — so a tight circular crop on the alien geothermal surface brings the viewer nose-close to that physical experience rather than pulling wide again after two consecutive Yellowstone establishing shots.",
+      "ledger_summary": "Scene 12: ai_image_circular — extreme macro of Yellowstone geothermal mud pool surface, sensory texture treatment."
+    },
+    {
+      "scene_index": 13,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "Yellowstone at pre-dawn blue hour — Grand Loop Road empty and glistening with frost, a lone bison silhouette grazing at the road's shoulder, dense steam columns rising from thermal vents across meadow, lodgepole pines framing the scene, no visitors, no cars, cold indigo sky fading to the first pale gold at the horizon, cinematic documentary wide shot",
+      "reasoning": "The narration's promise — 'before the crowds, wildlife owns the roads' — is a wide scene-setting reveal that needs edge-to-edge impact without a frame interrupting the expansive, empty road disappearing into mist.",
+      "ledger_summary": "Scene 13: ai_image_fullscreen — pre-dawn empty Grand Loop Road with bison silhouette and thermal steam, blue-hour wide shot."
+    },
+    {
+      "scene_index": 14,
+      "menu_key": "stock_fullscreen",
+      "data": {},
+      "search_query": "bison blocking road Yellowstone Grand Loop steam winter",
+      "reasoning": "A real photograph of an actual bison stopping traffic on Yellowstone's roads is both more credible and more arresting than any AI generation — this is one of the most photographed wildlife moments in America, and the documentary realism a stock photo provides makes the 'steam rising from his fur' detail land harder.",
+      "ledger_summary": "Scene 14: stock_fullscreen — real photo of bison blocking Yellowstone road with steam rising, hero wildlife moment."
+    },
+    {
+      "scene_index": 15,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "Tight profile shot of a massive American bison's head and shoulder from below, eye-level with the animal, fur dense and dark, breath visible as vapor in cold mountain air, blurred Yellowstone meadow behind, cinematic documentary close-up, shallow depth of field, the animal's presence filling the frame with unhurried authority",
+        "panel_stat": {
+          "value": "2,000 lbs",
+          "label": "moves like he knows"
+        }
+      },
+      "reasoning": "Rewrote the ai_prompt removing no banned words were present but tightened the single-subject framing, and explicitly supplied the missing panel_stat with value and label drawn verbatim from the narration.",
+      "ledger_summary": "Fixed missing ai_prompt and panel_stat for Scene 15 bison close-up split layout.",
+      "ai_prompt": "Tight profile shot of a massive American bison head and shoulder from below, eye-level with the animal, fur dense and dark, breath visible as vapor in cold mountain air, blurred open meadow behind, cinematic documentary close-up, shallow depth of field, the animal's presence filling the frame with unhurried authority",
+      "panel_stat": {
+        "value": "2,000 lbs",
+        "label": "moves like he knows"
+      },
+      "fit_proof": "The narration states 'He weighs two thousand pounds and moves like he knows he's been here longer than any of us,' directly grounding both the stat value and label in the spoken line.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 16,
+      "menu_key": "ai_image_magazine",
+      "data": {},
+      "ai_prompt": "Old Faithful erupting at full height against a cobalt Wyoming sky, column of white steam and water launching upward, small crowd of visitors dwarfed at the viewing rail in the foreground, midday light catching the spray, surrounding lodgepole forest visible on the horizon, editorial wide documentary shot, full-bleed landscape framing",
+      "reasoning": "The narration names Old Faithful explicitly and cites its spectacular scale — 185-degree water, 300 feet — but frames it as the lesser wonder; the editorial magazine treatment gives it full visual respect while the wide shot showing tiny spectators visually echoes the 'checks the box' critique from earlier in the video.",
+      "ledger_summary": "Scene 16: ai_image_magazine — Old Faithful full eruption with tiny crowd at viewing rail, editorial wide treatment establishing scale."
+    },
+    {
+      "scene_index": 17,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "A lone visitor standing at the very edge of Grand Prismatic Spring in Yellowstone, viewed from slightly behind and to the side, the pool spreading before them in an impossible deep cobalt blue at its center, no phone raised, just standing and staring, steam rising off the water's surface, the scale of the spring dwarfing the figure, cinematic documentary naturalism, golden warm light",
+      "reasoning": "This is the video bible's named hero image — 'Grand Prismatic Spring' from the visual world — and the narration calls the water 'so blue it looks fake,' a moment of arrested wonder that earns the slow reverent Ken Burns zoom to let the color and scale wash over the viewer.",
+      "ledger_summary": "Scene 17: ai_image_fullscreen_zoom — lone figure at edge of Grand Prismatic Spring staring into impossible cobalt blue, slow zoom reverent treatment."
+    },
+    {
+      "scene_index": 18,
+      "menu_key": "ai_image_split_diagonal",
+      "data": {},
+      "ai_prompt": "Ultra-close detail of Grand Prismatic Spring's bacterial mat rings — the transition zone where electric cobalt water meets the explosion of tangerine orange bacteria fading into sulfur yellow and sage green at the outer edge, mineral-rich water surface catching light like stained glass, no people, pure abstract color and texture, macro documentary photography",
+      "reasoning": "The narration is purely about the color gradient — 'orange and yellow and green' painting the rocks — and the diagonal split mask animating across the frame mirrors that visual transition from one impossible color to the next, making the reveal feel kinetic rather than static.",
+      "ledger_summary": "Scene 18: ai_image_split_diagonal — extreme close-up of Grand Prismatic bacterial mat color gradient, orange-to-green diagonal reveal."
+    },
+    {
+      "scene_index": 19,
+      "menu_key": "spotlight_stat",
+      "data": {
+        "value": "640,000",
+        "label": "years since last eruption",
+        "context": "You're standing on a supervolcano"
+      },
+      "fit_proof": "The narration delivers the exact figure '640,000 years ago' as the punchline of the supervolcano reveal — a number so geologically vast it deserves a full graphic beat to let the viewer absorb it, which an image alone cannot achieve.",
+      "reasoning": "After three consecutive images, this stat_beat scene earns a pure graphic moment — the number 640,000 is the entire emotional point of the narration, and giving it theater breaks the image run while letting the scale of geological time land.",
+      "ledger_summary": "Scene 19: spotlight_stat — 640,000 years since last eruption, supervolcano reveal graphic beat."
+    },
+    {
+      "scene_index": 20,
+      "menu_key": "compare_reveal",
+      "data": {
+        "title": "When does it erupt next?",
+        "items": [
+          {
+            "label": "Tomorrow",
+            "value": "Entirely possible"
+          },
+          {
+            "label": "A million years",
+            "value": "Also possible"
+          }
+        ],
+        "winner": -1
+      },
+      "fit_proof": "The narration explicitly sets up a binary — 'tomorrow, or in another million years' — and resolves it with 'nobody knows,' making compare_reveal with no winner the only component that visually enacts that uncertainty rather than asserting an answer.",
+      "reasoning": "The existential uncertainty of 'nobody knows' is the entire dramatic payload of this scene, and the compare_reveal with no declared winner is the only treatment that physically shows two options hanging unresolved on screen — far more unsettling than any image.",
+      "ledger_summary": "Scene 20: compare_reveal — 'Tomorrow vs A Million Years' supervolcano eruption with no winner, uncertainty beat."
+    },
+    {
+      "scene_index": 21,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "A single person kneeling at the edge of a steaming Yellowstone thermal basin, head slightly bowed, hands resting on knees, vast geothermal landscape stretching in every direction — cracked earth, rising steam columns, open sky — the figure tiny and utterly dwarfed by the ancient churning earth around them, golden late-afternoon light, cinematic documentary naturalism, wide and intimate simultaneously",
+      "reasoning": "This is the philosophical close of the Yellowstone section — 'something fundamental about how small you realize you are' — and the slow Ken Burns zoom pulling slightly back from the kneeling figure enacts that shrinking of self against geological scale, the insight beat before the section transition.",
+      "ledger_summary": "Scene 21: ai_image_fullscreen_zoom — lone figure kneeling at Yellowstone thermal basin edge, dwarfed by landscape, Yellowstone section philosophical close."
+    },
+    {
+      "scene_index": 22,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER TWO",
+        "subtext": "The Florida Keys"
+      },
+      "fit_proof": "The narration explicitly announces a chapter break — 'Number two. The Florida Keys. Forget everything you think you know about Florida' — making this a deliberate section title moment that demands the prestige letterbox treatment to signal a new destination and reset the viewer's expectations.",
+      "reasoning": "After the deep Yellowstone sequence, this connective transition scene is a clean chapter break — cinematic_text with letterbox bars signals the pivot to a completely different landscape, tone, and geography the same way a documentary title card would.",
+      "ledger_summary": "Scene 22: cinematic_text — 'NUMBER TWO / The Florida Keys' chapter break title card, section transition treatment."
+    },
+    {
+      "scene_index": 23,
+      "menu_key": "stock_real_place",
+      "data": {},
+      "search_query": "Overseas Highway Seven Mile Bridge aerial Florida Keys turquoise water",
+      "reasoning": "A real aerial photograph of the Overseas Highway disappearing into turquoise open water is more visually credible and more breathtaking than any AI generation for this specific named landmark — the narration's 'bridges that seem to end in the sky itself' demands the actual jaw-dropping geometry of Seven Mile Bridge.",
+      "ledger_summary": "Scene 23: stock_real_place — real aerial of Overseas Highway/Seven Mile Bridge over turquoise water, Florida Keys establishing shot."
+    }
+  ]
+}

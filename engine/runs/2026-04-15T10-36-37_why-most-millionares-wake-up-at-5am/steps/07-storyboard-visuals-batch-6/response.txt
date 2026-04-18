@@ -1,0 +1,148 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 60,
+      "menu_key": "percent_fill",
+      "data": {
+        "percentage": 400,
+        "label": "Return on investment",
+        "context": "Six months of 5 AM crypto research",
+        "style": "bar"
+      },
+      "fit_proof": "The narration lands on a specific, dramatic percentage — 'four hundred percent' — and percent_fill makes that number physically felt as a bar that overflows expectation, which an image cannot do.",
+      "reasoning": "The '400 percent return' is the entire emotional payload of this scene; letting the bar fill past expectation visualizes the payoff of Lisa's pre-dawn discipline better than any atmospheric image.",
+      "ledger_summary": "Scene 60: percent_fill — 400% crypto return, bar style, Lisa's six-month stat beat."
+    },
+    {
+      "scene_index": 61,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Woman in her early thirties sits alone at a kitchen table before dawn, amber lamp the only light, hands wrapped around a ceramic mug, eyes cast down at a spread of handwritten notes and printed pages — not a phone, not a screen — the posture of someone deep in quiet self-education; warm amber versus cool dark window behind her, slow documentary intimacy"
+      },
+      "reasoning": "This is the emotional rebuttal to luck — we need to see the dozens of early morning hours of actual learning that preceded the outcome; a slow Ken-Burns zoom on Lisa studying holds that truth with the weight it deserves.",
+      "ledger_summary": "Scene 61: ai_image_fullscreen_zoom — Lisa studying pre-dawn, warm amber, handwritten notes, 'not luck' visual beat."
+    },
+    {
+      "scene_index": 62,
+      "menu_key": "before_after",
+      "data": {
+        "before": "Corporate Job",
+        "after": "Her Own Consultancy",
+        "label": "confidence became the catalyst"
+      },
+      "fit_proof": "The narration explicitly names two states — 'quit her job' and 'start her own marketing consultancy' — making this a textbook before/after transformation that a single image cannot compress into a clean cognitive beat.",
+      "reasoning": "A quick transition scene needs a tight visual verdict; before_after delivers the pivot in two words rather than requiring the viewer to decode an atmospheric image during a 5-second window.",
+      "ledger_summary": "Scene 62: before_after — 'Corporate Job' → 'Her Own Consultancy,' Lisa's career pivot transition."
+    },
+    {
+      "scene_index": 63,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "Woman in her mid-thirties sits relaxed at a home office desk, morning light filling the room from a large window, open notebook, coffee cup, calm unhurried posture — the visible ease of someone working on her own terms; warm natural light, shallow depth of field, documentary warmth",
+        "panel_stat": {
+          "value": "2× salary",
+          "label": "Half the stress"
+        }
+      },
+      "reasoning": "The narration delivers two simultaneous facts — more revenue than her old salary and half the stress — pairing an image of Lisa's calm work environment with the split stat panel communicates both the financial and emotional outcome simultaneously.",
+      "ledger_summary": "Scene 63: ai_image_split_right_stat — Lisa calm at home desk, '2× salary / Half the stress,' late 2026 reveal."
+    },
+    {
+      "scene_index": 64,
+      "menu_key": "elegant_accent",
+      "data": {
+        "text": "NUMBER FOUR\nThe Protection Protocol",
+        "kicker": "SECTION FOUR"
+      },
+      "fit_proof": "This is a chapter-break beat identical in narrative function to scenes 8, 22, and 41 — the elegant_accent pattern is the established grammar for section titles in this video.",
+      "reasoning": "Consistency with the section-break visual grammar (scenes 8, 22, 41) is deliberate — the viewer has learned to read elegant_accent as a chapter signal, and breaking that pattern here would create confusion rather than variety.",
+      "ledger_summary": "Scene 64: elegant_accent — 'NUMBER FOUR / The Protection Protocol,' chapter break consistent with prior section titles."
+    },
+    {
+      "scene_index": 65,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Wide editorial shot of a pre-dawn domestic scene — a purposefully arranged desk with a physical notebook, a mechanical watch laid face-up, and a lamp casting tight amber warmth; the surrounding room is dark and still, deliberately sealed from the outside world; the composition suggests ritual, not routine — everything in its place before the day begins"
+      },
+      "reasoning": "The narration introduces the idea of 'systems that border on obsession' — a wide editorial frame of a meticulously arranged pre-dawn workspace visualizes that obsessive intentionality before Tim Rodriguez is introduced by name.",
+      "ledger_summary": "Scene 65: ai_image_magazine — wide editorial pre-dawn desk with notebook and watch, 'systems that border on obsession' visual setup."
+    },
+    {
+      "scene_index": 66,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Interior of a modern, well-lit fitness center before opening hours — rows of equipment, clean floors, no clients yet, a single figure visible in the background checking a clipboard; the lights are on but the world outside the windows is still dark; the atmosphere is ownership, not hustle — calm authority before the day begins",
+        "panel_stat": {
+          "value": "$8M+",
+          "label": "Chain of Fitness Centers"
+        }
+      },
+      "reasoning": "Tim Rodriguez's net worth and business scale are introduced simultaneously — the fitness center image grounds us in his world while the stat panel delivers the '$8 million' figure from the narration without requiring text in the image.",
+      "ledger_summary": "Scene 66: ai_image_split_left_stat — fitness center interior pre-dawn, '$8M+ / Chain of Fitness Centers,' Tim Rodriguez introduction."
+    },
+    {
+      "scene_index": 67,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "Close-up of a man's weathered hands, early fifties, setting a simple analog wristwatch at a kitchen counter — pre-dawn darkness around him, a single lamp source, the deliberate gesture of someone who has performed this ritual ten thousand times; no devices, no screens, just hands and a watch face reading just before five o'clock"
+      },
+      "reasoning": "The narration establishes Tim's twelve-year discipline — a close, framed portrait of hands setting a watch captures the accumulated weight of that habit far more intimately than any wide shot or graphic.",
+      "ledger_summary": "Scene 67: ai_image_framed — close-up hands setting analog watch pre-dawn, twelve-year habit intimacy beat."
+    },
+    {
+      "scene_index": 68,
+      "menu_key": "phone_screen",
+      "data": {
+        "app": "generic",
+        "title": "Airplane Mode",
+        "notification": "Until 7:00 AM — No Exceptions",
+        "stats": [
+          "Status: AIRPLANE MODE ON",
+          "Active until: 7:00 AM",
+          "Calls: Blocked",
+          "Notifications: Blocked"
+        ]
+      },
+      "fit_proof": "The narration names a specific phone behavior — airplane mode until 7 AM — and phone_screen renders that exact UI state cleanly, making the rule legible and visceral in a way no atmospheric image could match.",
+      "reasoning": "Tim's first rule is a specific, visual phone action — showing the airplane mode UI active makes the viewer feel the discipline of that rule as if their own phone were being silenced.",
+      "ledger_summary": "Scene 68: phone_screen — airplane mode UI active until 7 AM, Tim's first protection rule visualized."
+    },
+    {
+      "scene_index": 69,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "No exceptions. Not for family emergencies, not for business crises, not for anything.",
+        "accent_word": "anything"
+      },
+      "fit_proof": "The narration is a single escalating sentence — verbatim and absolute — that works best as stark text treatment; minimal_centered puts the emphasis on 'anything' and lets the absoluteness of the rule land in silence.",
+      "reasoning": "After the phone_screen graphic, cutting to stark white text that ends on 'anything' creates a deliberate tonal shock — the rule's severity lands harder as text than as another image.",
+      "ledger_summary": "Scene 69: minimal_centered — 'No exceptions...not for anything,' accent on 'anything,' Tim's absolute rule stated."
+    },
+    {
+      "scene_index": 70,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Extreme close-up of a laptop sitting closed on a wooden desk in a pre-dawn kitchen — the screen dark, shut, untouched — amber lamp light falling across it from the side, a coffee mug beside it in soft focus; the image reads as deliberate absence, a thing that could be opened but isn't; documentary stillness, no motion implied"
+      },
+      "reasoning": "After two text-heavy scenes, returning to a rich atmospheric image of a deliberately closed, dark laptop gives the viewer's eye a rest while visually embodying 'email doesn't get opened until nine AM' without showing text.",
+      "ledger_summary": "Scene 70: ai_image_fullscreen — closed dark laptop on pre-dawn desk, amber lamp, email rule visualized as deliberate absence."
+    },
+    {
+      "scene_index": 71,
+      "menu_key": "three_points",
+      "data": {
+        "title": "Everyone in Tim's world knows the rules",
+        "points": [
+          "His team knows this",
+          "His family knows this",
+          "His lawyers know this"
+        ]
+      },
+      "fit_proof": "The narration delivers exactly three named groups in a parallel list — three_points renders that grammatical structure as a visual rhythm, making the social reach of the rule feel documented and total.",
+      "reasoning": "The narration's deliberate three-part list ('team… family… lawyers') is the rhetorical point — three_points honors that structure and makes the widening circle of accountability land as a visual beat rather than passing as voiceover.",
+      "ledger_summary": "Scene 71: three_points — 'His team / His family / His lawyers,' Tim's protection protocol social reach visualized."
+    }
+  ]
+}
+```

@@ -1,0 +1,61 @@
+```json
+{
+  "recommendations": [
+    {
+      "scene": 46,
+      "narration_excerpt": "nineteen ten, one hundred fifty glaciers. Today, twenty-six remain",
+      "current_pick": "before_after",
+      "proposed_component_name": "depletion_timeline",
+      "one_line_description": "A horizontal timeline with icon-dots representing a resource shrinking across labeled year markers, final count highlighted in alarming contrast",
+      "why_this_fits_better": "before_after shows only two states, but the glacier story is a continuous multi-decade collapse that needs a temporal quantity trail, not a binary flip",
+      "schema_sketch": "{ label: string, unit: string, data_points: [{ year: number, count: number }], projection: { year: number, count: number }, accent_color: string }"
+    },
+    {
+      "scene": 24,
+      "narration_excerpt": "one hundred thirteen miles of road connecting forty-two islands",
+      "current_pick": "ai_image_split_left_stat",
+      "proposed_component_name": "route_chain_map",
+      "one_line_description": "A stylized linear map of a road or route threading through labeled waypoints (islands, bridges, towns) with distance markers between each node",
+      "why_this_fits_better": "The Overseas Highway story is fundamentally about geographic continuity and scale across dozens of distinct stops — a stat panel loses the spatial chain that makes this route viscerally impressive",
+      "schema_sketch": "{ route_name: string, total_distance_miles: number, nodes: [{ name: string, type: 'island'|'bridge'|'city', distance_from_prev: number }], orientation: 'horizontal'|'vertical' }"
+    },
+    {
+      "scene": 70,
+      "narration_excerpt": "exploded with the force of four thousand atomic bombs",
+      "current_pick": "spotlight_stat",
+      "proposed_component_name": "force_scale_comparator",
+      "one_line_description": "A radial or bar-based visual that anchors one catastrophic event against a universally understood reference unit, with animated magnitude rings expanding outward",
+      "why_this_fits_better": "A spotlight_stat just renders the number as text; the emotional punch of 4,000 atomic bombs demands a spatial magnitude visualization that lets viewers feel the scale difference viscerally",
+      "schema_sketch": "{ event_label: string, event_value: number, reference_unit_label: string, reference_unit_value: number, multiplier: number, animation: 'radial_rings'|'bar_stack', color_scheme: string }"
+    },
+    {
+      "scene": 26,
+      "narration_excerpt": "Key West, closer to Cuba than to mainland Florida",
+      "current_pick": "map_callout",
+      "proposed_component_name": "proximity_distance_map",
+      "one_line_description": "A clean geographic map with two simultaneous distance arcs drawn from a pinned location to two different destinations, labeled with miles, making relative proximity visually undeniable",
+      "why_this_fits_better": "map_callout places a single pin with a label, but the entire rhetorical point is the surprise of a dual-distance comparison — Cuba vs. Miami — which requires two competing arcs rendered simultaneously",
+      "schema_sketch": "{ anchor: { name: string, lat: number, lng: number }, destinations: [{ name: string, lat: number, lng: number, distance_miles: number, arc_color: string }], map_style: 'minimal'|'satellite' }"
+    },
+    {
+      "scene": 115,
+      "narration_excerpt": "most visited mountains in America, eight million visitors every year",
+      "current_pick": "ai_image_split_right_stat",
+      "proposed_component_name": "ranked_attendance_bar",
+      "one_line_description": "A horizontal bar chart ranking the top national parks by annual visitors, with the featured park highlighted and labeled, other bars dimmed for contrast",
+      "why_this_fits_better": "Claiming 'most visited' is an assertion that earns instant credibility when shown as a ranked comparative — a split-stat panel just prints a number with no competitive context to validate the superlative",
+      "schema_sketch": "{ title: string, metric_label: string, entries: [{ name: string, value: number, highlighted: boolean }], value_format: string, sort: 'desc'|'asc' }"
+    },
+    {
+      "scene": 106,
+      "narration_excerpt": "Badwater Basin, two hundred eighty-two feet below sea level",
+      "current_pick": "ai_image_fullscreen_zoom",
+      "proposed_component_name": "elevation_cross_section",
+      "one_line_description": "An animated vertical cross-section diagram showing sea level as a baseline with labeled points above and below it — peaks, valleys, and the viewer's position marked with a depth callout",
+      "why_this_fits_better": "Below-sea-level elevation is one of the hardest geographic facts to feel from a landscape photo; a cross-section that shows Badwater dropping beneath the sea level line while a nearby peak soars above it would make the extremity tangible",
+      "schema_sketch": "{ baseline_label: string, locations: [{ name: string, elevation_ft: number, highlight: boolean }], animation: 'draw_down'|'static', accent_color: string, show_landmark_icons: boolean }"
+    }
+  ],
+  "top_priority_gap": "depletion_timeline"
+}
+```

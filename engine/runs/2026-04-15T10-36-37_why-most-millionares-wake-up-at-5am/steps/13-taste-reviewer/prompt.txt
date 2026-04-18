@@ -1,0 +1,469 @@
+You are a senior creative director doing a taste review on a storyboard someone else just produced. You are looking specifically for the "this doesn't quite fit" problems that slip past a planner who is optimizing for menu variety.
+
+VIDEO IDENTITY: This video answers why the world's most successful wealth-builders treat the pre-dawn hours not as a productivity trick but as an act of reclaiming ownership over their own minds — before the world wakes up and starts spending their attention for them.
+NARRATIVE CENTER: the invisible tax that modern distraction levies on ordinary time, and the quiet insurrection of people who refuse to pay it
+
+FULL STORYBOARD (109 scenes):
+scene 0 [ai_image_fullscreen_zoom]
+narration: "Five twenty-seven AM. A man in a wrinkled t-shirt sits"
+visual: ai_image: "extreme close-up of a digital clock on a dark nightstand reading 5:27 AM, cool blue LED numerals casting the only light in a pitch-black room, faint blurred reflection of a man's face in the clock's s"
+
+scene 1 [ai_image_magazine]
+narration: "at his kitchen table, laptop open, coffee getting cold."
+visual: ai_image: "wide atmospheric shot of a man in a wrinkled t-shirt seated at a small kitchen table before dawn, a laptop open casting pale light on his face, a ceramic mug of coffee beside him going cold, the kitch"
+
+scene 2 [spotlight_statement]
+narration: "He's been awake for twenty-seven minutes. Not because he has to be. Because he chose to be."
+visual: data: {"text":"Not because he has to be. Because he chose to be.","kicker":"5:27 AM"}
+
+scene 3 [ai_image_vintage_film]
+narration: "His name is David Chen, and three years ago he was managing a failing restaurant, sleeping until noon, wondering why nothing ever seemed to work out."
+visual: ai_image: "a tired man in his early thirties standing in a dim failing restaurant kitchen late at night, stainless steel surfaces, sparse customers visible through a service window, his posture slumped and defea"
+
+scene 4 [ai_image_split_left_stat]
+narration: "Today, he owns seventeen properties across three states."
+visual: ai_image: "aerial view of a diverse collection of residential properties — brick townhouses, suburban homes, apartment buildings — spread across different neighborhoods photographed from above at golden hour, wa"
+
+scene 5 [stacked_quote]
+narration: "The difference wasn't talent. Wasn't luck. Wasn't even money. It was those twenty-seven extra minutes."
+visual: data: {"lines":["Not talent.","Not luck.","Not even money.","Twenty-seven extra minutes."],"attribution":"The only difference"}
+
+scene 6 [ai_image_fullscreen]
+narration: "Here's what nobody tells you about early rising. It's not about productivity hacks or morning routines or any of that self-help garbage you see all over social media. It's about something way more bas"
+visual: ai_image: "a crowded social media feed visible on a desk surface beside a scattered pile of self-help books with bright covers, a half-eaten breakfast, an unmade bed in the background, chaotic morning domestic s"
+
+scene 7 [cinematic_text]
+narration: "It's about stealing time from a world that wants to control every second of your day."
+visual: data: {"text":"Stealing time from a world that wants to control every second of your day.","subtext":"This is what early rising is actually about."}
+
+scene 8 [elegant_accent]
+narration: "Number one. The math that changes everything."
+visual: data: {"text":"The Math That Changes Everything.","kicker":"NUMBER ONE"}
+
+scene 9 [phone_screen]
+narration: "Picture the average person's morning. Alarm goes off at seven-thirty. Snooze button."
+visual: data: {"app":"generic","title":"ALARM","notification":"7:30 AM — Snooze","stats":["Snoozed 1 time","Next alarm: 7:39 AM"]}
+
+scene 10 [ai_image_framed]
+narration: "Seven-thirty-nine. Snooze again. Seven-forty-eight. Stumble to the shower, grab coffee,"
+visual: ai_image: "a person's hand reaching from under rumpled bedsheets to silence a phone on a nightstand for the second time, morning light barely starting through curtains, cool blue-grey color temperature, motion b"
+
+scene 11 [ai_image_split_diagonal]
+narration: "check phone, rush out the door by eight-forty-five."
+visual: ai_image: "a person rushing out of an apartment building front door at morning rush hour, coat half-buttoned, coffee cup in one hand, phone in the other, bright harsh overexposed daylight, crowded city sidewalk "
+
+scene 12 [minimal_centered]
+narration: "They've given away their first hour to chaos."
+visual: data: {"text":"They've given away their first hour to chaos.","accent_word":"chaos"}
+
+scene 13 [ai_image_fullscreen_zoom]
+narration: "Now picture someone who wakes at five AM. The world is silent."
+visual: ai_image: "Wide shot of an empty city street before dawn, amber sodium streetlights casting long warm pools on wet pavement, not a single person or car visible, low ground fog drifting at knee height, dark store"
+
+scene 14 [notification_stack]
+narration: "No emails flooding in. No social media notifications. No urgent requests from colleagues or family members who need something right now."
+visual: data: {"notifications":[{"icon":"📧","title":"Email","text":"3 unread from your manager","time":"not yet"},{"icon":"📱","title":"Social Media","text":"47 new notifications waiting","time":"not yet"},{"icon":"💬","title":"Urgent Requests","text":"
+
+scene 15 [spotlight_stat]
+narration: "For exactly two and a half hours, they exist in a bubble where their time belongs to them."
+visual: data: {"value":"2.5","label":"Hours of owned time","context":"before the world wakes up"}
+
+scene 16 [ai_image_polaroid]
+narration: "Sarah Martinez discovered this by accident. She's a software engineer from Austin, and in early 2026, her newborn daughter was waking up every morning at five."
+visual: ai_image: "Intimate polaroid-style memory: a young woman in her late twenties sitting cross-legged on a kitchen floor at five AM, cradling a swaddled newborn against her shoulder, a small lamp on the counter abo"
+
+scene 17 [ai_image_circular]
+narration: "Instead of trying to go back to sleep, Sarah started using those quiet hours to work on a side project."
+visual: ai_image: "Close circular portrait: a young woman's face and hands illuminated by a laptop screen in a very dark kitchen at five AM, her expression focused and quietly determined, the blue-white glow of the scre"
+
+scene 18 [script_typing]
+narration: "A simple app that tracked expenses. Nothing fancy. She built it slowly, line by line, in the stillness before dawn."
+visual: data: {"title":"expense_tracker.js","lines":["// Simple expense tracker — v0.1","function addExpense(amount, category) {","  expenses.push({ amount, category, date: new Date() });","  return calculateTotal(expenses);","}","// built line by line, 
+
+scene 19 [money_counter]
+narration: "Eighteen months later, she sold that app for two point four million dollars."
+visual: data: {"amount":2400000,"label":"app sale price","prefix":"$","duration":2}
+
+scene 20 [ai_image_fullscreen]
+narration: "But here's the part that'll surprise you. Sarah says the money wasn't the real prize."
+visual: ai_image: "A woman in her late twenties sitting very still at a kitchen table in early morning light, looking not at her phone or laptop but out a window at the first grey-blue hint of dawn, a slight expression "
+
+scene 21 [pull_quote]
+narration: "The real prize was discovering she could think clearly for the first time in years."
+visual: data: {"quote":"\"The real prize was discovering I could think clearly for the first time in years.\"","attribution":"Sarah Martinez, software engineer — Austin, TX"}
+
+scene 22 [elegant_accent]
+narration: "Number two. The neuroscience of stolen hours."
+visual: data: {"text":"NUMBER TWO\nThe Neuroscience of Stolen Hours","kicker":"SECTION TWO"}
+
+scene 23 [ai_image_framed]
+narration: "Your brain isn't the same at five AM as it is at nine AM. This isn't motivation talk."
+visual: ai_image: "Extreme close-up of a human brain scan MRI image lit on a light panel in a dark clinical room, the warm amber glow of early morning coming through a narrow window to one side contrasting with the cool"
+
+scene 24 [stock_real_person]
+narration: "This is measurable biology. Dr. Russell Foster runs the Sleep and Circadian Neuroscience Institute at Oxford University."
+visual: stock: "Dr Russell Foster Oxford neuroscientist sleep circadian"
+
+scene 25 [minimal_centered]
+narration: "His research shows something most people never consider."
+visual: data: {"text":"His research shows something most people never consider.","accent_word":"never"}
+
+scene 26 [ai_image_split_left_stat]
+narration: "Your prefrontal cortex, the part of your brain responsible for complex decision-making, operates at peak efficiency in the first ninety minutes after waking."
+visual: ai_image: "extreme close-up of a human brain MRI scan mounted on a clinical light panel, cool blue and white tones, sharp anatomical detail of the frontal lobe region, a single amber desk lamp visible in soft bl"
+
+scene 27 [ai_image_fullscreen_zoom]
+narration: "Most people waste those ninety minutes scrolling through their phones, responding to other people's priorities, letting the day happen to them."
+visual: ai_image: "person lying in rumpled sheets in a dark pre-dawn bedroom, face turned upward, one arm draped over the side of the bed, alarm clock blurred in the background showing an early morning time, cold blue a"
+
+scene 28 [spotlight_statement]
+narration: "Millionaires protect those ninety minutes like their lives depend on it."
+visual: data: {"text":"Millionaires protect those ninety minutes like their lives depend on it.","kicker":"THE PROTECTION PRINCIPLE"}
+
+scene 29 [ai_image_magazine]
+narration: "Marcus Thompson learned this the hard way. He was a real estate agent in Phoenix, struggling to close two deals a month, barely covering his expenses."
+visual: ai_image: "wide establishing shot of a modest real estate office interior at early evening, a single agent's desk cluttered with listing folders and a telephone handset, warm tungsten light pooling over the desk"
+
+scene 30 [ai_image_fullscreen]
+narration: "His mornings started with checking emails, returning missed calls, putting out fires from the previous day."
+visual: ai_image: "close overhead shot of a cluttered home desk in early morning, a telephone handset off the hook, scattered manila folders, a cold half-drunk coffee mug, harsh overexposed morning light cutting through"
+
+scene 31 [cinematic_text]
+narration: "He was always reacting. Never ahead of the game."
+visual: data: {"text":"Always reacting.","subtext":"Never ahead of the game."}
+
+scene 32 [ai_image_circular]
+narration: "Then his mentor gave him one piece of advice that changed everything."
+visual: ai_image: "portrait of an older man in his sixties seated across a diner table, leaning slightly forward, calm and direct gaze into the lens, weathered hands resting flat on the table surface, warm tungsten rest"
+
+scene 33 [handwritten_note]
+narration: "Wake up two hours before you think you need to."
+visual: data: {"text":"Wake up two hours before you think you need to.","signature":"— The advice that changed everything"}
+
+scene 34 [ai_image_framed]
+narration: "Use those hours for the work that matters, not the work that screams loudest."
+visual: ai_image: "close-up of a pair of hands moving deliberately over an open notebook at a kitchen table before dawn, a pen caught mid-stroke on a blank page, warm amber lamp casting a tight circle of light on the no"
+
+scene 35 [ai_image_fullscreen_zoom]
+narration: "Marcus started waking at five AM. Those first two hours became sacred."
+visual: ai_image: "wide shot of a quiet kitchen at five in the morning, a single man seated at a plain wooden table, an amber desk lamp the only warm light source in the frame, a ceramic coffee mug with steam rising, th"
+
+scene 36 [ai_image_fullscreen]
+narration: "No phone calls. No emails. Just prospecting. Cold calling. Building the pipeline that would feed his business for months ahead."
+visual: ai_image: "A man in his early forties sits alone at a bare kitchen table in pre-dawn darkness, a single lamp casting warm amber light, a yellow legal pad in front of him with handwritten names and numbers, a lan"
+
+scene 37 [spotlight_stat]
+narration: "Within six months, he was closing eight deals a month."
+visual: data: {"value":"8","label":"deals closed per month","context":"within six months"}
+
+scene 38 [ai_image_split_right_stat]
+narration: "Within two years, he'd built a team of twelve agents working under him."
+visual: ai_image: "A confident man in his mid-forties stands at the head of a conference table in a real estate office, twelve men and women seated around him in casual professional attire, warm overhead light casting a"
+
+scene 39 [compare_reveal]
+narration: "The difference wasn't that he worked more hours. The difference was that he worked the right hours,"
+visual: data: {"title":"The Real Difference","items":[{"label":"More Hours","value":"Working longer than everyone else"},{"label":"Right Hours","value":"Working when your mind is sharpest"}],"winner":1}
+
+scene 40 [ai_image_fullscreen_zoom]
+narration: "when his mind was sharp and the world wasn't demanding his attention."
+visual: ai_image: "Extreme close-up of a man's face in profile, lit only by the warm glow of a desk lamp in a dark room, eyes focused downward on work just out of frame, expression calm and alert — the quiet intensity o"
+
+scene 41 [elegant_accent]
+narration: "Number three. The compound effect of ownership."
+visual: data: {"text":"NUMBER THREE\nThe Compound Effect of Ownership","kicker":"SECTION"}
+
+scene 42 [minimal_centered]
+narration: "Here's what really happens when you wake up at five AM consistently."
+visual: data: {"text":"Here's what really happens when you wake up at five AM consistently.","accent_word":"really"}
+
+scene 43 [spotlight_statement]
+narration: "You start to feel like you own your life instead of renting it."
+visual: data: {"text":"You start to feel like you own your life instead of renting it.","kicker":"THE COMPOUND EFFECT"}
+
+scene 44 [ai_image_magazine]
+narration: "Think about your typical day. You wake up responding to an alarm. Check messages from people who need things."
+visual: ai_image: "Wide editorial shot of a harried person at a kitchen counter in overexposed morning daylight, coat half on, bag spilling, one hand reaching for keys, the other scrolling — the cold blue-white chaos of"
+
+scene 45 [bullet_list]
+narration: "Rush to meetings scheduled by others. Eat lunch when your calendar allows it."
+visual: data: {"title":"Your Day, Decided by Others","items":["Rush to meetings scheduled by others","Eat lunch when your calendar allows","React to priorities that aren't yours"],"icon":"→"}
+
+scene 46 [ai_image_framed]
+narration: "Drive home in traffic you can't control. Collapse on the couch, too tired to do anything meaningful."
+visual: ai_image: "A person slumped on a dark living room couch at dusk, shoes still on, one arm over their face, the blue flicker of a television casting cold light across an otherwise dim room — the posture of total e"
+
+scene 47 [cinematic_text]
+narration: "Every decision was made for you."
+visual: data: {"text":"Every decision was made for you.","subtext":"The invisible cost of ordinary time."}
+
+scene 48 [ai_image_fullscreen_zoom]
+narration: "But those early morning hours? They're yours. Nobody else is awake to claim them."
+visual: ai_image: "Wide shot looking up at a single lit window in a dark residential building, pre-dawn, city street below empty and silent, amber warm glow spilling from one room against a black sky, all surrounding wi"
+
+scene 49 [minimal_centered]
+narration: "Nobody else can schedule a meeting at five-fifteen AM."
+visual: data: {"text":"Nobody can schedule a meeting at 5:15 AM.","accent_word":"Nobody"}
+
+scene 50 [notification_stack]
+narration: "Nobody else can interrupt your thoughts with urgent requests that aren't actually urgent."
+visual: data: {"notifications":[{"icon":"🔴","title":"URGENT: Need this by EOD","text":"Actually due next week.","time":"8:47 AM"},{"icon":"🔴","title":"Quick question — won't take long","text":"Turns into a 40-minute call.","time":"9:12 AM"},{"icon":"🔴
+
+scene 51 [ai_image_magazine]
+narration: "Lisa Park figured this out when she was working as a marketing director at a tech startup in Seattle."
+visual: ai_image: "Wide editorial establishing shot of a Seattle tech office building exterior at dusk, glass and steel facade lit from inside with cool blue-white fluorescent light, overcast Pacific Northwest sky, a lo"
+
+scene 52 [ai_image_split_right_stat]
+narration: "Sixty-hour weeks, constant deadlines, always feeling behind. She loved the work but hated feeling like she had no control over her time."
+visual: ai_image: "Close portrait of a woman in her mid-thirties at a desk covered in stacked folders and deadline calendars, cool fluorescent office light, exhausted but focused expression, one hand pressed to her temp"
+
+scene 53 [ai_image_fullscreen]
+narration: "She started waking at five AM not to work more, but to remember what it felt like to choose how she spent her time."
+visual: ai_image: "Woman in her mid-thirties sitting alone at a kitchen table at five in the morning, warm amber lamp the only light source, hands wrapped around a coffee mug, eyes open and calm — not working, just pres"
+
+scene 54 [handwritten_note]
+narration: "Those first weeks were brutal. Her body fought her. Her mind felt foggy."
+visual: data: {"text":"Those first weeks were brutal. Her body fought her. Her mind felt foggy.","signature":"Week one. Week two."}
+
+scene 55 [cinematic_text]
+narration: "But something shifted around week three."
+visual: data: {"text":"But something shifted around week three.","subtext":""}
+
+scene 56 [ai_image_framed]
+narration: "She started using those early hours to learn skills her job would never teach her."
+visual: ai_image: "Close overhead shot of a kitchen table surface at dawn, an open spiral notebook filled with handwritten notes and diagrams, a highlighted finance textbook open beside it, warm amber lamp light catchin"
+
+scene 57 [checkmark_build]
+narration: "Financial planning. Investment strategy. How to spot good business opportunities."
+visual: data: {"title":"Skills She Taught Herself","items":["Financial planning","Investment strategy","How to spot good business opportunities"]}
+
+scene 58 [ai_image_circular]
+narration: "If you're watching this because you want to understand how successful people think, make sure you're subscribed."
+visual: ai_image: "Portrait of a person's hands holding a phone showing a subscribe button, warm amber background, shallow depth of field, intimate and direct, the gesture feels deliberate and calm, documentary photogra"
+
+scene 59 [stacked_quote]
+narration: "These patterns repeat across every industry, and you won't want to miss what we uncover next."
+visual: data: {"lines":["These patterns repeat","across every industry.","You won't want to miss","what we uncover next."],"attribution":""}
+
+scene 60 [percent_fill]
+narration: "Six months into her five AM routine, Lisa's side research into cryptocurrency led to an investment that returned four hundred percent."
+visual: data: {"percentage":400,"label":"Return on investment","context":"Six months of 5 AM crypto research","style":"bar"}
+
+scene 61 [ai_image_fullscreen_zoom]
+narration: "Not because she was lucky, but because she'd spent dozens of early morning hours learning how to spot good projects."
+visual: ai_image: "A woman in her early thirties sits alone at a kitchen table before dawn, amber lamp the only light source, hands wrapped around a ceramic mug, eyes cast downward in quiet concentration, a wooden table"
+
+scene 62 [before_after]
+narration: "That investment gave her the confidence to quit her job and start her own marketing consultancy."
+visual: data: {"before":"Corporate Job","after":"Her Own Consultancy","label":"confidence became the catalyst"}
+
+scene 63 [ai_image_split_right_stat]
+narration: "By late 2026, her consultancy was generating more revenue than her old salary, with half the stress."
+visual: ai_image: "A woman in her mid-thirties sits relaxed at a home office desk, warm morning light filling the room from a large window behind her, an open notebook and a ceramic coffee cup on the desk, calm unhurrie"
+
+scene 64 [elegant_accent]
+narration: "Number four. The protection protocol."
+visual: data: {"text":"NUMBER FOUR\nThe Protection Protocol","kicker":"SECTION FOUR"}
+
+scene 65 [ai_image_magazine]
+narration: "The most successful early risers don't just wake up early. They protect those hours with systems that border on obsession."
+visual: ai_image: "Wide editorial shot of a pre-dawn workspace — a purposefully arranged wooden desk holding a physical notebook splayed open, a mechanical wristwatch laid face-up, and a narrow-beam amber lamp casting t"
+
+scene 66 [ai_image_split_left_stat]
+narration: "Tim Rodriguez owns a chain of fitness centers across California. Worth north of eight million dollars."
+visual: ai_image: "Interior of a modern fitness center before opening hours — long rows of equipment receding into the background, polished floors, no clients present, a single figure in the far background holding a cli"
+
+scene 67 [ai_image_framed]
+narration: "He's been waking at five AM for twelve years, and he has rules that sound almost military."
+visual: ai_image: "Extreme close-up of a man's weathered hands, early fifties, setting a simple analog wristwatch on a bare kitchen counter — pre-dawn darkness surrounds the frame, a single lamp source rakes warm amber "
+
+scene 68 [phone_screen]
+narration: "Phone stays in airplane mode until seven AM."
+visual: data: {"app":"generic","title":"Airplane Mode","notification":"Until 7:00 AM — No Exceptions","stats":["Status: AIRPLANE MODE ON","Active until: 7:00 AM","Calls: Blocked","Notifications: Blocked"]}
+
+scene 69 [minimal_centered]
+narration: "No exceptions. Not for family emergencies, not for business crises, not for anything."
+visual: data: {"text":"No exceptions. Not for family emergencies, not for business crises, not for anything.","accent_word":"anything"}
+
+scene 70 [ai_image_fullscreen]
+narration: "Email doesn't get opened until nine AM."
+visual: ai_image: "Extreme close-up of a closed clamshell portable device sitting untouched on a wooden desk in a pre-dawn kitchen — the lid shut tight, amber lamp light falling across its surface from one side, a ceram"
+
+scene 71 [three_points]
+narration: "His team knows this. His family knows this. His lawyers know this."
+visual: data: {"title":"Everyone in Tim's world knows the rules","points":["His team knows this","His family knows this","His lawyers know this"]}
+
+scene 72 [cinematic_text]
+narration: "The first two hours of every day belong to strategic thinking."
+visual: data: {"text":"The first two hours of every day belong to strategic thinking.","subtext":"Before the world makes its first demand"}
+
+scene 73 [ai_image_framed]
+narration: "Reading industry reports. Looking at expansion opportunities."
+visual: ai_image: "Close-up overhead view of a large wooden desk at pre-dawn, amber lamp casting a warm circle of light onto dense printed industry reports spread open, a single hand turning a page with deliberate focus"
+
+scene 74 [ai_image_fullscreen_zoom]
+narration: "Planning moves that his competitors won't see coming because they're too busy responding to emails."
+visual: ai_image: "Extreme close-up of a man's hand moving a single chess piece forward on a wooden board in a darkened room, pre-dawn amber lamp the only light source, the rest of the board receding into soft shadow, s"
+
+scene 75 [minimal_centered]
+narration: "This isn't about being antisocial or ignoring responsibilities."
+visual: data: {"text":"This isn't about being antisocial or ignoring responsibilities.","accent_word":"antisocial"}
+
+scene 76 [spotlight_statement]
+narration: "This is about recognizing that if you don't protect your highest-value thinking time, nobody else will."
+visual: data: {"text":"If you don't protect your highest-value thinking time, nobody else will.","kicker":"THE PROTECTION PRINCIPLE"}
+
+scene 77 [ai_image_polaroid]
+narration: "Rachel Kim learned this lesson too late. She built a successful e-commerce business selling handmade jewelry,"
+visual: ai_image: "Memory-style candid portrait of a young woman at a worn craft table surrounded by handmade jewelry in progress — delicate wire forms, small gemstones, and pliers arranged around her hands — warm kitch"
+
+scene 78 [notification_stack]
+narration: "but as it grew, her mornings became a parade of customer service issues, supplier problems, and employee questions."
+visual: data: {"notifications":[{"icon":"😤","title":"Customer Service","text":"Order #4471 still not delivered","time":"5:03 AM"},{"icon":"📦","title":"Supplier Problem","text":"Shipment delayed — need answer now","time":"5:11 AM"},{"icon":"👤","title":
+
+scene 79 [ai_image_fullscreen]
+narration: "She was waking at five AM, but she was still letting everyone else set her agenda."
+visual: ai_image: "Wide candid shot of a woman sitting at a kitchen table at five AM, ambient amber lamp casting warm light, but her posture is reactive — her body turned slightly toward the doorway, hands moving restle"
+
+scene 80 [ai_image_split_left_stat]
+narration: "Her business plateaued at around two hundred thousand dollars a year. Not because there wasn't more opportunity,"
+visual: ai_image: "Candid wide shot of a handmade jewelry display at an outdoor market stall — delicate necklaces and earrings arranged neatly on a cloth-covered table, clearly well-crafted, customers visible browsing i"
+
+scene 81 [ai_image_framed]
+narration: "but because she never had uninterrupted time to think about where to find it."
+visual: ai_image: "Overhead close-up of a woman's hands resting flat and still on a bare wooden desk surface at pre-dawn, the desk entirely clear around them, no open work, just motionless hands within a warm amber circ"
+
+scene 82 [stacked_quote]
+narration: "When she finally implemented the protection protocol, rigid boundaries around her first ninety minutes of consciousness, everything"
+visual: data: {"lines":["Rigid boundaries.","First ninety minutes","of consciousness.","Everything changed."],"attribution":"The Protection Protocol — Rachel Kim"}
+
+scene 83 [ai_image_magazine]
+narration: "changed. Those protected hours let her identify a wholesale opportunity she'd been missing."
+visual: ai_image: "Wide editorial candid shot of a woman seated at a pre-dawn kitchen table, amber lamp casting warm light, an open notebook beside her filled with handwritten notes, her pen circling a line item in an o"
+
+scene 84 [before_after]
+narration: "Within eighteen months, her revenue had tripled."
+visual: data: {"before":"Baseline Revenue","after":"3× Revenue","label":"18 months of owned mornings"}
+
+scene 85 [elegant_accent]
+narration: "Number five. The 2026 reality."
+visual: data: {"text":"NUMBER FIVE\nThe 2026 Reality.","kicker":"CHAPTER FIVE"}
+
+scene 86 [ai_image_fullscreen_zoom]
+narration: "Here's why this matters more now than it ever has before."
+visual: ai_image: "Wide shot of a contemporary American city street at dawn, amber streetlights fading as cool morning light rises, a lone figure walking among empty storefronts, mist near the pavement, long shadows, sh"
+
+scene 87 [cinematic_text]
+narration: "We're living through the most distracted era in human history."
+visual: data: {"text":"The most distracted era in human history.","subtext":"And it's getting worse."}
+
+scene 88 [spotlight_stat]
+narration: "The average person checks their phone ninety-six times per day."
+visual: data: {"value":"96×","label":"phone checks per day","context":"The average person, every single day"}
+
+scene 89 [big_number]
+narration: "Gets one hundred and twenty-one emails."
+visual: data: {"value":"121","label":"emails per day","context":"The average inbox, every single day","prefix":"","suffix":""}
+
+scene 90 [notification_stack]
+narration: "Gets interrupted every eleven minutes by some form of digital notification."
+visual: data: {"notifications":[{"icon":"📳","title":"Interrupted","text":"Digital notification — 11 minutes","time":"just now"},{"icon":"📳","title":"Interrupted again","text":"Another alert pulling focus away","time":"11 min ago"},{"icon":"📳","title":
+
+scene 91 [spotlight_statement]
+narration: "Your attention has become the most valuable commodity on earth."
+visual: data: {"text":"Your attention has become the most valuable commodity on earth.","kicker":"THE 2026 REALITY"}
+
+scene 92 [ai_image_magazine]
+narration: "Tech companies spend billions of dollars figuring out how to capture it, monetize it, and keep you scrolling."
+visual: ai_image: "Wide editorial shot of a vast open-plan tech company lobby, rows of monitors glowing cool blue, empty ergonomic chairs, the scale of the space emphasizing industrial-grade infrastructure, late evening"
+
+scene 93 [ai_image_framed]
+narration: "Most people hand over their attention for free the moment they wake up."
+visual: ai_image: "Extreme close-up of a hand reaching toward a smartphone on a bedside table in early morning darkness, cool blue ambient light, rumpled sheets visible, the phone face-up and glowing faintly, the gestur"
+
+scene 94 [phone_screen]
+narration: "They reach for their phone before their feet hit the floor."
+visual: data: {"app":"generic","title":"6:03 AM","notification":"Reach for me before your feet hit the floor.","stats":["Morning. Already."]}
+
+scene 95 [stacked_quote]
+narration: "They start their day consuming other people's thoughts, other people's priorities, other people's carefully crafted content designed to keep them engaged but not necessarily fulfilled."
+visual: data: {"lines":["Other people's thoughts.","Other people's priorities.","Other people's carefully crafted content.","Designed to engage. Not to fulfill."],"attribution":"The first hour of their day — owned by someone else"}
+
+scene 96 [ai_image_magazine]
+narration: "The five AM crowd? They're not participating in that economy."
+visual: ai_image: "wide editorial shot of a quiet pre-dawn kitchen, a lone figure seated at a wooden table under a warm amber lamp, hands wrapped around a ceramic coffee mug, completely still — the window behind them re"
+
+scene 97 [minimal_centered]
+narration: "At least not for the first few hours."
+visual: data: {"text":"At least not for the first few hours.","accent_word":"first"}
+
+scene 98 [compare_reveal]
+narration: "They're using their peak mental energy to build something instead of consuming something."
+visual: data: {"title":"What Are You Doing With Peak Mental Energy?","items":[{"label":"Consuming","value":"Scrolling, reacting, absorbing content"},{"label":"Building","value":"Creating value with focused thinking"}],"winner":1}
+
+scene 99 [ai_image_framed]
+narration: "To create value instead of just absorbing it."
+visual: ai_image: "close-up of weathered hands at a pre-dawn desk, one hand holding a fountain pen over an open notebook, the other resting flat on the wooden surface — a steaming ceramic coffee cup sits nearby, warm am"
+
+scene 100 [cinematic_text]
+narration: "This isn't about judging people who wake up later."
+visual: data: {"text":"This isn't about judging people who wake up later.","subtext":"It's about something more important."}
+
+scene 101 [ai_image_fullscreen]
+narration: "This is about recognizing that in a world designed to fragment your attention,"
+visual: ai_image: "wide overhead view of a modern urban intersection at morning rush hour — dozens of commuters moving in every direction, crossing signals blinking, a sea of faces all angled downward, cold blue-grey ov"
+
+scene 102 [spotlight_statement]
+narration: "protecting consecutive hours of focused thinking has become a competitive advantage."
+visual: data: {"text":"Protecting consecutive hours of focused thinking has become a competitive advantage.","kicker":"THE ATTENTION ECONOMY"}
+
+scene 103 [ai_image_fullscreen_zoom]
+narration: "The millionaires waking up at five AM aren't doing it because they love mornings."
+visual: ai_image: "extreme close-up of a man's face in three-quarter profile, lit only by the warm amber glow of a lamp just out of frame — pre-dawn darkness surrounds him entirely, expression calm and deliberate, eyes "
+
+scene 104 [stacked_quote]
+narration: "They're doing it because they've figured out that owning your first few hours means owning your entire day."
+visual: data: {"lines":["Owning your first few hours","means owning","your entire day."],"attribution":null}
+
+scene 105 [ai_image_magazine]
+narration: "And in 2026, when everyone else is fighting for scraps of attention between notifications,"
+visual: ai_image: "wide editorial shot of a busy open-plan office in morning chaos — overexposed fluorescent light, multiple workers hunched forward in their chairs, ceramic coffee cups clustered on every surface, the v"
+
+scene 106 [ai_image_hero_centered]
+narration: "the people who learned to protect their thinking time will be the ones writing their own rules."
+visual: ai_image: "a single figure seated at a kitchen table in pre-dawn darkness, an amber lamp casting a warm circle of light around them, an open notebook and a ceramic coffee cup in the foreground — through the wind"
+
+scene 107 [cinematic_text]
+narration: "The question isn't whether you're a morning person."
+visual: data: {"text":"The question isn't whether you're a morning person.","subtext":"The question is whether you're ready to take back control of your time."}
+
+scene 108 [undefined]
+narration: "The question is whether you're ready to take back control of your time."
+visual: (nothing specific)
+
+YOUR JOB:
+Read every scene. For each one, honestly ask yourself these three questions:
+
+1. **FORCED COMPONENT** — does the picked component actually fit the narration, or did the planner shoehorn it? Example failure: picking `ai_image_split_right_stat` with `panel_stat: {value: "$4,000", label: "loss filled as debt"}` when the narration doesn't actually mention $4,000 or any "loss filled as debt" concept. The label is invented to justify the component. That's a miss.
+
+2. **GENERIC / STOCK-PHOTO ENERGY** — does the ai_image prompt feel like a random stock photo ("hands writing with a pen", "person at desk", "cup of coffee on wood"), or does it advance the specific narrative of THIS video? Example failure: a scene about trading psychology getting an image of "hands holding a notebook" — that image has nothing to do with trading specifically. Stock-photo energy.
+
+3. **BROKEN VISUAL STORYLINE** — does this image feel like part of the same film as the previous and next images, or does it feel like it was picked in isolation and glued in? Example failure: scene 10 shows a chess board, scene 11 shows hands typing, scene 12 shows a sunrise. Three random unrelated shots = no storyline.
+
+FLAG ANY SCENE that fails any of these questions. Do not flag scenes that are merely "ok" — only flag scenes where a specific problem is visible.
+
+Return a JSON object inside a ```json code block:
+
+{
+  "verdict": "pass | needs_revision",
+  "issues": [
+    {
+      "scene_index": <int>,
+      "problem_type": "forced_component | stock_energy | broken_storyline",
+      "problem": "one sentence describing what's wrong with THIS specific scene",
+      "suggested_fix": "one sentence — either a specific better visual OR 'change menu_key to X because...'"
+    }
+  ],
+  "overall_note": "one sentence overall read of the storyboard's visual coherence and taste"
+}
+
+Be honest. Do not flag scenes that are fine just to pad the list. Do not flatter scenes that are off just because the rest of the storyboard works. Every flagged scene will be re-planned by the same planner who wrote it, and your suggested_fix is the instruction they'll follow.

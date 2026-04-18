@@ -1,0 +1,569 @@
+You are a senior creative director doing a taste review on a storyboard someone else just produced. You are looking specifically for the "this doesn't quite fit" problems that slip past a planner who is optimizing for menu variety.
+
+VIDEO IDENTITY: A video that argues the most iconic places in America are being seen wrong — and that truly experiencing them changes not just where you've been, but who you are.
+NARRATIVE CENTER: the gap between checking a destination off a list and letting a place actually rewrite you
+
+FULL STORYBOARD (134 scenes):
+scene 0 [ai_image_fullscreen_zoom]
+narration: "A man stands alone at the edge of the Grand Canyon at sunrise,"
+visual: ai_image: "A lone male figure standing at the very rim of the Grand Canyon at golden-hour sunrise, seen from behind, small against the immense layered canyon walls glowing in deep amber, rust, and violet light, "
+
+scene 1 [ai_image_fullscreen]
+narration: "watching shadows dance across rock formations that took six million years to carve."
+visual: ai_image: "Extreme wide shot looking down into the Grand Canyon at early sunrise, deep shadows pooling in the canyon floor while upper rock strata are lit in layered bands of orange, red, sienna, and pale violet"
+
+scene 2 [ai_image_circular]
+narration: "He's holding a crumpled boarding pass from JFK Airport."
+visual: ai_image: "Close-up of a man's hand holding a crumpled, slightly weathered boarding pass against warm canyon ambient light, fingers loosely curled, the paper creased and soft from handling, golden light catching"
+
+scene 3 [ai_image_vintage_film]
+narration: "Three days ago, he lived in a studio apartment in Brooklyn and had never seen a mountain."
+visual: ai_image: "A cramped Brooklyn studio apartment interior at late evening, a young man sitting on the edge of a bed surrounded by modest belongings, city streetlight pouring through a small window, urban brick wal"
+
+scene 4 [ai_image_hero_centered]
+narration: "Now he's staring into a chasm so vast it makes him forget his own name."
+visual: ai_image: "A man standing at the Grand Canyon rim seen from slightly below, face tilted downward into the abyss, expression transfixed and overwhelmed, the canyon walls dropping away behind him in layers of burn"
+
+scene 5 [cinematic_text]
+narration: "This is what America does to you. It rewrites everything you thought you knew about scale, about beauty, about what's possible when nature and time decide to collaborate."
+visual: data: {"text":"This is what America does to you.","subtext":"It rewrites everything you thought you knew."}
+
+scene 6 [ai_image_magazine]
+narration: "But here's what nobody tells you about the most spectacular places in this country."
+visual: ai_image: "A busy national park overlook crowded with tourists, dozens of visitors with cameras raised, no one looking directly at the landscape, backs turned toward camera, the famous scenic vista visible beyon"
+
+scene 7 [instagram_post]
+narration: "The ones that end up on every list, in every guidebook, plastered across every Instagram feed."
+visual: data: {"username":"@nationalparks","caption":"Bucket list ✓ Arrived, snapped, checked the box. See you at the next one. #blessed #nationalparks #wanderlust","likes":"84.2K","verified":false}
+
+scene 8 [ai_image_split_diagonal]
+narration: "Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them."
+visual: ai_image: "A tourist at a famous scenic overlook holding a handheld camera up to frame a shot, face obscured behind the device, the spectacular landscape visible in the background soft and ignored, warm natural "
+
+scene 9 [stacked_quote]
+narration: "Today, we're changing that. These aren't just destinations. They're experiences that'll reshape how you see the world. And more importantly, how you see yourself in it."
+visual: data: {"lines":["These aren't just destinations.","They're experiences that'll reshape","how you see the world."],"attribution":"— and how you see yourself in it"}
+
+scene 10 [stock_real_place]
+narration: "Number one. Yellowstone National Park, Wyoming. Picture terrain so alien it feels like stepping onto another planet."
+visual: stock: "Yellowstone National Park Grand Prismatic Spring aerial view"
+
+scene 11 [ai_image_fullscreen_zoom]
+narration: "Steam rises from the earth in perfect columns, reaching toward a sky so blue it hurts your eyes."
+visual: ai_image: "Yellowstone thermal basin at early morning, multiple geysers and hot springs releasing tall columns of white steam rising straight up into a deeply saturated cobalt blue sky, the ground a palette of r"
+
+scene 12 [ai_image_circular]
+narration: "The smell hits you first—sulfur and pine and something ancient you can't quite name."
+visual: ai_image: "Extreme close-up of a Yellowstone geothermal surface at dawn — cracked mineral crust in ochre and ivory surrounding a bubbling sulfuric mud pool, wisps of steam curling upward into cold air, pine need"
+
+scene 13 [ai_image_fullscreen]
+narration: "This is Yellowstone in early morning, when the crowds haven't arrived yet and the wildlife owns the roads."
+visual: ai_image: "Yellowstone at pre-dawn blue hour — Grand Loop Road empty and glistening with frost, a lone bison silhouette grazing at the road's shoulder, dense steam columns rising from thermal vents across meadow"
+
+scene 14 [stock_fullscreen]
+narration: "A massive bison blocks traffic on Grand Loop Road, steam rising from his fur in the cold mountain air."
+visual: stock: "bison blocking road Yellowstone Grand Loop steam winter"
+
+scene 15 [ai_image_split_right_stat]
+narration: "He weighs two thousand pounds and moves like he knows he's been here longer than any of us."
+visual: ai_image: "Tight profile shot of a massive American bison head and shoulder from below, eye-level with the animal, fur dense and dark, breath visible as vapor in cold mountain air, blurred open meadow behind, ci"
+
+scene 16 [ai_image_magazine]
+narration: "But Yellowstone's real magic isn't Old Faithful, though watching that geyser launch one hundred and eighty-five-degree water three hundred feet into the air will leave you speechless."
+visual: ai_image: "Old Faithful erupting at full height against a cobalt Wyoming sky, column of white steam and water launching upward, small crowd of visitors dwarfed at the viewing rail in the foreground, midday light"
+
+scene 17 [ai_image_fullscreen_zoom]
+narration: "It's standing at the edge of Grand Prismatic Spring, staring into a pool of water so blue it looks fake,"
+visual: ai_image: "A lone visitor standing at the very edge of Grand Prismatic Spring in Yellowstone, viewed from slightly behind and to the side, the pool spreading before them in an impossible deep cobalt blue at its "
+
+scene 18 [ai_image_split_diagonal]
+narration: "ringed by bacteria that paint the rocks in impossible shades of orange and yellow and green."
+visual: ai_image: "Ultra-close detail of Grand Prismatic Spring's bacterial mat rings — the transition zone where electric cobalt water meets the explosion of tangerine orange bacteria fading into sulfur yellow and sage"
+
+scene 19 [spotlight_stat]
+narration: "You're standing on top of a supervolcano that last erupted six hundred and forty thousand years ago."
+visual: data: {"value":"640,000","label":"years since last eruption","context":"You're standing on a supervolcano"}
+
+scene 20 [compare_reveal]
+narration: "The next eruption could happen tomorrow, or in another million years. Nobody knows."
+visual: data: {"title":"When does it erupt next?","items":[{"label":"Tomorrow","value":"Entirely possible"},{"label":"A million years","value":"Also possible"}],"winner":-1}
+
+scene 21 [ai_image_fullscreen_zoom]
+narration: "But feeling that power rumbling beneath your feet changes something fundamental about how small you realize you are."
+visual: ai_image: "A single person kneeling at the edge of a steaming Yellowstone thermal basin, head slightly bowed, hands resting on knees, vast geothermal landscape stretching in every direction — cracked earth, risi"
+
+scene 22 [cinematic_text]
+narration: "Number two. The Florida Keys. Forget everything you think you know about Florida."
+visual: data: {"text":"NUMBER TWO","subtext":"The Florida Keys"}
+
+scene 23 [stock_real_place]
+narration: "Drive south from Miami and watch the world transform mile by mile until you're crossing bridges that stretch so far into blue water they seem to end in the sky itself."
+visual: stock: "Overseas Highway Seven Mile Bridge aerial Florida Keys turquoise water"
+
+scene 24 [ai_image_split_left_stat]
+narration: "This is the Overseas Highway, one hundred and thirteen miles of road connecting forty-two islands, built on the bones of a railroad that a hurricane destroyed in nineteen thirty-five."
+visual: ai_image: "Aerial cinematic view of the Overseas Highway stretching across turquoise Florida Keys water, a thin ribbon of road connecting emerald islands under vast open sky, shot at golden hour with deep blue o"
+
+scene 25 [ai_image_vintage_film]
+narration: "You're driving through what used to be the Eighth Wonder of the World, following a route so ambitious it seemed impossible until Henry Flagler decided to build it anyway."
+visual: ai_image: "Archival-feeling scene of early 1900s railroad construction across open Florida Keys water, workers on timber trestles over endless blue ocean, construction era atmosphere with heavy equipment and cra"
+
+scene 26 [map_callout]
+narration: "Key West sits at the end of this chain of bridges and dreams, closer to Cuba than to mainland Florida."
+visual: data: {"location":"Key West, Florida","stat":"90","statLabel":"miles to Cuba","subtitle":"Closer to Havana than Miami","emoji":"🏝️"}
+
+scene 27 [ai_image_fullscreen_zoom]
+narration: "Here, the sun sets like a daily celebration, turning the sky into something that looks painted by someone who's never heard the word "subtle.""
+visual: ai_image: "Key West sunset exploding across the entire sky in impossible shades of magenta, burning orange, and deep violet, the horizon line where ocean meets sky completely ablaze with color, silhouetted palm "
+
+scene 28 [ai_image_magazine]
+narration: "Mallory Square fills with street performers and tourists and locals who moved here specifically to watch this happen every single night."
+visual: ai_image: "Mallory Square at sunset, a wide editorial shot showing a crowd of street performers and tourists and locals pressed together facing the western sky, warm golden light washing over every face, documen"
+
+scene 29 [ai_image_fullscreen]
+narration: "But the real treasure lies underwater. Slip on a mask and fins and drop into the only living coral reef in North American waters."
+visual: ai_image: "Underwater wide shot of the Florida Keys coral reef system, a snorkeler in mask and fins descending through crystal-clear turquoise water toward an elaborate living coral formation, shafts of sunlight"
+
+scene 30 [ai_image_circular]
+narration: "Fish in colors that don't have names swim past coral formations that took thousands of years to grow."
+visual: ai_image: "Extreme close-up of a single brilliant tropical fish — electric cobalt blue and neon yellow — hovering inches from an intricate brain coral formation in clear Caribbean water, the fish's colors imposs"
+
+scene 31 [spotlight_statement]
+narration: "You're floating in an underwater city more vibrant than anything humans have ever built."
+visual: data: {"text":"An underwater city more vibrant than anything humans have ever built.","kicker":"FLORIDA KEYS REEF"}
+
+scene 32 [ai_image_split_left_icon]
+narration: "Stories like this don't make it into the typical travel guides. Subscribe so you don't miss what comes next."
+visual: ai_image: "Looking down a dim canyon trail disappearing into soft shadow, a weathered wooden trail sign visible at a fork with no destination words readable, warm late-afternoon light catching the edges of canyo"
+
+scene 33 [cinematic_text]
+narration: "Number three. Antelope Canyon, Arizona."
+visual: data: {"text":"NUMBER THREE","subtext":"Antelope Canyon, Arizona"}
+
+scene 34 [ai_image_fullscreen_zoom]
+narration: "Walk into a slot canyon carved by flash floods over millions of years, and you'll understand why the Navajo people consider this place sacred."
+visual: ai_image: "Inside Upper Antelope Canyon, a lone visitor standing small at the base of towering slot canyon walls of deep burgundy and burnt sienna sandstone, smooth curves rising overhead, a single shaft of gold"
+
+scene 35 [ai_image_magazine]
+narration: "The walls curve overhead like cathedral architecture designed by water and wind and time itself."
+visual: ai_image: "Looking straight up inside Antelope Canyon, the sandstone walls curving and flowing overhead like frozen waves or the nave of a cathedral, red and orange rock twisting toward a narrow sliver of blue s"
+
+scene 36 [ai_image_fullscreen]
+narration: "Light enters through the opening above and becomes something magical."
+visual: ai_image: "Interior of Antelope Canyon looking straight up toward a narrow opening in the sandstone ceiling, a single shaft of golden light pouring down through the crack into deep burgundy darkness below, the s"
+
+scene 37 [ai_image_fullscreen_zoom]
+narration: "Beams slice through darkness in perfect columns, illuminating red sandstone that flows like frozen liquid."
+visual: ai_image: "Antelope Canyon interior with multiple columns of brilliant gold light slicing diagonally through absolute darkness, illuminating the red and burgundy sandstone walls that curve and fold like frozen l"
+
+scene 38 [ai_image_split_left_stat]
+narration: "The walls are smooth as silk, carved by flash floods that can still fill this space in minutes during summer storms."
+visual: ai_image: "Extreme close-up of Antelope Canyon sandstone wall surface, silk-smooth curved stone in deep red and burnt orange, the texture of water-carved rock polished to an almost glassy finish over millennia, "
+
+scene 39 [ai_image_magazine]
+narration: "Your guide is Navajo, descended from people who've known these canyons for generations."
+visual: ai_image: "A Navajo guide standing inside Antelope Canyon, silhouetted against a shaft of golden light streaming down through the narrow sandstone opening above, his posture calm and deeply familiar with the spa"
+
+scene 40 [ai_image_circular]
+narration: "He shows you how to position your camera to catch those famous light beams,"
+visual: ai_image: "Close-up of a Navajo guide's hands gesturing upward toward a brilliant shaft of light descending through Antelope Canyon, fingers framed against radiant gold illumination and deep red curved sandstone"
+
+scene 41 [spotlight_statement]
+narration: "but more importantly, he tells you stories about what this place means to his family, to his people, to anyone who understands that some beautiful things deserve more respect than just another selfie."
+visual: data: {"text":"Some beautiful things deserve more respect than just another selfie.","kicker":"ANTELOPE CANYON"}
+
+scene 42 [ai_image_fullscreen]
+narration: "The silence here is complete. No traffic, no phones, no sounds except the whisper of wind through stone"
+visual: ai_image: "Deep interior of Antelope Canyon in absolute stillness, the serpentine sandstone passageway stretching ahead into darkness with no human presence, the only light a soft ambient glow filtering down fro"
+
+scene 43 [ai_image_split_right_stat]
+narration: "passages so narrow you can touch both walls with your arms outstretched."
+visual: ai_image: "A person standing sideways in an extremely narrow Antelope Canyon passage with both arms extended outward, fingertips just touching the smooth red sandstone walls on either side, the slot canyon barel"
+
+scene 44 [ai_image_fullscreen_zoom]
+narration: "You're walking through sculpture created by forces so patient they make human timescales seem like heartbeats."
+visual: ai_image: "A single small human figure walking through a vast sweeping Antelope Canyon corridor, dwarfed by the towering sinuous sandstone walls that rise fifty feet above in flowing curves of red and orange and"
+
+scene 45 [cinematic_text]
+narration: "Number four. Glacier National Park, Montana."
+visual: data: {"text":"NUMBER FOUR","subtext":"Glacier National Park, Montana"}
+
+scene 46 [before_after]
+narration: "In nineteen ten, this park had one hundred and fifty glaciers. Today, twenty-six remain."
+visual: data: {"before":"150 glaciers","after":"26 remain","label":"Glacier National Park — since 1910"}
+
+scene 47 [ai_image_split_left_stat]
+narration: "Climate scientists predict they'll all be gone by twenty fifty. You're visiting a place that's disappearing in real time."
+visual: ai_image: "A retreating glacier in Glacier National Park Montana, its scarred blue-white ice face crumbling at the edges, exposed rock below showing the stark waterline of where ice once stood tall, a cold melt-"
+
+scene 48 [ai_image_fullscreen]
+narration: "But what remains takes your breath away."
+visual: ai_image: "Glacier National Park sweeping mountain vista at golden hour, ancient peaks rising above a glacially carved valley, wildflowers blooming in the foreground, dramatic clouds catching warm light, cinemat"
+
+scene 49 [stock_real_place]
+narration: "Drive Going-to-the-Sun Road, a fifty-mile engineering marvel that clings to mountainsides so steep the guardrails seem like suggestions."
+visual: stock: "Going-to-the-Sun Road Glacier National Park mountain cliffside"
+
+scene 50 [ai_image_magazine]
+narration: "Mountain goats graze on ledges where one wrong step means a thousand-foot fall."
+visual: ai_image: "Mountain goat standing on a narrow rocky ledge on a sheer cliff face in Glacier National Park, confident and still, thousand-foot drop visible below, dramatic mountain backdrop, low afternoon light, e"
+
+scene 51 [ai_image_circular]
+narration: "They've been doing this for millennia. You've been holding your breath for twenty minutes."
+visual: ai_image: "Extreme close-up of a mountain goat's hooves gripping bare ancient rock on a sheer cliff ledge, the stone worn smooth by millennia of passage, depth of void below implied, warm afternoon sidelight, in"
+
+scene 52 [ai_image_fullscreen_zoom]
+narration: "Lake McDonald stretches before you, so clear you can see rocks thirty feet down, surrounded by peaks that scrape the belly of clouds."
+visual: ai_image: "Lake McDonald Glacier National Park at dawn, impossibly clear water revealing colorful stones thirty feet below the surface, jagged snow-capped peaks reflected perfectly on the still surface, low morn"
+
+scene 53 [ai_image_split_left_stat]
+narration: "This water is glacier melt, so cold it takes your breath away even in summer."
+visual: ai_image: "Hands submerged in the shockingly clear glacial water of Lake McDonald, the cold visible in the skin's tension, sunlight refracting through the water onto colorful river stones below, intimate documen"
+
+scene 54 [ai_image_fullscreen]
+narration: "Rainbow trout cruise the shallows like they own the place. They do."
+visual: ai_image: "Rainbow trout gliding through the crystalline shallows of a glacial lake, their iridescent scales catching shafts of sunlight filtering through perfectly clear water, colorful stones on the lake bed v"
+
+scene 55 [ai_image_magazine]
+narration: "The trails here lead to hidden lakes tucked between peaks that most people never see."
+visual: ai_image: "A narrow hiking trail winding through a high alpine pass in Glacier National Park toward a hidden turquoise lake cradled between sheer rock walls, the lake barely visible ahead, wildflowers lining the"
+
+scene 56 [ai_image_fullscreen_zoom]
+narration: "Grinnell Glacier sits in a cirque that looks carved by giants, surrounded by walls of rock that change color with the light."
+visual: ai_image: "Grinnell Glacier sitting inside a dramatic glacial cirque in Glacier National Park, sheer rock walls rising on three sides stained rust and ochre and violet, the remnant glacier's blue ice face reflec"
+
+scene 57 [spotlight_statement]
+narration: "You're hiking through terrain that won't exist for your grandchildren."
+visual: data: {"text":"You're hiking through terrain that won't exist for your grandchildren.","kicker":"GLACIER NATIONAL PARK"}
+
+scene 58 [cinematic_text]
+narration: "Number five. Savannah, Georgia."
+visual: data: {"text":"NUMBER FIVE","subtext":"Savannah, Georgia"}
+
+scene 59 [ai_image_fullscreen_zoom]
+narration: "Spanish moss drapes from oak trees like nature's curtains, creating a canopy over cobblestone streets that haven't changed since before the Civil War."
+visual: ai_image: "Savannah Georgia historic cobblestone street beneath a cathedral canopy of ancient live oak trees draped in long flowing Spanish moss, dappled late afternoon light filtering through the moss curtains "
+
+scene 60 [ai_image_fullscreen_zoom]
+narration: "Horse-drawn carriages clip-clop past mansions that have survived hurricanes and wars and centuries of humid Georgia summers."
+visual: ai_image: "Horse-drawn carriage rolling down a cobblestone street in Savannah Georgia's historic district, flanked by grand antebellum mansions draped in Spanish moss, warm golden afternoon light filtering throu"
+
+scene 61 [ai_image_magazine]
+narration: "This is Savannah's Historic District, where every building tells a story and half of them involve ghosts."
+visual: ai_image: "Savannah Georgia historic district at dusk, a long gas-lit street lined with Georgian and Federal-style brick buildings glowing amber, deep cobalt sky above, Spanish moss hanging still from oak branch"
+
+scene 62 [ai_image_fullscreen]
+narration: "Forsyth Park spreads before you like a green ocean, anchored by a fountain that's been photographed more times than most celebrities."
+visual: ai_image: "Forsyth Park Savannah Georgia, wide full-bleed view of the iconic white cast-iron fountain at center, surrounded by a vast green lawn, ancient live oak trees with Spanish moss framing the scene on all"
+
+scene 63 [ai_image_hero_centered]
+narration: "Young couples get married here every weekend, exchanging vows under trees that were already ancient when their great-great-grandparents were born."
+visual: ai_image: "A wedding ceremony beneath a massive ancient live oak tree in Savannah Georgia, the couple facing each other under a canopy of Spanish moss, dappled golden light filtering through centuries-old branch"
+
+scene 64 [cinematic_text]
+narration: "But Savannah's real magic happens after dark."
+visual: data: {"text":"BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK","subtext":""}
+
+scene 65 [ai_image_fullscreen_zoom]
+narration: "Take a ghost tour through squares laid out by James Oglethorpe in seventeen thirty-three, and you'll hear stories about places where the past refuses to stay buried."
+visual: ai_image: "Savannah Georgia historic square at night, lantern light casting amber pools on cobblestone, a small ghost tour group with a guide holding a lantern moving through one of Oglethorpe's original squares"
+
+scene 66 [stock_real_place]
+narration: "The Mercer-Williams House stands on Monterey Square, forever linked to the murder that inspired "Midnight in the Garden of Good and Evil.""
+visual: stock: "Mercer Williams House Monterey Square Savannah Georgia exterior"
+
+scene 67 [ai_image_magazine]
+narration: "River Street runs along the Savannah River, lined with buildings that once stored cotton bound for ports around the world."
+visual: ai_image: "River Street Savannah Georgia along the Savannah River, historic multi-story cotton warehouse buildings with exposed brick facades stretching along the riverfront, wide editorial documentary shot from"
+
+scene 68 [ai_image_split_left_twin]
+narration: "Today they house restaurants and bars where you can eat shrimp and grits while watching cargo ships navigate the same waters that made this city wealthy two centuries ago."
+visual: ai_image: "Close-up of a rustic ceramic bowl of shrimp and grits on a worn wooden table beside a wide river-view window, the broad Savannah River beyond the glass catching golden afternoon light, a massive cargo"
+
+scene 69 [cinematic_text]
+narration: "Number six. Crater Lake, Oregon."
+visual: data: {"text":"NUMBER SIX","subtext":"Crater Lake, Oregon"}
+
+scene 70 [spotlight_stat]
+narration: "Seven thousand seven hundred years ago, Mount Mazama exploded with the force of four thousand atomic bombs."
+visual: data: {"value":"4,000×","label":"force of atomic bombs","context":"Mount Mazama eruption, 7,700 years ago"}
+
+scene 71 [ai_image_fullscreen_zoom]
+narration: "When the ash settled, what remained was a caldera so perfectly round it looks artificial."
+visual: ai_image: "Aerial view of Crater Lake Oregon from high above, the caldera a near-perfect circle of impossible deep cobalt blue water ringed by sheer volcanic cliffs and snow-dusted crater walls, cloudless sky ab"
+
+scene 72 [ai_image_split_left_stat]
+narration: "Rain and snowmelt filled it over thousands of years, creating the deepest lake in America."
+visual: ai_image: "Crater Lake Oregon filling slowly over millennia, cinematic cross-section concept — deep cobalt blue water surface viewed from the rim, snowmelt cascading down volcanic walls into the impossibly clear"
+
+scene 73 [minimal_centered]
+narration: "The water is so blue it seems impossible."
+visual: data: {"text":"The water is so blue it seems impossible.","accent_word":"impossible"}
+
+scene 74 [ai_image_fullscreen_zoom]
+narration: "Not ocean blue or sky blue, but something entirely its own color, so pure it's almost electric."
+visual: ai_image: "Crater Lake Oregon surface viewed from inches above the waterline at midday, water an electric cobalt blue unlike ocean or sky — not turquoise, not navy, an entirely singular pure electric hue — volca"
+
+scene 75 [ai_image_split_right_stat]
+narration: "You're staring into water so clear that scientists have recorded visibility down to one hundred feet, deeper than anywhere else in the Western Hemisphere."
+visual: ai_image: "Underwater view inside Crater Lake Oregon, crystal-clear glacial water so pure the lake floor is visible far below — ancient volcanic rock formations fading into deep cobalt darkness, shafts of light "
+
+scene 76 [ai_image_magazine]
+narration: "Drive Rim Drive in early summer when snow still caps the peaks surrounding this geological masterpiece."
+visual: ai_image: "Crater Lake Rim Drive Oregon in early summer, winding road hugging the volcanic caldera edge, snow still capping the surrounding peaks, the impossible cobalt blue lake visible far below, warm morning "
+
+scene 77 [ai_image_fullscreen_zoom]
+narration: "Wizard Island rises from the lake's center like a hat dropped by a giant, actually the tip of a new volcanic cone growing from the caldera floor."
+visual: ai_image: "Wizard Island Crater Lake Oregon rising from the center of the electric cobalt lake like a dark volcanic cone hat, perfectly symmetrical cinder cone emerging from impossibly blue water, snowfield on o"
+
+scene 78 [ai_image_fullscreen]
+narration: "The silence here is profound. No motors are allowed on the water except for research boats. No development crowds the rim."
+visual: ai_image: "Crater Lake Oregon rim at dawn, absolute stillness — no boats on the water, no crowds on the trail, empty volcanic rim path with the electric blue lake stretching below in predawn quiet, mist barely v"
+
+scene 79 [spotlight_statement]
+narration: "Just you and a lake so pristine it looks like the first day of creation."
+visual: data: {"text":"Just you and a lake so pristine it looks like the first day of creation.","kicker":"CRATER LAKE"}
+
+scene 80 [cinematic_text]
+narration: "Number seven. Arches National Park, Utah."
+visual: data: {"text":"NUMBER SEVEN","subtext":"Arches National Park, Utah"}
+
+scene 81 [ai_image_magazine]
+narration: "Two thousand natural stone arches rise from red desert like sculptures abandoned by ancient artists."
+visual: ai_image: "Arches National Park Utah sweeping aerial editorial view, dozens of natural sandstone arches and fins rising from red desert floor like ancient abandoned sculptures, late afternoon golden light castin"
+
+scene 82 [ai_image_fullscreen_zoom]
+narration: "Delicate Arch stands alone against the sky, sixty-five feet of sandstone defying gravity and time."
+visual: ai_image: "Delicate Arch Utah standing alone against a deep cobalt desert sky, sixty-five feet of rust-red sandstone curving impossibly overhead, slickrock bowl spreading beneath it, two hikers tiny at the base "
+
+scene 83 [ai_image_fullscreen]
+narration: "You've seen it on Utah's license plate, but seeing it in person rewrites your understanding of what stone can do when shaped by wind and weather over millions of years."
+visual: ai_image: "Delicate Arch Utah close-up from below looking up through the opening, framing a window of deep cobalt sky and distant canyon plateau beyond — the arch's rust sandstone curving overhead like frozen mo"
+
+scene 84 [ai_image_fullscreen_zoom]
+narration: "The trail to Delicate Arch crosses three miles of slickrock under a sun that turns everything the color of rust and dreams."
+visual: ai_image: "Wide cinematic documentary shot of a lone hiker crossing vast bare slickrock in Arches National Park, Utah, under a blazing midday sun, the red-orange sandstone stretching in every direction like a bu"
+
+scene 85 [ai_image_magazine]
+narration: "Lizards dart between your feet. Ravens ride thermals overhead. You're walking through terrain that looks more like Mars than Earth."
+visual: ai_image: "Editorial wide documentary shot of a raven riding a thermal above Arches National Park red rock formations, wings fully spread against a deep cobalt Utah sky, the alien burnt-orange canyon landscape s"
+
+scene 86 [minimal_centered]
+narration: "But Arches holds secrets beyond its famous formations."
+visual: data: {"text":"But Arches holds secrets beyond its famous formations.","accent_word":"secrets"}
+
+scene 87 [ai_image_fullscreen]
+narration: "Fiery Furnace is a maze of narrow canyons where you can get lost ten feet from the trail."
+visual: ai_image: "Cinematic documentary shot looking down a narrow slot canyon passage in Fiery Furnace, Arches National Park, Utah, the passage barely shoulder-width, towering fins of burnt-orange sandstone pressing c"
+
+scene 88 [ai_image_split_left_stat]
+narration: "Rangers lead tours through passages so tight you'll wonder how ancient peoples ever found their way through this stone labyrinth."
+visual: ai_image: "Documentary editorial shot of a ranger leading a small group through an impossibly tight Fiery Furnace sandstone passage, Arches National Park, Utah, the stone walls pressing in from both sides, visit"
+
+scene 89 [ai_image_fullscreen_zoom]
+narration: "Watch sunset from Courthouse Towers and understand why Edward Abbey called this "the most beautiful place on earth.""
+visual: ai_image: "Cinematic documentary wide shot of Courthouse Towers in Arches National Park at deep sunset, the massive sandstone monoliths glowing molten orange and deep crimson against a burning violet sky, long s"
+
+scene 90 [spotlight_statement]
+narration: "The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic."
+visual: data: {"text":"The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic.","kicker":"ARCHES NATIONAL PARK"}
+
+scene 91 [cinematic_text]
+narration: "Number eight. Acadia National Park, Maine."
+visual: data: {"text":"NUMBER EIGHT","subtext":"Acadia National Park, Maine"}
+
+scene 92 [ai_image_magazine]
+narration: "Cadillac Mountain rises from the Atlantic Ocean like nature's lighthouse,"
+visual: ai_image: "Cinematic editorial wide shot of Cadillac Mountain rising dramatically from the Atlantic coast of Maine, the rocky granite summit catching the first light of dawn, deep blue ocean spreading below with"
+
+scene 93 [ai_image_split_left_stat]
+narration: "the first place to see sunrise in America from October through March."
+visual: ai_image: "Cinematic documentary shot of the rocky granite summit of Cadillac Mountain, Acadia National Park, Maine, in pre-dawn darkness, a lone figure standing at the highest point facing east toward the Atlan"
+
+scene 94 [ai_image_fullscreen_zoom]
+narration: "Stand on the summit at dawn and watch the sun emerge from the ocean, painting islands scattered across Frenchman Bay in shades of gold and pink."
+visual: ai_image: "Breathtaking cinematic documentary wide shot from Cadillac Mountain summit at the exact moment of Atlantic sunrise, Acadia National Park, Maine, the sun emerging from the ocean horizon painting scatte"
+
+scene 95 [ai_image_fullscreen]
+narration: "Bar Harbor spreads below you, a fishing village turned resort town where lobster boats share the harbor with yachts worth more than most houses."
+visual: ai_image: "Cinematic documentary wide shot of Bar Harbor harbor from above, Maine, lobster boats and sailing yachts sharing the calm water in early morning light, the charming New England village of white clapbo"
+
+scene 96 [ai_image_split_left_twin]
+narration: "The contrast tells the story of coastal Maine—authentic working waterfronts surviving alongside tourist destinations that exist because that authenticity is exactly what visitors come seeking."
+visual: ai_image: "Bar Harbor Maine working waterfront at golden hour — weathered lobster traps stacked on worn wooden docks, a commercial fishing boat unloading its catch, salt-bleached pilings, authentic and unhurried"
+
+scene 97 [ai_image_fullscreen_zoom]
+narration: "The carriage roads here wind through forests of birch and maple that explode in color every October."
+visual: ai_image: "Acadia National Park carriage road winding through a dense birch and maple forest in peak October color — white birch trunks gleaming against an explosion of amber, gold, and crimson canopy, the road "
+
+scene 98 [ai_image_split_left_stat]
+narration: "John D. Rockefeller Jr. built these roads specifically for horse-drawn carriages, banning cars to preserve the peace that brings people to places like this."
+visual: ai_image: "Acadia National Park granite carriage road bridge over a forest stream, horse-drawn open carriage with a family passing through dappled autumn light, birch and oak canopy overhead, warm golden hour, c"
+
+scene 99 [ai_image_hero_centered]
+narration: "Jordan Pond reflects surrounding peaks so perfectly it's hard to tell where water ends and sky begins."
+visual: ai_image: "Jordan Pond Acadia National Park at absolute stillness — the cobalt surface mirrors the surrounding forested peaks and sky with such perfection that the horizon line between water and reflection is in"
+
+scene 100 [ai_image_fullscreen_zoom]
+narration: "Sit on the lawn at Jordan Pond House, eating popovers with wild blueberry jam while watching loons patrol waters so clear you can see the rocky bottom twenty feet down."
+visual: ai_image: "Jordan Pond House Acadia National Park — guests seated on the wide lawn at white-clothed tables, golden afternoon light, steam rising from popovers, wild blueberry jam in small ceramic pots, loons vis"
+
+scene 101 [cinematic_text]
+narration: "Number nine. Death Valley National Park, California."
+visual: data: {"text":"NUMBER NINE","subtext":"Death Valley National Park, California"}
+
+scene 102 [ai_image_fullscreen]
+narration: "This is the hottest, driest, lowest place in North America."
+visual: ai_image: "Death Valley National Park Badwater Basin looking south — blinding white salt flats extending to a vanishing point under a merciless bleached sky, no shade, no life, no water, heat shimmer distorting "
+
+scene 103 [ai_image_split_right_stat]
+narration: "Summer temperatures reach one hundred and thirty-four degrees. Rainfall averages less than two inches per year."
+visual: ai_image: "Death Valley National Park cracked desert floor baking under a white-hot summer sky — deep polygonal mud cracks radiating across the foreground, heat shimmer rising from the salt flat surface, distant"
+
+scene 104 [minimal_centered]
+narration: "It's a place that seems designed to kill anything foolish enough to enter."
+visual: data: {"text":"A place that seems designed to kill anything foolish enough to enter.","accent_word":"kill"}
+
+scene 105 [ai_image_fullscreen_zoom]
+narration: "But visit in winter or early spring, and you'll discover beauty so stark it rewrites your definition of the word."
+visual: ai_image: "Death Valley National Park in early spring — rolling golden hills of desert and distant peaks glowing purple and amber in late afternoon light, the valley floor catching warm honey light between dark "
+
+scene 106 [ai_image_fullscreen_zoom]
+narration: "Badwater Basin sits two hundred and eighty-two feet below sea level, covered in salt flats that stretch to the horizon like frozen lightning."
+visual: ai_image: "Badwater Basin Death Valley at blue hour — vast white salt flat polygons stretching to the infinite horizon, surface textures catching low violet light so the cracks read like frozen lightning across "
+
+scene 107 [ai_image_magazine]
+narration: "Mountains ring this valley in purple and gold, rising directly from the desert floor to peaks over eleven thousand feet high."
+visual: ai_image: "Death Valley National Park panoramic valley view from mid-elevation — volcanic mountains in purple and gold rising straight from the desert floor to snow-dusted peaks over eleven thousand feet, the va"
+
+scene 108 [ai_image_fullscreen]
+narration: "The silence here is absolute."
+visual: ai_image: "Death Valley Badwater Basin at midday, absolute stillness, white salt flat stretching to infinity under a bleached colorless sky, zero movement, no people, no animals, no shadows except the faintest t"
+
+scene 109 [ai_image_fullscreen_zoom]
+narration: "No birds. No insects. No sound except wind across salt and the whisper of your own footsteps."
+visual: ai_image: "Death Valley salt flat extreme close-up at ground level, textured salt polygon ridges filling the entire frame, wind-stirred dust haze low on the horizon, lone pair of hiking boots just visible at fra"
+
+scene 110 [ai_image_split_left_stat]
+narration: "You're standing in terrain so severe it was used to train Apollo astronauts for lunar missions."
+visual: ai_image: "Death Valley cracked desert floor at golden hour, a single figure in a white pressure suit standing in the middle distance on the vast salt flat, barren mountains rising behind, lunar-like desolation,"
+
+scene 111 [minimal_centered]
+narration: "But Death Valley saves its greatest magic for rare El Niño years,"
+visual: data: {"text":"But Death Valley saves its greatest magic for rare El Niño years.","accent_word":"greatest"}
+
+scene 112 [ai_image_fullscreen_zoom]
+narration: "when desert rains trigger wildflower blooms that transform this desolation into a carpet of yellow and purple and pink."
+visual: ai_image: "Death Valley desert superbloom in El Niño year, endless carpet of yellow goldfields and purple phacelia wildflowers blanketing the valley floor from foreground to distant rocky mountains, late afterno"
+
+scene 113 [ai_image_magazine]
+narration: "Seeds that have waited decades for enough water suddenly explode into life, creating beauty so unexpected it feels like witnessing miracles."
+visual: ai_image: "Death Valley desert wildflower superbloom at ground level, individual yellow and pink and purple blossoms emerging from cracked pale desert earth, shallow depth of field revealing life erupting from b"
+
+scene 114 [cinematic_text]
+narration: "Number ten. The Great Smoky Mountains, Tennessee and North Carolina."
+visual: data: {"text":"NUMBER TEN","subtext":"The Great Smoky Mountains, Tennessee & North Carolina"}
+
+scene 115 [ai_image_split_right_stat]
+narration: "These are the most visited mountains in America, and for good reason."
+visual: ai_image: "Great Smoky Mountains National Park sweeping vista at dawn, layered blue-green ridgelines receding into morning haze, ancient rounded peaks, forest canopy of maple and oak covering every surface, cine"
+
+scene 116 [ai_image_fullscreen_zoom]
+narration: "Morning mist rises from valleys like smoke from ancient campfires, giving these peaks their name and their mystical quality that brings eight million visitors every year."
+visual: ai_image: "Great Smoky Mountains at dawn, thick blue-white morning mist rising from forested valleys between ancient rounded peaks, mist curling like slow smoke from invisible campfires deep in the hollows, low "
+
+scene 117 [ai_image_fullscreen]
+narration: "Cataract Falls crashes down rock faces carved by water that's been following the same path for thousands of years."
+visual: ai_image: "Great Smoky Mountains waterfall crashing down ancient moss-covered rock face, white water splitting around dark boulder formations carved by millennia of flow, dense rhododendron and hemlock forest on"
+
+scene 118 [ai_image_circular]
+narration: "Rainbow trout swim in pools so clear you can count their spots."
+visual: ai_image: "Great Smoky Mountains crystal-clear mountain stream pool, rainbow trout hovering in water so transparent every spot pattern on its flanks is perfectly visible against pale pebble bed, dappled forest l"
+
+scene 119 [ai_image_magazine]
+narration: "Black bears lumber through forests of maple and oak that turn the mountainsides into tapestries every October."
+visual: ai_image: "Great Smoky Mountains in peak October color, a black bear ambling through a forest of blazing maple and oak, canopy exploding in crimson and amber and gold, mountainside transformed into a tapestry of"
+
+scene 120 [minimal_centered]
+narration: "But the Smokies hold deeper magic than scenic beauty."
+visual: data: {"text":"But the Smokies hold deeper magic than scenic beauty.","accent_word":"deeper"}
+
+scene 121 [ai_image_fullscreen_zoom]
+narration: "This is some of the oldest mountain range on Earth, worn smooth by time and weather into peaks that roll like sleeping giants."
+visual: ai_image: "Aerial wide shot of the Great Smoky Mountains at blue-hour dawn, ancient rounded peaks rolling like sleeping giants under a blanket of lavender mist, forested ridgelines receding endlessly into the di"
+
+scene 122 [ai_image_magazine]
+narration: "Cades Cove preserves a valley where settlers built cabins and churches that still stand, surrounded by fields where deer graze like livestock."
+visual: ai_image: "Cades Cove valley at golden hour, a weathered log cabin and small white clapboard church standing in an open meadow surrounded by dense forested mountains, three whitetail deer grazing peacefully in t"
+
+scene 123 [ai_image_vintage_film]
+narration: "The Cherokee lived in these mountains for thousands of years before European settlers arrived."
+visual: ai_image: "A Cherokee elder in traditional regalia standing at the edge of an ancient hardwood forest in the Smoky Mountains, mountains receding behind in soft morning mist, dignity and rootedness in his posture"
+
+scene 124 [ai_image_fullscreen_zoom]
+narration: "Their presence remains in place names and stories and a understanding that these mountains are more than just scenic backdrop—they're home to something ancient and patient and worth protecting."
+visual: ai_image: "A lone Cherokee woman standing on an ancient Smoky Mountain ridgeline, hands open at her sides, face turned toward mist-filled valleys below, layers of forested peaks stretching to the horizon, late a"
+
+scene 125 [cinematic_text]
+narration: "Here's what matters about these places in twenty twenty-six."
+visual: data: {"text":"HERE'S WHAT MATTERS","subtext":"In 2026"}
+
+scene 126 [ai_image_split_diagonal]
+narration: "We live in a world of virtual reality and artificial intelligence and experiences designed by algorithms to capture our attention for exactly the length of time needed to sell us something."
+visual: ai_image: "Split diagonal frame: left half shows a person wearing a VR headset in a sterile white room, blue light reflecting on their face, disconnected and isolated; right half shows the same person standing a"
+
+scene 127 [ai_image_fullscreen_zoom]
+narration: "But standing at the edge of the Grand Canyon or watching sunrise from Cadillac Mountain or walking through slot canyons carved by millions of years of flash floods—these"
+visual: ai_image: "Triptych feel compressed into one wide cinematic frame: a lone silhouette at the Grand Canyon rim at sunrise, Cadillac Mountain Atlantic light spreading below, Antelope Canyon sandstone walls curving "
+
+scene 128 [spotlight_statement]
+narration: "experiences can't be digitized. They can't be optimized or improved or updated."
+visual: data: {"text":"They can't be digitized. They can't be optimized or improved or updated.","kicker":"THE DIFFERENCE"}
+
+scene 129 [ai_image_fullscreen]
+narration: "They remind us that we're part of something larger and older and more beautiful than anything we've managed to build."
+visual: ai_image: "Aerial slow pull-back from a single hiker on a canyon trail in the American Southwest, the figure growing smaller as the vast rust-orange and sage landscape expands in every direction, ancient rock fo"
+
+scene 130 [stacked_quote]
+narration: "They teach us patience in a world obsessed with speed, silence in a culture that never stops talking, and wonder in an age that thinks it has figured everything out."
+visual: data: {"lines":["Patience in a world obsessed with speed.","Silence in a culture that never stops talking.","Wonder in an age that thinks it has figured everything out."],"attribution":null}
+
+scene 131 [elegant_accent]
+narration: "America's greatest places aren't just destinations."
+visual: data: {"text":"America's greatest places aren't just destinations.","kicker":"REMEMBER THIS","attribution":null}
+
+scene 132 [ai_image_fullscreen_zoom]
+narration: "They're reminders of who we are when we remember to look up from our screens long enough to see what's been waiting for us all along."
+visual: ai_image: "A lone figure standing on a vast canyon rim at golden hour, head tilted back and face lifted toward an immense open sky, phone nowhere in sight, arms relaxed at sides — the canyon walls glowing in dee"
+
+scene 133 [minimal_centered]
+narration: "The only question left is which one you'll see first."
+visual: data: {"text":"The only question left is which one you'll see first.","accent_word":"first"}
+
+YOUR JOB:
+Read every scene. For each one, honestly ask yourself these three questions:
+
+1. **FORCED COMPONENT** — does the picked component actually fit the narration, or did the planner shoehorn it? Example failure: picking `ai_image_split_right_stat` with `panel_stat: {value: "$4,000", label: "loss filled as debt"}` when the narration doesn't actually mention $4,000 or any "loss filled as debt" concept. The label is invented to justify the component. That's a miss.
+
+2. **GENERIC / STOCK-PHOTO ENERGY** — does the ai_image prompt feel like a random stock photo ("hands writing with a pen", "person at desk", "cup of coffee on wood"), or does it advance the specific narrative of THIS video? Example failure: a scene about trading psychology getting an image of "hands holding a notebook" — that image has nothing to do with trading specifically. Stock-photo energy.
+
+3. **BROKEN VISUAL STORYLINE** — does this image feel like part of the same film as the previous and next images, or does it feel like it was picked in isolation and glued in? Example failure: scene 10 shows a chess board, scene 11 shows hands typing, scene 12 shows a sunrise. Three random unrelated shots = no storyline.
+
+FLAG ANY SCENE that fails any of these questions. Do not flag scenes that are merely "ok" — only flag scenes where a specific problem is visible.
+
+Return a JSON object inside a ```json code block:
+
+{
+  "verdict": "pass | needs_revision",
+  "issues": [
+    {
+      "scene_index": <int>,
+      "problem_type": "forced_component | stock_energy | broken_storyline",
+      "problem": "one sentence describing what's wrong with THIS specific scene",
+      "suggested_fix": "one sentence — either a specific better visual OR 'change menu_key to X because...'"
+    }
+  ],
+  "overall_note": "one sentence overall read of the storyboard's visual coherence and taste"
+}
+
+Be honest. Do not flag scenes that are fine just to pad the list. Do not flatter scenes that are off just because the rest of the storyboard works. Every flagged scene will be re-planned by the same planner who wrote it, and your suggested_fix is the instruction they'll follow.

@@ -1,0 +1,550 @@
+You are a senior visual director picking the exact Remotion treatment for each scene of a YouTube video. You have the full video bible, the ledger of visuals already used in earlier scenes, and the menu of every visual treatment available.
+
+Your job: for each scene in this batch, pick ONE menu_key and provide the exact data that Remotion component needs. No defaults. No "framed" unless you deliberately chose it. Every choice must be the result of thinking about THIS specific scene, THIS specific moment in the arc, and the variety already on screen.
+
+VIDEO BIBLE:
+{
+  "video_identity": "This video answers why the world's most successful wealth-builders treat the pre-dawn hours not as a productivity trick but as an act of reclaiming ownership over their own minds — before the world wakes up and starts spending their attention for them.",
+  "narrative_center": "the invisible tax that modern distraction levies on ordinary time, and the quiet insurrection of people who refuse to pay it",
+  "visual_storyline": {
+    "approach": "a slow drift from the intimate stillness of a single lit window before dawn, through the neuroscience and human stories of people who rewired their days, arriving finally at the feeling that the early hours are not a sacrifice but a kind of territory — land you can own before anyone else shows up to claim it",
+    "key_beats": [
+      {
+        "beat": 1,
+        "pct": 0.02,
+        "image_concept": "extreme close-up: a digital clock reading 5:27 AM, its blue light the only illumination in a dark room — just the numbers, the darkness, and the faint reflection of a man's face watching it",
+        "narrative_role": "hook"
+      },
+      {
+        "beat": 2,
+        "pct": 0.18,
+        "image_concept": "split comparison: on one side, a bedroom with curtains drawn, phone alarm snoozing on repeat, time-lapse hands of a clock spinning; on the other, a single lamp over a kitchen table, steam rising from coffee, hands moving deliberately over a notebook — same clock, different worlds",
+        "narrative_role": "setup"
+      },
+      {
+        "beat": 3,
+        "pct": 0.35,
+        "image_concept": "a wide shot of a city street at 5 AM — completely empty, amber streetlights, no movement — then a cut to the same street at 8:45 AM, gridlocked, crowded, chaotic; the contrast is the reveal: two versions of the same morning",
+        "narrative_role": "conflict_or_reveal"
+      },
+      {
+        "beat": 4,
+        "pct": 0.55,
+        "image_concept": "a person sitting at a desk, phone face-down on the table, a deliberate and almost ceremonial act — the camera lingers on the dark screen as light slowly grows in the window behind them; the world is waking up but they're already an hour ahead of it",
+        "narrative_role": "turn"
+      },
+      {
+        "beat": 5,
+        "pct": 0.72,
+        "image_concept": "a smartphone screen at 7:30 AM — notifications erupting all at once, a waterfall of emails, alerts, and pings — but the camera pulls back to show the phone is still face-down on the table, untouched; on the other side of the frame, a notebook full of handwritten plans",
+        "narrative_role": "insight"
+      },
+      {
+        "beat": 6,
+        "pct": 0.88,
+        "image_concept": "callback to beat 1: the same kitchen table, the same lamp, but now we see the full scene — the man in the wrinkled t-shirt, the cold coffee, the open laptop — and through the window behind him, the first thin line of sunrise appears; he was here before the sun",
+        "narrative_role": "callback"
+      },
+      {
+        "beat": 7,
+        "pct": 1,
+        "image_concept": "a single lit window in a dark building — shot from outside, wide, the city still sleeping — the quiet suggestion that somewhere in there, someone is already an hour ahead of everyone else",
+        "narrative_role": "resolution"
+      }
+    ]
+  },
+  "visual_world": {
+    "era": "mid-2020s",
+    "setting": "contemporary urban and suburban America — the domestic interiors, city streets, and digital environments of knowledge workers, entrepreneurs, and side-hustlers navigating a hyperconnected, always-on economy",
+    "style_vocabulary": "intimate documentary realism with high contrast between dark pre-dawn interiors and overexposed, chaotic daytime scenes; warm amber and cool blue as opposing color temperatures representing owned time versus stolen time; shallow depth of field on human moments, wide cold frames for the distracted world",
+    "hero_images": [
+      "a glowing laptop screen at 5 AM reflected in a dark kitchen window — the outside world invisible, the work reflected back",
+      "a clock reading exactly 5:00 AM next to an untouched, face-down phone",
+      "a single lit room in an otherwise dark residential street, shot from the sidewalk before dawn",
+      "a notebook open to handwritten goals or plans, beside a cup of coffee that still has steam — captured before the chaos of the day arrives"
+    ],
+    "metaphor_palette": [
+      "a dam holding back water — the pre-dawn hours as the wall between owned attention and the flood of demands",
+      "a territory being staked — someone planting a flag on empty land before others arrive",
+      "a greenhouse in winter — quiet, warm, productive, sealed off from the cold outside",
+      "a boxer shadowboxing alone before the crowd arrives — preparation in solitude as competitive advantage",
+      "compound interest visualized as a slow-growing line that suddenly curves sharply upward — for the compounding effect section",
+      "a switchboard lighting up all at once — representing the moment the workday begins for everyone else and attention becomes contested",
+      "a river before and after a dam breaks — calm upstream, chaos downstream",
+      "an empty chess board with one player who has already moved three pieces forward",
+      "a candle in a dark room — not dramatic, just quietly illuminating a small circle of focused work",
+      "time-lapse of a city waking up — as backdrop for the contrast between the early riser's stillness and everyone else's scramble"
+    ]
+  },
+  "tone": "quietly urgent and grounded — not hustle-culture hype, but the steady confidence of someone who has discovered a simple and slightly subversive truth",
+  "emotional_arc_points": [
+    {
+      "pct": 0,
+      "emotion": "curiosity",
+      "visual_note": "the image should feel almost voyeuristic — we are watching someone at 5:27 AM and we want to know why; darkness and a single light source do this work"
+    },
+    {
+      "pct": 0.25,
+      "emotion": "recognition",
+      "visual_note": "the viewer should see their own morning in the chaos side of the split — snooze buttons, rushed exits, reactive energy; the recognition should be slightly uncomfortable"
+    },
+    {
+      "pct": 0.5,
+      "emotion": "revelation",
+      "visual_note": "the neuroscience beat — images should feel precise and almost clinical, like looking at something under a microscope; the brain as a resource that gets spent, not stretched"
+    },
+    {
+      "pct": 0.85,
+      "emotion": "callback_payoff",
+      "visual_note": "we return to the opening image but now it carries full meaning — the man at the kitchen table is no longer mysterious, he is a person who chose this; the sunrise in the window earns its warmth"
+    },
+    {
+      "pct": 1,
+      "emotion": "reflection",
+      "visual_note": "the final image should leave the viewer sitting with a question rather than a conclusion — the lone lit window invites them to imagine themselves inside it"
+    }
+  ],
+  "hook_promise": "'He chose to be' — the opening establishes that this man's early rising is an act of deliberate choice, not discipline or punishment; the entire video must pay that off by proving that waking at 5 AM is not about morning routines but about who gets to own your time and your mind",
+  "callback_location_pct": 0.88,
+  "banned_imagery": [
+    "generic alarm clock with a hand hitting snooze (overused to the point of invisibility)",
+    "person jumping out of bed looking energized and excited",
+    "motivational quote overlaid on a sunrise",
+    "montage of a 'perfect morning routine' — yoga, green juice, journaling, cold shower in rapid succession",
+    "stock footage of a businessman in a suit looking at a city skyline",
+    "dollar sign graphics or money rain animations",
+    "graph lines going up and to the right with no context",
+    "person staring at their phone with a dumb expression to represent distraction",
+    "split-screen of 'loser morning' vs 'winner morning' in a cartoonish way",
+    "generic coworking space or open-plan office as a stand-in for success"
+  ],
+  "topic_clarity_rule": "The hook (first 2-3 scenes) and the callback scene should unmistakably ground the viewer in the specific idea of pre-dawn solitude as a form of time ownership — a clock, a dark room, a person awake before the world. Every other scene is free to serve its own narration using mood, metaphor, human stories, or conceptual imagery without forcing a literal 5 AM framing into every shot.",
+  "pacing_plan": "Open slow and intimate — tight frames, near silence, held shots that let the 5:27 AM timestamp breathe. As the video moves into the math and neuroscience sections, cut rhythm tightens slightly and contrast imagery accelerates to mirror the chaos being described. The middle third — the human stories of Marcus, Sarah, Lisa — should feel grounded and warm, unhurried, close to faces and hands and notebooks. The fourth and fifth sections (protection protocol, 2026 reality) pick up urgency again with faster cuts as the distraction economy argument lands. Then the final thirty seconds deliberately slow back down to the opening pace — quiet, dark, a single light — so the callback lands as stillness after storm, not as a climactic punch."
+}
+
+LEDGER — visuals already committed to in earlier scenes (NEVER pick the same menu_key twice in a row; avoid runs of 3+ image-type scenes without breaking with a graphic):
+1. scene 0: ai_image_fullscreen_zoom — Scene 0: ai_image_fullscreen_zoom — close-up digital clock 5:27 AM, cool blue light, dark room, hook opening.
+2. scene 1: ai_image_magazine — Scene 1: ai_image_magazine — wide kitchen table pre-dawn, man in wrinkled tee, warm amber lamp, cold coffee, editorial frame.
+3. scene 2: spotlight_statement — Scene 2: spotlight_statement — 'Not because he has to be. Because he chose to be.' — hook thesis revealed, text treatment used.
+4. scene 3: ai_image_vintage_film — Scene 3: ai_image_vintage_film — David Chen flashback, failing restaurant kitchen, slumped figure, sepia past-tense treatment.
+5. scene 4: ai_image_split_left_stat — Restored missing panel_stat with value '17' and label 'Properties. Three States.' to match narration and fix validation error.
+6. scene 5: stacked_quote — Scene 5: stacked_quote — four-line cascade 'Not talent / Not luck / Not even money / Twenty-seven extra minutes,' rhetorical reveal.
+7. scene 6: ai_image_fullscreen — Scene 6: ai_image_fullscreen — chaotic morning desk, self-help books, overexposed daylight, cool palette, 'stolen time' visual world.
+8. scene 7: cinematic_text — Scene 7: cinematic_text — 'Stealing time from a world that wants to control every second' — central thesis declared, cinematic letterbox.
+9. scene 8: elegant_accent — Scene 8: elegant_accent — 'NUMBER ONE / The Math That Changes Everything' — section chapter break, editorial transition.
+10. scene 9: phone_screen — Scene 9: phone_screen — alarm UI showing 7:30 AM snooze, 'Snoozed 1 time / Next alarm 7:39 AM,' uncomfortable recognition beat.
+11. scene 10: ai_image_framed — Scene 10: ai_image_framed — hand reaching to snooze phone second time, rumpled sheets, cool blue-grey, groggy morning intimacy.
+12. scene 11: ai_image_split_diagonal — Scene 11: ai_image_split_diagonal — person rushing out door 8:45 AM, overexposed daylight, crowded sidewalk, diagonal reveal signals world-entering transition.
+13. scene 12: minimal_centered — Scene 12: minimal_centered — 'They've given away their first hour to chaos,' accent on 'chaos,' cold verdict beat.
+14. scene 13: ai_image_fullscreen_zoom — Scene 13: ai_image_fullscreen_zoom — empty pre-dawn city street, amber streetlights, total stillness, narrative pivot into owned-time world.
+15. scene 14: notification_stack — Scene 14: notification_stack — three suppressed notifications (email, social, requests) marked 'not yet,' visualizing the silence of pre-dawn as absence of digital demands.
+16. scene 15: spotlight_stat — Scene 15: spotlight_stat — '2.5 Hours of owned time / before the world wakes up,' first quantification of the pre-dawn window.
+17. scene 16: ai_image_polaroid — Scene 16: ai_image_polaroid — Sarah Martinez origin story, mother and newborn on kitchen floor at 5 AM, warm amber, memory-flashback aesthetic.
+18. scene 17: ai_image_circular — Scene 17: ai_image_circular — Sarah at laptop in pre-dawn dark, laptop screen glow, focused expression, baby monitor visible, single-subject portrait.
+19. scene 18: script_typing — Scene 18: script_typing — expense_tracker.js code typed line by line, final comment '5am, before anyone woke up,' represents Sarah's incremental pre-dawn building.
+20. scene 19: money_counter — Scene 19: money_counter — $2,400,000 counting up over 2 seconds, Sarah's app sale price, climax of her story arc.
+21. scene 20: ai_image_fullscreen — Scene 20: ai_image_fullscreen — Sarah looking past laptop toward dawn window, quiet internal realization, 'money wasn't the real prize' emotional beat.
+22. scene 21: pull_quote — Scene 21: pull_quote — Sarah Martinez quote 'The real prize was discovering I could think clearly for the first time in years,' attributed with name and city.
+23. scene 22: elegant_accent — Scene 22: elegant_accent — 'NUMBER TWO / The Neuroscience of Stolen Hours,' chapter break, consistent with scene 8 section-title grammar.
+24. scene 23: ai_image_framed — Scene 23: ai_image_framed — MRI brain scan on light panel, warm amber window light versus cool clinical blue, opens neuroscience chapter with clinical precision.
+25. scene 24: stock_real_person — Scene 24: stock_real_person — Dr. Russell Foster, Oxford sleep scientist, neuroscience chapter authority figure.
+26. scene 25: minimal_centered — Scene 25: minimal_centered — 'never' accented, quiet anticipatory bridge before the prefrontal cortex stat.
+27. scene 26: ai_image_split_left_stat — Restored both the ai_prompt and panel_stat for the prefrontal cortex peak-efficiency scene.
+28. scene 27: ai_image_fullscreen_zoom — Rewrote prompt for the wasted-morning scene, removing banned screen references while preserving the pre-dawn reactive atmosphere.
+29. scene 28: spotlight_statement — Scene 28: spotlight_statement — 'Millionaires protect those ninety minutes like their lives depend on it,' kicker 'THE PROTECTION PRINCIPLE.'
+30. scene 29: ai_image_magazine — Cleaned the Phoenix real estate office prompt of banned words while preserving the struggling-agent atmosphere.
+31. scene 30: ai_image_fullscreen — Replaced banned words in the cluttered-morning-desk prompt with compliant physical objects that still convey reactive chaos.
+32. scene 31: cinematic_text — Scene 31: cinematic_text — 'Always reacting. / Never ahead of the game.' — Marcus's low point verdict, two-line letterbox treatment.
+33. scene 32: ai_image_circular — Restored the missing mentor portrait prompt for the pivotal advice scene with full compliance.
+34. scene 33: handwritten_note — Scene 33: handwritten_note — 'Wake up two hours before you think you need to,' signed 'The advice that changed everything,' mentor wisdom beat.
+35. scene 34: ai_image_framed — Restored the intentional pre-dawn notebook prompt for the 'work that matters' scene with no banned words.
+36. scene 35: ai_image_fullscreen_zoom — Rewrote the five-AM kitchen prompt removing the banned laptop reference while keeping the sacred pre-dawn atmosphere intact.
+37. scene 36: ai_image_fullscreen — Scene 36: ai_image_fullscreen — Marcus pre-dawn prospecting, legal pad and lamp, warm amber, no devices, undisturbed pipeline work.
+38. scene 37: spotlight_stat — Scene 37: spotlight_stat — '8 deals a month / within six months,' Marcus's first quantified milestone.
+39. scene 38: ai_image_split_right_stat — Added missing panel_stat to complete the ai_image_split_right_stat component for scene 38.
+40. scene 39: compare_reveal — Scene 39: compare_reveal — 'More Hours' vs 'Right Hours,' winner index 1, Marcus's narrative thesis.
+41. scene 40: ai_image_fullscreen_zoom — Scene 40: ai_image_fullscreen_zoom — extreme close-up man's face in profile, pre-dawn lamp glow, concentrated calm, 'sharp mind' emotional beat.
+42. scene 41: elegant_accent — Scene 41: elegant_accent — 'NUMBER THREE / The Compound Effect of Ownership,' third chapter break consistent with sections 8 and 22.
+43. scene 42: minimal_centered — Scene 42: minimal_centered — 'Here's what really happens,' accent on 'really,' quiet anticipatory bridge into compound effect section.
+44. scene 43: spotlight_statement — Scene 43: spotlight_statement — 'own your life instead of renting it,' kicker 'THE COMPOUND EFFECT,' central section metaphor.
+45. scene 44: ai_image_magazine — Scene 44: ai_image_magazine — wide editorial reactive morning chaos, overexposed daylight, cold palette, coat half-on, keys and clutter.
+46. scene 45: bullet_list — Scene 45: bullet_list — 'Your Day, Decided by Others,' three reactive-day items, arrow icon, recognition beat.
+47. scene 46: ai_image_framed — Scene 46: ai_image_framed — person collapsed on couch at dusk, shoes on, cold TV flicker, exhaustion portrait, 'too tired to do anything meaningful.'
+48. scene 47: cinematic_text — Scene 47: cinematic_text — 'Every decision was made for you,' subtext 'The invisible cost of ordinary time,' closing verdict of the reactive-day sequence.
+
+UPCOMING SCENES (do not plan these yet — context only):
++1. "Six months into her five AM routine, Lisa's side research into cryptocurrency led to an investment t..."
++2. "Not because she was lucky, but because she'd spent dozens of early morning hours learning how to spo..."
++3. "That investment gave her the confidence to quit her job and start her own marketing consultancy...."
++4. "By late 2026, her consultancy was generating more revenue than her old salary, with half the stress...."
++5. "Number four. The protection protocol...."
+
+
+VISUAL MENU — every treatment available to you, with schema and when to use it:
+- **ai_image_framed** (type=ai_image, display_style=framed) — Classic rectangular rounded frame. Use when you want a clean, neutral presentation that lets the image breathe.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_polaroid** (type=ai_image, display_style=framed) — Nostalgic, personal, memory moments — "my first trade", "that day in 2019", "I remember when". White polaroid frame, slightly tilted.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_circular** (type=ai_image, display_style=framed) — Portrait or single-subject focus. Round crop with accent ring glow — hero treatment for one face, one object.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_magazine** (type=ai_image, display_style=framed) — Editorial full-bleed with corner accent bars. Use for atmospheric establishing shots — wide landscapes, cityscapes, sweeping moments.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_vintage_film** (type=ai_image, display_style=framed) — Historical or nostalgic moments. Sepia-toned film-strip aesthetic with grain and vignette. Great for "back in the 1990s" / "the old days" / flashback scenes.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_hero_centered** (type=ai_image, display_style=framed) — Dramatic hero moment — a square crop with heavy vignette and glow border. Use once per video MAX for the biggest emotional beat.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_split_diagonal** (type=ai_image, display_style=framed) — Transition or reveal moment. Diagonal mask animates in from the left with an accent line — great for "here's what happened next" or a section break.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_fullscreen** (type=ai_image, display_style=fullscreen) — Scene is atmospheric, sweeping, or needs maximum impact. Edge-to-edge, no frame.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_fullscreen_zoom** (type=ai_image, display_style=fullscreen_zoom) — Scene is reverent, slow, or needs weight. A slow Ken-Burns zoom over 3-5 seconds.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_split_left_stat** (type=ai_image, display_style=split_left) — Image pairs with one specific number that makes the moment land. Image on LEFT, big stat on right.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene","panel_stat":{"value":"9,000","label":"4-word label max"}}
+
+- **ai_image_split_right_stat** (type=ai_image, display_style=split_right) — Same as split_left_stat but reverse composition. Image on RIGHT, big stat on left. Alternate with split_left_stat to break symmetry.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene","panel_stat":{"value":"9,000","label":"4-word label max"}}
+
+- **ai_image_split_left_twin** (type=ai_image, display_style=split_left) — Two related images — the primary subject on left, a supporting image (context, reaction, consequence) on right.
+  schema: {"ai_prompt":"main prompt for LEFT panel (hero image)","search_queries":["main left image query","secondary right image query"]}
+
+- **ai_image_split_right_twin** (type=ai_image, display_style=split_right) — Same as split_left_twin but reverse. Main image on RIGHT, secondary on left.
+  schema: {"ai_prompt":"main prompt for RIGHT panel (hero image)","search_queries":["secondary left image query","main right image query"]}
+
+- **ai_image_split_left_icon** (type=ai_image, display_style=split_left) — Image plus a single iconic symbol — a flag, a location pin, a warning, a reaction emoji.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene","panel_icon":"📍"}
+
+- **stock_framed** (type=stock, display_style=framed) — A real place/person/object exists that photographs should show — subject must actually exist on the web.
+  schema: {"search_query":"specific scene the camera would capture, 6-10 words"}
+
+- **stock_fullscreen** (type=stock, display_style=fullscreen) — Real-world atmospheric shot (landscape, location, crowd) that should fill the frame.
+  schema: {"search_query":"specific scene 6-10 words"}
+
+- **stock_brand_screenshot** (type=stock, display_style=framed) — Use when narration mentions a real brand NOT covered by a hand-coded mockup component. If the mockup exists (youtube_dashboard, chatgpt_chat, fiverr_gig, etc.), use that instead — it always looks cleaner.
+  schema: {"search_query":"exact brand + \"homepage\" / \"landing page\" / \"dashboard\" — e.g. \"Fiverr homepage screenshot\""}
+
+- **web_screenshot** (type=web_screenshot, display_style=framed) — The real ultimate fallback for brand mentions: a live screenshot of the actual site taken by a headless browser. Use when (a) no hand-coded mockup exists and (b) showing the real homepage/dashboard would serve the scene. Prefer hand-coded mockups first.
+  schema: {"brand_or_url":"brand name (e.g. \"shopify\") or full URL (e.g. \"https://shopify.com/dashboard\")"}
+
+- **stock_real_person** (type=stock, display_style=framed) — MANDATORY when narration names a specific real public figure — celebrity, founder, politician, athlete, creator. Never AI-generate real people; it looks uncanny and is legally risky.
+  schema: {"search_query":"specific named person + context — e.g. \"MrBeast YouTube 2023\""}
+
+- **stock_real_place** (type=stock, display_style=framed) — MANDATORY when narration names a specific real place, building, landmark — even if you COULD AI-generate it, a real photo is always more credible. Stock beats AI for real places.
+  schema: {"search_query":"specific named location — e.g. \"Google headquarters Mountain View exterior\""}
+
+- **polaroid_stack** (type=polaroid_stack) — Three distinct things coexisting — cast of characters, three related places, three artifacts, three moments. This is the "3 pop-up screens" look.
+  schema: {"data":{"captions":["caption 1","caption 2","caption 3"]},"search_queries":["query1","query2","query3"]}
+
+- **side_by_side_image** (type=side_by_side) — Two people, two places, two objects that need to be seen simultaneously — a pair that matters.
+  schema: {"data":{"left_label":"label under left image","right_label":"label under right image"},"search_queries":["query1","query2"]}
+
+- **spotlight_stat** (type=spotlight_stat) — One dramatic number that deserves a full beat — a body count, a price tag, a scale. Use sparingly, max 1-2 per video.
+  schema: {"value":"9,000","label":"4 word label max","context":"short context <40 chars"}
+
+- **big_number** (type=big_number) — A raw number that is the whole point of the moment — bigger than spotlight_stat, no surrounding content.
+  schema: {"value":"9000","label":"label","context":"optional context","prefix":"optional","suffix":"optional"}
+
+- **count_up** (type=count_up) — A number that should accumulate on screen — a count rising, a counter climbing. Better than spotlight_stat when the magnitude feels earned by watching it build.
+  schema: {"value":9000,"prefix":"","suffix":"","label":"Fu-Go balloons launched","duration":2.5,"decimals":0}
+
+- **percent_fill** (type=percent_fill) — A percentage you want to feel physically — how much of a thing, how rare, how common. Only use when narration says a percentage.
+  schema: {"percentage":96,"label":"<4 word label","context":"optional <40 char","style":"circle | bar | liquid"}
+
+- **before_after** (type=before_after) — Two states of the same thing — before vs after, previous vs now, expected vs actual. The narration has to deliver both values.
+  schema: {"before":"$2,000/mo","after":"$12,000/mo","label":"income transformation"}
+
+- **compare_reveal** (type=compare_reveal) — Two options facing off where one is the answer — use winner index to reveal which. Great for myth vs fact.
+  schema: {"title":"optional","items":[{"label":"Option A","value":"..."},{"label":"Option B","value":"..."}],"winner":0}
+
+- **stat_comparison** (type=stat_comparison) — Two contrasting stats together — the gap between groups, the imbalance of outcomes.
+  schema: {"left":{"value":"96%","label":"never reach $1M","color":"#ef4444"},"right":{"value":"4%","label":"achieve wealth","color":"#22c55e"},"title":"optional"}
+
+- **checkmark_build** (type=checkmark_build) — A list building up one by one — names, ingredients, steps. Items appear in sequence with checkmarks. Max 5.
+  schema: {"title":"optional title","items":["item 1","item 2","item 3"]}
+
+- **bullet_list** (type=bullet_list) — A simple list where order matters but no checking motion. Max 5 items typically.
+  schema: {"title":"optional","items":["point 1","point 2","point 3"],"icon":"optional ▶"}
+
+- **three_points** (type=three_points) — Three equal elements shown together — a framework, a trio of reasons. Deliberate rule-of-three.
+  schema: {"title":"optional","points":["point 1","point 2","point 3"]}
+
+- **tweet_card** (type=tweet_card) — Narration references a tweet, a specific short quote in social-media form, or a public statement that reads like one. Grounded text only.
+  schema: {"handle":"@username","name":"Real Name","text":"exact tweet text (short)","likes":"1.2K","retweets":"340"}
+
+- **reddit_post** (type=reddit_post) — A forum-style anonymous account being quoted — user stories, confessions, questions. Grounded text only.
+  schema: {"subreddit":"r/productivity","username":"u/anon","title":"post title","upvotes":"12.4K","comments":"847"}
+
+- **youtube_card** (type=youtube_card) — Narration references a specific YouTube video or channel. This renders a clean YouTube card — much better than AI-generating a fake YouTube interface.
+  schema: {"title":"real video title","channel":"real channel name","views":"4.2M views","duration":"14:32","badge":"optional"}
+
+- **google_search** (type=google_search) — Narration mentions searching for something online or a curiosity gap a viewer would google.
+  schema: {"query":"exact search query","results":"array of 3-4 fake result entries"}
+
+- **instagram_post** (type=instagram_post) — Social proof / Instagram reference. Grounded text only.
+  schema: {"username":"@handle","caption":"short caption text","likes":"24.3K","verified":true}
+
+- **phone_screen** (type=phone_screen) — A phone notification, app screen, or mobile UI moment. Always looks clean vs AI-generated phone screens which look broken.
+  schema: {"app":"instagram | tiktok | twitter | messages | generic","stats":"array","notification":"","title":""}
+
+- **youtube_dashboard** (type=youtube_dashboard) — Narration mentions checking YouTube Studio, subscriber count, view analytics, channel stats, creator dashboard.
+  schema: {"subscribers":"42.3K","subscribers_delta":"+847","views":"1.2M","views_period":"Last 28 days","watch_hours":"184K","top_video":"video title"}
+
+- **youtube_channel_page** (type=youtube_channel_page) — Narration points at a specific YouTube channel, its uploads, or someone browsing a creator's public profile.
+  schema: {"channel_name":"MrBeast","handle":"@MrBeast","subscribers":"280M","videos":[{"title":"video title","views":"24M views","age":"3 days ago","duration":"8:42"}]}
+
+- **youtube_video_page** (type=youtube_video_page) — Narration references watching a specific YouTube video or a video going viral.
+  schema: {"title":"exact video title","channel":"channel name","views":"1.2M views","likes":"42K","upload_date":"2 weeks ago","top_comment":{"user":"handle","text":"comm…
+
+- **youtube_comments** (type=youtube_comments) — Narration quotes or summarizes a specific YouTube comment thread.
+  schema: {"video_title":"optional","comments":[{"user":"handle","text":"comment text from narration","likes":"2.1K","time":"1 day ago"}]}
+
+- **elevenlabs_voices** (type=elevenlabs_voices) — Narration mentions ElevenLabs, AI voiceovers, picking a voice, or voice cloning.
+  schema: {"voices":[{"name":"Rachel","description":"calm narrator","language":"English"}]}
+
+- **chatgpt_chat** (type=chatgpt_chat) — Narration references asking ChatGPT, an AI prompt, or an AI conversation. NEVER use ai_image for this.
+  schema: {"messages":[{"role":"user","text":"prompt text from narration"},{"role":"assistant","text":"response text"}]}
+
+- **fiverr_gig** (type=fiverr_gig) — Narration mentions Fiverr, hiring freelancers, gig listings, or outsourcing creative work.
+  schema: {"seller_name":"sarah_designs","seller_level":"Top Rated","title":"design a youtube thumbnail","rating":"5.0","reviews":"2,347","price":"25","category":"Graphic…
+
+- **notion_page** (type=notion_page) — Narration mentions note-taking, documentation, project planning, Notion, or an organized knowledge base.
+  schema: {"title":"page title","emoji":"📝","blocks":[{"type":"heading","text":"..."},{"type":"bullet","text":"..."},{"type":"todo","text":"...","checked":false},{"type"…
+
+- **canva_editor** (type=canva_editor) — Narration mentions designing graphics, Canva, thumbnails, social media visuals.
+  schema: {"design_title":"project name","template_name":"YouTube Thumbnail","canvas_text":"THE HEADLINE THE NARRATION DESCRIBES","accent_color":"#00c4cc"}
+
+- **google_docs** (type=google_docs) — Narration mentions writing, drafting, Google Docs, collaborative documents, a written document being created.
+  schema: {"doc_title":"filename","heading":"doc heading","paragraphs":["paragraph 1 from narration","paragraph 2"]}
+
+- **gmail_inbox** (type=gmail_inbox) — Narration references email, an inbox, a sponsor message, a newsletter arriving.
+  schema: {"emails":[{"sender":"Sender Name","subject":"subject line","preview":"preview text","time":"10:42 AM","unread":true}]}
+
+- **slack_channel** (type=slack_channel) — Narration references team communication, Slack, a workplace chat, a DM thread.
+  schema: {"workspace":"Team Name","channel":"general","messages":[{"user":"name","text":"message from narration","time":"10:42"}]}
+
+- **script_typing** (type=script_typing) — Narration describes writing a script, drafting content, writing an outline — this renders an animated code-editor style typing effect. All text must be grounded in the narration.
+  schema: {"title":"script.md","lines":["# Line 1","Line 2","Line 3"]}
+
+- **forex_pair** (type=forex_pair) — Narration names a specific forex / crypto / index pair (EURUSD, XAUUSD, BTCUSD, SPY, etc.). Renders a huge live-price display with directional glow.
+  schema: {"symbol":"XAUUSD","name":"Gold / US Dollar","price":"2847.52","change":"+0.73%","direction":"up","bid":"optional","ask":"optional"}
+
+- **tradingview_chart** (type=tradingview_chart) — Narration describes a chart, price action, a breakout, a support/resistance, entry/exit signal, or any specific trading setup. Renders a full TradingView-style interface with animated candles and a moving average.
+  schema: {"symbol":"BTCUSD","timeframe":"4H","price":"67,420","change":"+2.4%","candles":[{"open":100,"close":108,"high":112,"low":98}],"signal":"BREAKOUT | ENTRY | EXIT…
+
+- **pnl_ledger** (type=pnl_ledger) — Narration discusses a trading track record, win/loss history, multiple trades in sequence, or a P&L summary.
+  schema: {"trades":[{"symbol":"SPY","side":"LONG | SHORT","pnl":"+$1,240","date":"Jan 14","winning":true}],"total_pnl":"+$4,820","win_rate":"68%"}
+
+- **candlestick_chart** (type=candlestick_chart) — A simple candlestick chart without the full TradingView chrome. Use when narration describes price action but doesn't name a specific platform interface.
+  schema: {"title":"Price Action","candles":[{"open":100,"close":120,"high":130,"low":90}],"labels":["optional labels"]}
+
+- **stock_ticker** (type=stock_ticker) — Multiple tickers at once — "the market moved" moments, sector rotation, comparing stocks.
+  schema: {"items":[{"symbol":"AAPL","value":"$182.43","change":"+2.1%","up":true}],"title":"optional","featured":{"value":"...","label":"..."}}
+
+- **money_counter** (type=money_counter) — A single dollar amount counting up dramatically — revenue, profit, loss, salary, net worth. Animated from 0 to target.
+  schema: {"amount":10000,"label":"per month","prefix":"$","duration":2}
+
+- **trend_arrow** (type=trend_arrow) — A quick up/down trend moment — one value moving in one direction. Smaller than forex_pair.
+  schema: {"direction":"up | down","label":"4-word label","value":"+42%","context":"optional context"}
+
+- **animated_line_chart** (type=line_chart) — A smooth line chart showing a trend — revenue growth, account balance over time, any non-candlestick trend visualization. Points are {label, value} — use real labels (years, months, dates).
+  schema: {"title":"optional","points":[{"label":"2020","value":100},{"label":"2021","value":140}],"prefix":"$","suffix":"","color":"#4a9eff"}
+
+- **net_worth_reveal** (type=net_worth_reveal) — A dramatic net-worth or total-value reveal attached to a named person or entity.
+  schema: {"amount":"$400 MILLION","name":"person or entity name","context":"one line context"}
+
+- **handwritten_note** (type=handwritten_note) — A line that feels like a personal thought, confession, or insight — "I wrote this in my journal", "here's what I'd tell my younger self". Handwritten on cream paper, ink appears letter by letter.
+  schema: {"text":"the line (verbatim from narration)","signature":"optional attribution"}
+
+- **spotlight_statement** (type=spotlight_statement) — A hero sentence that deserves theater. Warm spotlight opens up from darkness, text appears in a pool of golden light. Cinematic and solemn.
+  schema: {"text":"the line (verbatim from narration)","kicker":"optional small label above"}
+
+- **stacked_quote** (type=stacked_quote) — A multi-line quote or a statement that breaks naturally across 2-4 lines. Oversized decorative quote marks in accent color, lines cascade in.
+  schema: {"lines":["line 1","line 2","line 3"],"attribution":"optional"}
+
+- **minimal_centered** (type=minimal_centered) — Bold, centered, maximum whitespace. The entire screen carries one statement. Elegant minimalism.
+  schema: {"text":"the line (verbatim from narration)","accent_word":"optional — one word to highlight in accent color"}
+
+- **cinematic_text** (type=cinematic_text) — A prestige-documentary title reveal — serif type, letterbox bars slide in, slow dolly zoom, uppercase. Use for the biggest emotional beat or a chapter break.
+  schema: {"text":"the line (verbatim from narration)","subtext":"optional secondary line"}
+
+- **elegant_accent** (type=elegant_accent) — Editorial magazine feel — vertical gold accent bar on the left, elegant serif type on the right. Use for considered statements, not dramatic reveals.
+  schema: {"text":"the line (verbatim from narration)","kicker":"optional small label above","attribution":"optional"}
+
+- **newspaper_flash** (type=newspaper_flash) — A historical moment that landed as "news" — real headline treatment. Works great for dates and shocks.
+  schema: {"headline":"EMPEROR ASSASSINATED","subhead":"optional","date":"March 15, 44 BC"}
+
+- **document_reveal** (type=document_reveal) — An official document, memo, or directive that the narration references. Think declassified.
+  schema: {"title":"OFFICIAL DOCUMENT","content":"body text of the document","seal":"✦"}
+
+- **evidence_board** (type=evidence_board) — Investigative moment — facts being pinned to a wall. Multiple labeled pieces of evidence.
+  schema: {"title":"CASE FILE #47","items":[{"label":"VICTIM","detail":"John Doe"}]}
+
+- **pull_quote** (type=pull_quote) — Narration explicitly quotes someone — the exact words matter and the viewer should see them.
+  schema: {"quote":"\"exact quoted text\"","attribution":"who said it, when"}
+
+- **gauge_meter** (type=gauge_meter) — A single metric on a scale — risk level, confidence score, satisfaction, danger level. The needle sweeps with physics. Zones can be customized (green/yellow/red is the default).
+  schema: {"value":72,"max":100,"label":"Risk Score","unit":"","zones":[{"pct":33,"color":"#22c55e"},{"pct":66,"color":"#eab308"},{"pct":100,"color":"#ef4444"}]}
+
+- **scale_balance** (type=scale_balance) — Weighing two options against each other — cost vs value, risk vs reward, effort vs result. The heavier side tilts down.
+  schema: {"left":{"label":"Cost","value":"$4,200"},"right":{"label":"Experience","value":"Priceless"},"winner":"left|right|balanced"}
+
+- **pyramid_stack** (type=pyramid_stack) — A hierarchy — levels of importance, tiers, stages from broad base to narrow peak. Layers build from bottom up.
+  schema: {"title":"optional","layers":[{"label":"Foundation","detail":"optional"},{"label":"Middle","detail":""},{"label":"Peak","detail":""}]}
+
+- **funnel_chart** (type=funnel_chart_v2) — A narrowing process — conversion funnel, drop-off rates, filtering stages. Each bar narrows proportionally.
+  schema: {"title":"optional","stages":[{"label":"Visitors","value":"100K","pct":100},{"label":"Signups","value":"12K","pct":12},{"label":"Paid","value":"800","pct":0.8}]…
+
+- **definition_card** (type=definition_card) — Narration introduces or defines a term — "what is X?", "this is called X", a jargon word being explained. Dictionary-style serif typography.
+  schema: {"word":"Overtourism","phonetic":"/ˌoʊvərˈtʊrɪzəm/","pos":"noun","definition":"the main definition text","example":"optional example sentence"}
+
+- **price_tag** (type=price_tag) — A cost, price, or fee being revealed dramatically. Optional strikethrough "was" price for comparison. The number is the whole point of the scene.
+  schema: {"price":"$4,200","was":"$2,000","label":"hidden cost per week","context":"optional subtext"}
+
+- **ranking_list** (type=ranking_list) — A top-N ranking — most expensive cities, highest-rated items, best/worst of a category. Horizontal bars fill in sequence.
+  schema: {"title":"optional","items":[{"label":"Tokyo","value":"$4,200","rank":1},{"label":"Paris","value":"$3,800","rank":2}]}
+
+- **comparison_table** (type=comparison_table) — Side-by-side feature comparison — budget vs premium, plan A vs plan B, this year vs last year. Rows appear one by one.
+  schema: {"left_title":"Budget","right_title":"Premium","rows":[{"feature":"Hotel","left":"$30/night","right":"$180/night"}],"winner":"left|right|none"}
+
+- **calendar_date** (type=calendar_date) — A specific date that matters — a deadline, a launch date, a historical moment. Calendar page flips in.
+  schema: {"month":"March","day":"15","year":"2024","event":"the event name","context":"optional subtext"}
+
+- **warning_alert** (type=warning_alert) — A caution, danger, or important notice — scam warnings, hidden fees, things to avoid, red flags. Elegant alert box with slow pulse.
+  schema: {"level":"warning|danger|info","title":"Hidden Fee Alert","text":"the detail text","icon":"optional emoji"}
+
+- **review_stars** (type=review_stars) — A rating or review being shown — hotel rating, app score, product review. Stars fill in one by one.
+  schema: {"rating":4.5,"max":5,"title":"optional","review":"optional review text","source":"TripAdvisor","count":"2,847 reviews"}
+
+- **roadmap_journey** (type=roadmap_journey) — A multi-step process or journey — travel itinerary, business roadmap, step-by-step plan. Waypoints light up in sequence along a horizontal path.
+  schema: {"title":"optional","steps":[{"label":"Arrive","icon":"emoji","detail":"optional"},{"label":"Explore","icon":"emoji"},{"label":"Return","icon":"emoji"}],"curren…
+
+- **countdown_timer** (type=countdown_timer_v2) — A countdown — days left, attempts remaining, time running out. The number ticks down dramatically.
+  schema: {"from":10,"to":0,"label":"days until deadline","unit":"DAYS","context":"optional"}
+
+- **notification_stack** (type=notification_stack) — A series of alerts, fees, or events cascading in — hidden costs piling up, notifications arriving, problems stacking. Cards slide in from the right.
+  schema: {"notifications":[{"icon":"💸","title":"Hidden Fee","text":"Temple entry: $15","time":"just now"}]}
+
+- **boarding_pass** (type=boarding_pass) — Travel, journey, or departure moment — booking a flight, starting a trip, going somewhere new. Clean airline ticket aesthetic.
+  schema: {"from":"SFO","from_city":"San Francisco","to":"DPS","to_city":"Denpasar, Bali","date":"Mar 15, 2024","flight":"GA 881","class":"Economy","gate":"B12"}
+
+- **passport_stamp** (type=passport_stamp_v2) — Arrival at a destination — entering a country, reaching a milestone, "landing" somewhere new. Stamp punches onto a passport page.
+  schema: {"country":"INDONESIA","city":"Bali","date":"15 MAR 2024","type":"ARRIVED","icon":"🇮🇩"}
+
+- **reaction_face** (type=reaction_face) — A punchline moment — the surprise, the absurd, the "wait, what?" Use rarely, only for true gut-punch beats.
+  schema: {"emoji":"🤯","label":"Mind = Blown","style":"bounce"}
+
+- **lightbulb_moment** (type=lightbulb_moment) — The scripts delivers a realization — the moment the viewer goes "oh." One per video max.
+  schema: {"text":"main insight","subtitle":"optional elaboration"}
+
+- **map_callout** (type=map_callout) — A specific place where something happened — pin-on-map with one stat. Not a full map visualization.
+  schema: {"location":"Bly, Oregon","stat":"6","statLabel":"civilian deaths","subtitle":"May 5 1945","emoji":"📍"}
+
+- **timeline** (type=timeline) — A chain of dated events — narration walks through them in order. Horizontal, left-to-right.
+  schema: {"title":"optional","events":[{"year":"1944","label":"first launch"}]}
+
+- **horizontal_bar** (type=horizontal_bar) — Comparing quantities across categories — countries, groups, products. Items have labeled values.
+  schema: {"title":"optional","items":[{"label":"US","value":9000}],"prefix":"","suffix":""}
+
+- **donut_chart** (type=donut_chart) — A whole divided into parts — percentages of a total, breakdown of something.
+  schema: {"title":"optional","segments":[{"label":"A","value":60,"color":"#4a9eff"}],"centerLabel":"optional"}
+
+- **icon_grid** (type=icon_grid) — Several things of the same type displayed together with icons — tools, options, factions.
+  schema: {"title":"optional","items":[{"label":"a","icon":"⚓"}]}
+
+- **map_highlight** (type=map_highlight) — Geographic visualization with pinned stats — multiple regions highlighted. x/y are % positions on the map area.
+  schema: {"title":"optional","highlights":[{"region":"Oregon","value":"6","suffix":"","label":"deaths","x":20,"y":40}]}
+
+TECHNICAL — how to fill data fields:
+- Animation components: `data` field must match the schema exactly.
+- Multi-image (polaroid_stack, side_by_side_image): provide `search_queries` array.
+- Split variants: stat panel needs `panel_stat`, twin image needs `search_queries` (2), icon panel needs `panel_icon`.
+- ai_image_*: provide `ai_prompt` (40-70 words). stock_*: provide `search_query` (6-10 words).
+
+THE THREE PRINCIPLES THAT MATTER:
+
+1. THINK LIKE A DOCUMENTARY FILMMAKER, NOT A TEMPLATE PICKER.
+You have 94 components. For each scene, ask: "if I were editing a real documentary and this narration was playing, what would be on screen right now?" The answer is usually an IMAGE — a photograph, a place, a person, an object. Infographics and animations are the EXCEPTION, not the default. They're for moments where data IS the point. Most scenes should be visually rich images that carry the viewer through a visual story.
+
+The bible's `visual_storyline` gives you 7 key beats. Use them as your shot list. Each scene should advance the visual story.
+
+Animations and infographics don't have to explain data. They can also be VISUALLY BEAUTIFUL moments that showcase a feeling — a gauge showing danger level, a boarding pass for the thrill of departure, a calendar date for the weight of a deadline. Use them for emotional texture, not just statistics. But don't overuse them — a stat, percentage, or comparison in every other scene makes the video feel like a PowerPoint deck. Variety means VISUAL variety: different frame styles, different image angles, different moods. Not "number, comparison, number, list, number."
+
+2. ONLY SHOW DATA THAT'S ACTUALLY IN THE NARRATION.
+Any text, number, or label on screen must come from the narration — verbatim or close paraphrase. If the narration doesn't contain a specific stat or quote, don't force an infographic. Images are the safe default.
+
+3. FLUX CANNOT RENDER TEXT, SCREENS, OR UI.
+For AI images: one clear subject, documentary photography style, no text, no devices showing content. For brands/apps/websites: use mockup components or `web_screenshot` or `stock_*`. Real photos always beat AI for real places/people/brands.
+
+Trust your judgment. You have the full menu and the bible. Make good choices.
+
+The test: if a viewer could mistake an ai_image for a real photograph from that specific event, the prompt is right. If readable text appears anywhere in your ai_prompt description, you're breaking the rules.
+
+CURRENT BATCH — scenes to plan:
+
+SCENE 48 (5.1s, role=reveal, importance=hero)
+narration: "But those early morning hours? They're yours. Nobody else is awake to claim them."
+
+SCENE 49 (2.9s, role=stat_beat, importance=medium)
+narration: "Nobody else can schedule a meeting at five-fifteen AM."
+
+SCENE 50 (5.6s, role=stat_beat, importance=medium)
+narration: "Nobody else can interrupt your thoughts with urgent requests that aren't actually urgent."
+
+SCENE 51 (4.5s, role=transition, importance=medium)
+narration: "Lisa Park figured this out when she was working as a marketing director at a tech startup in Seattle."
+
+SCENE 52 (7.0s, role=transition, importance=medium)
+narration: "Sixty-hour weeks, constant deadlines, always feeling behind. She loved the work but hated feeling like she had no control over her time."
+
+SCENE 53 (6.1s, role=reveal, importance=hero)
+narration: "She started waking at five AM not to work more, but to remember what it felt like to choose how she spent her time."
+
+SCENE 54 (4.3s, role=transition, importance=medium)
+narration: "Those first weeks were brutal. Her body fought her. Her mind felt foggy."
+
+SCENE 55 (1.9s, role=reveal, importance=hero)
+narration: "But something shifted around week three."
+
+SCENE 56 (4.0s, role=transition, importance=medium)
+narration: "She started using those early hours to learn skills her job would never teach her."
+
+SCENE 57 (4.9s, role=stat_beat, importance=medium)
+narration: "Financial planning. Investment strategy. How to spot good business opportunities."
+
+SCENE 58 (5.1s, role=transition, importance=connective)
+narration: "If you're watching this because you want to understand how successful people think, make sure you're subscribed."
+
+SCENE 59 (5.1s, role=transition, importance=connective)
+narration: "These patterns repeat across every industry, and you won't want to miss what we uncover next."
+
+Return a JSON object inside a ```json code block:
+
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 0,
+      "menu_key": "one key from the menu above — must match exactly",
+      "data": { /* exact schema for this menu entry's component */ },
+      "ai_prompt": "only if image-based ai_image_*",
+      "search_query": "only if stock_*",
+      "search_queries": ["array of queries"],
+      "brand_or_url": "only if web_screenshot — brand name or URL",
+      "fit_proof": "REQUIRED for any non-image/stock pick — one sentence explaining how THIS component makes THIS narration clearer than an image would. Must cite a specific element of the narration.",
+      "reasoning": "one sentence — why this treatment for THIS scene at THIS moment",
+      "ledger_summary": "one short sentence — what to remember, for next batch's ledger"
+    }
+  ]
+}
+```
+
+Valid menu_key values (exact strings): ai_image_framed, ai_image_polaroid, ai_image_circular, ai_image_magazine, ai_image_vintage_film, ai_image_hero_centered, ai_image_split_diagonal, ai_image_fullscreen, ai_image_fullscreen_zoom, ai_image_split_left_stat, ai_image_split_right_stat, ai_image_split_left_twin, ai_image_split_right_twin, ai_image_split_left_icon, stock_framed, stock_fullscreen, stock_brand_screenshot, web_screenshot, stock_real_person, stock_real_place, polaroid_stack, side_by_side_image, spotlight_stat, big_number, count_up, percent_fill, before_after, compare_reveal, stat_comparison, checkmark_build, bullet_list, three_points, tweet_card, reddit_post, youtube_card, google_search, instagram_post, phone_screen, youtube_dashboard, youtube_channel_page, youtube_video_page, youtube_comments, elevenlabs_voices, chatgpt_chat, fiverr_gig, notion_page, canva_editor, google_docs, gmail_inbox, slack_channel, script_typing, forex_pair, tradingview_chart, pnl_ledger, candlestick_chart, stock_ticker, money_counter, trend_arrow, animated_line_chart, net_worth_reveal, handwritten_note, spotlight_statement, stacked_quote, minimal_centered, cinematic_text, elegant_accent, newspaper_flash, document_reveal, evidence_board, pull_quote, gauge_meter, scale_balance, pyramid_stack, funnel_chart, definition_card, price_tag, ranking_list, comparison_table, calendar_date, warning_alert, review_stars, roadmap_journey, countdown_timer, notification_stack, boarding_pass, passport_stamp, reaction_face, lightbulb_moment, map_callout, timeline, horizontal_bar, donut_chart, icon_grid, map_highlight

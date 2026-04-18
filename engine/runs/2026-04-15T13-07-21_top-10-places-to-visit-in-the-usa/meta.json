@@ -1,0 +1,33 @@
+{
+  "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+  "topic": "Top 10 places to visit in the USA",
+  "niche": "Travel",
+  "target_seconds": 120,
+  "started_at": "2026-04-15T13:07:21.095Z",
+  "status": "in_progress",
+  "steps_completed": [
+    "0-video-bible",
+    "1-scene-boundaries",
+    "2-storyboard-visuals-batch-1",
+    "3-storyboard-visuals-batch-2",
+    "4-storyboard-visuals-batch-3",
+    "5-storyboard-visuals-batch-4",
+    "6-storyboard-visuals-batch-5",
+    "7-storyboard-visuals-batch-6",
+    "8-storyboard-visuals-batch-7",
+    "9-storyboard-visuals-batch-8",
+    "10-storyboard-visuals-batch-9",
+    "11-storyboard-visuals-batch-10",
+    "12-storyboard-visuals-batch-11",
+    "13-storyboard-visuals-batch-12",
+    "14-storyboard-critic",
+    "15-taste-reviewer",
+    "16-visual-continuity",
+    "17-infographic-wishlist",
+    "18-storyboard-adapter-build"
+  ],
+  "total_input_tokens": 254826,
+  "total_output_tokens": 54985,
+  "total_cost_usd": 1.589253,
+  "errors": []
+}

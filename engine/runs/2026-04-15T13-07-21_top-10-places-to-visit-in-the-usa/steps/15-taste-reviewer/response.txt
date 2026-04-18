@@ -1,0 +1,68 @@
+```json
+{
+  "verdict": "needs_revision",
+  "issues": [
+    {
+      "scene_index": 32,
+      "problem_type": "broken_storyline",
+      "problem": "A mid-canyon-trail subscription call-to-action using a dim trail fork image completely breaks the immersive Florida Keys underwater sequence — the visual (a shadowy canyon path with a wooden sign) has zero relationship to the Keys reef narrative and reads like it was dropped in from a different video entirely.",
+      "suggested_fix": "Move the subscription prompt to a neutral cinematic_text or minimal_centered component so no fabricated location image has to carry it, or hold it until a natural sequence break rather than splitting the Keys underwater story mid-beat."
+    },
+    {
+      "scene_index": 20,
+      "problem_type": "forced_component",
+      "problem": "compare_reveal is a head-to-head comparison component built for showing two competing options with a winner, but the narration explicitly states 'nobody knows' — setting winner: -1 and labeling both sides 'Entirely possible' defeats the entire purpose of the component and makes the layout feel absurd.",
+      "suggested_fix": "Change to spotlight_stat or minimal_centered with the text 'Nobody knows' — the honest uncertainty of the narration is the point, and no comparison layout should frame it."
+    },
+    {
+      "scene_index": 25,
+      "problem_type": "stock_energy",
+      "problem": "The ai_image prompt for the Overseas Highway history beat describes a generic 'archival-feeling' construction scene with workers on timber trestles — this is a vague period-piece recreation that could belong to any railroad documentary and contributes nothing specific to the Florida Keys emotional arc.",
+      "suggested_fix": "Reframe as a modern aerial shot of the remnant old Flagler bridges running parallel to the current highway — the visible ghost of the original railroad still sitting in the water is a specific, resonant detail that actually earns the 'impossible ambition' line in the narration."
+    },
+    {
+      "scene_index": 68,
+      "problem_type": "stock_energy",
+      "problem": "A close-up bowl of shrimp and grits on a wooden table is pure food-photography stock energy — it could illustrate any Southern restaurant scene and contributes zero narrative specificity to the Savannah River Street story about cotton warehouses and global trade.",
+      "suggested_fix": "Pull the camera back to lead with the cargo ship on the Savannah River through the warehouse window, with the meal only secondarily visible in the foreground — the juxtaposition of colonial trade routes still active outside the window is the actual idea."
+    },
+    {
+      "scene_index": 72,
+      "problem_type": "forced_component",
+      "problem": "ai_image_split_left_stat is being used here but the visual prompt describes a 'cinematic cross-section concept' of snowmelt filling a lake over millennia — there is no stat panel in the narration, no number being called out, and the prompt itself is describing an impossible abstract visualization rather than a real image.",
+      "suggested_fix": "Change to ai_image_fullscreen with a rim-level shot looking straight down the 1,943-foot caldera walls into the cobalt water below, which concretely illustrates 'rain and snowmelt filled it' without requiring an invented stat panel."
+    },
+    {
+      "scene_index": 75,
+      "problem_type": "forced_component",
+      "problem": "ai_image_split_right_stat is used for an underwater visibility shot, but there is no stat value or label assigned in the visual data — the component requires a numerical callout panel and the narration mentions '100 feet visibility,' yet the prompt just describes an underwater image with no panel content specified, making the split layout structureless.",
+      "suggested_fix": "Either populate the stat panel with value: '100 ft' and label: 'underwater visibility — deepest in the Western Hemisphere' to justify the component, or change to ai_image_fullscreen_zoom which fits the underwater immersion shot without requiring a panel."
+    },
+    {
+      "scene_index": 110,
+      "problem_type": "stock_energy",
+      "problem": "The visual of 'a single figure in a white pressure suit standing on the salt flat' is a conceptual costume illustration rather than a grounded documentary image — it reads as a staged stock-photo interpretation of the Apollo training fact rather than something that makes the viewer feel Death Valley's alienness.",
+      "suggested_fix": "Show the actual geological formations at Ubehebe Crater or the Devil's Golf Course that NASA specifically used — the real landscape that was mistaken for lunar terrain is more powerful than a person in a costume, and it keeps the visual language documentary rather than illustrative."
+    },
+    {
+      "scene_index": 123,
+      "problem_type": "stock_energy",
+      "problem": "A 'Cherokee elder in traditional regalia' is an immediately recognizable stock-photo archetype — it reduces a nuanced narration about presence, displacement, and living cultural connection to a costume-and-scenery image that could appear in any heritage brochure.",
+      "suggested_fix": "Change to an image of a specific named cultural artifact of place — the Oconaluftee Indian Village, a boundary stone, or a hand-carved trail marker — something that makes the Cherokee presence feel embedded in the land rather than posed in front of it."
+    },
+    {
+      "scene_index": 126,
+      "problem_type": "broken_storyline",
+      "problem": "The split diagonal component showing a VR headset user on the left and a nature scene on the right is a heavy-handed visual metaphor that dramatically breaks tone — after ten destinations rendered with cinematic restraint, this split-screen digital-vs-nature juxtaposition feels like a tech-company ad and not a continuation of the same film.",
+      "suggested_fix": "Replace with ai_image_fullscreen of a phone screen glowing in a dark tent while outside the tent fabric the stars are visible — a quieter, more intimate version of the same idea that stays inside the visual language the rest of the video has established."
+    },
+    {
+      "scene_index": 127,
+      "problem_type": "forced_component",
+      "problem": "The prompt describes a 'triptych feel compressed into one wide cinematic frame' showing three different locations simultaneously — this is a compositing instruction, not an achievable ai_image output, and it would produce a cluttered, confusing frame that undercuts the emotional payoff of the closing argument.",
+      "suggested_fix": "Change to a single slow aerial pull-back shot over one iconic landscape with the other locations implied by the narration alone — let the voice carry the list while the image gives the eye one thing to rest on, which is how the rest of the video handles its closing beats."
+    }
+  ],
+  "overall_note": "The storyboard has strong bones and genuine emotional intelligence in its writing, but it repeatedly reaches for component types that require numerical or structural content (split_stat, compare_reveal) when the narration is lyrical rather than data-driven, and it loses its documentary visual discipline in exactly the scenes that matter most — the cultural beats and the closing argument — defaulting to costume archetypes and heavy-handed metaphors where restraint would land harder."
+}
+```

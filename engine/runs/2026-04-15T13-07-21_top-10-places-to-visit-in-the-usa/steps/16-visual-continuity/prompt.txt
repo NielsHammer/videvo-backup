@@ -1,0 +1,179 @@
+You are a documentary film editor reviewing a rough cut's shot list. Your ONE question: do these shots tell a single continuous visual story, or do they feel like random stock photos glued together?
+
+VIDEO IDENTITY: A video that argues the most iconic places in America are being seen wrong — and that truly experiencing them changes not just where you've been, but who you are.
+
+PLANNED VISUAL STORYLINE FROM THE BIBLE (7 beats):
+beat 1 @2% — A lone silhouette standing at the rim of the Grand Canyon at golden-hour sunrise, tiny against a chasm of layered orange and violet rock — a crumpled boarding pass visible in one hand, the void stretching endlessly ahead
+beat 2 @18% — A crowded overlook at a famous national park — tourists lined up, phones raised, faces hidden behind screens, nobody actually looking at what's in front of them
+beat 3 @35% — A Navajo guide in Antelope Canyon pointing upward toward a single beam of light cutting through dark sandstone — the contrast between the guide's ease and a visitor's wide-eyed stillness capturing the difference between knowing a place and just passing through it
+beat 4 @55% — A glacier — visually scarred, retreating, its blue ice face crumbling into a cold lake — with a park sign showing the glacier's boundary from 1910 versus today, the gap between markers devastatingly wide
+beat 5 @72% — A person sitting alone at the edge of Crater Lake, legs dangling, staring into water so improbably blue it reads almost artificial — no phone, no camera, just looking
+beat 6 @88% — The same silhouette from beat 1 — now standing on Cadillac Mountain at sunrise, watching light spread across the Atlantic, the boarding pass gone, hands open at their sides
+beat 7 @100% — An aerial slow pull-back from a single hiker on a canyon trail until they disappear entirely into the landscape — the land vast and patient and indifferent and beautiful, still there long after the visitor is gone
+
+Approach: a sweeping, intimate documentary journey — wide enough to feel the scale of the American landscape, close enough to feel one person's transformation inside it, moving from alienation to awe to quiet belonging
+
+ACTUAL SHOT LIST (134 scenes, in order):
+0. AI: A lone male figure standing at the very rim of the Grand Canyon at golden-hour sunrise, seen from behind, small against the immense layered canyon walls glowing
+1. AI: Extreme wide shot looking down into the Grand Canyon at early sunrise, deep shadows pooling in the canyon floor while upper rock strata are lit in layered bands
+2. AI: Close-up of a man's hand holding a crumpled, slightly weathered boarding pass against warm canyon ambient light, fingers loosely curled, the paper creased and s
+3. AI: A cramped Brooklyn studio apartment interior at late evening, a young man sitting on the edge of a bed surrounded by modest belongings, city streetlight pouring
+4. AI: A man standing at the Grand Canyon rim seen from slightly below, face tilted downward into the abyss, expression transfixed and overwhelmed, the canyon walls dr
+5. GRAPHIC(cinematic_text): {"text":"This is what America does to you.","subtext":"It rewrites everything you thought you knew."}
+6. AI: A busy national park overlook crowded with tourists, dozens of visitors with cameras raised, no one looking directly at the landscape, backs turned toward camer
+7. GRAPHIC(instagram_post): {"username":"@nationalparks","caption":"Bucket list ✓ Arrived, snapped, checked the box. See you at the next one. #blessed #nationalparks #w
+8. AI: A tourist at a famous scenic overlook holding a handheld camera up to frame a shot, face obscured behind the device, the spectacular landscape visible in the ba
+9. GRAPHIC(stacked_quote): {"lines":["These aren't just destinations.","They're experiences that'll reshape","how you see the world."],"attribution":"— and how you see
+10. STOCK: Yellowstone National Park Grand Prismatic Spring aerial view
+11. AI: Yellowstone thermal basin at early morning, multiple geysers and hot springs releasing tall columns of white steam rising straight up into a deeply saturated co
+12. AI: Extreme close-up of a Yellowstone geothermal surface at dawn — cracked mineral crust in ochre and ivory surrounding a bubbling sulfuric mud pool, wisps of steam
+13. AI: Yellowstone at pre-dawn blue hour — Grand Loop Road empty and glistening with frost, a lone bison silhouette grazing at the road's shoulder, dense steam columns
+14. STOCK: bison blocking road Yellowstone Grand Loop steam winter
+15. AI: Tight profile shot of a massive American bison head and shoulder from below, eye-level with the animal, fur dense and dark, breath visible as vapor in cold moun
+16. AI: Old Faithful erupting at full height against a cobalt Wyoming sky, column of white steam and water launching upward, small crowd of visitors dwarfed at the view
+17. AI: A lone visitor standing at the very edge of Grand Prismatic Spring in Yellowstone, viewed from slightly behind and to the side, the pool spreading before them i
+18. AI: Ultra-close detail of Grand Prismatic Spring's bacterial mat rings — the transition zone where electric cobalt water meets the explosion of tangerine orange bac
+19. GRAPHIC(spotlight_stat): {"value":"640,000","label":"years since last eruption","context":"You're standing on a supervolcano"}
+20. GRAPHIC(compare_reveal): {"title":"When does it erupt next?","items":[{"label":"Tomorrow","value":"Entirely possible"},{"label":"A million years","value":"Also possi
+21. AI: A single person kneeling at the edge of a steaming Yellowstone thermal basin, head slightly bowed, hands resting on knees, vast geothermal landscape stretching 
+22. GRAPHIC(cinematic_text): {"text":"NUMBER TWO","subtext":"The Florida Keys"}
+23. STOCK: Overseas Highway Seven Mile Bridge aerial Florida Keys turquoise water
+24. AI: Aerial cinematic view of the Overseas Highway stretching across turquoise Florida Keys water, a thin ribbon of road connecting emerald islands under vast open s
+25. AI: Archival-feeling scene of early 1900s railroad construction across open Florida Keys water, workers on timber trestles over endless blue ocean, construction era
+26. GRAPHIC(map_callout): {"location":"Key West, Florida","stat":"90","statLabel":"miles to Cuba","subtitle":"Closer to Havana than Miami","emoji":"🏝️"}
+27. AI: Key West sunset exploding across the entire sky in impossible shades of magenta, burning orange, and deep violet, the horizon line where ocean meets sky complet
+28. AI: Mallory Square at sunset, a wide editorial shot showing a crowd of street performers and tourists and locals pressed together facing the western sky, warm golde
+29. AI: Underwater wide shot of the Florida Keys coral reef system, a snorkeler in mask and fins descending through crystal-clear turquoise water toward an elaborate li
+30. AI: Extreme close-up of a single brilliant tropical fish — electric cobalt blue and neon yellow — hovering inches from an intricate brain coral formation in clear C
+31. GRAPHIC(spotlight_statement): {"text":"An underwater city more vibrant than anything humans have ever built.","kicker":"FLORIDA KEYS REEF"}
+32. AI: Looking down a dim canyon trail disappearing into soft shadow, a weathered wooden trail sign visible at a fork with no destination words readable, warm late-aft
+33. GRAPHIC(cinematic_text): {"text":"NUMBER THREE","subtext":"Antelope Canyon, Arizona"}
+34. AI: Inside Upper Antelope Canyon, a lone visitor standing small at the base of towering slot canyon walls of deep burgundy and burnt sienna sandstone, smooth curves
+35. AI: Looking straight up inside Antelope Canyon, the sandstone walls curving and flowing overhead like frozen waves or the nave of a cathedral, red and orange rock t
+36. AI: Interior of Antelope Canyon looking straight up toward a narrow opening in the sandstone ceiling, a single shaft of golden light pouring down through the crack 
+37. AI: Antelope Canyon interior with multiple columns of brilliant gold light slicing diagonally through absolute darkness, illuminating the red and burgundy sandstone
+38. AI: Extreme close-up of Antelope Canyon sandstone wall surface, silk-smooth curved stone in deep red and burnt orange, the texture of water-carved rock polished to 
+39. AI: A Navajo guide standing inside Antelope Canyon, silhouetted against a shaft of golden light streaming down through the narrow sandstone opening above, his postu
+40. AI: Close-up of a Navajo guide's hands gesturing upward toward a brilliant shaft of light descending through Antelope Canyon, fingers framed against radiant gold il
+41. GRAPHIC(spotlight_statement): {"text":"Some beautiful things deserve more respect than just another selfie.","kicker":"ANTELOPE CANYON"}
+42. AI: Deep interior of Antelope Canyon in absolute stillness, the serpentine sandstone passageway stretching ahead into darkness with no human presence, the only ligh
+43. AI: A person standing sideways in an extremely narrow Antelope Canyon passage with both arms extended outward, fingertips just touching the smooth red sandstone wal
+44. AI: A single small human figure walking through a vast sweeping Antelope Canyon corridor, dwarfed by the towering sinuous sandstone walls that rise fifty feet above
+45. GRAPHIC(cinematic_text): {"text":"NUMBER FOUR","subtext":"Glacier National Park, Montana"}
+46. GRAPHIC(before_after): {"before":"150 glaciers","after":"26 remain","label":"Glacier National Park — since 1910"}
+47. AI: A retreating glacier in Glacier National Park Montana, its scarred blue-white ice face crumbling at the edges, exposed rock below showing the stark waterline of
+48. AI: Glacier National Park sweeping mountain vista at golden hour, ancient peaks rising above a glacially carved valley, wildflowers blooming in the foreground, dram
+49. STOCK: Going-to-the-Sun Road Glacier National Park mountain cliffside
+50. AI: Mountain goat standing on a narrow rocky ledge on a sheer cliff face in Glacier National Park, confident and still, thousand-foot drop visible below, dramatic m
+51. AI: Extreme close-up of a mountain goat's hooves gripping bare ancient rock on a sheer cliff ledge, the stone worn smooth by millennia of passage, depth of void bel
+52. AI: Lake McDonald Glacier National Park at dawn, impossibly clear water revealing colorful stones thirty feet below the surface, jagged snow-capped peaks reflected 
+53. AI: Hands submerged in the shockingly clear glacial water of Lake McDonald, the cold visible in the skin's tension, sunlight refracting through the water onto color
+54. AI: Rainbow trout gliding through the crystalline shallows of a glacial lake, their iridescent scales catching shafts of sunlight filtering through perfectly clear 
+55. AI: A narrow hiking trail winding through a high alpine pass in Glacier National Park toward a hidden turquoise lake cradled between sheer rock walls, the lake bare
+56. AI: Grinnell Glacier sitting inside a dramatic glacial cirque in Glacier National Park, sheer rock walls rising on three sides stained rust and ochre and violet, th
+57. GRAPHIC(spotlight_statement): {"text":"You're hiking through terrain that won't exist for your grandchildren.","kicker":"GLACIER NATIONAL PARK"}
+58. GRAPHIC(cinematic_text): {"text":"NUMBER FIVE","subtext":"Savannah, Georgia"}
+59. AI: Savannah Georgia historic cobblestone street beneath a cathedral canopy of ancient live oak trees draped in long flowing Spanish moss, dappled late afternoon li
+60. AI: Horse-drawn carriage rolling down a cobblestone street in Savannah Georgia's historic district, flanked by grand antebellum mansions draped in Spanish moss, war
+61. AI: Savannah Georgia historic district at dusk, a long gas-lit street lined with Georgian and Federal-style brick buildings glowing amber, deep cobalt sky above, Sp
+62. AI: Forsyth Park Savannah Georgia, wide full-bleed view of the iconic white cast-iron fountain at center, surrounded by a vast green lawn, ancient live oak trees wi
+63. AI: A wedding ceremony beneath a massive ancient live oak tree in Savannah Georgia, the couple facing each other under a canopy of Spanish moss, dappled golden ligh
+64. GRAPHIC(cinematic_text): {"text":"BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK","subtext":""}
+65. AI: Savannah Georgia historic square at night, lantern light casting amber pools on cobblestone, a small ghost tour group with a guide holding a lantern moving thro
+66. STOCK: Mercer Williams House Monterey Square Savannah Georgia exterior
+67. AI: River Street Savannah Georgia along the Savannah River, historic multi-story cotton warehouse buildings with exposed brick facades stretching along the riverfro
+68. AI: Close-up of a rustic ceramic bowl of shrimp and grits on a worn wooden table beside a wide river-view window, the broad Savannah River beyond the glass catching
+69. GRAPHIC(cinematic_text): {"text":"NUMBER SIX","subtext":"Crater Lake, Oregon"}
+70. GRAPHIC(spotlight_stat): {"value":"4,000×","label":"force of atomic bombs","context":"Mount Mazama eruption, 7,700 years ago"}
+71. AI: Aerial view of Crater Lake Oregon from high above, the caldera a near-perfect circle of impossible deep cobalt blue water ringed by sheer volcanic cliffs and sn
+72. AI: Crater Lake Oregon filling slowly over millennia, cinematic cross-section concept — deep cobalt blue water surface viewed from the rim, snowmelt cascading down 
+73. GRAPHIC(minimal_centered): {"text":"The water is so blue it seems impossible.","accent_word":"impossible"}
+74. AI: Crater Lake Oregon surface viewed from inches above the waterline at midday, water an electric cobalt blue unlike ocean or sky — not turquoise, not navy, an ent
+75. AI: Underwater view inside Crater Lake Oregon, crystal-clear glacial water so pure the lake floor is visible far below — ancient volcanic rock formations fading int
+76. AI: Crater Lake Rim Drive Oregon in early summer, winding road hugging the volcanic caldera edge, snow still capping the surrounding peaks, the impossible cobalt bl
+77. AI: Wizard Island Crater Lake Oregon rising from the center of the electric cobalt lake like a dark volcanic cone hat, perfectly symmetrical cinder cone emerging fr
+78. AI: Crater Lake Oregon rim at dawn, absolute stillness — no boats on the water, no crowds on the trail, empty volcanic rim path with the electric blue lake stretchi
+79. GRAPHIC(spotlight_statement): {"text":"Just you and a lake so pristine it looks like the first day of creation.","kicker":"CRATER LAKE"}
+80. GRAPHIC(cinematic_text): {"text":"NUMBER SEVEN","subtext":"Arches National Park, Utah"}
+81. AI: Arches National Park Utah sweeping aerial editorial view, dozens of natural sandstone arches and fins rising from red desert floor like ancient abandoned sculpt
+82. AI: Delicate Arch Utah standing alone against a deep cobalt desert sky, sixty-five feet of rust-red sandstone curving impossibly overhead, slickrock bowl spreading 
+83. AI: Delicate Arch Utah close-up from below looking up through the opening, framing a window of deep cobalt sky and distant canyon plateau beyond — the arch's rust s
+84. AI: Wide cinematic documentary shot of a lone hiker crossing vast bare slickrock in Arches National Park, Utah, under a blazing midday sun, the red-orange sandstone
+85. AI: Editorial wide documentary shot of a raven riding a thermal above Arches National Park red rock formations, wings fully spread against a deep cobalt Utah sky, t
+86. GRAPHIC(minimal_centered): {"text":"But Arches holds secrets beyond its famous formations.","accent_word":"secrets"}
+87. AI: Cinematic documentary shot looking down a narrow slot canyon passage in Fiery Furnace, Arches National Park, Utah, the passage barely shoulder-width, towering f
+88. AI: Documentary editorial shot of a ranger leading a small group through an impossibly tight Fiery Furnace sandstone passage, Arches National Park, Utah, the stone 
+89. AI: Cinematic documentary wide shot of Courthouse Towers in Arches National Park at deep sunset, the massive sandstone monoliths glowing molten orange and deep crim
+90. GRAPHIC(spotlight_statement): {"text":"The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic.","kicker":"
+91. GRAPHIC(cinematic_text): {"text":"NUMBER EIGHT","subtext":"Acadia National Park, Maine"}
+92. AI: Cinematic editorial wide shot of Cadillac Mountain rising dramatically from the Atlantic coast of Maine, the rocky granite summit catching the first light of da
+93. AI: Cinematic documentary shot of the rocky granite summit of Cadillac Mountain, Acadia National Park, Maine, in pre-dawn darkness, a lone figure standing at the hi
+94. AI: Breathtaking cinematic documentary wide shot from Cadillac Mountain summit at the exact moment of Atlantic sunrise, Acadia National Park, Maine, the sun emergin
+95. AI: Cinematic documentary wide shot of Bar Harbor harbor from above, Maine, lobster boats and sailing yachts sharing the calm water in early morning light, the char
+96. AI: Bar Harbor Maine working waterfront at golden hour — weathered lobster traps stacked on worn wooden docks, a commercial fishing boat unloading its catch, salt-b
+97. AI: Acadia National Park carriage road winding through a dense birch and maple forest in peak October color — white birch trunks gleaming against an explosion of am
+98. AI: Acadia National Park granite carriage road bridge over a forest stream, horse-drawn open carriage with a family passing through dappled autumn light, birch and 
+99. AI: Jordan Pond Acadia National Park at absolute stillness — the cobalt surface mirrors the surrounding forested peaks and sky with such perfection that the horizon
+100. AI: Jordan Pond House Acadia National Park — guests seated on the wide lawn at white-clothed tables, golden afternoon light, steam rising from popovers, wild bluebe
+101. GRAPHIC(cinematic_text): {"text":"NUMBER NINE","subtext":"Death Valley National Park, California"}
+102. AI: Death Valley National Park Badwater Basin looking south — blinding white salt flats extending to a vanishing point under a merciless bleached sky, no shade, no 
+103. AI: Death Valley National Park cracked desert floor baking under a white-hot summer sky — deep polygonal mud cracks radiating across the foreground, heat shimmer ri
+104. GRAPHIC(minimal_centered): {"text":"A place that seems designed to kill anything foolish enough to enter.","accent_word":"kill"}
+105. AI: Death Valley National Park in early spring — rolling golden hills of desert and distant peaks glowing purple and amber in late afternoon light, the valley floor
+106. AI: Badwater Basin Death Valley at blue hour — vast white salt flat polygons stretching to the infinite horizon, surface textures catching low violet light so the c
+107. AI: Death Valley National Park panoramic valley view from mid-elevation — volcanic mountains in purple and gold rising straight from the desert floor to snow-dusted
+108. AI: Death Valley Badwater Basin at midday, absolute stillness, white salt flat stretching to infinity under a bleached colorless sky, zero movement, no people, no a
+109. AI: Death Valley salt flat extreme close-up at ground level, textured salt polygon ridges filling the entire frame, wind-stirred dust haze low on the horizon, lone 
+110. AI: Death Valley cracked desert floor at golden hour, a single figure in a white pressure suit standing in the middle distance on the vast salt flat, barren mountai
+111. GRAPHIC(minimal_centered): {"text":"But Death Valley saves its greatest magic for rare El Niño years.","accent_word":"greatest"}
+112. AI: Death Valley desert superbloom in El Niño year, endless carpet of yellow goldfields and purple phacelia wildflowers blanketing the valley floor from foreground 
+113. AI: Death Valley desert wildflower superbloom at ground level, individual yellow and pink and purple blossoms emerging from cracked pale desert earth, shallow depth
+114. GRAPHIC(cinematic_text): {"text":"NUMBER TEN","subtext":"The Great Smoky Mountains, Tennessee & North Carolina"}
+115. AI: Great Smoky Mountains National Park sweeping vista at dawn, layered blue-green ridgelines receding into morning haze, ancient rounded peaks, forest canopy of ma
+116. AI: Great Smoky Mountains at dawn, thick blue-white morning mist rising from forested valleys between ancient rounded peaks, mist curling like slow smoke from invis
+117. AI: Great Smoky Mountains waterfall crashing down ancient moss-covered rock face, white water splitting around dark boulder formations carved by millennia of flow, 
+118. AI: Great Smoky Mountains crystal-clear mountain stream pool, rainbow trout hovering in water so transparent every spot pattern on its flanks is perfectly visible a
+119. AI: Great Smoky Mountains in peak October color, a black bear ambling through a forest of blazing maple and oak, canopy exploding in crimson and amber and gold, mou
+120. GRAPHIC(minimal_centered): {"text":"But the Smokies hold deeper magic than scenic beauty.","accent_word":"deeper"}
+121. AI: Aerial wide shot of the Great Smoky Mountains at blue-hour dawn, ancient rounded peaks rolling like sleeping giants under a blanket of lavender mist, forested r
+122. AI: Cades Cove valley at golden hour, a weathered log cabin and small white clapboard church standing in an open meadow surrounded by dense forested mountains, thre
+123. AI: A Cherokee elder in traditional regalia standing at the edge of an ancient hardwood forest in the Smoky Mountains, mountains receding behind in soft morning mis
+124. AI: A lone Cherokee woman standing on an ancient Smoky Mountain ridgeline, hands open at her sides, face turned toward mist-filled valleys below, layers of forested
+125. GRAPHIC(cinematic_text): {"text":"HERE'S WHAT MATTERS","subtext":"In 2026"}
+126. AI: Split diagonal frame: left half shows a person wearing a VR headset in a sterile white room, blue light reflecting on their face, disconnected and isolated; rig
+127. AI: Triptych feel compressed into one wide cinematic frame: a lone silhouette at the Grand Canyon rim at sunrise, Cadillac Mountain Atlantic light spreading below, 
+128. GRAPHIC(spotlight_statement): {"text":"They can't be digitized. They can't be optimized or improved or updated.","kicker":"THE DIFFERENCE"}
+129. AI: Aerial slow pull-back from a single hiker on a canyon trail in the American Southwest, the figure growing smaller as the vast rust-orange and sage landscape exp
+130. GRAPHIC(stacked_quote): {"lines":["Patience in a world obsessed with speed.","Silence in a culture that never stops talking.","Wonder in an age that thinks it has f
+131. GRAPHIC(elegant_accent): {"text":"America's greatest places aren't just destinations.","kicker":"REMEMBER THIS","attribution":null}
+132. AI: A lone figure standing on a vast canyon rim at golden hour, head tilted back and face lifted toward an immense open sky, phone nowhere in sight, arms relaxed at
+133. GRAPHIC(minimal_centered): {"text":"The only question left is which one you'll see first.","accent_word":"first"}
+
+THINK LIKE A DOCUMENTARY EDITOR:
+- A good documentary's shot list has visual flow. Each shot relates to the one before and the one after. Even when cutting away for a metaphor, the metaphor earns its place by reinforcing the emotional beat.
+- A bad documentary's shot list has visual whiplash. Shot 7 is hands writing with a pen, shot 8 is a chess board, shot 9 is a mountain sunrise. None of them connect. They're all "vaguely on-topic" but they tell NO story.
+- The reference benchmark: the Japanese balloon bomb video had a shot list that read like a documentary — forest road → balloon in branches → man at car → wartime map → schoolgirls laminating washi paper → jet stream → monument. Every shot was a new page in the same story.
+
+YOUR TASK:
+1. Walk the shot list in order.
+2. Identify any scene where the visual CLEARLY breaks the thread — the shot doesn't connect to what came before, doesn't connect to what comes after, or feels randomly picked.
+3. For each broken shot, suggest a specific replacement image that would reconnect the thread.
+4. If the overall flow is strong, say so — don't invent issues to pad a list.
+
+Return a JSON object inside a ```json code block:
+
+{
+  "verdict": "coherent | broken_thread",
+  "overall_continuity_score": 1-10,
+  "broken_scenes": [
+    {
+      "scene_index": <int>,
+      "why_it_breaks": "one sentence — specifically why this image fails to connect to its neighbors",
+      "suggested_replacement": "one sentence describing a specific image that would maintain continuity"
+    }
+  ],
+  "strongest_thread": "one sentence — the best visual throughline in this shot list",
+  "editor_note": "one paragraph — honest assessment of whether this feels like a documentary or like a slideshow of stock photos"
+}
+
+Be HONEST, not charitable. A score of 6 is "passable but unmemorable". A score of 8 is "feels like a real film". A score of 10 is "every shot earns its place and advances the story".

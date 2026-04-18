@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "scene_index": 0,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "A single amber-lit window glowing warmly in the facade of an otherwise completely dark residential building, shot from the sidewalk before dawn, the surrounding city utterly still and sleeping, cool blue darkness pressing in from all sides, the warm rectangle of light the only sign of life — an invitation, a question, a quiet dare"
+      },
+      "ai_prompt": "A single amber-lit window glowing warmly in the facade of an otherwise completely dark residential building, shot from the sidewalk before dawn, the surrounding city utterly still and sleeping, cool blue darkness pressing in from all sides, the warm rectangle of light the only sign of life — an invitation, a question, a quiet dare",
+      "reasoning": "This is the video's final beat — role=reflection, importance=hero — and the narration asks whether the viewer is ready to reclaim their time. The single lit window is the video's closing image from the bible (beat 7, resolution), and the slow Ken-Burns zoom on a fullscreen frame lets it breathe and hold without resolution, leaving the viewer sitting inside the question rather than answering it — exactly what the emotional arc demands for reflection.",
+      "ledger_summary": "Scene 108: ai_image_fullscreen_zoom — lone amber-lit window in dark building from sidewalk, final resolution callback, slow zoom holds the closing reflection question."
+    }
+  ]
+}

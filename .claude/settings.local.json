@@ -81,7 +81,26 @@
       "Bash(find /opt/videvo/src -name *auth* -o -name *signup* -o -name *register*)",
       "Bash(find /opt/videvo -name *.js -type f ! -path */node_modules/*)",
       "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres.zddrgpbcethmoevjorlo@aws-0-us-east-1.pooler.supabase.com:5432/postgres\" -c \"ALTER TABLE affiliates ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'pending'; ALTER TABLE affiliates ADD COLUMN IF NOT EXISTS created_at timestamptz DEFAULT now\\(\\); UPDATE affiliates SET status = 'approved' WHERE status = 'pending' AND total_clicks > 0;\" 2>&1)",
-      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres:xtx6APF1rnw-vcn*qyg@db.zddrgpbcethmoevjorlo.supabase.co:5432/postgres\" -c \"\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'pending';\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS created_at timestamptz DEFAULT now\\(\\);\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS application_note text;\nUPDATE affiliates SET status = 'approved' WHERE status = 'pending' AND total_clicks > 0;\n\" 2>&1)"
+      "Bash(PGPASSWORD='xtx6APF1rnw-vcn*qyg' psql \"postgresql://postgres:xtx6APF1rnw-vcn*qyg@db.zddrgpbcethmoevjorlo.supabase.co:5432/postgres\" -c \"\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS status text NOT NULL DEFAULT 'pending';\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS created_at timestamptz DEFAULT now\\(\\);\nALTER TABLE affiliates ADD COLUMN IF NOT EXISTS application_note text;\nUPDATE affiliates SET status = 'approved' WHERE status = 'pending' AND total_clicks > 0;\n\" 2>&1)",
+      "Bash(cat /opt/videvo/engine/output/v2-live/*.json)",
+      "Bash(find /opt/videvo/engine/output/order-0f8448fc* -type f -newer /opt/videvo/engine/output/order-0f8448fc*/assets/voiceover.mp3)",
+      "Read(//proc/287004/fd/**)",
+      "Bash(strace -p 287004 -e trace=write -s 200)",
+      "Bash(find /opt/videvo/engine/output/order-0f8448fc* -type f -printf '%T+ %s %p\\\\n')",
+      "Bash(strace -p 287004 -e trace=network -s 200 -f)",
+      "Bash(timeout 5 head -20)",
+      "Bash(kill 287004 287003)",
+      "Bash(kill -9 287004 287003)",
+      "Bash(git pull:*)",
+      "Bash(ffmpeg -y -ss 8 -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -frames:v 1 -q:v 2 /tmp/frame_8s.jpg)",
+      "Bash(ffmpeg -y -ss 48 -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -frames:v 1 -q:v 2 /tmp/frame_48s.jpg)",
+      "Bash(ffmpeg -y -ss 53 -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -frames:v 1 -q:v 2 /tmp/frame_53s.jpg)",
+      "Bash(ffmpeg -y -ss 10 -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -frames:v 1 -q:v 2 /tmp/frame_10s.jpg)",
+      "Bash(ffmpeg -y -ss 55 -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -frames:v 1 -q:v 2 /tmp/frame_55s.jpg)",
+      "Bash(ffmpeg -y -ss 80 -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -frames:v 1 -q:v 2 /tmp/frame_80s.jpg)",
+      "Bash(ffmpeg -y -ss 120 -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -frames:v 1 -q:v 2 /tmp/frame_120s.jpg)",
+      "Bash(ffmpeg -y -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -c copy -movflags +faststart /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final-seekable.mp4)",
+      "Bash(ffmpeg -y -i /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final.mp4 -c:v libx264 -preset fast -crf 20 -g 30 -keyint_min 30 -c:a copy -movflags +faststart /opt/videvo/engine/output/order-0f8448fc-647e-4fee-ae0b-1ac4d1e752a1/final-rekey.mp4)"
     ]
   },
   "hooks": {

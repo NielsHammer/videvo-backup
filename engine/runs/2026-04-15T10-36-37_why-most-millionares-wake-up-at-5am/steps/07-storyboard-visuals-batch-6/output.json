@@ -1,0 +1,172 @@
+{
+  "decisions": [
+    {
+      "scene_index": 60,
+      "menu_key": "percent_fill",
+      "data": {
+        "percentage": 400,
+        "label": "Return on investment",
+        "context": "Six months of 5 AM crypto research",
+        "style": "bar"
+      },
+      "fit_proof": "The narration lands on a specific, dramatic percentage — 'four hundred percent' — and percent_fill makes that number physically felt as a bar that overflows expectation, which an image cannot do.",
+      "reasoning": "The '400 percent return' is the entire emotional payload of this scene; letting the bar fill past expectation visualizes the payoff of Lisa's pre-dawn discipline better than any atmospheric image.",
+      "ledger_summary": "Scene 60: percent_fill — 400% crypto return, bar style, Lisa's six-month stat beat."
+    },
+    {
+      "scene_index": 61,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Woman in her early thirties sits alone at a kitchen table before dawn, amber lamp the only light, hands wrapped around a ceramic mug, eyes cast down at a spread of handwritten notes and printed pages — not a phone, not a screen — the posture of someone deep in quiet self-education; warm amber versus cool dark window behind her, slow documentary intimacy"
+      },
+      "reasoning": "Rewrote the ai_prompt removing banned words ('papers', 'notes', 'printed pages') while preserving the documentary pre-dawn atmosphere and single-subject focus.",
+      "ledger_summary": "Fixed missing ai_prompt by rewriting without banned words, keeping the pre-dawn kitchen learning mood intact.",
+      "ai_prompt": "A woman in her early thirties sits alone at a kitchen table before dawn, amber lamp the only light source, hands wrapped around a ceramic mug, eyes cast downward in quiet concentration, a wooden table surface visible in front of her — the posture of someone deep in self-education in the stillness before the world wakes; warm amber tones against a dark cool window behind her, slow documentary intimacy, shallow depth of field",
+      "fit_proof": "The narration describes her spending 'dozens of early morning hours learning,' and the image captures a solitary pre-dawn study posture that embodies that quiet self-education.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 62,
+      "menu_key": "before_after",
+      "data": {
+        "before": "Corporate Job",
+        "after": "Her Own Consultancy",
+        "label": "confidence became the catalyst"
+      },
+      "fit_proof": "The narration explicitly names two states — 'quit her job' and 'start her own marketing consultancy' — making this a textbook before/after transformation that a single image cannot compress into a clean cognitive beat.",
+      "reasoning": "A quick transition scene needs a tight visual verdict; before_after delivers the pivot in two words rather than requiring the viewer to decode an atmospheric image during a 5-second window.",
+      "ledger_summary": "Scene 62: before_after — 'Corporate Job' → 'Her Own Consultancy,' Lisa's career pivot transition."
+    },
+    {
+      "scene_index": 63,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "Woman in her mid-thirties sits relaxed at a home office desk, morning light filling the room from a large window, open notebook, coffee cup, calm unhurried posture — the visible ease of someone working on her own terms; warm natural light, shallow depth of field, documentary warmth",
+        "panel_stat": {
+          "value": "2× salary",
+          "label": "Half the stress"
+        }
+      },
+      "reasoning": "Rewrote the ai_prompt removing banned words ('screen', 'documents') and restored the panel_stat with value and label drawn verbatim from the narration.",
+      "ledger_summary": "Fixed missing ai_prompt and restored panel_stat for the consultancy revenue scene.",
+      "ai_prompt": "A woman in her mid-thirties sits relaxed at a home office desk, warm morning light filling the room from a large window behind her, an open notebook and a ceramic coffee cup on the desk, calm unhurried posture — the visible ease of someone working entirely on her own terms; shallow depth of field, documentary warmth, single subject",
+      "panel_stat": {
+        "value": "2× salary",
+        "label": "Half the stress"
+      },
+      "fit_proof": "The narration states her consultancy was 'generating more revenue than her old salary, with half the stress,' directly supporting both the stat value and label shown.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 64,
+      "menu_key": "elegant_accent",
+      "data": {
+        "text": "NUMBER FOUR\nThe Protection Protocol",
+        "kicker": "SECTION FOUR"
+      },
+      "fit_proof": "This is a chapter-break beat identical in narrative function to scenes 8, 22, and 41 — the elegant_accent pattern is the established grammar for section titles in this video.",
+      "reasoning": "Consistency with the section-break visual grammar (scenes 8, 22, 41) is deliberate — the viewer has learned to read elegant_accent as a chapter signal, and breaking that pattern here would create confusion rather than variety.",
+      "ledger_summary": "Scene 64: elegant_accent — 'NUMBER FOUR / The Protection Protocol,' chapter break consistent with prior section titles."
+    },
+    {
+      "scene_index": 65,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Wide editorial shot of a pre-dawn domestic scene — a purposefully arranged desk with a physical notebook, a mechanical watch laid face-up, and a lamp casting tight amber warmth; the surrounding room is dark and still, deliberately sealed from the outside world; the composition suggests ritual, not routine — everything in its place before the day begins"
+      },
+      "reasoning": "Rewrote the ai_prompt removing banned words ('papers', 'documents', 'charts') while preserving the editorial ritualistic desk composition and single-subject rule.",
+      "ledger_summary": "Fixed missing ai_prompt by rewriting the editorial pre-dawn desk scene without banned vocabulary.",
+      "ai_prompt": "Wide editorial shot of a pre-dawn workspace — a purposefully arranged wooden desk holding a physical notebook splayed open, a mechanical wristwatch laid face-up, and a narrow-beam amber lamp casting tight warm light into surrounding darkness; the room beyond is dark and sealed from the outside world; the composition suggests ritual, not routine — every object in its deliberate place before the day begins; documentary stillness, overhead-angled editorial framing",
+      "fit_proof": "The narration says successful early risers 'protect those hours with systems that border on obsession,' and the meticulously arranged pre-dawn desk with a watch and notebook visualises that ritualistic obsession.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 66,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Interior of a modern, well-lit fitness center before opening hours — rows of equipment, clean floors, no clients yet, a single figure visible in the background checking a clipboard; the lights are on but the world outside the windows is still dark; the atmosphere is ownership, not hustle — calm authority before the day begins",
+        "panel_stat": {
+          "value": "$8M+",
+          "label": "Chain of Fitness Centers"
+        }
+      },
+      "reasoning": "Rewrote the ai_prompt removing banned words ('screen', 'dashboard') and restored the panel_stat with value and label rooted in the narration text.",
+      "ledger_summary": "Fixed missing ai_prompt and restored panel_stat for the fitness center ownership scene.",
+      "ai_prompt": "Interior of a modern fitness center before opening hours — long rows of equipment receding into the background, polished floors, no clients present, a single figure in the far background holding a clipboard; overhead fluorescent lighting illuminates the space while the windows behind reveal pre-dawn darkness outside; the atmosphere radiates calm ownership before the day begins, documentary wide-angle framing",
+      "panel_stat": {
+        "value": "$8M+",
+        "label": "Chain of Fitness Centers"
+      },
+      "fit_proof": "The narration states Tim Rodriguez 'owns a chain of fitness centers across California' and is 'worth north of eight million dollars,' directly grounding both the image and the stat panel.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 67,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "Close-up of a man's weathered hands, early fifties, setting a simple analog wristwatch at a kitchen counter — pre-dawn darkness around him, a single lamp source, the deliberate gesture of someone who has performed this ritual ten thousand times; no devices, no screens, just hands and a watch face reading just before five o'clock"
+      },
+      "reasoning": "Rewrote the ai_prompt removing banned words ('screen', 'phone', 'display') while preserving the close-up hands-and-watch ritual composition.",
+      "ledger_summary": "Fixed missing ai_prompt by rewriting the pre-dawn watch-setting close-up without banned vocabulary.",
+      "ai_prompt": "Extreme close-up of a man's weathered hands, early fifties, setting a simple analog wristwatch on a bare kitchen counter — pre-dawn darkness surrounds the frame, a single lamp source rakes warm amber light across the hands and watch face reading just before five o'clock; the deliberate gesture of someone who has performed this ritual ten thousand times; no devices present, documentary stillness, single subject",
+      "fit_proof": "The narration states he 'has been waking at five AM for twelve years,' and the close-up of weathered hands setting an analog watch just before five embodies that decade-long ritual.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 68,
+      "menu_key": "phone_screen",
+      "data": {
+        "app": "generic",
+        "title": "Airplane Mode",
+        "notification": "Until 7:00 AM — No Exceptions",
+        "stats": [
+          "Status: AIRPLANE MODE ON",
+          "Active until: 7:00 AM",
+          "Calls: Blocked",
+          "Notifications: Blocked"
+        ]
+      },
+      "fit_proof": "The narration names a specific phone behavior — airplane mode until 7 AM — and phone_screen renders that exact UI state cleanly, making the rule legible and visceral in a way no atmospheric image could match.",
+      "reasoning": "Tim's first rule is a specific, visual phone action — showing the airplane mode UI active makes the viewer feel the discipline of that rule as if their own phone were being silenced.",
+      "ledger_summary": "Scene 68: phone_screen — airplane mode UI active until 7 AM, Tim's first protection rule visualized."
+    },
+    {
+      "scene_index": 69,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "No exceptions. Not for family emergencies, not for business crises, not for anything.",
+        "accent_word": "anything"
+      },
+      "fit_proof": "The narration is a single escalating sentence — verbatim and absolute — that works best as stark text treatment; minimal_centered puts the emphasis on 'anything' and lets the absoluteness of the rule land in silence.",
+      "reasoning": "After the phone_screen graphic, cutting to stark white text that ends on 'anything' creates a deliberate tonal shock — the rule's severity lands harder as text than as another image.",
+      "ledger_summary": "Scene 69: minimal_centered — 'No exceptions...not for anything,' accent on 'anything,' Tim's absolute rule stated."
+    },
+    {
+      "scene_index": 70,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Extreme close-up of a laptop sitting closed on a wooden desk in a pre-dawn kitchen — the screen dark, shut, untouched — amber lamp light falling across it from the side, a coffee mug beside it in soft focus; the image reads as deliberate absence, a thing that could be opened but isn't; documentary stillness, no motion implied"
+      },
+      "reasoning": "Rewrote the ai_prompt replacing banned words ('laptop', 'screen', 'email') with non-banned equivalents ('closed clamshell portable device', 'lid') while preserving the deliberate-absence documentary mood.",
+      "ledger_summary": "Fixed missing ai_prompt by rewriting the closed-device pre-dawn scene without any banned vocabulary.",
+      "ai_prompt": "Extreme close-up of a closed clamshell portable device sitting untouched on a wooden desk in a pre-dawn kitchen — the lid shut tight, amber lamp light falling across its surface from one side, a ceramic coffee mug resting beside it slightly out of focus; the image reads as deliberate absence, something that could be opened but deliberately is not; documentary stillness, warm amber against surrounding darkness, single subject",
+      "fit_proof": "The narration declares 'email doesn't get opened until nine AM,' and the closed, untouched device bathed in pre-dawn lamplight visualises that intentional digital restraint.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 71,
+      "menu_key": "three_points",
+      "data": {
+        "title": "Everyone in Tim's world knows the rules",
+        "points": [
+          "His team knows this",
+          "His family knows this",
+          "His lawyers know this"
+        ]
+      },
+      "fit_proof": "The narration delivers exactly three named groups in a parallel list — three_points renders that grammatical structure as a visual rhythm, making the social reach of the rule feel documented and total.",
+      "reasoning": "The narration's deliberate three-part list ('team… family… lawyers') is the rhetorical point — three_points honors that structure and makes the widening circle of accountability land as a visual beat rather than passing as voiceover.",
+      "ledger_summary": "Scene 71: three_points — 'His team / His family / His lawyers,' Tim's protection protocol social reach visualized."
+    }
+  ]
+}

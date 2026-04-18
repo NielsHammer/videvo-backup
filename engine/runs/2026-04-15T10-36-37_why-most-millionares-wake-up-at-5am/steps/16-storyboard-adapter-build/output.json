@@ -1,0 +1,27 @@
+{
+  "clips_produced": 109,
+  "clip_types": {
+    "ai_image": 53,
+    "spotlight_statement": 6,
+    "stacked_quote": 5,
+    "cinematic_text": 8,
+    "elegant_accent": 5,
+    "phone_screen": 3,
+    "minimal_centered": 7,
+    "notification_stack": 4,
+    "spotlight_stat": 3,
+    "script_typing": 1,
+    "money_counter": 1,
+    "pull_quote": 1,
+    "stock": 1,
+    "handwritten_note": 2,
+    "compare_reveal": 2,
+    "bullet_list": 1,
+    "checkmark_build": 1,
+    "percent_fill": 1,
+    "before_after": 2,
+    "three_points": 1,
+    "big_number": 1
+  },
+  "critic_verdict": "fail"
+}

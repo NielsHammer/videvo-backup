@@ -1,0 +1,133 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 48,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Glacier National Park sweeping mountain vista at golden hour, ancient peaks rising above a glacially carved valley, wildflowers blooming in the foreground, dramatic clouds catching warm light, cinematic documentary wide shot, earth tones of rust and sage and bone white, no people, breathtaking scale"
+      },
+      "ai_prompt": "Glacier National Park sweeping mountain vista at golden hour, ancient peaks rising above a glacially carved valley, wildflowers blooming in the foreground, dramatic clouds catching warm light, cinematic documentary wide shot, earth tones of rust and sage and bone white, no people, breathtaking scale",
+      "reasoning": "Short, breathless reveal beat — 'takes your breath away' demands an edge-to-edge wide shot that lets the remaining landscape simply land on the viewer without any framing interference. No data needed, just the image.",
+      "ledger_summary": "Scene 48: ai_image_fullscreen — sweeping Glacier National Park valley vista, full-bleed breathless reveal after the glacier loss stat."
+    },
+    {
+      "scene_index": 49,
+      "menu_key": "stock_real_place",
+      "data": {
+        "search_query": "Going-to-the-Sun Road Glacier National Park mountain cliffside"
+      },
+      "search_query": "Going-to-the-Sun Road Glacier National Park mountain cliffside",
+      "reasoning": "Narration names a specific, famous real road — 'Going-to-the-Sun Road' — and a real photo of it clinging to those actual cliff faces is far more credible and vertiginous than any AI rendering; this is the hero reveal of the road itself.",
+      "ledger_summary": "Scene 49: stock_real_place — real photo of Going-to-the-Sun Road hugging Glacier mountainside, hero reveal of the engineering marvel."
+    },
+    {
+      "scene_index": 50,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Mountain goat standing on a narrow rocky ledge on a sheer cliff face in Glacier National Park, confident and still, thousand-foot drop visible below, dramatic mountain backdrop, low afternoon light, editorial documentary wildlife photography, cinematic wide framing, no people"
+      },
+      "ai_prompt": "Mountain goat standing on a narrow rocky ledge on a sheer cliff face in Glacier National Park, confident and still, thousand-foot drop visible below, dramatic mountain backdrop, low afternoon light, editorial documentary wildlife photography, cinematic wide framing, no people",
+      "reasoning": "Magazine editorial treatment gives this wildlife moment an atmospheric, wide-composition frame that captures both the goat's ease on the ledge and the terrifying drop beneath — matching the narration's contrast between animal mastery and implied human vertigo.",
+      "ledger_summary": "Scene 50: ai_image_magazine — mountain goat on narrow ledge above thousand-foot drop, Glacier National Park, editorial wildlife documentary frame."
+    },
+    {
+      "scene_index": 51,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Extreme close-up of a mountain goat's hooves gripping bare ancient rock on a sheer cliff ledge, the stone worn smooth by millennia of passage, depth of void below implied, warm afternoon sidelight, intimate documentary macro detail, no people, tactile and still"
+      },
+      "ai_prompt": "Extreme close-up of a mountain goat's hooves gripping bare ancient rock on a sheer cliff ledge, the stone worn smooth by millennia of passage, depth of void below implied, warm afternoon sidelight, intimate documentary macro detail, no people, tactile and still",
+      "reasoning": "The narration pivots from the goat's ancient ease ('millennia') to a single human's held breath — a tight circular crop on the hooves makes that contrast visceral, isolating the sensory detail that earns the humor of the second sentence.",
+      "ledger_summary": "Scene 51: ai_image_circular — extreme close-up of mountain goat hooves on ancient rock, circular crop, millennia-vs-twenty-minutes contrast beat."
+    },
+    {
+      "scene_index": 52,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Lake McDonald Glacier National Park at dawn, impossibly clear water revealing colorful stones thirty feet below the surface, jagged snow-capped peaks reflected perfectly on the still surface, low morning mist clinging to the shoreline, cinematic documentary wide landscape, cobalt and sage and bone white palette, no people"
+      },
+      "ai_prompt": "Lake McDonald Glacier National Park at dawn, impossibly clear water revealing colorful stones thirty feet below the surface, jagged snow-capped peaks reflected perfectly on the still surface, low morning mist clinging to the shoreline, cinematic documentary wide landscape, cobalt and sage and bone white palette, no people",
+      "reasoning": "Hero scene at 7 seconds — the slow Ken-Burns zoom lets the viewer's eye travel down through the crystal water to the rocks below while the peaks fill the frame above, giving the narration's dual image ('thirty feet down / peaks scraping clouds') room to breathe.",
+      "ledger_summary": "Scene 52: ai_image_fullscreen_zoom — Lake McDonald crystal-clear water with rocks visible below, peaks reflected, slow zoom hero landscape beat."
+    },
+    {
+      "scene_index": 53,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Hands submerged in the shockingly clear glacial water of Lake McDonald, the cold visible in the skin's tension, sunlight refracting through the water onto colorful river stones below, intimate documentary close shot, cool cobalt tones, summer light above",
+        "panel_stat": {
+          "value": "33°F",
+          "label": "Glacier melt in summer"
+        }
+      },
+      "ai_prompt": "Hands submerged in the shockingly clear glacial water of Lake McDonald, the cold visible in the skin's tension, sunlight refracting through the water onto colorful river stones below, intimate documentary close shot, cool cobalt tones, summer light above",
+      "reasoning": "Narration names a specific physical fact — 'so cold it takes your breath away even in summer' — pairing the intimate image of hands in freezing water with a temperature stat makes the cold tangible for a viewer who can't feel it.",
+      "fit_proof": "The stat '33°F' literalizes 'so cold it takes your breath away even in summer' — a number the body understands immediately — elevating the image beyond atmosphere into something the viewer physically feels.",
+      "ledger_summary": "Scene 53: ai_image_split_left_stat — hands in glacial water, 33°F summer temperature stat, sensory cold reveal split panel."
+    },
+    {
+      "scene_index": 54,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Rainbow trout gliding through the crystalline shallows of a glacial lake, their iridescent scales catching shafts of sunlight filtering through perfectly clear water, colorful stones on the lake bed visible below them, unhurried and sovereign, documentary underwater-edge photography, cool cobalt water, no people"
+      },
+      "ai_prompt": "Rainbow trout gliding through the crystalline shallows of a glacial lake, their iridescent scales catching shafts of sunlight filtering through perfectly clear water, colorful stones on the lake bed visible below them, unhurried and sovereign, documentary underwater-edge photography, cool cobalt water, no people",
+      "reasoning": "The narration's wry punchline — 'They do' — deserves the full frame: trout moving with total ownership through their water, edge-to-edge, nothing else competing, the image landing the joke visually.",
+      "ledger_summary": "Scene 54: ai_image_fullscreen — rainbow trout cruising glacial shallows with sovereign ease, full-bleed punchline visual."
+    },
+    {
+      "scene_index": 55,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "A narrow hiking trail winding through a high alpine pass in Glacier National Park toward a hidden turquoise lake cradled between sheer rock walls, the lake barely visible ahead, wildflowers lining the trail edge, late afternoon golden light raking across the cliff faces, editorial wide documentary shot, no people visible on trail"
+      },
+      "ai_prompt": "A narrow hiking trail winding through a high alpine pass in Glacier National Park toward a hidden turquoise lake cradled between sheer rock walls, the lake barely visible ahead, wildflowers lining the trail edge, late afternoon golden light raking across the cliff faces, editorial wide documentary shot, no people visible on trail",
+      "reasoning": "'Hidden lakes most people never see' calls for a trail-leading composition that shows the destination barely glimpsed ahead — the magazine editorial frame with its corner accents gives this discovery beat an aspirational, wanderlust quality.",
+      "ledger_summary": "Scene 55: ai_image_magazine — trail leading toward hidden alpine lake between peaks, editorial discovery frame, hidden-places beat."
+    },
+    {
+      "scene_index": 56,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Grinnell Glacier sitting inside a dramatic glacial cirque in Glacier National Park, sheer rock walls rising on three sides stained rust and ochre and violet, the remnant glacier's blue ice face reflected in a turquoise melt pond below, late afternoon light shifting the rock colors, cinematic documentary wide shot, no people, ancient and monumental"
+      },
+      "ai_prompt": "Grinnell Glacier sitting inside a dramatic glacial cirque in Glacier National Park, sheer rock walls rising on three sides stained rust and ochre and violet, the remnant glacier's blue ice face reflected in a turquoise melt pond below, late afternoon light shifting the rock colors, cinematic documentary wide shot, no people, ancient and monumental",
+      "reasoning": "Hero scene at nearly 6 seconds — 'walls of rock that change color with the light' demands a slow zoom that actually lets the viewer watch that color shift happen across the cirque, earning the 'carved by giants' scale.",
+      "ledger_summary": "Scene 56: ai_image_fullscreen_zoom — Grinnell Glacier in color-shifting cirque, slow zoom hero landscape, rust and cobalt and ice palette."
+    },
+    {
+      "scene_index": 57,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "You're hiking through terrain that won't exist for your grandchildren.",
+        "kicker": "GLACIER NATIONAL PARK"
+      },
+      "fit_proof": "This is the emotional weight-bearing sentence of the entire Glacier section — a direct address to the viewer about generational loss — and putting it in a spotlight pool of golden light gives it the solemnity the narration demands rather than letting it dissolve into another landscape image.",
+      "reasoning": "Philosophical hero close of the Glacier section — the single most devastating sentence in this chapter deserves the cinematic spotlight treatment to let it land in silence before the chapter transition.",
+      "ledger_summary": "Scene 57: spotlight_statement — 'You're hiking through terrain that won't exist for your grandchildren,' Glacier section philosophical close, emotional weight beat."
+    },
+    {
+      "scene_index": 58,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER FIVE",
+        "subtext": "Savannah, Georgia"
+      },
+      "fit_proof": "Consistent with scenes 22, 33, and 45 — every chapter break in this video uses cinematic_text for the numbered title card, maintaining the documentary series rhythm that orients the viewer.",
+      "reasoning": "Chapter break maintaining the established pattern of cinematic_text title cards used at scenes 22, 33, and 45 — visual consistency signals a new section to the viewer.",
+      "ledger_summary": "Scene 58: cinematic_text — 'NUMBER FIVE / Savannah, Georgia' chapter break, consistent with established section-break pattern."
+    },
+    {
+      "scene_index": 59,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Savannah Georgia historic cobblestone street beneath a cathedral canopy of ancient live oak trees draped in long flowing Spanish moss, dappled late afternoon light filtering through the moss curtains onto the worn stone below, no people, cinematic documentary wide shot, amber and sage and deep shadow palette, timeless and still, pre-Civil War atmosphere"
+      },
+      "ai_prompt": "Savannah Georgia historic cobblestone street beneath a cathedral canopy of ancient live oak trees draped in long flowing Spanish moss, dappled late afternoon light filtering through the moss curtains onto the worn stone below, no people, cinematic documentary wide shot, amber and sage and deep shadow palette, timeless and still, pre-Civil War atmosphere",
+      "reasoning": "The hero opening of the Savannah section at 9 seconds — 'Spanish moss drapes like nature's curtains' is one of the bible's key metaphors; a slow zoom down this moss-canopied street honors the pacing plan's 'let each location breathe for two to three beats' instruction and establishes the section's visual world.",
+      "ledger_summary": "Scene 59: ai_image_fullscreen_zoom — Savannah cobblestone street under Spanish moss oak canopy, slow zoom Savannah section opener, amber and shadow palette."
+    }
+  ]
+}
+```

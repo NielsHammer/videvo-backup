@@ -1,0 +1,145 @@
+You are reviewing a generated storyboard and identifying gaps in the visual component library.
+
+VIDEO TITLE: Why Most Millionares Wake Up At 5AM
+NARRATIVE CENTER: the invisible tax that modern distraction levies on ordinary time, and the quiet insurrection of people who refuse to pay it
+
+STORYBOARD (what was picked for each scene):
+0. [ai_image_fullscreen_zoom] Five twenty-seven AM. A man in a wrinkled t-shirt sits
+1. [ai_image_magazine] at his kitchen table, laptop open, coffee getting cold.
+2. [spotlight_statement] He's been awake for twenty-seven minutes. Not because he has to be. Because he chose to be.
+3. [ai_image_vintage_film] His name is David Chen, and three years ago he was managing a failing restaurant, sleeping until noon, wondering why nothing ever seemed to work out.
+4. [ai_image_split_left_stat] Today, he owns seventeen properties across three states.
+5. [stacked_quote] The difference wasn't talent. Wasn't luck. Wasn't even money. It was those twenty-seven extra minutes.
+6. [ai_image_fullscreen] Here's what nobody tells you about early rising. It's not about productivity hacks or morning routines or any of that self-help garbage you see all over social media. It's about something way more bas
+7. [cinematic_text] It's about stealing time from a world that wants to control every second of your day.
+8. [elegant_accent] Number one. The math that changes everything.
+9. [phone_screen] Picture the average person's morning. Alarm goes off at seven-thirty. Snooze button.
+10. [ai_image_framed] Seven-thirty-nine. Snooze again. Seven-forty-eight. Stumble to the shower, grab coffee,
+11. [ai_image_split_diagonal] check phone, rush out the door by eight-forty-five.
+12. [minimal_centered] They've given away their first hour to chaos.
+13. [ai_image_fullscreen_zoom] Now picture someone who wakes at five AM. The world is silent.
+14. [notification_stack] No emails flooding in. No social media notifications. No urgent requests from colleagues or family members who need something right now.
+15. [spotlight_stat] For exactly two and a half hours, they exist in a bubble where their time belongs to them.
+16. [ai_image_polaroid] Sarah Martinez discovered this by accident. She's a software engineer from Austin, and in early 2026, her newborn daughter was waking up every morning at five.
+17. [ai_image_circular] Instead of trying to go back to sleep, Sarah started using those quiet hours to work on a side project.
+18. [script_typing] A simple app that tracked expenses. Nothing fancy. She built it slowly, line by line, in the stillness before dawn.
+19. [money_counter] Eighteen months later, she sold that app for two point four million dollars.
+20. [ai_image_fullscreen] But here's the part that'll surprise you. Sarah says the money wasn't the real prize.
+21. [pull_quote] The real prize was discovering she could think clearly for the first time in years.
+22. [elegant_accent] Number two. The neuroscience of stolen hours.
+23. [ai_image_framed] Your brain isn't the same at five AM as it is at nine AM. This isn't motivation talk.
+24. [stock_real_person] This is measurable biology. Dr. Russell Foster runs the Sleep and Circadian Neuroscience Institute at Oxford University.
+25. [minimal_centered] His research shows something most people never consider.
+26. [ai_image_split_left_stat] Your prefrontal cortex, the part of your brain responsible for complex decision-making, operates at peak efficiency in the first ninety minutes after waking.
+27. [ai_image_fullscreen_zoom] Most people waste those ninety minutes scrolling through their phones, responding to other people's priorities, letting the day happen to them.
+28. [spotlight_statement] Millionaires protect those ninety minutes like their lives depend on it.
+29. [ai_image_magazine] Marcus Thompson learned this the hard way. He was a real estate agent in Phoenix, struggling to close two deals a month, barely covering his expenses.
+30. [ai_image_fullscreen] His mornings started with checking emails, returning missed calls, putting out fires from the previous day.
+31. [cinematic_text] He was always reacting. Never ahead of the game.
+32. [ai_image_circular] Then his mentor gave him one piece of advice that changed everything.
+33. [handwritten_note] Wake up two hours before you think you need to.
+34. [ai_image_framed] Use those hours for the work that matters, not the work that screams loudest.
+35. [ai_image_fullscreen_zoom] Marcus started waking at five AM. Those first two hours became sacred.
+36. [ai_image_fullscreen] No phone calls. No emails. Just prospecting. Cold calling. Building the pipeline that would feed his business for months ahead.
+37. [spotlight_stat] Within six months, he was closing eight deals a month.
+38. [ai_image_split_right_stat] Within two years, he'd built a team of twelve agents working under him.
+39. [compare_reveal] The difference wasn't that he worked more hours. The difference was that he worked the right hours,
+40. [ai_image_fullscreen_zoom] when his mind was sharp and the world wasn't demanding his attention.
+41. [elegant_accent] Number three. The compound effect of ownership.
+42. [minimal_centered] Here's what really happens when you wake up at five AM consistently.
+43. [spotlight_statement] You start to feel like you own your life instead of renting it.
+44. [ai_image_magazine] Think about your typical day. You wake up responding to an alarm. Check messages from people who need things.
+45. [bullet_list] Rush to meetings scheduled by others. Eat lunch when your calendar allows it.
+46. [ai_image_framed] Drive home in traffic you can't control. Collapse on the couch, too tired to do anything meaningful.
+47. [cinematic_text] Every decision was made for you.
+48. [ai_image_fullscreen_zoom] But those early morning hours? They're yours. Nobody else is awake to claim them.
+49. [minimal_centered] Nobody else can schedule a meeting at five-fifteen AM.
+50. [notification_stack] Nobody else can interrupt your thoughts with urgent requests that aren't actually urgent.
+51. [ai_image_magazine] Lisa Park figured this out when she was working as a marketing director at a tech startup in Seattle.
+52. [ai_image_split_right_stat] Sixty-hour weeks, constant deadlines, always feeling behind. She loved the work but hated feeling like she had no control over her time.
+53. [ai_image_fullscreen] She started waking at five AM not to work more, but to remember what it felt like to choose how she spent her time.
+54. [handwritten_note] Those first weeks were brutal. Her body fought her. Her mind felt foggy.
+55. [cinematic_text] But something shifted around week three.
+56. [ai_image_framed] She started using those early hours to learn skills her job would never teach her.
+57. [checkmark_build] Financial planning. Investment strategy. How to spot good business opportunities.
+58. [ai_image_circular] If you're watching this because you want to understand how successful people think, make sure you're subscribed.
+59. [stacked_quote] These patterns repeat across every industry, and you won't want to miss what we uncover next.
+60. [percent_fill] Six months into her five AM routine, Lisa's side research into cryptocurrency led to an investment that returned four hundred percent.
+61. [ai_image_fullscreen_zoom] Not because she was lucky, but because she'd spent dozens of early morning hours learning how to spot good projects.
+62. [before_after] That investment gave her the confidence to quit her job and start her own marketing consultancy.
+63. [ai_image_split_right_stat] By late 2026, her consultancy was generating more revenue than her old salary, with half the stress.
+64. [elegant_accent] Number four. The protection protocol.
+65. [ai_image_magazine] The most successful early risers don't just wake up early. They protect those hours with systems that border on obsession.
+66. [ai_image_split_left_stat] Tim Rodriguez owns a chain of fitness centers across California. Worth north of eight million dollars.
+67. [ai_image_framed] He's been waking at five AM for twelve years, and he has rules that sound almost military.
+68. [phone_screen] Phone stays in airplane mode until seven AM.
+69. [minimal_centered] No exceptions. Not for family emergencies, not for business crises, not for anything.
+70. [ai_image_fullscreen] Email doesn't get opened until nine AM.
+71. [three_points] His team knows this. His family knows this. His lawyers know this.
+72. [cinematic_text] The first two hours of every day belong to strategic thinking.
+73. [ai_image_framed] Reading industry reports. Looking at expansion opportunities.
+74. [ai_image_fullscreen_zoom] Planning moves that his competitors won't see coming because they're too busy responding to emails.
+75. [minimal_centered] This isn't about being antisocial or ignoring responsibilities.
+76. [spotlight_statement] This is about recognizing that if you don't protect your highest-value thinking time, nobody else will.
+77. [ai_image_polaroid] Rachel Kim learned this lesson too late. She built a successful e-commerce business selling handmade jewelry,
+78. [notification_stack] but as it grew, her mornings became a parade of customer service issues, supplier problems, and employee questions.
+79. [ai_image_fullscreen] She was waking at five AM, but she was still letting everyone else set her agenda.
+80. [ai_image_split_left_stat] Her business plateaued at around two hundred thousand dollars a year. Not because there wasn't more opportunity,
+81. [ai_image_framed] but because she never had uninterrupted time to think about where to find it.
+82. [stacked_quote] When she finally implemented the protection protocol, rigid boundaries around her first ninety minutes of consciousness, everything
+83. [ai_image_magazine] changed. Those protected hours let her identify a wholesale opportunity she'd been missing.
+84. [before_after] Within eighteen months, her revenue had tripled.
+85. [elegant_accent] Number five. The 2026 reality.
+86. [ai_image_fullscreen_zoom] Here's why this matters more now than it ever has before.
+87. [cinematic_text] We're living through the most distracted era in human history.
+88. [spotlight_stat] The average person checks their phone ninety-six times per day.
+89. [big_number] Gets one hundred and twenty-one emails.
+90. [notification_stack] Gets interrupted every eleven minutes by some form of digital notification.
+91. [spotlight_statement] Your attention has become the most valuable commodity on earth.
+92. [ai_image_magazine] Tech companies spend billions of dollars figuring out how to capture it, monetize it, and keep you scrolling.
+93. [ai_image_framed] Most people hand over their attention for free the moment they wake up.
+94. [phone_screen] They reach for their phone before their feet hit the floor.
+95. [stacked_quote] They start their day consuming other people's thoughts, other people's priorities, other people's carefully crafted content designed to keep them engaged but not necessarily fulfilled.
+96. [ai_image_magazine] The five AM crowd? They're not participating in that economy.
+97. [minimal_centered] At least not for the first few hours.
+98. [compare_reveal] They're using their peak mental energy to build something instead of consuming something.
+99. [ai_image_framed] To create value instead of just absorbing it.
+100. [cinematic_text] This isn't about judging people who wake up later.
+101. [ai_image_fullscreen] This is about recognizing that in a world designed to fragment your attention,
+102. [spotlight_statement] protecting consecutive hours of focused thinking has become a competitive advantage.
+103. [ai_image_fullscreen_zoom] The millionaires waking up at five AM aren't doing it because they love mornings.
+104. [stacked_quote] They're doing it because they've figured out that owning your first few hours means owning your entire day.
+105. [ai_image_magazine] And in 2026, when everyone else is fighting for scraps of attention between notifications,
+106. [ai_image_hero_centered] the people who learned to protect their thinking time will be the ones writing their own rules.
+107. [cinematic_text] The question isn't whether you're a morning person.
+108. [undefined] The question is whether you're ready to take back control of your time.
+
+CURRENT COMPONENT LIBRARY (what the planner could choose from):
+ai_image_framed, ai_image_polaroid, ai_image_circular, ai_image_magazine, ai_image_vintage_film, ai_image_hero_centered, ai_image_split_diagonal, ai_image_fullscreen, ai_image_fullscreen_zoom, ai_image_split_left_stat, ai_image_split_right_stat, ai_image_split_left_twin, ai_image_split_right_twin, ai_image_split_left_icon, stock_framed, stock_fullscreen, stock_brand_screenshot, web_screenshot, stock_real_person, stock_real_place, polaroid_stack, side_by_side_image, spotlight_stat, big_number, count_up, percent_fill, before_after, compare_reveal, stat_comparison, checkmark_build, bullet_list, three_points, tweet_card, reddit_post, youtube_card, google_search, instagram_post, phone_screen, youtube_dashboard, youtube_channel_page, youtube_video_page, youtube_comments, elevenlabs_voices, chatgpt_chat, fiverr_gig, notion_page, canva_editor, google_docs, gmail_inbox, slack_channel, script_typing, forex_pair, tradingview_chart, pnl_ledger, candlestick_chart, stock_ticker, money_counter, trend_arrow, animated_line_chart, net_worth_reveal, handwritten_note, spotlight_statement, stacked_quote, minimal_centered, cinematic_text, elegant_accent, newspaper_flash, document_reveal, evidence_board, pull_quote, gauge_meter, scale_balance, pyramid_stack, funnel_chart, definition_card, price_tag, ranking_list, comparison_table, calendar_date, warning_alert, review_stars, roadmap_journey, countdown_timer, notification_stack, boarding_pass, passport_stamp, reaction_face, lightbulb_moment, map_callout, timeline, horizontal_bar, donut_chart, icon_grid, map_highlight
+
+Your job: identify 3-6 scenes where a DIFFERENT, BETTER infographic would have served the narration more perfectly if it existed in the library. Skip scenes where the existing pick was genuinely good.
+
+Return JSON:
+
+```json
+{
+  "recommendations": [
+    {
+      "scene": 5,
+      "narration_excerpt": "the 14 words that matter most for this recommendation",
+      "current_pick": "ai_image_framed",
+      "proposed_component_name": "jet_stream_arc",
+      "one_line_description": "An animated map arc from point A to point B with altitude label and transit time",
+      "why_this_fits_better": "one sentence — why the proposed component would capture this narration better than anything already in the library",
+      "schema_sketch": "brief idea of what data fields the component would need, e.g. { origin, destination, arc_label, duration_seconds }"
+    }
+  ],
+  "top_priority_gap": "the single most impactful missing component name"
+}
+```
+
+Rules:
+- Only suggest components that are GENUINELY missing — don't propose small variants of existing ones.
+- Don't propose text-heavy components (we already have enough).
+- Focus on visual/data/animation gaps.
+- Be specific about the schema so we could actually build it.

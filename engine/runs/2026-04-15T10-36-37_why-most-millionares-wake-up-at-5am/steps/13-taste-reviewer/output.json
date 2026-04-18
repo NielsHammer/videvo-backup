@@ -1,0 +1,96 @@
+{
+  "verdict": "needs_revision",
+  "issues": [
+    {
+      "scene_index": 4,
+      "problem_type": "forced_component",
+      "problem": "ai_image_split_left_stat is a component designed to pair a stat value with an image, but no stat panel value is provided — the narration just says 'seventeen properties across three states' and the visual is a straight aerial shot with no data overlay, so the split-stat format adds nothing and is purely decorative.",
+      "suggested_fix": "Change to ai_image_fullscreen and let the aerial property shot breathe on its own, or actually surface the stat '17 properties / 3 states' in a spotlight_stat component and cut the aerial image to a separate scene."
+    },
+    {
+      "scene_index": 6,
+      "problem_type": "stock_energy",
+      "problem": "The prompt — 'scattered self-help books, half-eaten breakfast, unmade bed' — is a generic messy-morning stock-photo cliché that could belong to a thousand different videos; it has no specific visual connection to the distraction-economy argument being made here.",
+      "suggested_fix": "Reframe the image around the attention-capture angle: a phone screen surface reflecting dozens of overlapping app notification badges, shot from above with the social-media books blurred underneath it — the phone is eating the space, literalizing the 'control every second' narration."
+    },
+    {
+      "scene_index": 16,
+      "problem_type": "broken_storyline",
+      "problem": "We just spent six scenes building David Chen's story and then abruptly hard-cut to a Polaroid-memory portrait of a completely new character (Sarah Martinez) on a kitchen floor — there is no visual or tonal bridge, and the Polaroid format feels tonally inconsistent with the cool documentary cinematography established everywhere else.",
+      "suggested_fix": "Open Sarah's introduction with the same pre-dawn kitchen visual language used for David (wide shot, amber lamp, single figure) before moving to the Polaroid; or drop the Polaroid format entirely and use ai_image_framed with the same cool-dark-kitchen aesthetic to keep the visual world consistent."
+    },
+    {
+      "scene_index": 18,
+      "problem_type": "forced_component",
+      "problem": "script_typing showing fictional JavaScript source code is technically clever but narratively dishonest — the narration says 'a simple expense tracker, nothing fancy,' but rendering real function syntax implies a level of specificity about Sarah's actual code that the video has no basis for, and it pulls focus toward code trivia rather than the 'stillness before dawn' emotion.",
+      "suggested_fix": "Change to ai_image_framed: a woman's hands over a laptop keyboard in pre-dawn darkness, screen glow on her face, the room completely still around her — the code is irrelevant, the stillness is the point."
+    },
+    {
+      "scene_index": 24,
+      "problem_type": "forced_component",
+      "problem": "stock_real_person for Dr. Russell Foster is a stock-footage call that almost certainly does not exist as licensable b-roll in a standard asset library, and using a real named academic's image without clearance in a wealth-building monetized video is a legal and taste problem — the planner is using his credibility without actually having access to him.",
+      "suggested_fix": "Change to ai_image_framed showing the clinical research environment — a lit MRI scan on a light panel in a dark lab, journals stacked nearby — and keep the name in narration only; this preserves the authority signal without the clearance risk or the fake stock-footage call."
+    },
+    {
+      "scene_index": 27,
+      "problem_type": "stock_energy",
+      "problem": "Person lying in rumpled sheets scrolling a phone is the single most overused shot in every productivity and finance video ever made — it brings zero specific identity to this film and the prompt is indistinguishable from a hundred B-roll packs.",
+      "suggested_fix": "Replace with an overhead shot of a smartphone lying face-up on a bedside table, its screen filled with notification badges and a snooze alarm, the hand reaching for it mid-frame — keep the action specific to the 'wasting the ninety minutes' argument rather than defaulting to the rumpled-sheets cliché."
+    },
+    {
+      "scene_index": 32,
+      "problem_type": "stock_energy",
+      "problem": "An older man in a diner leaning forward with 'weathered hands' is a completely generic wise-mentor stock image that could illustrate any inspirational story in any genre — nothing in the visual is specific to real estate, to Phoenix, or to the 'right hours' argument.",
+      "suggested_fix": "Replace with ai_image_framed of two coffee cups on a diner table, one MLS printout or legal pad of property addresses visible, the mentor's hands pointing to a line — ground the wisdom moment in the specific world Marcus actually occupies."
+    },
+    {
+      "scene_index": 46,
+      "problem_type": "stock_energy",
+      "problem": "Person slumped on couch with TV flicker is the second most overused shot in this genre, directly following the rumpled-sheets phone scroll — together they create a stock-energy sequence that undermines the film's otherwise distinctive pre-dawn visual identity.",
+      "suggested_fix": "Replace with ai_image_framed: a close overhead of a dinner plate pushed to the edge of a coffee table, a forgotten notebook still closed beside it, shoes still on — same exhaustion idea but told through objects rather than body language, which is more distinctive and more consistent with this film's close-detail aesthetic."
+    },
+    {
+      "scene_index": 58,
+      "problem_type": "forced_component",
+      "problem": "The subscribe CTA is mid-story inside Lisa Park's three-scene character arc, and the ai_image of 'hands holding a phone showing a subscribe button' is a nakedly promotional insert that breaks the cinematic fourth wall the entire film has been carefully maintaining — it lands like an ad inside a documentary.",
+      "suggested_fix": "If the subscribe beat must stay, use a minimal_centered or cinematic_text data component only (no fabricated image of a subscribe button) and position it at a natural chapter break — between sections — rather than mid-character-arc."
+    },
+    {
+      "scene_index": 60,
+      "problem_type": "forced_component",
+      "problem": "percent_fill showing '400% return on crypto investment' is a component designed to visualize a data claim, but the claim itself (unnamed crypto project, unverified return) is the kind of specific financial boast that reads as either fabricated or reckless — the visual format lends it false authority it hasn't earned.",
+      "suggested_fix": "Change to spotlight_statement with softer language ('a return that changed her calculus') or reframe the visual as a before_after showing 'side research' vs 'investment confidence' — remove the specific percentage bar chart since there is no verifiable source behind it."
+    },
+    {
+      "scene_index": 69,
+      "problem_type": "broken_storyline",
+      "problem": "The previous scene (68) is a phone screen UI showing airplane mode status, and this scene is minimal_centered text saying 'No exceptions' — two consecutive data/text components with no image between them creates a dead zone in the visual pacing right in the middle of Tim Rodriguez's story.",
+      "suggested_fix": "Merge the 'No exceptions' narration into scene 68 as a subtitle line within the phone_screen component, then use scene 69's slot for an ai_image that shows the physical consequence — his phone face-down on a counter, untouched, the kitchen behind it in pre-dawn quiet."
+    },
+    {
+      "scene_index": 74,
+      "problem_type": "stock_energy",
+      "problem": "A hand moving a chess piece in a darkened room is the most exhausted visual metaphor in all of business content — 'strategic thinking = chess' is a cliché so worn it undermines the specificity the rest of this storyboard has worked to build.",
+      "suggested_fix": "Replace with an image specific to Tim's actual business: a close-up of his hands on a printed fitness center expansion map or floor plan, red ink marking new locations, pre-dawn lamp light — same 'moves competitors won't see coming' idea but grounded in his real world rather than a metaphor everyone has seen a thousand times."
+    },
+    {
+      "scene_index": 92,
+      "problem_type": "stock_energy",
+      "problem": "A vast tech company lobby with glowing monitors and empty ergonomic chairs has no specific identity — it could illustrate any article about Silicon Valley and contributes nothing to the 'attention economy' argument that the narration is making.",
+      "suggested_fix": "Replace with a close-up of a single monitor screen showing an ad-targeting dashboard or engagement-metrics graph, shot from the side in the same cool blue-white light, implying the infrastructure of attention capture without needing the whole empty-office establishing shot."
+    },
+    {
+      "scene_index": 94,
+      "problem_type": "forced_component",
+      "problem": "The phone_screen component is used here with a notification message written in second-person ('Reach for me before your feet hit the floor') — this is the phone talking to the user, which is a creative choice the component format is not designed to render and which the rest of the phone_screen scenes treat as literal UI; the tonal inconsistency makes it read as a mistake rather than a device.",
+      "suggested_fix": "Change to cinematic_text with the line as a styled statement, or use ai_image_framed of a hand reaching toward a glowing phone in pre-dawn darkness and let the narration carry the commentary — don't force the UI component to do creative writing."
+    },
+    {
+      "scene_index": 108,
+      "problem_type": "forced_component",
+      "problem": "Scene is tagged [undefined] with no visual specified — this is an unfinished placeholder that would render as a blank or broken frame at the most important moment of the video (the closing question and call to action).",
+      "suggested_fix": "Replace with cinematic_text using the closing line as the hero text and a strong subtext line, or use ai_image_hero_centered showing the same lone-figure-at-amber-lamp composition from scene 106 — closing the visual loop on the film's central image."
+    }
+  ],
+  "overall_note": "The storyboard has a strong and consistent thematic identity and the pre-dawn amber-lamp aesthetic is well-established, but it repeatedly collapses into stock-energy whenever it needs to illustrate an abstract concept (chess pieces, slumped couch, rumpled sheets), over-relies on data components that add false authority to unverifiable claims, and breaks its own cinematic language at the subscribe CTA and the undefined final scene — fix those sixteen moments and this becomes a genuinely distinctive piece."
+}

@@ -1,0 +1,18 @@
+{
+  "clips_produced": 134,
+  "clip_types": {
+    "ai_image": 96,
+    "cinematic_text": 12,
+    "instagram_post": 1,
+    "stacked_quote": 2,
+    "stock": 5,
+    "spotlight_stat": 2,
+    "compare_reveal": 1,
+    "map_callout": 1,
+    "spotlight_statement": 6,
+    "before_after": 1,
+    "minimal_centered": 6,
+    "elegant_accent": 1
+  },
+  "critic_verdict": "pass"
+}

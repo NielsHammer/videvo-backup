@@ -1,0 +1,120 @@
+{
+  "decisions": [
+    {
+      "scene_index": 120,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "But the Smokies hold deeper magic than scenic beauty.",
+        "accent_word": "deeper"
+      },
+      "fit_proof": "This is a pivot line — 'deeper magic' is the hinge between scenic description and the ancient/human story about to unfold. A graphic breath here lets the word 'deeper' land before the reveal, matching the bible's instruction to let connective beats breathe.",
+      "reasoning": "Short transitional beat with no image content specified — a minimal graphic pivot on 'deeper' creates the right pause before the hero reveal of scene 121 without burning another image slot.",
+      "ledger_summary": "Scene 120: minimal_centered — 'deeper' accented, Smokies section pivot before ancient mountain reveal."
+    },
+    {
+      "scene_index": 121,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Aerial wide shot of the Great Smoky Mountains at blue-hour dawn, ancient rounded peaks rolling like sleeping giants under a blanket of lavender mist, forested ridgelines receding endlessly into the distance, no people, no roads visible, pure geological time rendered in soft amber and indigo light, cinematic documentary naturalism.",
+      "reasoning": "Hero reveal of the oldest mountain range on Earth deserves maximum scale — the slow Ken-Burns zoom into the rolling mist-covered peaks viscerally renders 'worn smooth by time and weather' and 'sleeping giants' better than any static frame.",
+      "ledger_summary": "Scene 121: ai_image_fullscreen_zoom — aerial dawn mist over ancient Smoky Mountain ridgelines, sleeping-giants hero reveal."
+    },
+    {
+      "scene_index": 122,
+      "menu_key": "ai_image_magazine",
+      "data": {},
+      "ai_prompt": "Cades Cove valley at golden hour, a weathered log cabin and small white clapboard church standing in an open meadow surrounded by dense forested mountains, three whitetail deer grazing peacefully in the foreground grass, warm amber light raking across the historic structures, wide editorial documentary frame, Great Smoky Mountains National Park.",
+      "reasoning": "The editorial wide frame is perfect for this scene — it simultaneously establishes the valley's scale, the preserved historic structures, and the deer grazing in a single composed shot, matching the narration's layered description of a living historical landscape.",
+      "ledger_summary": "Scene 122: ai_image_magazine — Cades Cove valley with log cabin, church, and deer in golden light, editorial wide establishing shot."
+    },
+    {
+      "scene_index": 123,
+      "menu_key": "ai_image_vintage_film",
+      "data": {},
+      "ai_prompt": "A Cherokee elder in traditional regalia standing at the edge of an ancient hardwood forest in the Smoky Mountains, mountains receding behind in soft morning mist, dignity and rootedness in his posture, warm sepia-toned documentary film grain, vintage photographic aesthetic evoking deep historical time, intimate and reverent framing.",
+      "reasoning": "The vintage film treatment is purpose-built for deep historical flashback — 'thousands of years before European settlers arrived' calls for the same sepia-grain aesthetic used in scene 25 for the Flagler-era railroad, correctly signaling temporal distance and cultural weight.",
+      "ledger_summary": "Scene 123: ai_image_vintage_film — Cherokee elder at Smoky Mountain forest edge, historical presence rendered in sepia-grain documentary aesthetic."
+    },
+    {
+      "scene_index": 124,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "A lone Cherokee woman standing on an ancient Smoky Mountain ridgeline, hands open at her sides, face turned toward mist-filled valleys below, layers of forested peaks stretching to the horizon, late afternoon light filtering through old-growth hardwoods casting long shadows, the landscape vast and patient and indifferent, cinematic documentary naturalism, rust and sage and bone-white palette.",
+      "reasoning": "The slow zoom deepens the meditation on ancestral presence — 'ancient and patient and worth protecting' is the philosophical close of the Cherokee beat, and the reverent zoom treatment lets that weight accumulate on screen, the open-hands posture echoing the bible's callback imagery.",
+      "ledger_summary": "Scene 124: ai_image_fullscreen_zoom — lone figure on Smoky Mountain ridge, open hands, ancient forested valleys below, Cherokee presence philosophical close."
+    },
+    {
+      "scene_index": 125,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "HERE'S WHAT MATTERS",
+        "subtext": "In 2026"
+      },
+      "fit_proof": "This is the video's philosophical pivot — the moment narration shifts from the destination list to the meaning-of-it-all closing argument. 'Here's what matters about these places in twenty twenty-six' is exactly the kind of chapter-break beat the cinematic_text treatment was built for, matching the section-break pattern used at scenes 22, 33, 45, 58, 69, 80, 91, 101, and 114.",
+      "reasoning": "The narration explicitly signals a major tonal shift — from listing places to delivering the video's thesis — and the prestige letterbox title card creates the right cinematic authority before the closing argument begins.",
+      "ledger_summary": "Scene 125: cinematic_text — 'HERE'S WHAT MATTERS / In 2026,' closing-argument section pivot title card."
+    },
+    {
+      "scene_index": 126,
+      "menu_key": "ai_image_split_diagonal",
+      "data": {},
+      "ai_prompt": "Split diagonal frame: left half shows a person wearing a VR headset in a sterile white room, blue light reflecting on their face, disconnected and isolated; right half shows the same person standing at the edge of a sunlit canyon rim, face open, wind in their hair, the real world vast behind them — the diagonal line between the two halves is the point of the whole scene.",
+      "reasoning": "The narration is drawing a contrast between algorithmic virtual experience and real physical presence — the split diagonal's built-in reveal motion physically enacts that opposition, and no other treatment makes both sides of the argument visible simultaneously.",
+      "ledger_summary": "Scene 126: ai_image_split_diagonal — VR isolation vs canyon-rim reality, diagonal reveal for the virtual-vs-real closing argument beat."
+    },
+    {
+      "scene_index": 127,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Triptych feel compressed into one wide cinematic frame: a lone silhouette at the Grand Canyon rim at sunrise, Cadillac Mountain Atlantic light spreading below, Antelope Canyon sandstone walls curving in slot-canyon darkness — the figure is the same in each implied space, hands open, facing the landscape, no phone, no camera, cinematic documentary wide shot, golden hour warmth, rust and cobalt palette.",
+      "reasoning": "This is the bible's callback beat (pct 0.85) — the narration explicitly names three specific landscapes from the video's journey; the slow zoom over a composite hero shot gives the callback its earned weight and mirrors the open-hands posture from beat 6 of the visual storyline.",
+      "ledger_summary": "Scene 127: ai_image_fullscreen_zoom — callback hero composite of Grand Canyon, Cadillac Mountain, Antelope Canyon, lone open-hands silhouette, bible callback beat."
+    },
+    {
+      "scene_index": 128,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "They can't be digitized. They can't be optimized or improved or updated.",
+        "kicker": "THE DIFFERENCE"
+      },
+      "fit_proof": "The three-part negation — 'can't be digitized, can't be optimized, can't be updated' — is the video's philosophical thesis statement delivered in its sharpest form. The spotlight_statement's theatrical golden-light reveal gives these exact words the cinematic authority they've earned, and the kicker 'THE DIFFERENCE' frames what the whole video has been building toward.",
+      "reasoning": "After a fullscreen image callback, a graphic treatment is overdue and this sentence is the video's emotional spine — the spotlight treatment makes the words the hero in the way no image could.",
+      "ledger_summary": "Scene 128: spotlight_statement — 'can't be digitized, optimized, or updated,' philosophical thesis, kicker 'THE DIFFERENCE.'"
+    },
+    {
+      "scene_index": 129,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "Aerial slow pull-back from a single hiker on a canyon trail in the American Southwest, the figure growing smaller as the vast rust-orange and sage landscape expands in every direction, ancient rock formations indifferent and beautiful, the human presence tiny but deliberate, late afternoon light casting long shadows, full-bleed static cinematic documentary frame, the land patient and vast.",
+      "reasoning": "This is beat 7 of the bible's visual storyline — the resolution image of the land 'vast and patient and indifferent and beautiful, still there long after the visitor is gone' — the static fullscreen (no zoom) lets the stillness do the work the narration describes.",
+      "ledger_summary": "Scene 129: ai_image_fullscreen — aerial pull-back from lone hiker disappearing into canyon landscape, bible beat-7 resolution image, static full-bleed."
+    },
+    {
+      "scene_index": 130,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "Patience in a world obsessed with speed.",
+          "Silence in a culture that never stops talking.",
+          "Wonder in an age that thinks it has figured everything out."
+        ],
+        "attribution": null
+      },
+      "fit_proof": "The narration delivers three parallel rhetorical structures — 'patience/speed, silence/talking, wonder/figured out' — which are perfectly suited to the stacked_quote cascade, where each line arrives in sequence with oversized decorative quotes, letting each contrast land before the next appears.",
+      "reasoning": "This is the video's most rhetorically structured sentence — three parallel contrasts that deserve to be read one by one, not heard over an image that distracts from the language itself.",
+      "ledger_summary": "Scene 130: stacked_quote — three-line patience/silence/wonder cascade, closing philosophical trio statement."
+    },
+    {
+      "scene_index": 131,
+      "menu_key": "elegant_accent",
+      "data": {
+        "text": "America's greatest places aren't just destinations.",
+        "kicker": "REMEMBER THIS",
+        "attribution": null
+      },
+      "fit_proof": "This is the outro's first beat and the video's thesis in its most distilled form — 'aren't just destinations' is the sentence the entire video has been building toward. The elegant_accent's vertical gold bar and editorial serif type give it considered gravity without the theatrical thunder of cinematic_text or spotlight_statement, which have both already been deployed in this closing sequence.",
+      "reasoning": "After stacked_quote and spotlight_statement, elegant_accent provides a different graphic register — quieter, more considered, the feeling of a final editorial note — which matches the bible's instruction that the last sixty seconds should feel like the video is exhaling.",
+      "ledger_summary": "Scene 131: elegant_accent — 'America's greatest places aren't just destinations,' kicker 'REMEMBER THIS,' quiet outro thesis statement."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "verdict": "broken_thread",
+  "overall_continuity_score": 5,
+  "broken_scenes": [
+    {
+      "scene_index": 3,
+      "why_it_breaks": "A failing restaurant kitchen at night is a completely alien environment — wrong time of day, wrong setting, wrong emotional register — appearing immediately after the graphic 'Not because he has to be. Because he chose to be,' which belongs to the kitchen-table man established in shots 0-1, not a restaurateur.",
+      "suggested_replacement": "A close-up of the same man from shot 1 closing a laptop and reaching for his notebook — grounding the 'he chose to be here' statement in the character we just met."
+    },
+    {
+      "scene_index": 4,
+      "why_it_breaks": "An aerial view of residential properties is a pure stock-photo filler shot with no visual anchor to the intimate pre-dawn world being built — it appears between a restaurant kitchen and a self-help book pile and connects to neither.",
+      "suggested_replacement": "A slow overhead drone push toward a single lit window in a dark residential block, establishing the 'one person awake' idea that pays off properly in beat 7."
+    },
+    {
+      "scene_index": 6,
+      "why_it_breaks": "A cluttered social media feed beside self-help books beside an unmade bed is three ideas in one frame that connects to nothing before it (the restaurant kitchen) and nothing after it (the cinematic text about stealing time) — it's a mood board, not a story beat.",
+      "suggested_replacement": "A phone screen glowing on a nightstand in a dark bedroom, the feed scrolling with no one watching it — a quiet image of attention being harvested before the person is even awake."
+    },
+    {
+      "scene_index": 23,
+      "why_it_breaks": "A clinical brain MRI on a light panel is a generic 'neuroscience segment' stock image that has no visual relationship to the intimate domestic world the film has been building — it could belong to any science documentary.",
+      "suggested_replacement": "An extreme close-up of a person's eyes open in pre-dawn darkness, lit only by ambient blue light, the brain implied rather than shown — keeping the intimacy of the world we're in."
+    },
+    {
+      "scene_index": 24,
+      "why_it_breaks": "A stock clip of Dr. Russell Foster is the only talking-head archival clip in a film that has otherwise been entirely constructed, atmospheric, and character-driven — it creates a jarring genre shift with no setup or return.",
+      "suggested_replacement": "A printed journal article or open textbook page with 'circadian rhythm' visible, lit by the same amber lamp, held by the same hands we've been following — keeping the knowledge inside the world of the film."
+    },
+    {
+      "scene_index": 38,
+      "why_it_breaks": "A confident man presenting to twelve people in a conference room is a corporate stock photo that contradicts the entire visual language of the film — which has been deliberately intimate, solitary, and pre-dawn — and arrives with no transition from the quiet desk close-ups surrounding it.",
+      "suggested_replacement": "A close-up of a handwritten 'deals closed' tally on a legal pad, the numbers growing across successive pages, the same amber lamp overhead — keeping the payoff inside the established visual world."
+    },
+    {
+      "scene_index": 51,
+      "why_it_breaks": "A wide exterior shot of a Seattle tech office building at dusk is the wrong time of day, the wrong scale, and the wrong emotional tone — arriving in the middle of Section Three about the compound effect of ownership, it feels like a location establishing shot for a different film.",
+      "suggested_replacement": "A close-up of a woman's hand closing her office laptop at the end of a workday, the fluorescent light clicking off behind her — a transition that earns the cut to her at home before dawn."
+    },
+    {
+      "scene_index": 58,
+      "why_it_breaks": "A person's hands holding a phone showing a subscribe button is a naked channel-promotion insert that completely shatters the documentary frame — it has no narrative relationship to the financial planning skills being enumerated in the surrounding shots.",
+      "suggested_replacement": "A hand turning the final page of a finance textbook, a sticky note marking the last chapter — completing the 'taught herself' arc before the 400% return graphic lands."
+    },
+    {
+      "scene_index": 66,
+      "why_it_breaks": "An empty fitness center before opening hours introduces a gym environment that appears nowhere else in the film, has no character attached to it, and is sandwiched between a purposefully arranged desk and a close-up of a man setting a watch — it reads as a stock photo grabbed because 'morning discipline' was the keyword.",
+      "suggested_replacement": "A person lacing up shoes in a dark hallway before dawn, the front door about to open — physical discipline shown briefly and domestically, consistent with the film's intimate register."
+    },
+    {
+      "scene_index": 74,
+      "why_it_breaks": "A chess piece being moved in a darkened room is a visual cliché for 'strategic thinking' that has no character, no location anchor, and no connection to the pre-dawn desk world — it floats free as a metaphor that the film has not earned.",
+      "suggested_replacement": "A close-up of a man's pen underlining a line in an industry report, the same reports visible in the shot immediately before — keeping strategy concrete and grounded in the established scene."
+    },
+    {
+      "scene_index": 92,
+      "why_it_breaks": "A vast empty open-plan tech company lobby is monumental in scale and cold in temperature — the opposite of the intimate, warm, solitary visual language the film has built — and it appears in the middle of an argument about attention economy without any human presence to anchor it.",
+      "suggested_replacement": "A tight shot of a monitor bank cycling through analytics dashboards in an empty room, suggesting the machinery of attention extraction without abandoning the film's intimate framing."
+    },
+    {
+      "scene_index": 101,
+      "why_it_breaks": "A wide overhead of morning rush-hour commuters is the most generic 'busy world' stock image possible and visually repeats the contrast already established far more elegantly in beat 3's empty-vs-crowded city street — it adds nothing and dilutes that earlier beat's impact.",
+      "suggested_replacement": "A return to the beat 3 city street — now at 8:45 AM, gridlocked and chaotic — used as a deliberate callback that reminds the viewer what the alternative to the pre-dawn desk looks like."
+    },
+    {
+      "scene_index": 108,
+      "why_it_breaks": "This scene is undefined — the shot list ends with a literal placeholder — meaning the film has no closing image, which is the single most important shot in any documentary.",
+      "suggested_replacement": "The planned beat 7 image: a wide exterior of a dark city building, one warm window lit from within, the street below empty and silent — the film closes on the image it promised from the beginning, making the whole arc feel complete."
+    }
+  ],
+  "strongest_thread": "The amber-lamp kitchen table with the wrinkled t-shirt man is a genuinely strong visual anchor — when the film returns to it consistently, the intimacy holds and you feel the same world across different beats.",
+  "editor_note": "This shot list has a strong spine but a serious discipline problem: the bible describes a precise, intimate seven-beat visual essay built around one man, one kitchen table, one lamp, and the city outside his window — but the actual 109-scene list repeatedly abandons that world to go somewhere generically illustrative. The chess piece, the fitness center, the conference room, the Seattle office exterior, the subscribe button — these are not documentary shots, they are stock photo keywords typed into a search bar. The film's best moments are when it trusts its own premise: the lamp, the notebook, the face in the blue clock light, the window. Every time it cuts away to something 'bigger' — aerial views, corporate lobbies, talking-head archives — it loses the intimate register that makes the argument emotionally credible. A viewer watching this would feel the film working hard to prove something the visuals keep contradicting. The score is a 5: the bones of a coherent film are present, but too many shots are illustrative placeholders rather than story beats, and the undefined final scene means the film currently has no ending. The fix is not adding more shots — it's ruthlessly cutting back to the world the bible actually described and trusting that a kitchen table before dawn is a more powerful image than a glass-and-steel tech campus."
+}

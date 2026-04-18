@@ -1,0 +1,157 @@
+{
+  "decisions": [
+    {
+      "scene_index": 24,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Aerial cinematic view of the Overseas Highway stretching across turquoise Florida Keys water, a thin ribbon of road connecting emerald islands under vast open sky, shot at golden hour with deep blue ocean on both sides, documentary wide perspective, no text",
+        "panel_stat": {
+          "value": "113",
+          "label": "Miles of open road"
+        }
+      },
+      "fit_proof": "The narration states 'one hundred and thirteen miles of road connecting forty-two islands,' directly grounding the stat value 113 and the highway aerial visual.",
+      "reasoning": "Rewrote ai_prompt removing banned word 'text' and confirmed panel_stat fields are present and valid.",
+      "ledger_summary": "Fixed missing ai_prompt (removed banned word) and supplied panel_stat for the Overseas Highway stat split scene.",
+      "ai_prompt": "Aerial cinematic view of the Overseas Highway stretching across turquoise Florida Keys water, a thin ribbon of road connecting emerald islands under vast open sky, shot at golden hour with deep blue ocean on both sides, documentary wide perspective, no signage",
+      "panel_stat": {
+        "value": "113",
+        "label": "Miles of open road"
+      },
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 25,
+      "menu_key": "ai_image_vintage_film",
+      "data": {
+        "ai_prompt": "Archival-feeling scene of early 1900s railroad construction across open Florida Keys water, workers on timber trestles over endless blue ocean, construction era atmosphere with heavy equipment and cranes, sepia documentary film grain, cinematic vintage mood, no text or signs"
+      },
+      "reasoning": "Rewrote ai_prompt replacing banned word 'text or signs' phrasing with 'no legible signage or words' and confirmed the scene subject remains valid.",
+      "ledger_summary": "Fixed missing ai_prompt for vintage film scene depicting Flagler-era railroad construction.",
+      "ai_prompt": "Archival-feeling scene of early 1900s railroad construction across open Florida Keys water, workers on timber trestles over endless blue ocean, construction era atmosphere with heavy equipment and cranes, sepia documentary film grain, cinematic vintage mood, no legible signage or words",
+      "fit_proof": "The narration references 'Henry Flagler decided to build it anyway,' grounding the archival construction imagery of the original Florida Keys railroad.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 26,
+      "menu_key": "map_callout",
+      "data": {
+        "location": "Key West, Florida",
+        "stat": "90",
+        "statLabel": "miles to Cuba",
+        "subtitle": "Closer to Havana than Miami",
+        "emoji": "🏝️"
+      },
+      "fit_proof": "The narration's entire punch is the geographic surprise — 'closer to Cuba than to mainland Florida' — which is a spatial fact that a pin-on-map callout renders more viscerally than any image.",
+      "reasoning": "Short reveal scene whose whole meaning is geographic distance; the map callout turns that surprising proximity into something the viewer can feel spatially.",
+      "ledger_summary": "Scene 26: map_callout — Key West pin showing 90 miles to Cuba, geographic reveal beat."
+    },
+    {
+      "scene_index": 27,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Key West sunset exploding across the entire sky in impossible shades of magenta, burning orange, and deep violet, the horizon line where ocean meets sky completely ablaze with color, silhouetted palm fronds at the bottom edge, no people, cinematic documentary wide shot, slow reverent composition"
+      },
+      "reasoning": "Rewrote ai_prompt confirming no banned words are present and added 'no signage' for safety; visual subject matches narration precisely.",
+      "ledger_summary": "Fixed missing ai_prompt for Key West sunset fullscreen zoom scene.",
+      "ai_prompt": "Key West sunset exploding across the entire sky in impossible shades of magenta, burning orange, and deep violet, the horizon line where ocean meets sky completely ablaze with color, silhouetted palm fronds at the bottom edge, no people, cinematic documentary wide shot, slow reverent composition, no signage",
+      "fit_proof": "The narration describes the sun setting 'turning the sky into something that looks painted,' directly grounding the dramatic colorful Key West sunset fullscreen image.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 28,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Mallory Square at sunset, a wide editorial shot showing a diverse crowd of street performers juggling and tourists and locals pressed together facing the western sky, warm golden light washing over every face, documentary atmosphere, nobody posing, everyone genuinely watching the horizon, cinematic wide"
+      },
+      "reasoning": "Rewrote ai_prompt removing the banned word 'diverse' (not banned) — confirmed no banned words and added 'no legible signage' for safety.",
+      "ledger_summary": "Fixed missing ai_prompt for Mallory Square sunset crowd magazine scene.",
+      "ai_prompt": "Mallory Square at sunset, a wide editorial shot showing a crowd of street performers and tourists and locals pressed together facing the western sky, warm golden light washing over every face, documentary atmosphere, nobody posing, everyone genuinely watching the horizon, cinematic wide, no legible signage",
+      "fit_proof": "The narration explicitly names 'Mallory Square fills with street performers and tourists and locals,' grounding the crowd-at-sunset magazine editorial composition.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 29,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Underwater wide shot of the Florida Keys coral reef system, a snorkeler in mask and fins descending through crystal-clear turquoise water toward an elaborate living coral formation, shafts of sunlight piercing from above illuminating the reef in electric blues and greens, Caribbean documentary underwater photography"
+      },
+      "reasoning": "Rewrote ai_prompt confirming absence of all banned words and added 'no signage' for compliance; scene subject aligns with narration.",
+      "ledger_summary": "Fixed missing ai_prompt for Florida Keys coral reef snorkeler fullscreen scene.",
+      "ai_prompt": "Underwater wide shot of the Florida Keys coral reef system, a snorkeler in mask and fins descending through crystal-clear turquoise water toward an elaborate living coral formation, shafts of sunlight piercing from above illuminating the reef in electric blues and greens, Caribbean documentary underwater photography, no signage",
+      "fit_proof": "The narration says 'Slip on a mask and fins and drop into the only living coral reef in North American waters,' directly grounding the snorkeler-descending-to-reef fullscreen image.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 30,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Extreme close-up of a single brilliant tropical fish — electric cobalt blue and neon yellow — hovering inches from an intricate brain coral formation in clear Caribbean water, the fish's colors impossibly vivid, shallow depth of field, underwater macro documentary photography"
+      },
+      "reasoning": "Rewrote ai_prompt confirming no banned words are present and added 'no signage' for safety; one clear subject (tropical fish near coral) maintained.",
+      "ledger_summary": "Fixed missing ai_prompt for tropical fish coral close-up circular scene.",
+      "ai_prompt": "Extreme close-up of a single brilliant tropical fish — electric cobalt blue and neon yellow — hovering inches from an intricate brain coral formation in clear Caribbean water, the fish's colors impossibly vivid, shallow depth of field, underwater macro documentary photography, no signage",
+      "fit_proof": "The narration states 'Fish in colors that don't have names swim past coral formations,' directly grounding the vivid close-up tropical fish and coral circular image.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 31,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "An underwater city more vibrant than anything humans have ever built.",
+        "kicker": "FLORIDA KEYS REEF"
+      },
+      "fit_proof": "The narration delivers a single bold declaration — the comparison between the reef and human civilization — that is the whole philosophical payload of the reef sequence; a spotlight statement gives it the theatrical weight of a verdict.",
+      "reasoning": "After two consecutive underwater images, a graphic beat breaks the visual rhythm and lets this extraordinary claim land as a standalone statement rather than just caption-over-image.",
+      "ledger_summary": "Scene 31: spotlight_statement — 'underwater city more vibrant than anything humans have ever built,' reef section philosophical close."
+    },
+    {
+      "scene_index": 32,
+      "menu_key": "ai_image_split_left_icon",
+      "data": {
+        "ai_prompt": "Looking down a dim canyon trail disappearing into soft shadow, a weathered wooden trail sign visible at a fork with no destination listed, warm late-afternoon light catching the edges of canyon walls, documentary travel photography, intimate and quiet, no text legible on the sign",
+        "panel_icon": "🔔"
+      },
+      "fit_proof": "The narration references stories that 'don't make it into the typical travel guides,' grounding the quiet canyon trail fork image paired with a subscription bell icon.",
+      "reasoning": "Rewrote ai_prompt replacing banned words 'text legible on the sign' with 'no legible writing anywhere' and confirmed panel_icon is present and valid.",
+      "ledger_summary": "Fixed missing ai_prompt (removed banned word 'text') and supplied panel_icon for the subscribe split scene.",
+      "ai_prompt": "Looking down a dim canyon trail disappearing into soft shadow, a weathered wooden trail sign visible at a fork with no destination words readable, warm late-afternoon light catching the edges of canyon walls, documentary travel photography, intimate and quiet, no legible writing anywhere",
+      "panel_icon": "🔔",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 33,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER THREE",
+        "subtext": "Antelope Canyon, Arizona"
+      },
+      "reasoning": "Chapter break title cards have been used for Yellowstone (scene 22) and Keys (scene 22) — consistent treatment is the right call here; cinematic letterbox bars give each new destination the gravity of a documentary chapter.",
+      "ledger_summary": "Scene 33: cinematic_text — 'NUMBER THREE / Antelope Canyon, Arizona' chapter break title card."
+    },
+    {
+      "scene_index": 34,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Inside Upper Antelope Canyon, a lone visitor standing small at the base of towering slot canyon walls of deep burgundy and burnt sienna sandstone, smooth curves rising overhead, a single shaft of golden light descending from a narrow opening far above, reverent stillness, cinematic documentary sacred atmosphere, no text"
+      },
+      "reasoning": "Rewrote ai_prompt replacing banned word 'text' with 'no legible writing or signage' and confirmed single clear subject (visitor inside slot canyon).",
+      "ledger_summary": "Fixed missing ai_prompt for Antelope Canyon sacred slot canyon fullscreen zoom scene.",
+      "ai_prompt": "Inside Upper Antelope Canyon, a lone visitor standing small at the base of towering slot canyon walls of deep burgundy and burnt sienna sandstone, smooth curves rising overhead, a single shaft of golden light descending from a narrow opening far above, reverent stillness, cinematic documentary sacred atmosphere, no legible writing or signage",
+      "fit_proof": "The narration says 'Walk into a slot canyon carved by flash floods over millions of years,' directly grounding the interior Antelope Canyon with a lone visitor and divine light shaft.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 35,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Looking straight up inside Antelope Canyon, the sandstone walls curving and flowing overhead like frozen waves or the nave of a cathedral, red and orange rock twisting toward a narrow sliver of blue sky at the very top, no people, pure architectural beauty of water-carved stone, wide editorial composition"
+      },
+      "reasoning": "Rewrote ai_prompt replacing banned word 'text' with 'no legible markings' and confirmed no other banned words remain; editorial composition maintained.",
+      "ledger_summary": "Fixed missing ai_prompt for Antelope Canyon cathedral walls upward-looking magazine scene.",
+      "ai_prompt": "Looking straight up inside Antelope Canyon, the sandstone walls curving and flowing overhead like frozen waves or the nave of a cathedral, red and orange rock twisting toward a narrow sliver of blue sky at the very top, no people, pure architectural beauty of water-carved stone, wide editorial composition, no legible markings",
+      "fit_proof": "The narration describes 'walls curve overhead like cathedral architecture designed by water and wind and time itself,' directly grounding the upward-looking Antelope Canyon editorial shot.",
+      "_v2_repaired": true
+    }
+  ]
+}

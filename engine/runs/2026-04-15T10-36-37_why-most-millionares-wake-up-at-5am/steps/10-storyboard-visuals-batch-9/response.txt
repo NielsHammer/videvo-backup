@@ -1,0 +1,134 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 96,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "wide editorial shot of a quiet pre-dawn kitchen, a lone figure seated at a wooden table under a warm amber lamp, hands wrapped around a coffee mug, completely still — the window behind them reveals a dark empty street, no movement, no noise; the world outside is invisible and irrelevant; warm amber versus deep blue-black negative space"
+      },
+      "reasoning": "The 'five AM crowd' line demands a visual identity — a wide editorial frame of a solitary pre-dawn figure in amber warmth communicates 'not participating in that economy' through stillness and isolation, contrasting the cold chaotic world already established in earlier scenes.",
+      "ledger_summary": "Scene 96: ai_image_magazine — wide editorial pre-dawn kitchen, lone figure, amber lamp, dark street outside, 'five AM crowd' reveal."
+    },
+    {
+      "scene_index": 97,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "At least not for the first few hours.",
+        "accent_word": "first"
+      },
+      "fit_proof": "This is a short transitional clause — 'at least not for the first few hours' — that works as a dry, knowing punctuation beat; the word 'first' carries the ownership claim and benefits from accent treatment; no image would land this parenthetical wryness as cleanly as a single centered line.",
+      "reasoning": "At 1.6 seconds this transitional line is too short for a new image to breathe; a minimal text beat lands the quiet wit of the parenthetical and bridges the reveal without visual noise.",
+      "ledger_summary": "Scene 97: minimal_centered — 'At least not for the first few hours,' accent on 'first,' short transitional punctuation beat."
+    },
+    {
+      "scene_index": 98,
+      "menu_key": "compare_reveal",
+      "data": {
+        "title": "What Are You Doing With Peak Mental Energy?",
+        "items": [
+          { "label": "Consuming", "value": "Scrolling, reacting, absorbing content" },
+          { "label": "Building", "value": "Creating value with focused thinking" }
+        ],
+        "winner": 1
+      },
+      "fit_proof": "The narration is a direct binary — 'build something instead of consuming something' — this is the exact definition of compare_reveal; winner index 1 ('Building') reveals the answer and makes the thesis land harder than any image could at this moment of declaration.",
+      "reasoning": "This hero reveal scene articulates the central binary of the video — consumption versus creation — and the compare_reveal component with winner declared is the clearest possible visualization of that exact opposition in the narration.",
+      "ledger_summary": "Scene 98: compare_reveal — 'Consuming' vs 'Building,' winner index 1, central binary of the video declared."
+    },
+    {
+      "scene_index": 99,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "close-up of weathered hands at a pre-dawn desk, one hand holding a pen over an open notebook, the other resting flat on the table — a steaming coffee cup sits nearby, warm amber lamplight falls across the page, outside the window total darkness; a portrait of quiet creation in progress, documentary intimacy"
+      },
+      "reasoning": "After the compare_reveal graphic, a close human-hands image re-grounds the moment in warmth and physicality — 'create value instead of just absorbing it' needs to feel embodied, not abstract, and hands over a notebook are the video's core tactile metaphor.",
+      "ledger_summary": "Scene 99: ai_image_framed — close-up hands with pen over pre-dawn notebook, amber lamp, steaming coffee, 'creating value' embodiment beat."
+    },
+    {
+      "scene_index": 100,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "This isn't about judging people who wake up later.",
+        "subtext": "It's about something more important."
+      },
+      "fit_proof": "The narration is an explicit objection-clearing pivot — a direct address to the viewer — and cinematic_text with letterbox bars gives it the gravity of a prestige documentary clarification, signaling this is not a lifestyle sermon but a strategic argument; the subtext bridges forward without spelling it out.",
+      "reasoning": "This connective beat needs to defuse potential viewer resistance before the competitive-advantage argument lands; cinematic letterbox treatment elevates the disclaimer into a considered statement rather than a defensive aside.",
+      "ledger_summary": "Scene 100: cinematic_text — 'This isn't about judging people who wake up later,' objection-clearing pivot with subtext bridge."
+    },
+    {
+      "scene_index": 101,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "wide overhead view of a modern urban intersection at morning rush hour — dozens of commuters moving in every direction, crossing signals blinking, a sea of faces all angled downward toward their hands — cold blue-grey overexposed daylight, shallow depth across the crowd, visual chaos of fragmented attention at scale; documentary aerial perspective"
+      },
+      "reasoning": "The line 'a world designed to fragment your attention' demands a sweeping wide visual of the distracted world at scale — a full-bleed crowd scene in cold overexposed daylight represents the attention economy's physical manifestation at maximum impact.",
+      "ledger_summary": "Scene 101: ai_image_fullscreen — wide overhead intersection, morning rush crowd, cold overexposed blue-grey, fragmented attention at scale."
+    },
+    {
+      "scene_index": 102,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "Protecting consecutive hours of focused thinking has become a competitive advantage.",
+        "kicker": "THE ATTENTION ECONOMY"
+      },
+      "fit_proof": "This is the section's thesis sentence — the word 'competitive advantage' is the payoff of the entire 2026 Reality chapter — the warm spotlight treatment elevates it from explanation to declaration, matching the solemn tone of a conclusion being reached.",
+      "reasoning": "After the cold chaos of the fullscreen crowd image, the spotlight opens from darkness onto this thesis sentence — the visual temperature shift from cold distraction to warm spotlight mirrors the movement from problem to insight.",
+      "ledger_summary": "Scene 102: spotlight_statement — 'Protecting consecutive hours of focused thinking has become a competitive advantage,' kicker 'THE ATTENTION ECONOMY.'"
+    },
+    {
+      "scene_index": 103,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "extreme close-up of a man's face in three-quarter profile, lit only by the warm amber glow of a lamp just out of frame — pre-dawn darkness surrounds him, expression calm and deliberate, eyes focused downward on something off-screen; not energized, not heroic — simply awake and present before the world is; documentary intimacy, shallow focus, slow Ken-Burns push"
+      },
+      "reasoning": "The callback begins — 'The millionaires waking up at five AM aren't doing it because they love mornings' — demands a return to intimate human portraiture; the slow zoom on a face in pre-dawn lamplight echoes the opening hook and begins the emotional payoff sequence.",
+      "ledger_summary": "Scene 103: ai_image_fullscreen_zoom — extreme close-up man's face in amber pre-dawn glow, calm and deliberate, slow zoom, callback sequence opens."
+    },
+    {
+      "scene_index": 104,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "Owning your first few hours",
+          "means owning",
+          "your entire day."
+        ],
+        "attribution": null
+      },
+      "fit_proof": "The narration delivers a quotable thesis broken naturally across three clauses — 'owning your first few hours / means owning / your entire day' — the stacked cascade format makes each clause land as a separate beat, building the logical chain with visual rhythm that a single-line treatment would flatten.",
+      "reasoning": "This is the central ownership thesis restated as the video's emotional apex — the three-line cascade format gives each clause its own moment of arrival, and the line breaks mirror the logic: premise, bridge, conclusion.",
+      "ledger_summary": "Scene 104: stacked_quote — three-line cascade 'Owning your first few hours / means owning / your entire day,' central thesis at emotional apex."
+    },
+    {
+      "scene_index": 105,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "wide editorial shot of a busy open-plan office in morning chaos — overexposed fluorescent light, multiple workers hunched toward screens, coffee cups everywhere, a wall of notification sounds implied by the visual density — cold blue-white palette, slightly shallow depth at the edges; the visual embodiment of 'fighting for scraps of attention between notifications' in 2026"
+      },
+      "reasoning": "'Everyone else is fighting for scraps of attention between notifications' needs an atmospheric wide shot of the distracted worker world — the editorial magazine frame gives it the cold documentary authority of a problem being observed, not mocked.",
+      "ledger_summary": "Scene 105: ai_image_magazine — wide editorial open-plan office, chaotic morning, cold blue-white overexposed, 'fighting for scraps of attention' visual."
+    },
+    {
+      "scene_index": 106,
+      "menu_key": "ai_image_hero_centered",
+      "data": {
+        "ai_prompt": "a single figure seated at a kitchen table in pre-dawn darkness, the amber lamp casting a warm circle of light around them, an open notebook and a cup of coffee in the frame — through the window behind them, the very first thin line of sunrise appears on the horizon, faint and warm; the figure is calm, ahead of the world, writing — quiet authority; heavy vignette, glow border, cinematic composition"
+      },
+      "reasoning": "This is the video's final hero beat — 'the people who learned to protect their thinking time will be the ones writing their own rules' — and the ai_image_hero_centered is reserved for exactly this: the biggest single emotional image in the video, the callback to every visual beat, the sunrise earned.",
+      "ledger_summary": "Scene 106: ai_image_hero_centered — hero callback image, single figure pre-dawn lamp, sunrise through window, notebook open, 'writing their own rules,' only hero_centered used."
+    },
+    {
+      "scene_index": 107,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "The question isn't whether you're a morning person.",
+        "subtext": "The question is whether you're ready to take back control of your time."
+      },
+      "fit_proof": "This closing reflection is a direct address to the viewer — a question that should hang in silence — and the cinematic letterbox treatment gives it the weight of a documentary's final title card; the subtext completes the implied second half of the question, leaving the viewer sitting with both halves simultaneously.",
+      "reasoning": "The video closes as it opened — slow, dark, a single statement — and cinematic_text with letterbox bars mirrors the opening's gravitas while pivoting the audience from observation to self-reflection, the exact emotional note the bible calls for at 100%.",
+      "ledger_summary": "Scene 107: cinematic_text — 'The question isn't whether you're a morning person,' subtext completing the implied question, closing reflection with letterbox treatment."
+    }
+  ]
+}
+```

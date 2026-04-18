@@ -1,0 +1,575 @@
+You are a senior visual director picking the exact Remotion treatment for each scene of a YouTube video. You have the full video bible, the ledger of visuals already used in earlier scenes, and the menu of every visual treatment available.
+
+Your job: for each scene in this batch, pick ONE menu_key and provide the exact data that Remotion component needs. No defaults. No "framed" unless you deliberately chose it. Every choice must be the result of thinking about THIS specific scene, THIS specific moment in the arc, and the variety already on screen.
+
+VIDEO BIBLE:
+{
+  "video_identity": "A video that argues the most iconic places in America are being seen wrong — and that truly experiencing them changes not just where you've been, but who you are.",
+  "narrative_center": "the gap between checking a destination off a list and letting a place actually rewrite you",
+  "visual_storyline": {
+    "approach": "a sweeping, intimate documentary journey — wide enough to feel the scale of the American landscape, close enough to feel one person's transformation inside it, moving from alienation to awe to quiet belonging",
+    "key_beats": [
+      {
+        "beat": 1,
+        "pct": 0.02,
+        "image_concept": "A lone silhouette standing at the rim of the Grand Canyon at golden-hour sunrise, tiny against a chasm of layered orange and violet rock — a crumpled boarding pass visible in one hand, the void stretching endlessly ahead",
+        "narrative_role": "hook"
+      },
+      {
+        "beat": 2,
+        "pct": 0.18,
+        "image_concept": "A crowded overlook at a famous national park — tourists lined up, phones raised, faces hidden behind screens, nobody actually looking at what's in front of them",
+        "narrative_role": "setup"
+      },
+      {
+        "beat": 3,
+        "pct": 0.35,
+        "image_concept": "A Navajo guide in Antelope Canyon pointing upward toward a single beam of light cutting through dark sandstone — the contrast between the guide's ease and a visitor's wide-eyed stillness capturing the difference between knowing a place and just passing through it",
+        "narrative_role": "conflict_or_reveal"
+      },
+      {
+        "beat": 4,
+        "pct": 0.55,
+        "image_concept": "A glacier — visually scarred, retreating, its blue ice face crumbling into a cold lake — with a park sign showing the glacier's boundary from 1910 versus today, the gap between markers devastatingly wide",
+        "narrative_role": "turn"
+      },
+      {
+        "beat": 5,
+        "pct": 0.72,
+        "image_concept": "A person sitting alone at the edge of Crater Lake, legs dangling, staring into water so improbably blue it reads almost artificial — no phone, no camera, just looking",
+        "narrative_role": "insight"
+      },
+      {
+        "beat": 6,
+        "pct": 0.88,
+        "image_concept": "The same silhouette from beat 1 — now standing on Cadillac Mountain at sunrise, watching light spread across the Atlantic, the boarding pass gone, hands open at their sides",
+        "narrative_role": "callback"
+      },
+      {
+        "beat": 7,
+        "pct": 1,
+        "image_concept": "An aerial slow pull-back from a single hiker on a canyon trail until they disappear entirely into the landscape — the land vast and patient and indifferent and beautiful, still there long after the visitor is gone",
+        "narrative_role": "resolution"
+      }
+    ]
+  },
+  "visual_world": {
+    "era": "present day, 2025–2026",
+    "setting": "the American wilderness and its historic towns — national parks, canyon country, Atlantic coastline, Southern cities, mountain ranges — framed as a single interconnected landscape rather than a checklist of stops",
+    "style_vocabulary": "cinematic documentary naturalism — rich natural light, deep shadows in canyons, mist and steam and golden hour warmth, wide establishing shots balanced with tight intimate human moments, color palette anchored in earth tones of rust, sage, cobalt, and bone white",
+    "hero_images": [
+      "A man alone at the Grand Canyon rim at sunrise, crumpled boarding pass in hand, the canyon walls glowing in layered orange light",
+      "Grand Prismatic Spring shot from above — electric blue center ringed by bacterial mats in impossible orange, yellow, and green",
+      "Delicate Arch framed against a deep blue Utah sky, two hikers dwarfed beneath it on slickrock",
+      "Antelope Canyon light beams — columns of gold cutting through burgundy darkness, sandstone walls curving like frozen waves",
+      "Cadillac Mountain summit at first light — a lone figure facing east as sunrise spreads across ocean and islands below"
+    ],
+    "metaphor_palette": [
+      "A crumpled boarding pass slowly uncurling — the idea of a life before a place changed you",
+      "A phone screen going dark mid-selfie — the moment real experience interrupts curated experience",
+      "A trail sign showing two distances — the miles to the destination, and nothing listed for the return trip",
+      "Steam rising from the earth at dawn — something ancient and alive pushing up through the surface of the ordinary",
+      "A glacier retreat marker in snow — loss made visible, time made tangible",
+      "A single beam of light in absolute darkness — revelation, the sacred, the thing you can't photograph your way into understanding",
+      "Footprints in salt flat stretching to the horizon and stopping — the edge of what a person thought was possible",
+      "A map with no pins in it — the blank space before a journey rewrites the person holding it",
+      "Spanish moss in still air — history hanging heavy, beautiful, and slightly ominous",
+      "Wildflowers blooming in cracked desert earth — patience rewarded, dormant things breaking open"
+    ]
+  },
+  "tone": "expansive and quietly reverent — the feeling of standing somewhere that was here before you and will be here after",
+  "emotional_arc_points": [
+    {
+      "pct": 0,
+      "emotion": "curiosity",
+      "visual_note": "the opening image should feel like an invitation — scale that makes the viewer lean in, a human figure small enough to feel relatable but brave enough to feel aspirational"
+    },
+    {
+      "pct": 0.25,
+      "emotion": "mild provocation",
+      "visual_note": "visuals here should carry a slight friction — tourists behaving like tourists, the gap between being somewhere and seeing somewhere, images that gently implicate the viewer"
+    },
+    {
+      "pct": 0.5,
+      "emotion": "wonder shading into weight",
+      "visual_note": "this is where awe gets complicated — beauty that is also disappearing, sacred places being consumed, images that hold both grandeur and fragility at once"
+    },
+    {
+      "pct": 0.85,
+      "emotion": "callback_payoff",
+      "visual_note": "the callback should feel like the boarding-pass figure from the hook has been transformed — same person, different posture, open hands, facing forward — the visual answer to 'what happens if you actually let these places in'"
+    },
+    {
+      "pct": 1,
+      "emotion": "reflection",
+      "visual_note": "the final image should feel like an exhale — the land continuing without us, ancient and patient, the viewer left with the quiet question of which place they'll go to first"
+    }
+  ],
+  "hook_promise": "'Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them. Today, we're changing that.'",
+  "callback_location_pct": 0.85,
+  "banned_imagery": [
+    "generic travel collage montages with rapid-fire cuts between unrelated landmarks",
+    "people posing with thumbs-up or peace signs in front of scenic backdrops",
+    "drone footage of highways with no human presence or emotional context",
+    "stock-photo-style luggage and airport terminal shots",
+    "maps with animated pins dropping on states",
+    "split-screen 'before you go / after you arrive' comparison graphics",
+    "phone screens showing Google Maps or travel apps",
+    "generic sunflare-over-mountains shots used as filler between narration points",
+    "tourist crowds shot in a way that mocks or condescends to them",
+    "text overlays listing bullet-point facts over landscape footage"
+  ],
+  "topic_clarity_rule": "The hook (first 3–5 scenes) and the callback scene should unmistakably anchor the viewer in the specific landscapes and human experience of visiting iconic American places. Every other scene is free to serve its own narration — reach for metaphor, mood, emotion, or concept whenever that serves the moment better than a literal landscape shot.",
+  "pacing_plan": "Open with one long, slow, breathing wide shot — let the Grand Canyon fill the frame without cutting. The first thirty seconds should feel still and vast, establishing the emotional register before picking up pace. Through the middle third, as individual destinations are introduced, allow a rhythm of wide-to-close: establish the place with scale, then find the human or the detail inside it. Let each location breathe for two to three beats rather than cutting on every sentence. The pacing should tighten around the Glacier and Death Valley sections where urgency and strangeness demand momentum. Then, entering the final third — Smokies, the philosophical close — slow back down deliberately. The last sixty seconds should feel like the video is exhaling. The closing pull-back shot should hold for an uncomfortable beat longer than expected, letting silence do the work. Overall rhythm: slow open, building pulse through the list, deliberate deceleration into the close."
+}
+
+LEDGER — visuals already committed to in earlier scenes (NEVER pick the same menu_key twice in a row; avoid runs of 3+ image-type scenes without breaking with a graphic):
+1. scene 0: ai_image_fullscreen_zoom — Lone figure at Grand Canyon rim at sunrise, ultra-wide cinematic documentary shot.
+2. scene 1: ai_image_fullscreen — Grand Canyon geological layers in early sunrise light, no people, cinematic wide documentary.
+3. scene 2: ai_image_circular — Close-up hand holding crumpled boarding pass in warm canyon light, circular crop.
+4. scene 3: ai_image_vintage_film — Cramped Brooklyn studio apartment at night, young man on bed, vintage film grain documentary mood.
+5. scene 4: ai_image_hero_centered — Man transfixed at Grand Canyon rim, golden hour, hero-centered cinematic portrait with deep vignette.
+6. scene 5: cinematic_text — Scene 5: cinematic_text — thesis statement 'This is what America does to you,' first graphic treatment after four images.
+7. scene 6: ai_image_magazine — Crowded national park overlook, tourists ignoring the vista, editorial documentary wide shot.
+8. scene 7: instagram_post — Scene 7: instagram_post — mock Instagram post of national park 'check the box' culture, illustrating the Instagram feed critique.
+9. scene 8: ai_image_split_diagonal — Tourist shooting with camera at overlook, spectacular landscape ignored in background, split diagonal cinematic frame.
+10. scene 9: stacked_quote — Scene 9: stacked_quote — 'These aren't just destinations' three-line promise statement, the viewer contract before the list begins.
+11. scene 10: stock_real_place — Stock aerial photo of Yellowstone Grand Prismatic Spring to establish the alien landscape of scene 10.
+12. scene 11: ai_image_fullscreen_zoom — Yellowstone thermal basin with steam columns rising into cobalt sky, cinematic fullscreen zoom documentary shot.
+13. scene 12: ai_image_circular — Scene 12: ai_image_circular — extreme macro of Yellowstone geothermal mud pool surface, sensory texture treatment.
+14. scene 13: ai_image_fullscreen — Scene 13: ai_image_fullscreen — pre-dawn empty Grand Loop Road with bison silhouette and thermal steam, blue-hour wide shot.
+15. scene 14: stock_fullscreen — Scene 14: stock_fullscreen — real photo of bison blocking Yellowstone road with steam rising, hero wildlife moment.
+16. scene 15: ai_image_split_right_stat — Fixed missing ai_prompt and panel_stat for Scene 15 bison close-up split layout.
+17. scene 16: ai_image_magazine — Scene 16: ai_image_magazine — Old Faithful full eruption with tiny crowd at viewing rail, editorial wide treatment establishing scale.
+18. scene 17: ai_image_fullscreen_zoom — Scene 17: ai_image_fullscreen_zoom — lone figure at edge of Grand Prismatic Spring staring into impossible cobalt blue, slow zoom reverent treatment.
+19. scene 18: ai_image_split_diagonal — Scene 18: ai_image_split_diagonal — extreme close-up of Grand Prismatic bacterial mat color gradient, orange-to-green diagonal reveal.
+20. scene 19: spotlight_stat — Scene 19: spotlight_stat — 640,000 years since last eruption, supervolcano reveal graphic beat.
+21. scene 20: compare_reveal — Scene 20: compare_reveal — 'Tomorrow vs A Million Years' supervolcano eruption with no winner, uncertainty beat.
+22. scene 21: ai_image_fullscreen_zoom — Scene 21: ai_image_fullscreen_zoom — lone figure kneeling at Yellowstone thermal basin edge, dwarfed by landscape, Yellowstone section philosophical close.
+23. scene 22: cinematic_text — Scene 22: cinematic_text — 'NUMBER TWO / The Florida Keys' chapter break title card, section transition treatment.
+24. scene 23: stock_real_place — Scene 23: stock_real_place — real aerial of Overseas Highway/Seven Mile Bridge over turquoise water, Florida Keys establishing shot.
+25. scene 24: ai_image_split_left_stat — Fixed missing ai_prompt (removed banned word) and supplied panel_stat for the Overseas Highway stat split scene.
+26. scene 25: ai_image_vintage_film — Fixed missing ai_prompt for vintage film scene depicting Flagler-era railroad construction.
+27. scene 26: map_callout — Scene 26: map_callout — Key West pin showing 90 miles to Cuba, geographic reveal beat.
+28. scene 27: ai_image_fullscreen_zoom — Fixed missing ai_prompt for Key West sunset fullscreen zoom scene.
+29. scene 28: ai_image_magazine — Fixed missing ai_prompt for Mallory Square sunset crowd magazine scene.
+30. scene 29: ai_image_fullscreen — Fixed missing ai_prompt for Florida Keys coral reef snorkeler fullscreen scene.
+31. scene 30: ai_image_circular — Fixed missing ai_prompt for tropical fish coral close-up circular scene.
+32. scene 31: spotlight_statement — Scene 31: spotlight_statement — 'underwater city more vibrant than anything humans have ever built,' reef section philosophical close.
+33. scene 32: ai_image_split_left_icon — Fixed missing ai_prompt (removed banned word 'text') and supplied panel_icon for the subscribe split scene.
+34. scene 33: cinematic_text — Scene 33: cinematic_text — 'NUMBER THREE / Antelope Canyon, Arizona' chapter break title card.
+35. scene 34: ai_image_fullscreen_zoom — Fixed missing ai_prompt for Antelope Canyon sacred slot canyon fullscreen zoom scene.
+36. scene 35: ai_image_magazine — Fixed missing ai_prompt for Antelope Canyon cathedral walls upward-looking magazine scene.
+37. scene 36: ai_image_fullscreen — Scene 36: ai_image_fullscreen — upward-looking Antelope Canyon light shaft from below, fullscreen no-frame treatment.
+38. scene 37: ai_image_fullscreen_zoom — Scene 37: ai_image_fullscreen_zoom — Antelope Canyon multiple light beam columns through darkness, slow zoom reverent treatment.
+39. scene 38: ai_image_split_left_stat — Restored missing ai_prompt and panel_stat for the Antelope Canyon flash flood scene.
+40. scene 39: ai_image_magazine — Restored missing ai_prompt for the Navajo guide magazine panel in Antelope Canyon.
+41. scene 40: ai_image_circular — Restored missing ai_prompt for the camera-positioning circular panel in Antelope Canyon.
+42. scene 41: spotlight_statement — Scene 41: spotlight_statement — 'Some beautiful things deserve more respect than just another selfie,' hero philosophical close of Antelope Canyon section.
+43. scene 42: ai_image_fullscreen — Scene 42: ai_image_fullscreen — empty Antelope Canyon passage in deep shadow and stillness, no people, fullscreen atmospheric.
+44. scene 43: ai_image_split_right_stat — Restored missing ai_prompt and panel_stat for the narrow canyon passage split-right panel.
+45. scene 44: ai_image_fullscreen_zoom — Scene 44: ai_image_fullscreen_zoom — lone figure dwarfed by towering Antelope Canyon corridor walls, scale-of-time slow zoom treatment.
+46. scene 45: cinematic_text — Scene 45: cinematic_text — 'NUMBER FOUR / Glacier National Park, Montana' chapter break, consistent with scenes 22 and 33 pattern.
+47. scene 46: before_after — Scene 46: before_after — '150 glaciers' to '26 remain' since 1910, Glacier National Park disappearance stat beat.
+48. scene 47: ai_image_split_left_stat — Restored missing ai_prompt and panel_stat for the disappearing Glacier National Park scene.
+49. scene 48: ai_image_fullscreen — Scene 48: ai_image_fullscreen — sweeping Glacier National Park valley vista, full-bleed breathless reveal after the glacier loss stat.
+50. scene 49: stock_real_place — Scene 49: stock_real_place — real photo of Going-to-the-Sun Road hugging Glacier mountainside, hero reveal of the engineering marvel.
+51. scene 50: ai_image_magazine — Scene 50: ai_image_magazine — mountain goat on narrow ledge above thousand-foot drop, Glacier National Park, editorial wildlife documentary frame.
+52. scene 51: ai_image_circular — Scene 51: ai_image_circular — extreme close-up of mountain goat hooves on ancient rock, circular crop, millennia-vs-twenty-minutes contrast beat.
+53. scene 52: ai_image_fullscreen_zoom — Scene 52: ai_image_fullscreen_zoom — Lake McDonald crystal-clear water with rocks visible below, peaks reflected, slow zoom hero landscape beat.
+54. scene 53: ai_image_split_left_stat — Restored missing panel_stat with value '33°F' and label 'Glacier melt in summer' for the Lake McDonald glacial water scene.
+55. scene 54: ai_image_fullscreen — Scene 54: ai_image_fullscreen — rainbow trout cruising glacial shallows with sovereign ease, full-bleed punchline visual.
+56. scene 55: ai_image_magazine — Scene 55: ai_image_magazine — trail leading toward hidden alpine lake between peaks, editorial discovery frame, hidden-places beat.
+57. scene 56: ai_image_fullscreen_zoom — Scene 56: ai_image_fullscreen_zoom — Grinnell Glacier in color-shifting cirque, slow zoom hero landscape, rust and cobalt and ice palette.
+58. scene 57: spotlight_statement — Scene 57: spotlight_statement — 'You're hiking through terrain that won't exist for your grandchildren,' Glacier section philosophical close, emotional weight beat.
+59. scene 58: cinematic_text — Scene 58: cinematic_text — 'NUMBER FIVE / Savannah, Georgia' chapter break, consistent with established section-break pattern.
+60. scene 59: ai_image_fullscreen_zoom — Scene 59: ai_image_fullscreen_zoom — Savannah cobblestone street under Spanish moss oak canopy, slow zoom Savannah section opener, amber and shadow palette.
+61. scene 60: ai_image_fullscreen_zoom — Scene 60: ai_image_fullscreen_zoom — horse-drawn carriage on cobblestone past Savannah mansions, Spanish moss, golden afternoon light, Savannah section reveal opener.
+62. scene 61: ai_image_magazine — Scene 61: ai_image_magazine — Savannah historic district at dusk, gas-lit street, cobalt sky, editorial wide atmospheric establishing shot.
+63. scene 62: ai_image_fullscreen — Scene 62: ai_image_fullscreen — Forsyth Park wide view with fountain and live oak canopy, full-bleed, soft light, sage and ivory palette.
+64. scene 63: ai_image_hero_centered — Scene 63: ai_image_hero_centered — wedding under ancient Savannah live oak, Spanish moss, golden light, deep vignette, Savannah section hero beat.
+65. scene 64: cinematic_text — Scene 64: cinematic_text — 'BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK,' section pivot title card, Savannah night transition.
+66. scene 65: ai_image_fullscreen_zoom — Scene 65: ai_image_fullscreen_zoom — Savannah ghost tour group in lantern-lit Oglethorpe square at night, amber glow, deep shadow, slow zoom atmospheric.
+67. scene 66: stock_real_place — Scene 66: stock_real_place — Mercer-Williams House Monterey Square Savannah exterior, real photo, named landmark.
+68. scene 67: ai_image_magazine — Scene 67: ai_image_magazine — River Street Savannah brick cotton warehouses along the river, editorial wide, rust and sand palette, historical commerce atmosphere.
+69. scene 68: ai_image_split_left_twin — Fixed missing ai_prompt with a clean single-subject dock-view food scene and added a third search query to meet the minimum count.
+70. scene 69: cinematic_text — Scene 69: cinematic_text — 'NUMBER SIX / Crater Lake, Oregon' chapter break, consistent with established section-break pattern.
+71. scene 70: spotlight_stat — Scene 70: spotlight_stat — '4,000×' force of atomic bombs, Mount Mazama eruption 7,700 years ago, Crater Lake section stat opener.
+72. scene 71: ai_image_fullscreen_zoom — Scene 71: ai_image_fullscreen_zoom — aerial view of Crater Lake caldera's perfect circle, cobalt blue, snow-rimmed volcanic walls, slow zoom reveal beat.
+
+UPCOMING SCENES (do not plan these yet — context only):
++1. "The trail to Delicate Arch crosses three miles of slickrock under a sun that turns everything the co..."
++2. "Lizards dart between your feet. Ravens ride thermals overhead. You're walking through terrain that l..."
++3. "But Arches holds secrets beyond its famous formations...."
++4. "Fiery Furnace is a maze of narrow canyons where you can get lost ten feet from the trail...."
++5. "Rangers lead tours through passages so tight you'll wonder how ancient peoples ever found their way ..."
+
+
+VISUAL MENU — every treatment available to you, with schema and when to use it:
+- **ai_image_framed** (type=ai_image, display_style=framed) — Classic rectangular rounded frame. Use when you want a clean, neutral presentation that lets the image breathe.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_polaroid** (type=ai_image, display_style=framed) — Nostalgic, personal, memory moments — "my first trade", "that day in 2019", "I remember when". White polaroid frame, slightly tilted.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_circular** (type=ai_image, display_style=framed) — Portrait or single-subject focus. Round crop with accent ring glow — hero treatment for one face, one object.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_magazine** (type=ai_image, display_style=framed) — Editorial full-bleed with corner accent bars. Use for atmospheric establishing shots — wide landscapes, cityscapes, sweeping moments.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_vintage_film** (type=ai_image, display_style=framed) — Historical or nostalgic moments. Sepia-toned film-strip aesthetic with grain and vignette. Great for "back in the 1990s" / "the old days" / flashback scenes.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_hero_centered** (type=ai_image, display_style=framed) — Dramatic hero moment — a square crop with heavy vignette and glow border. Use once per video MAX for the biggest emotional beat.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_split_diagonal** (type=ai_image, display_style=framed) — Transition or reveal moment. Diagonal mask animates in from the left with an accent line — great for "here's what happened next" or a section break.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_fullscreen** (type=ai_image, display_style=fullscreen) — Scene is atmospheric, sweeping, or needs maximum impact. Edge-to-edge, no frame.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_fullscreen_zoom** (type=ai_image, display_style=fullscreen_zoom) — Scene is reverent, slow, or needs weight. A slow Ken-Burns zoom over 3-5 seconds.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene"}
+
+- **ai_image_split_left_stat** (type=ai_image, display_style=split_left) — Image pairs with one specific number that makes the moment land. Image on LEFT, big stat on right.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene","panel_stat":{"value":"9,000","label":"4-word label max"}}
+
+- **ai_image_split_right_stat** (type=ai_image, display_style=split_right) — Same as split_left_stat but reverse composition. Image on RIGHT, big stat on left. Alternate with split_left_stat to break symmetry.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene","panel_stat":{"value":"9,000","label":"4-word label max"}}
+
+- **ai_image_split_left_twin** (type=ai_image, display_style=split_left) — Two related images — the primary subject on left, a supporting image (context, reaction, consequence) on right.
+  schema: {"ai_prompt":"main prompt for LEFT panel (hero image)","search_queries":["main left image query","secondary right image query"]}
+
+- **ai_image_split_right_twin** (type=ai_image, display_style=split_right) — Same as split_left_twin but reverse. Main image on RIGHT, secondary on left.
+  schema: {"ai_prompt":"main prompt for RIGHT panel (hero image)","search_queries":["secondary left image query","main right image query"]}
+
+- **ai_image_split_left_icon** (type=ai_image, display_style=split_left) — Image plus a single iconic symbol — a flag, a location pin, a warning, a reaction emoji.
+  schema: {"ai_prompt":"detailed 40-70 word image prompt for this scene","panel_icon":"📍"}
+
+- **stock_framed** (type=stock, display_style=framed) — A real place/person/object exists that photographs should show — subject must actually exist on the web.
+  schema: {"search_query":"specific scene the camera would capture, 6-10 words"}
+
+- **stock_fullscreen** (type=stock, display_style=fullscreen) — Real-world atmospheric shot (landscape, location, crowd) that should fill the frame.
+  schema: {"search_query":"specific scene 6-10 words"}
+
+- **stock_brand_screenshot** (type=stock, display_style=framed) — Use when narration mentions a real brand NOT covered by a hand-coded mockup component. If the mockup exists (youtube_dashboard, chatgpt_chat, fiverr_gig, etc.), use that instead — it always looks cleaner.
+  schema: {"search_query":"exact brand + \"homepage\" / \"landing page\" / \"dashboard\" — e.g. \"Fiverr homepage screenshot\""}
+
+- **web_screenshot** (type=web_screenshot, display_style=framed) — The real ultimate fallback for brand mentions: a live screenshot of the actual site taken by a headless browser. Use when (a) no hand-coded mockup exists and (b) showing the real homepage/dashboard would serve the scene. Prefer hand-coded mockups first.
+  schema: {"brand_or_url":"brand name (e.g. \"shopify\") or full URL (e.g. \"https://shopify.com/dashboard\")"}
+
+- **stock_real_person** (type=stock, display_style=framed) — MANDATORY when narration names a specific real public figure — celebrity, founder, politician, athlete, creator. Never AI-generate real people; it looks uncanny and is legally risky.
+  schema: {"search_query":"specific named person + context — e.g. \"MrBeast YouTube 2023\""}
+
+- **stock_real_place** (type=stock, display_style=framed) — MANDATORY when narration names a specific real place, building, landmark — even if you COULD AI-generate it, a real photo is always more credible. Stock beats AI for real places.
+  schema: {"search_query":"specific named location — e.g. \"Google headquarters Mountain View exterior\""}
+
+- **polaroid_stack** (type=polaroid_stack) — Three distinct things coexisting — cast of characters, three related places, three artifacts, three moments. This is the "3 pop-up screens" look.
+  schema: {"data":{"captions":["caption 1","caption 2","caption 3"]},"search_queries":["query1","query2","query3"]}
+
+- **side_by_side_image** (type=side_by_side) — Two people, two places, two objects that need to be seen simultaneously — a pair that matters.
+  schema: {"data":{"left_label":"label under left image","right_label":"label under right image"},"search_queries":["query1","query2"]}
+
+- **spotlight_stat** (type=spotlight_stat) — One dramatic number that deserves a full beat — a body count, a price tag, a scale. Use sparingly, max 1-2 per video.
+  schema: {"value":"9,000","label":"4 word label max","context":"short context <40 chars"}
+
+- **big_number** (type=big_number) — A raw number that is the whole point of the moment — bigger than spotlight_stat, no surrounding content.
+  schema: {"value":"9000","label":"label","context":"optional context","prefix":"optional","suffix":"optional"}
+
+- **count_up** (type=count_up) — A number that should accumulate on screen — a count rising, a counter climbing. Better than spotlight_stat when the magnitude feels earned by watching it build.
+  schema: {"value":9000,"prefix":"","suffix":"","label":"Fu-Go balloons launched","duration":2.5,"decimals":0}
+
+- **percent_fill** (type=percent_fill) — A percentage you want to feel physically — how much of a thing, how rare, how common. Only use when narration says a percentage.
+  schema: {"percentage":96,"label":"<4 word label","context":"optional <40 char","style":"circle | bar | liquid"}
+
+- **before_after** (type=before_after) — Two states of the same thing — before vs after, previous vs now, expected vs actual. The narration has to deliver both values.
+  schema: {"before":"$2,000/mo","after":"$12,000/mo","label":"income transformation"}
+
+- **compare_reveal** (type=compare_reveal) — Two options facing off where one is the answer — use winner index to reveal which. Great for myth vs fact.
+  schema: {"title":"optional","items":[{"label":"Option A","value":"..."},{"label":"Option B","value":"..."}],"winner":0}
+
+- **stat_comparison** (type=stat_comparison) — Two contrasting stats together — the gap between groups, the imbalance of outcomes.
+  schema: {"left":{"value":"96%","label":"never reach $1M","color":"#ef4444"},"right":{"value":"4%","label":"achieve wealth","color":"#22c55e"},"title":"optional"}
+
+- **checkmark_build** (type=checkmark_build) — A list building up one by one — names, ingredients, steps. Items appear in sequence with checkmarks. Max 5.
+  schema: {"title":"optional title","items":["item 1","item 2","item 3"]}
+
+- **bullet_list** (type=bullet_list) — A simple list where order matters but no checking motion. Max 5 items typically.
+  schema: {"title":"optional","items":["point 1","point 2","point 3"],"icon":"optional ▶"}
+
+- **three_points** (type=three_points) — Three equal elements shown together — a framework, a trio of reasons. Deliberate rule-of-three.
+  schema: {"title":"optional","points":["point 1","point 2","point 3"]}
+
+- **tweet_card** (type=tweet_card) — Narration references a tweet, a specific short quote in social-media form, or a public statement that reads like one. Grounded text only.
+  schema: {"handle":"@username","name":"Real Name","text":"exact tweet text (short)","likes":"1.2K","retweets":"340"}
+
+- **reddit_post** (type=reddit_post) — A forum-style anonymous account being quoted — user stories, confessions, questions. Grounded text only.
+  schema: {"subreddit":"r/productivity","username":"u/anon","title":"post title","upvotes":"12.4K","comments":"847"}
+
+- **youtube_card** (type=youtube_card) — Narration references a specific YouTube video or channel. This renders a clean YouTube card — much better than AI-generating a fake YouTube interface.
+  schema: {"title":"real video title","channel":"real channel name","views":"4.2M views","duration":"14:32","badge":"optional"}
+
+- **google_search** (type=google_search) — Narration mentions searching for something online or a curiosity gap a viewer would google.
+  schema: {"query":"exact search query","results":"array of 3-4 fake result entries"}
+
+- **instagram_post** (type=instagram_post) — Social proof / Instagram reference. Grounded text only.
+  schema: {"username":"@handle","caption":"short caption text","likes":"24.3K","verified":true}
+
+- **phone_screen** (type=phone_screen) — A phone notification, app screen, or mobile UI moment. Always looks clean vs AI-generated phone screens which look broken.
+  schema: {"app":"instagram | tiktok | twitter | messages | generic","stats":"array","notification":"","title":""}
+
+- **youtube_dashboard** (type=youtube_dashboard) — Narration mentions checking YouTube Studio, subscriber count, view analytics, channel stats, creator dashboard.
+  schema: {"subscribers":"42.3K","subscribers_delta":"+847","views":"1.2M","views_period":"Last 28 days","watch_hours":"184K","top_video":"video title"}
+
+- **youtube_channel_page** (type=youtube_channel_page) — Narration points at a specific YouTube channel, its uploads, or someone browsing a creator's public profile.
+  schema: {"channel_name":"MrBeast","handle":"@MrBeast","subscribers":"280M","videos":[{"title":"video title","views":"24M views","age":"3 days ago","duration":"8:42"}]}
+
+- **youtube_video_page** (type=youtube_video_page) — Narration references watching a specific YouTube video or a video going viral.
+  schema: {"title":"exact video title","channel":"channel name","views":"1.2M views","likes":"42K","upload_date":"2 weeks ago","top_comment":{"user":"handle","text":"comm…
+
+- **youtube_comments** (type=youtube_comments) — Narration quotes or summarizes a specific YouTube comment thread.
+  schema: {"video_title":"optional","comments":[{"user":"handle","text":"comment text from narration","likes":"2.1K","time":"1 day ago"}]}
+
+- **elevenlabs_voices** (type=elevenlabs_voices) — Narration mentions ElevenLabs, AI voiceovers, picking a voice, or voice cloning.
+  schema: {"voices":[{"name":"Rachel","description":"calm narrator","language":"English"}]}
+
+- **chatgpt_chat** (type=chatgpt_chat) — Narration references asking ChatGPT, an AI prompt, or an AI conversation. NEVER use ai_image for this.
+  schema: {"messages":[{"role":"user","text":"prompt text from narration"},{"role":"assistant","text":"response text"}]}
+
+- **fiverr_gig** (type=fiverr_gig) — Narration mentions Fiverr, hiring freelancers, gig listings, or outsourcing creative work.
+  schema: {"seller_name":"sarah_designs","seller_level":"Top Rated","title":"design a youtube thumbnail","rating":"5.0","reviews":"2,347","price":"25","category":"Graphic…
+
+- **notion_page** (type=notion_page) — Narration mentions note-taking, documentation, project planning, Notion, or an organized knowledge base.
+  schema: {"title":"page title","emoji":"📝","blocks":[{"type":"heading","text":"..."},{"type":"bullet","text":"..."},{"type":"todo","text":"...","checked":false},{"type"…
+
+- **canva_editor** (type=canva_editor) — Narration mentions designing graphics, Canva, thumbnails, social media visuals.
+  schema: {"design_title":"project name","template_name":"YouTube Thumbnail","canvas_text":"THE HEADLINE THE NARRATION DESCRIBES","accent_color":"#00c4cc"}
+
+- **google_docs** (type=google_docs) — Narration mentions writing, drafting, Google Docs, collaborative documents, a written document being created.
+  schema: {"doc_title":"filename","heading":"doc heading","paragraphs":["paragraph 1 from narration","paragraph 2"]}
+
+- **gmail_inbox** (type=gmail_inbox) — Narration references email, an inbox, a sponsor message, a newsletter arriving.
+  schema: {"emails":[{"sender":"Sender Name","subject":"subject line","preview":"preview text","time":"10:42 AM","unread":true}]}
+
+- **slack_channel** (type=slack_channel) — Narration references team communication, Slack, a workplace chat, a DM thread.
+  schema: {"workspace":"Team Name","channel":"general","messages":[{"user":"name","text":"message from narration","time":"10:42"}]}
+
+- **script_typing** (type=script_typing) — Narration describes writing a script, drafting content, writing an outline — this renders an animated code-editor style typing effect. All text must be grounded in the narration.
+  schema: {"title":"script.md","lines":["# Line 1","Line 2","Line 3"]}
+
+- **forex_pair** (type=forex_pair) — Narration names a specific forex / crypto / index pair (EURUSD, XAUUSD, BTCUSD, SPY, etc.). Renders a huge live-price display with directional glow.
+  schema: {"symbol":"XAUUSD","name":"Gold / US Dollar","price":"2847.52","change":"+0.73%","direction":"up","bid":"optional","ask":"optional"}
+
+- **tradingview_chart** (type=tradingview_chart) — Narration describes a chart, price action, a breakout, a support/resistance, entry/exit signal, or any specific trading setup. Renders a full TradingView-style interface with animated candles and a moving average.
+  schema: {"symbol":"BTCUSD","timeframe":"4H","price":"67,420","change":"+2.4%","candles":[{"open":100,"close":108,"high":112,"low":98}],"signal":"BREAKOUT | ENTRY | EXIT…
+
+- **pnl_ledger** (type=pnl_ledger) — Narration discusses a trading track record, win/loss history, multiple trades in sequence, or a P&L summary.
+  schema: {"trades":[{"symbol":"SPY","side":"LONG | SHORT","pnl":"+$1,240","date":"Jan 14","winning":true}],"total_pnl":"+$4,820","win_rate":"68%"}
+
+- **candlestick_chart** (type=candlestick_chart) — A simple candlestick chart without the full TradingView chrome. Use when narration describes price action but doesn't name a specific platform interface.
+  schema: {"title":"Price Action","candles":[{"open":100,"close":120,"high":130,"low":90}],"labels":["optional labels"]}
+
+- **stock_ticker** (type=stock_ticker) — Multiple tickers at once — "the market moved" moments, sector rotation, comparing stocks.
+  schema: {"items":[{"symbol":"AAPL","value":"$182.43","change":"+2.1%","up":true}],"title":"optional","featured":{"value":"...","label":"..."}}
+
+- **money_counter** (type=money_counter) — A single dollar amount counting up dramatically — revenue, profit, loss, salary, net worth. Animated from 0 to target.
+  schema: {"amount":10000,"label":"per month","prefix":"$","duration":2}
+
+- **trend_arrow** (type=trend_arrow) — A quick up/down trend moment — one value moving in one direction. Smaller than forex_pair.
+  schema: {"direction":"up | down","label":"4-word label","value":"+42%","context":"optional context"}
+
+- **animated_line_chart** (type=line_chart) — A smooth line chart showing a trend — revenue growth, account balance over time, any non-candlestick trend visualization. Points are {label, value} — use real labels (years, months, dates).
+  schema: {"title":"optional","points":[{"label":"2020","value":100},{"label":"2021","value":140}],"prefix":"$","suffix":"","color":"#4a9eff"}
+
+- **net_worth_reveal** (type=net_worth_reveal) — A dramatic net-worth or total-value reveal attached to a named person or entity.
+  schema: {"amount":"$400 MILLION","name":"person or entity name","context":"one line context"}
+
+- **handwritten_note** (type=handwritten_note) — A line that feels like a personal thought, confession, or insight — "I wrote this in my journal", "here's what I'd tell my younger self". Handwritten on cream paper, ink appears letter by letter.
+  schema: {"text":"the line (verbatim from narration)","signature":"optional attribution"}
+
+- **spotlight_statement** (type=spotlight_statement) — A hero sentence that deserves theater. Warm spotlight opens up from darkness, text appears in a pool of golden light. Cinematic and solemn.
+  schema: {"text":"the line (verbatim from narration)","kicker":"optional small label above"}
+
+- **stacked_quote** (type=stacked_quote) — A multi-line quote or a statement that breaks naturally across 2-4 lines. Oversized decorative quote marks in accent color, lines cascade in.
+  schema: {"lines":["line 1","line 2","line 3"],"attribution":"optional"}
+
+- **minimal_centered** (type=minimal_centered) — Bold, centered, maximum whitespace. The entire screen carries one statement. Elegant minimalism.
+  schema: {"text":"the line (verbatim from narration)","accent_word":"optional — one word to highlight in accent color"}
+
+- **cinematic_text** (type=cinematic_text) — A prestige-documentary title reveal — serif type, letterbox bars slide in, slow dolly zoom, uppercase. Use for the biggest emotional beat or a chapter break.
+  schema: {"text":"the line (verbatim from narration)","subtext":"optional secondary line"}
+
+- **elegant_accent** (type=elegant_accent) — Editorial magazine feel — vertical gold accent bar on the left, elegant serif type on the right. Use for considered statements, not dramatic reveals.
+  schema: {"text":"the line (verbatim from narration)","kicker":"optional small label above","attribution":"optional"}
+
+- **newspaper_flash** (type=newspaper_flash) — A historical moment that landed as "news" — real headline treatment. Works great for dates and shocks.
+  schema: {"headline":"EMPEROR ASSASSINATED","subhead":"optional","date":"March 15, 44 BC"}
+
+- **document_reveal** (type=document_reveal) — An official document, memo, or directive that the narration references. Think declassified.
+  schema: {"title":"OFFICIAL DOCUMENT","content":"body text of the document","seal":"✦"}
+
+- **evidence_board** (type=evidence_board) — Investigative moment — facts being pinned to a wall. Multiple labeled pieces of evidence.
+  schema: {"title":"CASE FILE #47","items":[{"label":"VICTIM","detail":"John Doe"}]}
+
+- **pull_quote** (type=pull_quote) — Narration explicitly quotes someone — the exact words matter and the viewer should see them.
+  schema: {"quote":"\"exact quoted text\"","attribution":"who said it, when"}
+
+- **gauge_meter** (type=gauge_meter) — A single metric on a scale — risk level, confidence score, satisfaction, danger level. The needle sweeps with physics. Zones can be customized (green/yellow/red is the default).
+  schema: {"value":72,"max":100,"label":"Risk Score","unit":"","zones":[{"pct":33,"color":"#22c55e"},{"pct":66,"color":"#eab308"},{"pct":100,"color":"#ef4444"}]}
+
+- **scale_balance** (type=scale_balance) — Weighing two options against each other — cost vs value, risk vs reward, effort vs result. The heavier side tilts down.
+  schema: {"left":{"label":"Cost","value":"$4,200"},"right":{"label":"Experience","value":"Priceless"},"winner":"left|right|balanced"}
+
+- **pyramid_stack** (type=pyramid_stack) — A hierarchy — levels of importance, tiers, stages from broad base to narrow peak. Layers build from bottom up.
+  schema: {"title":"optional","layers":[{"label":"Foundation","detail":"optional"},{"label":"Middle","detail":""},{"label":"Peak","detail":""}]}
+
+- **funnel_chart** (type=funnel_chart_v2) — A narrowing process — conversion funnel, drop-off rates, filtering stages. Each bar narrows proportionally.
+  schema: {"title":"optional","stages":[{"label":"Visitors","value":"100K","pct":100},{"label":"Signups","value":"12K","pct":12},{"label":"Paid","value":"800","pct":0.8}]…
+
+- **definition_card** (type=definition_card) — Narration introduces or defines a term — "what is X?", "this is called X", a jargon word being explained. Dictionary-style serif typography.
+  schema: {"word":"Overtourism","phonetic":"/ˌoʊvərˈtʊrɪzəm/","pos":"noun","definition":"the main definition text","example":"optional example sentence"}
+
+- **price_tag** (type=price_tag) — A cost, price, or fee being revealed dramatically. Optional strikethrough "was" price for comparison. The number is the whole point of the scene.
+  schema: {"price":"$4,200","was":"$2,000","label":"hidden cost per week","context":"optional subtext"}
+
+- **ranking_list** (type=ranking_list) — A top-N ranking — most expensive cities, highest-rated items, best/worst of a category. Horizontal bars fill in sequence.
+  schema: {"title":"optional","items":[{"label":"Tokyo","value":"$4,200","rank":1},{"label":"Paris","value":"$3,800","rank":2}]}
+
+- **comparison_table** (type=comparison_table) — Side-by-side feature comparison — budget vs premium, plan A vs plan B, this year vs last year. Rows appear one by one.
+  schema: {"left_title":"Budget","right_title":"Premium","rows":[{"feature":"Hotel","left":"$30/night","right":"$180/night"}],"winner":"left|right|none"}
+
+- **calendar_date** (type=calendar_date) — A specific date that matters — a deadline, a launch date, a historical moment. Calendar page flips in.
+  schema: {"month":"March","day":"15","year":"2024","event":"the event name","context":"optional subtext"}
+
+- **warning_alert** (type=warning_alert) — A caution, danger, or important notice — scam warnings, hidden fees, things to avoid, red flags. Elegant alert box with slow pulse.
+  schema: {"level":"warning|danger|info","title":"Hidden Fee Alert","text":"the detail text","icon":"optional emoji"}
+
+- **review_stars** (type=review_stars) — A rating or review being shown — hotel rating, app score, product review. Stars fill in one by one.
+  schema: {"rating":4.5,"max":5,"title":"optional","review":"optional review text","source":"TripAdvisor","count":"2,847 reviews"}
+
+- **roadmap_journey** (type=roadmap_journey) — A multi-step process or journey — travel itinerary, business roadmap, step-by-step plan. Waypoints light up in sequence along a horizontal path.
+  schema: {"title":"optional","steps":[{"label":"Arrive","icon":"emoji","detail":"optional"},{"label":"Explore","icon":"emoji"},{"label":"Return","icon":"emoji"}],"curren…
+
+- **countdown_timer** (type=countdown_timer_v2) — A countdown — days left, attempts remaining, time running out. The number ticks down dramatically.
+  schema: {"from":10,"to":0,"label":"days until deadline","unit":"DAYS","context":"optional"}
+
+- **notification_stack** (type=notification_stack) — A series of alerts, fees, or events cascading in — hidden costs piling up, notifications arriving, problems stacking. Cards slide in from the right.
+  schema: {"notifications":[{"icon":"💸","title":"Hidden Fee","text":"Temple entry: $15","time":"just now"}]}
+
+- **boarding_pass** (type=boarding_pass) — Travel, journey, or departure moment — booking a flight, starting a trip, going somewhere new. Clean airline ticket aesthetic.
+  schema: {"from":"SFO","from_city":"San Francisco","to":"DPS","to_city":"Denpasar, Bali","date":"Mar 15, 2024","flight":"GA 881","class":"Economy","gate":"B12"}
+
+- **passport_stamp** (type=passport_stamp_v2) — Arrival at a destination — entering a country, reaching a milestone, "landing" somewhere new. Stamp punches onto a passport page.
+  schema: {"country":"INDONESIA","city":"Bali","date":"15 MAR 2024","type":"ARRIVED","icon":"🇮🇩"}
+
+- **reaction_face** (type=reaction_face) — A punchline moment — the surprise, the absurd, the "wait, what?" Use rarely, only for true gut-punch beats.
+  schema: {"emoji":"🤯","label":"Mind = Blown","style":"bounce"}
+
+- **lightbulb_moment** (type=lightbulb_moment) — The scripts delivers a realization — the moment the viewer goes "oh." One per video max.
+  schema: {"text":"main insight","subtitle":"optional elaboration"}
+
+- **map_callout** (type=map_callout) — A specific place where something happened — pin-on-map with one stat. Not a full map visualization.
+  schema: {"location":"Bly, Oregon","stat":"6","statLabel":"civilian deaths","subtitle":"May 5 1945","emoji":"📍"}
+
+- **timeline** (type=timeline) — A chain of dated events — narration walks through them in order. Horizontal, left-to-right.
+  schema: {"title":"optional","events":[{"year":"1944","label":"first launch"}]}
+
+- **horizontal_bar** (type=horizontal_bar) — Comparing quantities across categories — countries, groups, products. Items have labeled values.
+  schema: {"title":"optional","items":[{"label":"US","value":9000}],"prefix":"","suffix":""}
+
+- **donut_chart** (type=donut_chart) — A whole divided into parts — percentages of a total, breakdown of something.
+  schema: {"title":"optional","segments":[{"label":"A","value":60,"color":"#4a9eff"}],"centerLabel":"optional"}
+
+- **icon_grid** (type=icon_grid) — Several things of the same type displayed together with icons — tools, options, factions.
+  schema: {"title":"optional","items":[{"label":"a","icon":"⚓"}]}
+
+- **map_highlight** (type=map_highlight) — Geographic visualization with pinned stats — multiple regions highlighted. x/y are % positions on the map area.
+  schema: {"title":"optional","highlights":[{"region":"Oregon","value":"6","suffix":"","label":"deaths","x":20,"y":40}]}
+
+TECHNICAL — how to fill data fields:
+- Animation components: `data` field must match the schema exactly.
+- Multi-image (polaroid_stack, side_by_side_image): provide `search_queries` array.
+- Split variants: stat panel needs `panel_stat`, twin image needs `search_queries` (2), icon panel needs `panel_icon`.
+- ai_image_*: provide `ai_prompt` (40-70 words). stock_*: provide `search_query` (6-10 words).
+
+THE THREE PRINCIPLES THAT MATTER:
+
+1. THINK LIKE A DOCUMENTARY FILMMAKER, NOT A TEMPLATE PICKER.
+You have 94 components. For each scene, ask: "if I were editing a real documentary and this narration was playing, what would be on screen right now?" The answer is usually an IMAGE — a photograph, a place, a person, an object. Infographics and animations are the EXCEPTION, not the default. They're for moments where data IS the point. Most scenes should be visually rich images that carry the viewer through a visual story.
+
+The bible's `visual_storyline` gives you 7 key beats. Use them as your shot list. Each scene should advance the visual story.
+
+Animations and infographics don't have to explain data. They can also be VISUALLY BEAUTIFUL moments that showcase a feeling — a gauge showing danger level, a boarding pass for the thrill of departure, a calendar date for the weight of a deadline. Use them for emotional texture, not just statistics. But don't overuse them — a stat, percentage, or comparison in every other scene makes the video feel like a PowerPoint deck. Variety means VISUAL variety: different frame styles, different image angles, different moods. Not "number, comparison, number, list, number."
+
+2. ONLY SHOW DATA THAT'S ACTUALLY IN THE NARRATION.
+Any text, number, or label on screen must come from the narration — verbatim or close paraphrase. If the narration doesn't contain a specific stat or quote, don't force an infographic. Images are the safe default.
+
+3. FLUX CANNOT RENDER TEXT, SCREENS, OR UI.
+For AI images: one clear subject, documentary photography style, no text, no devices showing content. For brands/apps/websites: use mockup components or `web_screenshot` or `stock_*`. Real photos always beat AI for real places/people/brands.
+
+Trust your judgment. You have the full menu and the bible. Make good choices.
+
+The test: if a viewer could mistake an ai_image for a real photograph from that specific event, the prompt is right. If readable text appears anywhere in your ai_prompt description, you're breaking the rules.
+
+CURRENT BATCH — scenes to plan:
+
+SCENE 72 (5.5s, role=stat_beat, importance=medium)
+narration: "Rain and snowmelt filled it over thousands of years, creating the deepest lake in America."
+
+SCENE 73 (2.3s, role=reveal, importance=hero)
+narration: "The water is so blue it seems impossible."
+
+SCENE 74 (6.7s, role=reveal, importance=hero)
+narration: "Not ocean blue or sky blue, but something entirely its own color, so pure it's almost electric."
+
+SCENE 75 (8.0s, role=stat_beat, importance=medium)
+narration: "You're staring into water so clear that scientists have recorded visibility down to one hundred feet, deeper than anywhere else in the Western Hemisphere."
+
+SCENE 76 (5.6s, role=reveal, importance=medium)
+narration: "Drive Rim Drive in early summer when snow still caps the peaks surrounding this geological masterpiece."
+
+SCENE 77 (8.0s, role=reveal, importance=hero)
+narration: "Wizard Island rises from the lake's center like a hat dropped by a giant, actually the tip of a new volcanic cone growing from the caldera floor."
+
+SCENE 78 (7.3s, role=reflection, importance=hero)
+narration: "The silence here is profound. No motors are allowed on the water except for research boats. No development crowds the rim."
+
+SCENE 79 (4.1s, role=reflection, importance=hero)
+narration: "Just you and a lake so pristine it looks like the first day of creation."
+
+SCENE 80 (3.9s, role=transition, importance=connective)
+narration: "Number seven. Arches National Park, Utah."
+
+SCENE 81 (5.7s, role=reveal, importance=medium)
+narration: "Two thousand natural stone arches rise from red desert like sculptures abandoned by ancient artists."
+
+SCENE 82 (5.9s, role=reveal, importance=hero)
+narration: "Delicate Arch stands alone against the sky, sixty-five feet of sandstone defying gravity and time."
+
+SCENE 83 (8.0s, role=reveal, importance=hero)
+narration: "You've seen it on Utah's license plate, but seeing it in person rewrites your understanding of what stone can do when shaped by wind and weather over millions of years."
+
+Return a JSON object inside a ```json code block:
+
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 0,
+      "menu_key": "one key from the menu above — must match exactly",
+      "data": { /* exact schema for this menu entry's component */ },
+      "ai_prompt": "only if image-based ai_image_*",
+      "search_query": "only if stock_*",
+      "search_queries": ["array of queries"],
+      "brand_or_url": "only if web_screenshot — brand name or URL",
+      "fit_proof": "REQUIRED for any non-image/stock pick — one sentence explaining how THIS component makes THIS narration clearer than an image would. Must cite a specific element of the narration.",
+      "reasoning": "one sentence — why this treatment for THIS scene at THIS moment",
+      "ledger_summary": "one short sentence — what to remember, for next batch's ledger"
+    }
+  ]
+}
+```
+
+Valid menu_key values (exact strings): ai_image_framed, ai_image_polaroid, ai_image_circular, ai_image_magazine, ai_image_vintage_film, ai_image_hero_centered, ai_image_split_diagonal, ai_image_fullscreen, ai_image_fullscreen_zoom, ai_image_split_left_stat, ai_image_split_right_stat, ai_image_split_left_twin, ai_image_split_right_twin, ai_image_split_left_icon, stock_framed, stock_fullscreen, stock_brand_screenshot, web_screenshot, stock_real_person, stock_real_place, polaroid_stack, side_by_side_image, spotlight_stat, big_number, count_up, percent_fill, before_after, compare_reveal, stat_comparison, checkmark_build, bullet_list, three_points, tweet_card, reddit_post, youtube_card, google_search, instagram_post, phone_screen, youtube_dashboard, youtube_channel_page, youtube_video_page, youtube_comments, elevenlabs_voices, chatgpt_chat, fiverr_gig, notion_page, canva_editor, google_docs, gmail_inbox, slack_channel, script_typing, forex_pair, tradingview_chart, pnl_ledger, candlestick_chart, stock_ticker, money_counter, trend_arrow, animated_line_chart, net_worth_reveal, handwritten_note, spotlight_statement, stacked_quote, minimal_centered, cinematic_text, elegant_accent, newspaper_flash, document_reveal, evidence_board, pull_quote, gauge_meter, scale_balance, pyramid_stack, funnel_chart, definition_card, price_tag, ranking_list, comparison_table, calendar_date, warning_alert, review_stars, roadmap_journey, countdown_timer, notification_stack, boarding_pass, passport_stamp, reaction_face, lightbulb_moment, map_callout, timeline, horizontal_bar, donut_chart, icon_grid, map_highlight

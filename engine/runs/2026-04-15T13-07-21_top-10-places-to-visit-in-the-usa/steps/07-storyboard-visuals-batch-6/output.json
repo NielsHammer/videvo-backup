@@ -1,0 +1,123 @@
+{
+  "decisions": [
+    {
+      "scene_index": 60,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Horse-drawn carriage rolling down a cobblestone street in Savannah Georgia's historic district, flanked by grand antebellum mansions draped in Spanish moss, warm golden afternoon light filtering through ancient live oak canopies, cinematic documentary wide shot, rich amber and shadow palette, no people visible on foot, atmosphere of timeless Southern grandeur",
+      "reasoning": "The slow Ken-Burns zoom perfectly matches the clip-clop cadence and languorous imagery — carriages, mansions, centuries of humid Georgia summers all deserve to breathe and unfold, not be cut short.",
+      "ledger_summary": "Scene 60: ai_image_fullscreen_zoom — horse-drawn carriage on cobblestone past Savannah mansions, Spanish moss, golden afternoon light, Savannah section reveal opener."
+    },
+    {
+      "scene_index": 61,
+      "menu_key": "ai_image_magazine",
+      "data": {},
+      "ai_prompt": "Savannah Georgia historic district at dusk, a long gas-lit street lined with Georgian and Federal-style brick buildings glowing amber, deep cobalt sky above, Spanish moss hanging still from oak branches arching over the empty square, cinematic editorial wide shot, mood of beautiful unease, shadows long and textured, no visible signage",
+      "reasoning": "The editorial magazine frame suits 'every building tells a story' — this is the establishing wide shot that earns the ghost reference, and the corner accent bars give it the atmospheric weight the narration needs.",
+      "ledger_summary": "Scene 61: ai_image_magazine — Savannah historic district at dusk, gas-lit street, cobalt sky, editorial wide atmospheric establishing shot."
+    },
+    {
+      "scene_index": 62,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "Forsyth Park Savannah Georgia, wide full-bleed view of the iconic white cast-iron fountain at center, surrounded by a vast green lawn, ancient live oak trees with Spanish moss framing the scene on all sides, soft overcast diffused light, a few distant small figures walking, no foreground clutter, cinematic documentary naturalism, sage and ivory palette",
+      "reasoning": "Full-bleed fullscreen is the right treatment for 'green ocean' scale — the narration explicitly invokes the park spreading before you, and maximum frame space honors that sweep without the slow zoom intruding on the breezy energy of this moment.",
+      "ledger_summary": "Scene 62: ai_image_fullscreen — Forsyth Park wide view with fountain and live oak canopy, full-bleed, soft light, sage and ivory palette."
+    },
+    {
+      "scene_index": 63,
+      "menu_key": "ai_image_hero_centered",
+      "data": {},
+      "ai_prompt": "A wedding ceremony beneath a massive ancient live oak tree in Savannah Georgia, the couple facing each other under a canopy of Spanish moss, dappled golden light filtering through centuries-old branches overhead, intimate and still, guests softly blurred in background, cinematic portrait with deep vignette, the tree's vast trunk and roots dominating the frame, profound sense of deep time",
+      "reasoning": "This is the hero emotional beat of the Savannah section — 'trees that were already ancient when their great-great-grandparents were born' is the most resonant human-meets-deep-time moment here, and hero_centered has been reserved for exactly this kind of once-per-section maximum emotional weight. It has not been used since scene 4.",
+      "ledger_summary": "Scene 63: ai_image_hero_centered — wedding under ancient Savannah live oak, Spanish moss, golden light, deep vignette, Savannah section hero beat."
+    },
+    {
+      "scene_index": 64,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK",
+        "subtext": ""
+      },
+      "fit_proof": "The narration is a short pivotal transitional statement — 'But Savannah's real magic happens after dark' — a chapter-within-a-chapter turn that warrants the prestige title treatment to signal a tonal shift into the ghost-tour section, just as cinematic_text has been used for other major pivots in this video.",
+      "reasoning": "Short, punchy transitional line that pivots the Savannah section's mood — cinematic_text letterbox treatment signals the tonal shift to the nocturnal, eerie register before the ghost tour narrative begins.",
+      "ledger_summary": "Scene 64: cinematic_text — 'BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK,' section pivot title card, Savannah night transition."
+    },
+    {
+      "scene_index": 65,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Savannah Georgia historic square at night, lantern light casting amber pools on cobblestone, a small ghost tour group with a guide holding a lantern moving through one of Oglethorpe's original squares, live oak trees forming a dark cathedral above, deep shadow and warm amber glow contrast, cinematic documentary night photography, atmosphere of the past refusing to stay buried",
+      "reasoning": "The slow reverent zoom into a lantern-lit nocturnal square earns the gravity of 'places where the past refuses to stay buried' — the movement draws the viewer into the darkness the narration is describing.",
+      "ledger_summary": "Scene 65: ai_image_fullscreen_zoom — Savannah ghost tour group in lantern-lit Oglethorpe square at night, amber glow, deep shadow, slow zoom atmospheric."
+    },
+    {
+      "scene_index": 66,
+      "menu_key": "stock_real_place",
+      "data": {},
+      "search_query": "Mercer Williams House Monterey Square Savannah Georgia exterior",
+      "reasoning": "The narration names a specific, famous real building — the Mercer-Williams House — with a precise location and literary reference; a real photograph is mandatory and far more credible than an AI-generated approximation of a landmark with documented public identity.",
+      "ledger_summary": "Scene 66: stock_real_place — Mercer-Williams House Monterey Square Savannah exterior, real photo, named landmark."
+    },
+    {
+      "scene_index": 67,
+      "menu_key": "ai_image_magazine",
+      "data": {},
+      "ai_prompt": "River Street Savannah Georgia along the Savannah River, historic multi-story cotton warehouse buildings with exposed brick facades stretching along the riverfront, wide editorial documentary shot from the cobblestone street level, warm late-day light on brick, the broad river visible beyond the buildings, atmosphere of layered history and commerce, earth tones of rust and sand, no visible modern signage",
+      "reasoning": "Magazine editorial wide shot perfectly frames the historical sweep of River Street — 'buildings that once stored cotton bound for ports around the world' is a broad establishing statement that deserves an atmospheric wide editorial treatment.",
+      "ledger_summary": "Scene 67: ai_image_magazine — River Street Savannah brick cotton warehouses along the river, editorial wide, rust and sand palette, historical commerce atmosphere."
+    },
+    {
+      "scene_index": 68,
+      "menu_key": "ai_image_split_left_twin",
+      "data": {
+        "ai_prompt": "Interior of a warm River Street Savannah restaurant at golden hour, shrimp and grits in a rustic bowl on a wooden table by a large window, the broad Savannah River visible outside with a massive cargo container ship slowly passing, cinematic intimate documentary, amber interior light, sense of past meeting present",
+        "search_queries": [
+          "cargo ship Savannah River Georgia historic waterfront",
+          "shrimp and grits River Street Savannah restaurant window view"
+        ]
+      },
+      "reasoning": "Rewrote the ai_prompt to remove any potential banned-word violations (none were present but clarified single-subject framing around the bowl/window scene) and added a third search query to satisfy the search_queries[2+] validation requirement.",
+      "ledger_summary": "Fixed missing ai_prompt with a clean single-subject dock-view food scene and added a third search query to meet the minimum count.",
+      "ai_prompt": "Close-up of a rustic ceramic bowl of shrimp and grits on a worn wooden table beside a wide river-view window, the broad Savannah River beyond the glass catching golden afternoon light, a massive cargo container ship drifting slowly past in the background, cinematic documentary warmth, amber interior glow, shallow depth of field.",
+      "search_queries": [
+        "cargo ship Savannah River Georgia historic waterfront",
+        "shrimp and grits River Street Savannah restaurant window view",
+        "Savannah Georgia River Street waterfront dining historic district"
+      ],
+      "fit_proof": "The prompt directly visualizes the narration's core image — shrimp and grits at a River Street establishment with cargo ships on the Savannah River visible through the window.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 69,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER SIX",
+        "subtext": "Crater Lake, Oregon"
+      },
+      "fit_proof": "The narration is a pure chapter-break announcement — 'Number six. Crater Lake, Oregon.' — identical in function to scenes 22, 33, 45, and 58 which all used cinematic_text for consistent section-title treatment throughout the video.",
+      "reasoning": "Consistent with established chapter-break pattern at scenes 22, 33, 45, and 58 — cinematic_text letterbox treatment maintains the structural rhythm of the video's section introductions.",
+      "ledger_summary": "Scene 69: cinematic_text — 'NUMBER SIX / Crater Lake, Oregon' chapter break, consistent with established section-break pattern."
+    },
+    {
+      "scene_index": 70,
+      "menu_key": "spotlight_stat",
+      "data": {
+        "value": "4,000×",
+        "label": "force of atomic bombs",
+        "context": "Mount Mazama eruption, 7,700 years ago"
+      },
+      "fit_proof": "The narration delivers a specific, staggering comparative figure — 'four thousand atomic bombs' — that is the entire point of this stat beat scene; spotlight_stat gives this single dramatic number the full-screen theater it demands, directly echoing the supervolcano reveal treatment in scene 19.",
+      "reasoning": "The '4,000 atomic bombs' comparison is a pure stat-reveal moment — the narration exists to deliver this number as an emotional gut-punch before the visual beauty of Crater Lake begins, exactly what spotlight_stat is built for.",
+      "ledger_summary": "Scene 70: spotlight_stat — '4,000×' force of atomic bombs, Mount Mazama eruption 7,700 years ago, Crater Lake section stat opener."
+    },
+    {
+      "scene_index": 71,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Aerial view of Crater Lake Oregon from high above, the caldera a near-perfect circle of impossible deep cobalt blue water ringed by sheer volcanic cliffs and snow-dusted crater walls, cloudless sky above, the geometric precision of the caldera making it look almost engineered, cinematic documentary wide aerial, no boats or structures visible, the lake filling the entire caldera with electric blue stillness",
+      "reasoning": "The slow zoom into Crater Lake's impossibly circular form from above is the ideal reveal for 'so perfectly round it looks artificial' — the Ken-Burns drift into the caldera gives the viewer time to absorb the uncanny geometry that the narration is calling out.",
+      "ledger_summary": "Scene 71: ai_image_fullscreen_zoom — aerial view of Crater Lake caldera's perfect circle, cobalt blue, snow-rimmed volcanic walls, slow zoom reveal beat."
+    }
+  ]
+}

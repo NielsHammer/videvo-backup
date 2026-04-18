@@ -1,0 +1,129 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 24,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Aerial cinematic view of the Overseas Highway stretching across turquoise Florida Keys water, a thin ribbon of road connecting emerald islands under vast open sky, shot at golden hour with deep blue ocean on both sides, documentary wide perspective, no text",
+        "panel_stat": {
+          "value": "113",
+          "label": "Miles of open road"
+        }
+      },
+      "fit_proof": "The narration's specific stat — '113 miles connecting 42 islands' — is the entire dramatic point of this beat; pairing the aerial road image with the mileage number makes the scale physically felt in a way a plain image alone cannot.",
+      "reasoning": "Stat beat explicitly built around a number; the split layout earns its keep here by making '113 miles' land as data AND as visual awe simultaneously.",
+      "ledger_summary": "Scene 24: ai_image_split_left_stat — Overseas Highway aerial with 113-mile stat panel, Florida Keys section opener."
+    },
+    {
+      "scene_index": 25,
+      "menu_key": "ai_image_vintage_film",
+      "data": {
+        "ai_prompt": "Archival-feeling scene of early 1900s railroad construction across open Florida Keys water, workers on timber trestles over endless blue ocean, construction era atmosphere with heavy equipment and cranes, sepia documentary film grain, cinematic vintage mood, no text or signs"
+      },
+      "reasoning": "The narration calls back to Flagler's impossible railroad vision — a vintage film treatment perfectly evokes that era and makes the 'Eighth Wonder of the World' claim feel historically grounded rather than abstract.",
+      "ledger_summary": "Scene 25: ai_image_vintage_film — Flagler-era railroad construction over Florida Keys water, historical flashback treatment."
+    },
+    {
+      "scene_index": 26,
+      "menu_key": "map_callout",
+      "data": {
+        "location": "Key West, Florida",
+        "stat": "90",
+        "statLabel": "miles to Cuba",
+        "subtitle": "Closer to Havana than Miami",
+        "emoji": "🏝️"
+      },
+      "fit_proof": "The narration's entire punch is the geographic surprise — 'closer to Cuba than to mainland Florida' — which is a spatial fact that a pin-on-map callout renders more viscerally than any image.",
+      "reasoning": "Short reveal scene whose whole meaning is geographic distance; the map callout turns that surprising proximity into something the viewer can feel spatially.",
+      "ledger_summary": "Scene 26: map_callout — Key West pin showing 90 miles to Cuba, geographic reveal beat."
+    },
+    {
+      "scene_index": 27,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Key West sunset exploding across the entire sky in impossible shades of magenta, burning orange, and deep violet, the horizon line where ocean meets sky completely ablaze with color, silhouetted palm fronds at the bottom edge, no people, cinematic documentary wide shot, slow reverent composition"
+      },
+      "reasoning": "Hero importance demands maximum visual real estate; the slow zoom treatment gives the painted-sky sunset the 3–5 seconds of breathing room the pacing plan calls for at emotional peaks.",
+      "ledger_summary": "Scene 27: ai_image_fullscreen_zoom — Key West sunset sky explosion in magenta and violet, hero emotional beat."
+    },
+    {
+      "scene_index": 28,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Mallory Square at sunset, a wide editorial shot showing a diverse crowd of street performers juggling and tourists and locals pressed together facing the western sky, warm golden light washing over every face, documentary atmosphere, nobody posing, everyone genuinely watching the horizon, cinematic wide"
+      },
+      "reasoning": "Editorial magazine framing suits this crowd-atmosphere shot — similar energy to scene 6's crowded overlook but warmer and celebratory rather than critical, the corner bars giving it journalistic weight.",
+      "ledger_summary": "Scene 28: ai_image_magazine — Mallory Square sunset crowd editorial wide shot, community celebration mood."
+    },
+    {
+      "scene_index": 29,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Underwater wide shot of the Florida Keys coral reef system, a snorkeler in mask and fins descending through crystal-clear turquoise water toward an elaborate living coral formation, shafts of sunlight piercing from above illuminating the reef in electric blues and greens, Caribbean documentary underwater photography"
+      },
+      "reasoning": "Hero importance and the visceral 'drop into the only living coral reef in North American waters' moment demands edge-to-edge immersion — fullscreen puts the viewer underwater without any frame interrupting the plunge.",
+      "ledger_summary": "Scene 29: ai_image_fullscreen — snorkeler descending into Florida Keys coral reef, hero underwater reveal, fullscreen immersion."
+    },
+    {
+      "scene_index": 30,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Extreme close-up of a single brilliant tropical fish — electric cobalt blue and neon yellow — hovering inches from an intricate brain coral formation in clear Caribbean water, the fish's colors impossibly vivid, shallow depth of field, underwater macro documentary photography"
+      },
+      "reasoning": "Circular crop is perfect for this single-subject close-up moment; the round frame mirrors the mask-eye perspective implied by 'slip on a mask,' and the intimate portrait treatment honors 'colors that don't have names.'",
+      "ledger_summary": "Scene 30: ai_image_circular — extreme close-up tropical fish against coral, vivid color macro portrait."
+    },
+    {
+      "scene_index": 31,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "An underwater city more vibrant than anything humans have ever built.",
+        "kicker": "FLORIDA KEYS REEF"
+      },
+      "fit_proof": "The narration delivers a single bold declaration — the comparison between the reef and human civilization — that is the whole philosophical payload of the reef sequence; a spotlight statement gives it the theatrical weight of a verdict.",
+      "reasoning": "After two consecutive underwater images, a graphic beat breaks the visual rhythm and lets this extraordinary claim land as a standalone statement rather than just caption-over-image.",
+      "ledger_summary": "Scene 31: spotlight_statement — 'underwater city more vibrant than anything humans have ever built,' reef section philosophical close."
+    },
+    {
+      "scene_index": 32,
+      "menu_key": "ai_image_split_left_icon",
+      "data": {
+        "ai_prompt": "Looking down a dim canyon trail disappearing into soft shadow, a weathered wooden trail sign visible at a fork with no destination listed, warm late-afternoon light catching the edges of canyon walls, documentary travel photography, intimate and quiet, no text legible on the sign",
+        "panel_icon": "🔔"
+      },
+      "fit_proof": "The subscribe CTA is the action the narration is asking for; the bell icon is the universal YouTube subscribe symbol, making the ask instantly recognizable without requiring text on screen, while the trail-fork image reinforces 'what comes next.'",
+      "reasoning": "Connective transition asking for a subscribe — pairing an evocative trail image with the bell icon is warmer and more aligned with the video's documentary tone than any text card.",
+      "ledger_summary": "Scene 32: ai_image_split_left_icon — trail fork image with bell subscribe icon, connective CTA beat."
+    },
+    {
+      "scene_index": 33,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER THREE",
+        "subtext": "Antelope Canyon, Arizona"
+      },
+      "reasoning": "Chapter break title cards have been used for Yellowstone (scene 22) and Keys (scene 22) — consistent treatment is the right call here; cinematic letterbox bars give each new destination the gravity of a documentary chapter.",
+      "ledger_summary": "Scene 33: cinematic_text — 'NUMBER THREE / Antelope Canyon, Arizona' chapter break title card."
+    },
+    {
+      "scene_index": 34,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Inside Upper Antelope Canyon, a lone visitor standing small at the base of towering slot canyon walls of deep burgundy and burnt sienna sandstone, smooth curves rising overhead, a single shaft of golden light descending from a narrow opening far above, reverent stillness, cinematic documentary sacred atmosphere, no text"
+      },
+      "reasoning": "Hero importance and the sacred/revelatory framing of the narration calls for the slow zoom's weight — this is the video bible's beat 3 image concept materializing, and it needs room to breathe.",
+      "ledger_summary": "Scene 34: ai_image_fullscreen_zoom — lone visitor inside Antelope Canyon with single light shaft, sacred atmosphere, Antelope Canyon section hero opener."
+    },
+    {
+      "scene_index": 35,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Looking straight up inside Antelope Canyon, the sandstone walls curving and flowing overhead like frozen waves or the nave of a cathedral, red and orange rock twisting toward a narrow sliver of blue sky at the very top, no people, pure architectural beauty of water-carved stone, wide editorial composition"
+      },
+      "reasoning": "The 'cathedral architecture' metaphor in the narration is a wide-angle upward-looking editorial shot — magazine framing with its corner accents suits this as an atmospheric establishing image after the human-scale opener of scene 34.",
+      "ledger_summary": "Scene 35: ai_image_magazine — upward editorial shot of Antelope Canyon walls curving like cathedral, water-carved architecture, no people."
+    }
+  ]
+}
+```

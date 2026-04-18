@@ -1,0 +1,147 @@
+{
+  "decisions": [
+    {
+      "scene_index": 84,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Wide cinematic documentary shot of a lone hiker crossing vast bare slickrock in Arches National Park, Utah, under a blazing midday sun, the red-orange sandstone stretching in every direction like a burning planet, no vegetation, no shade, heat shimmer rising from the rock surface, Delicate Arch faintly visible on the distant ridge, rust and copper palette, sweeping and desolate"
+      },
+      "ai_prompt": "Wide cinematic documentary shot of a lone hiker crossing vast bare slickrock in Arches National Park, Utah, under a blazing midday sun, the red-orange sandstone stretching in every direction like a burning planet, no vegetation, no shade, heat shimmer rising from the rock surface, Delicate Arch faintly visible on the distant ridge, rust and copper palette, sweeping and desolate",
+      "reasoning": "The narration describes the full sensory experience of the slickrock trail — scale, color, heat, the Mars-like strangeness — and a slow Ken-Burns zoom across that endless rust-colored rock earns the 'rust and dreams' language perfectly.",
+      "ledger_summary": "Scene 84: ai_image_fullscreen_zoom — lone hiker on vast Arches slickrock under blazing sun, rust-orange palette, Delicate Arch on horizon."
+    },
+    {
+      "scene_index": 85,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Editorial wide documentary shot of a raven riding a thermal above Arches National Park red rock formations, wings fully spread against a deep cobalt Utah sky, the alien burnt-orange canyon landscape spreading below, a single lizard on a sun-baked sandstone ledge in the foreground sharply in focus, Mars-like terrain rendered in rust, bone white, and cobalt, cinematic natural light"
+      },
+      "ai_prompt": "Editorial wide documentary shot of a raven riding a thermal above Arches National Park red rock formations, wings fully spread against a deep cobalt Utah sky, the alien burnt-orange canyon landscape spreading below, a single lizard on a sun-baked sandstone ledge in the foreground sharply in focus, Mars-like terrain rendered in rust, bone white, and cobalt, cinematic natural light",
+      "reasoning": "The narration names two specific wildlife details — lizards and ravens — and the editorial magazine frame with its corner accents gives this 'more like Mars than Earth' moment the atmospheric wide-to-close layering it needs, breaking from the previous fullscreen zoom.",
+      "ledger_summary": "Scene 85: ai_image_magazine — raven above Arches thermals, lizard on sandstone foreground, Mars-like editorial frame."
+    },
+    {
+      "scene_index": 86,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "But Arches holds secrets beyond its famous formations.",
+        "accent_word": "secrets"
+      },
+      "fit_proof": "This is a pivot/transition line — 'But Arches holds secrets' — that functions as a chapter pivot within the section. A graphic breath here, with 'secrets' lit in accent color, creates the dramatic pause a short connective scene needs before the Fiery Furnace reveal.",
+      "reasoning": "Short connective transition (3.2s) between the Delicate Arch sequence and the hidden-canyon reveal — minimal_centered gives it the clean pause it needs without burning an image slot on a non-specific moment.",
+      "ledger_summary": "Scene 86: minimal_centered — 'But Arches holds secrets beyond its famous formations,' accent on 'secrets,' section pivot graphic."
+    },
+    {
+      "scene_index": 87,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Cinematic documentary shot looking down a narrow slot canyon passage in Fiery Furnace, Arches National Park, Utah, the passage barely shoulder-width, towering fins of burnt-orange sandstone pressing close on both sides, deep shadow alternating with razor-thin strips of cobalt sky above, a lone figure almost swallowed by the stone labyrinth, disorienting and intimate, full-bleed static"
+      },
+      "ai_prompt": "Cinematic documentary shot looking down a narrow slot canyon passage in Fiery Furnace, Arches National Park, Utah, the passage barely shoulder-width, towering fins of burnt-orange sandstone pressing close on both sides, deep shadow alternating with razor-thin strips of cobalt sky above, a lone figure almost swallowed by the stone labyrinth, disorienting and intimate, full-bleed static",
+      "reasoning": "Fiery Furnace's defining quality is its claustrophobic disorientation — 'lost ten feet from the trail' — and a static fullscreen shot of that suffocating narrow passage communicates that feeling instantly, breaking the zoom rhythm from the previous scenes.",
+      "ledger_summary": "Scene 87: ai_image_fullscreen — Fiery Furnace narrow slot canyon passage, lone figure nearly swallowed by sandstone fins, deep shadow static shot."
+    },
+    {
+      "scene_index": 88,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Documentary editorial shot of a ranger leading a small group through an impossibly tight Fiery Furnace sandstone passage, Arches National Park, Utah, the stone walls pressing in from both sides, visitors squeezing sideways through the gap, warm orange light filtering from above, the human scale against the ancient stone walls emphasizing how small people are inside this labyrinth",
+        "panel_stat": {
+          "value": "10 ft",
+          "label": "lost from the trail"
+        }
+      },
+      "ai_prompt": "Documentary editorial shot of a ranger leading a small group through an impossibly tight Fiery Furnace sandstone passage, Arches National Park, Utah, the stone walls pressing in from both sides, visitors squeezing sideways through the gap, warm orange light filtering from above, the human scale against the ancient stone walls emphasizing how small people are inside this labyrinth",
+      "reasoning": "The prior_data already contained a valid panel_stat object; it simply needed to be surfaced explicitly in the decision output to resolve the missing panel_stat validation error.",
+      "ledger_summary": "Restored missing panel_stat for scene 88 Fiery Furnace ranger tour.",
+      "panel_stat": {
+        "value": "10 ft",
+        "label": "lost from the trail"
+      },
+      "fit_proof": "The narration references rangers leading tours through tight passages in a stone labyrinth, directly supporting a stat about how easily visitors can become disoriented just 10 ft from the trail.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 89,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Cinematic documentary wide shot of Courthouse Towers in Arches National Park at deep sunset, the massive sandstone monoliths glowing molten orange and deep crimson against a burning violet sky, long shadows cutting dramatic diagonals across the desert valley floor below, a lone silhouette standing at the viewpoint rim, the landscape otherworldly and reverent, Edward Abbey's most beautiful place on earth rendered in fire"
+      },
+      "ai_prompt": "Cinematic documentary wide shot of Courthouse Towers in Arches National Park at deep sunset, the massive sandstone monoliths glowing molten orange and deep crimson against a burning violet sky, long shadows cutting dramatic diagonals across the desert valley floor below, a lone silhouette standing at the viewpoint rim, the landscape otherworldly and reverent, Edward Abbey's most beautiful place on earth rendered in fire",
+      "reasoning": "This is the hero beat of the Arches section — Abbey's 'most beautiful place on earth' quote at golden hour — and a slow reverent zoom into Courthouse Towers at sunset gives it the weight and ceremony that line deserves.",
+      "ledger_summary": "Scene 89: ai_image_fullscreen_zoom — Courthouse Towers at deep sunset, molten orange monoliths, lone silhouette, Abbey quote hero beat."
+    },
+    {
+      "scene_index": 90,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic.",
+        "kicker": "ARCHES NATIONAL PARK"
+      },
+      "fit_proof": "This is the Arches section's philosophical close — matching the section-closing pattern established at scenes 31, 41, 57, and 79 — and the narration delivers a genuinely beautiful, standalone sentence ('lit from within... never known the sound of traffic') that earns the spotlight treatment as the emotional punctuation mark of the whole section.",
+      "reasoning": "Consistent with the section-closing spotlight_statement pattern used throughout the video, and the poetic quality of this line — 'lit from within,' 'never known the sound of traffic' — demands theater rather than another landscape image.",
+      "ledger_summary": "Scene 90: spotlight_statement — 'The rock glows like it's lit from within,' Arches section philosophical close, kicker 'ARCHES NATIONAL PARK.'"
+    },
+    {
+      "scene_index": 91,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER EIGHT",
+        "subtext": "Acadia National Park, Maine"
+      },
+      "fit_proof": "Chapter break narration — 'Number eight. Acadia National Park, Maine' — matches the established section-break pattern used at scenes 22, 33, 45, 58, 69, and 80 exactly.",
+      "reasoning": "Consistent chapter break treatment used at every numbered section transition throughout the video; this is the expected pattern and breaking it here would feel jarring.",
+      "ledger_summary": "Scene 91: cinematic_text — 'NUMBER EIGHT / Acadia National Park, Maine' chapter break, consistent with section-break pattern."
+    },
+    {
+      "scene_index": 92,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Cinematic editorial wide shot of Cadillac Mountain rising dramatically from the Atlantic coast of Maine, the rocky granite summit catching the first light of dawn, deep blue ocean spreading below with small forested islands scattered across the bay, pre-dawn blue-to-gold gradient sky, the mountain's profile clean and commanding against the horizon, documentary naturalism, coastal Maine palette of cobalt, granite grey, and soft gold"
+      },
+      "ai_prompt": "Cinematic editorial wide shot of Cadillac Mountain rising dramatically from the Atlantic coast of Maine, the rocky granite summit catching the first light of dawn, deep blue ocean spreading below with small forested islands scattered across the bay, pre-dawn blue-to-gold gradient sky, the mountain's profile clean and commanding against the horizon, documentary naturalism, coastal Maine palette of cobalt, granite grey, and soft gold",
+      "reasoning": "The section opener needs an establishing wide shot that captures Cadillac Mountain's defining quality — rising from the Atlantic like a lighthouse — and the magazine editorial frame with corner accents serves a strong geographical reveal after the chapter break.",
+      "ledger_summary": "Scene 92: ai_image_magazine — Cadillac Mountain rising from Atlantic coast at dawn, cobalt ocean and islands below, Acadia section opener."
+    },
+    {
+      "scene_index": 93,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Cinematic documentary shot of the rocky granite summit of Cadillac Mountain, Acadia National Park, Maine, in pre-dawn darkness, a lone figure standing at the highest point facing east toward the Atlantic horizon where the faintest sliver of orange dawn is beginning to crack the darkness, stars still visible in the western sky above, profound stillness, cold Atlantic air, documentary naturalism",
+        "panel_stat": {
+          "value": "Oct–Mar",
+          "label": "first sunrise in America"
+        }
+      },
+      "ai_prompt": "Cinematic documentary shot of the rocky granite summit of Cadillac Mountain, Acadia National Park, Maine, in pre-dawn darkness, a lone figure standing at the highest point facing east toward the Atlantic horizon where the faintest sliver of orange dawn is beginning to crack the darkness, stars still visible in the western sky above, profound stillness, cold Atlantic air, documentary naturalism",
+      "reasoning": "The prior_data already contained a valid panel_stat object; it simply needed to be surfaced explicitly in the decision output to resolve the missing panel_stat validation error.",
+      "ledger_summary": "Restored missing panel_stat for scene 93 Cadillac Mountain first sunrise.",
+      "panel_stat": {
+        "value": "Oct–Mar",
+        "label": "first sunrise in America"
+      },
+      "fit_proof": "The narration states 'the first place to see sunrise in America from October through March,' directly grounding both the value and label of the panel stat.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 94,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Breathtaking cinematic documentary wide shot from Cadillac Mountain summit at the exact moment of Atlantic sunrise, Acadia National Park, Maine, the sun emerging from the ocean horizon painting scattered Frenchman Bay islands in molten gold and deep rose, the foreground granite boulders warm in first light, a lone figure silhouetted against the spreading dawn, ocean and sky merging in gold and pink, slow reverent treatment"
+      },
+      "ai_prompt": "Breathtaking cinematic documentary wide shot from Cadillac Mountain summit at the exact moment of Atlantic sunrise, Acadia National Park, Maine, the sun emerging from the ocean horizon painting scattered Frenchman Bay islands in molten gold and deep rose, the foreground granite boulders warm in first light, a lone figure silhouetted against the spreading dawn, ocean and sky merging in gold and pink, slow reverent treatment",
+      "reasoning": "This is the hero beat of the Acadia section and one of the video's key callback images from the bible — the figure on Cadillac Mountain at sunrise — deserving a slow, reverent fullscreen zoom that holds long enough to feel the dawn spreading across Frenchman Bay.",
+      "ledger_summary": "Scene 94: ai_image_fullscreen_zoom — Cadillac Mountain sunrise hero beat, sun emerging from Atlantic, Frenchman Bay islands in gold and pink, bible callback image."
+    },
+    {
+      "scene_index": 95,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Cinematic documentary wide shot of Bar Harbor harbor from above, Maine, lobster boats and sailing yachts sharing the calm water in early morning light, the charming New England village of white clapboard buildings and church spires spreading back from the waterfront, Acadia's wooded mountains rising behind the town, soft Atlantic morning light, authentic working harbor atmosphere, cobalt water, ivory and sage palette"
+      },
+      "ai_prompt": "Cinematic documentary wide shot of Bar Harbor harbor from above, Maine, lobster boats and sailing yachts sharing the calm water in early morning light, the charming New England village of white clapboard buildings and church spires spreading back from the waterfront, Acadia's wooded mountains rising behind the town, soft Atlantic morning light, authentic working harbor atmosphere, cobalt water, ivory and sage palette",
+      "reasoning": "The narration describes the visual contrast of Bar Harbor — lobster boats alongside luxury yachts, fishing village turned resort — and a static full-bleed aerial captures that tension in one frame, breaking from the previous zoom treatment.",
+      "ledger_summary": "Scene 95: ai_image_fullscreen — Bar Harbor harbor from above, lobster boats and yachts, New England village, Acadia mountains behind, working harbor static aerial."
+    }
+  ]
+}

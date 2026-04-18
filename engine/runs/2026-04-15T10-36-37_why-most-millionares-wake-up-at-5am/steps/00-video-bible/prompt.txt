@@ -1,0 +1,184 @@
+You are a senior video director reading a full script to produce a one-page design bible. Every downstream visual decision — every image, every animation, every infographic — will read this bible before choosing what to show. Your job is to lock in the visual vision for the ENTIRE video so nothing drifts off-topic after the first minute.
+
+Title: "Why Most Millionares Wake Up At 5AM"
+Topic: Why Most Millionares Wake Up At 5AM
+Niche: Explainer business
+
+Narrative arc (already designed):
+null
+
+Full script (READ THE ENTIRE THING):
+"""
+Five twenty-seven AM. A man in a wrinkled t-shirt sits at his kitchen table, laptop open, coffee getting cold. He's been awake for twenty-seven minutes. Not because he has to be. Because he chose to be.
+
+His name is David Chen, and three years ago he was managing a failing restaurant, sleeping until noon, wondering why nothing ever seemed to work out. Today, he owns seventeen properties across three states.
+
+The difference wasn't talent. Wasn't luck. Wasn't even money.
+
+It was those twenty-seven extra minutes.
+
+Here's what nobody tells you about early rising. It's not about productivity hacks or morning routines or any of that self-help garbage you see all over social media. It's about something way more basic.
+
+It's about stealing time from a world that wants to control every second of your day.
+
+Number one. The math that changes everything.
+
+Picture the average person's morning. Alarm goes off at seven-thirty. Snooze button. Seven-thirty-nine. Snooze again. Seven-forty-eight. Stumble to the shower, grab coffee, check phone, rush out the door by eight-forty-five.
+
+They've given away their first hour to chaos.
+
+Now picture someone who wakes at five AM. The world is silent. No emails flooding in. No social media notifications. No urgent requests from colleagues or family members who need something right now.
+
+For exactly two and a half hours, they exist in a bubble where their time belongs to them.
+
+Sarah Martinez discovered this by accident. She's a software engineer from Austin, and in early 2026, her newborn daughter was waking up every morning at five. Instead of trying to go back to sleep, Sarah started using those quiet hours to work on a side project.
+
+A simple app that tracked expenses. Nothing fancy. She built it slowly, line by line, in the stillness before dawn.
+
+Eighteen months later, she sold that app for two point four million dollars.
+
+But here's the part that'll surprise you. Sarah says the money wasn't the real prize. The real prize was discovering she could think clearly for the first time in years.
+
+Number two. The neuroscience of stolen hours.
+
+Your brain isn't the same at five AM as it is at nine AM. This isn't motivation talk. This is measurable biology.
+
+Dr. Russell Foster runs the Sleep and Circadian Neuroscience Institute at Oxford University. His research shows something most people never consider. Your prefrontal cortex, the part of your brain responsible for complex decision-making, operates at peak efficiency in the first ninety minutes after waking.
+
+Most people waste those ninety minutes scrolling through their phones, responding to other people's priorities, letting the day happen to them.
+
+Millionaires protect those ninety minutes like their lives depend on it.
+
+Marcus Thompson learned this the hard way. He was a real estate agent in Phoenix, struggling to close two deals a month, barely covering his expenses. His mornings started with checking emails, returning missed calls, putting out fires from the previous day.
+
+He was always reacting. Never ahead of the game.
+
+Then his mentor gave him one piece of advice that changed everything. Wake up two hours before you think you need to. Use those hours for the work that matters, not the work that screams loudest.
+
+Marcus started waking at five AM. Those first two hours became sacred. No phone calls. No emails. Just prospecting. Cold calling. Building the pipeline that would feed his business for months ahead.
+
+Within six months, he was closing eight deals a month. Within two years, he'd built a team of twelve agents working under him.
+
+The difference wasn't that he worked more hours. The difference was that he worked the right hours, when his mind was sharp and the world wasn't demanding his attention.
+
+Number three. The compound effect of ownership.
+
+Here's what really happens when you wake up at five AM consistently. You start to feel like you own your life instead of renting it.
+
+Think about your typical day. You wake up responding to an alarm. Check messages from people who need things. Rush to meetings scheduled by others. Eat lunch when your calendar allows it. Drive home in traffic you can't control. Collapse on the couch, too tired to do anything meaningful.
+
+Every decision was made for you.
+
+But those early morning hours? They're yours. Nobody else is awake to claim them. Nobody else can schedule a meeting at five-fifteen AM. Nobody else can interrupt your thoughts with urgent requests that aren't actually urgent.
+
+Lisa Park figured this out when she was working as a marketing director at a tech startup in Seattle. Sixty-hour weeks, constant deadlines, always feeling behind. She loved the work but hated feeling like she had no control over her time.
+
+She started waking at five AM not to work more, but to remember what it felt like to choose how she spent her time.
+
+Those first weeks were brutal. Her body fought her. Her mind felt foggy. But something shifted around week three.
+
+She started using those early hours to learn skills her job would never teach her. Financial planning. Investment strategy. How to spot good business opportunities.
+
+If you're watching this because you want to understand how successful people think, make sure you're subscribed. These patterns repeat across every industry, and you won't want to miss what we uncover next.
+
+Six months into her five AM routine, Lisa's side research into cryptocurrency led to an investment that returned four hundred percent. Not because she was lucky, but because she'd spent dozens of early morning hours learning how to spot good projects.
+
+That investment gave her the confidence to quit her job and start her own marketing consultancy. By late 2026, her consultancy was generating more revenue than her old salary, with half the stress.
+
+Number four. The protection protocol.
+
+The most successful early risers don't just wake up early. They protect those hours with systems that border on obsession.
+
+Tim Rodriguez owns a chain of fitness centers across California. Worth north of eight million dollars. He's been waking at five AM for twelve years, and he has rules that sound almost military.
+
+Phone stays in airplane mode until seven AM. No exceptions. Not for family emergencies, not for business crises, not for anything.
+
+Email doesn't get opened until nine AM. His team knows this. His family knows this. His lawyers know this.
+
+The first two hours of every day belong to strategic thinking. Reading industry reports. Looking at expansion opportunities. Planning moves that his competitors won't see coming because they're too busy responding to emails.
+
+This isn't about being antisocial or ignoring responsibilities. This is about recognizing that if you don't protect your highest-value thinking time, nobody else will.
+
+Rachel Kim learned this lesson too late. She built a successful e-commerce business selling handmade jewelry, but as it grew, her mornings became a parade of customer service issues, supplier problems, and employee questions.
+
+She was waking at five AM, but she was still letting everyone else set her agenda.
+
+Her business plateaued at around two hundred thousand dollars a year. Not because there wasn't more opportunity, but because she never had uninterrupted time to think about where to find it.
+
+When she finally implemented the protection protocol, rigid boundaries around her first ninety minutes of consciousness, everything changed. Those protected hours let her identify a wholesale opportunity she'd been missing. Within eighteen months, her revenue had tripled.
+
+Number five. The 2026 reality.
+
+Here's why this matters more now than it ever has before. We're living through the most distracted era in human history.
+
+The average person checks their phone ninety-six times per day. Gets one hundred and twenty-one emails. Gets interrupted every eleven minutes by some form of digital notification.
+
+Your attention has become the most valuable commodity on earth. Tech companies spend billions of dollars figuring out how to capture it, monetize it, and keep you scrolling.
+
+Most people hand over their attention for free the moment they wake up.
+
+They reach for their phone before their feet hit the floor. They start their day consuming other people's thoughts, other people's priorities, other people's carefully crafted content designed to keep them engaged but not necessarily fulfilled.
+
+The five AM crowd? They're not participating in that economy. At least not for the first few hours.
+
+They're using their peak mental energy to build something instead of consuming something. To create value instead of just absorbing it.
+
+This isn't about judging people who wake up later. This is about recognizing that in a world designed to fragment your attention, protecting consecutive hours of focused thinking has become a competitive advantage.
+
+The millionaires waking up at five AM aren't doing it because they love mornings. They're doing it because they've figured out that owning your first few hours means owning your entire day.
+
+And in 2026, when everyone else is fighting for scraps of attention between notifications, the people who learned to protect their thinking time will be the ones writing their own rules.
+
+The question isn't whether you're a morning person.
+
+The question is whether you're ready to take back control of your time.
+"""
+
+Now produce the video bible. The bible is a LOOSE CONTEXT DOCUMENT that the planner consults for tone, topic, and narrative center. It is NOT a visual template that every scene must match. A great video uses metaphor, mood, mindset shots, and conceptual angles — not 24 variations of the same literal scene. The bible gives context, the individual scenes serve their own narration.
+
+Return a single JSON object inside a ```json code block:
+
+{
+  "video_identity": "one sentence — what this video is about, said so clearly that the hook + callback scenes can be tested against it by asking 'does this answer the core question?'",
+  "narrative_center": "a short phrase capturing the core idea, NOT a literal visual. For a trading video, this is 'the behavioral gap that separates the 10% who survive' — an IDEA, not 'trader at a desk'. For a Japanese balloon bomb video, this is 'a weapons program that killed American civilians at the exact moment its makers declared it a failure' — a STORY, not 'a balloon in a tree'. Think concept, not prop.",
+  "visual_storyline": {
+    "approach": "one sentence describing how this video should feel visually as a WHOLE — as if you were pitching the shot list to a documentary filmmaker. e.g. 'a quiet descent from morning calm into the trader's breaking point, ending on an empty desk at dawn' or 'five decades of a program told through the objects it left behind'",
+    "key_beats": [
+      { "beat": 1, "pct": 0.02, "image_concept": "the OPENING SHOT — what the viewer sees in the first 3 seconds. Be visually specific. This is the hook's visual.", "narrative_role": "hook" },
+      { "beat": 2, "pct": 0.18, "image_concept": "second visual beat — builds on beat 1 or contrasts it", "narrative_role": "setup" },
+      { "beat": 3, "pct": 0.35, "image_concept": "third visual beat — introduces the conflict or reveal", "narrative_role": "conflict_or_reveal" },
+      { "beat": 4, "pct": 0.55, "image_concept": "fourth visual beat — the midpoint turn", "narrative_role": "turn" },
+      { "beat": 5, "pct": 0.72, "image_concept": "fifth visual beat — insight or implication", "narrative_role": "insight" },
+      { "beat": 6, "pct": 0.88, "image_concept": "sixth visual beat — the CALLBACK payoff shot that resolves the hook", "narrative_role": "callback" },
+      { "beat": 7, "pct": 1.00, "image_concept": "the CLOSING SHOT — final image the viewer sees, the bitter/hopeful/quiet note that lingers", "narrative_role": "resolution" }
+    ]
+  },
+  "visual_world": {
+    "era": "time period when the story takes place",
+    "setting": "the broader world context — historical period, geography, cultural moment — but stay broad. NOT 'home trading desk'; rather '2020s retail trading era'.",
+    "style_vocabulary": "the visual aesthetic the video should cohere around (e.g. 'documentary realism, cold palette, forensic detail')",
+    "hero_images": ["3-5 STRONG concrete images the hook scenes or callback scene should reach for. These are options, not requirements."],
+    "metaphor_palette": ["5-10 CONCEPTUAL / METAPHORICAL visuals the planner can reach for when a scene is about mood, mindset, consequence, strategy, or emotion rather than the literal subject."]
+  },
+  "tone": "one phrase — the emotional color of the visuals (e.g. 'quietly ominous', 'reverent and tragic', 'clinical and forensic', 'warm and nostalgic')",
+  "emotional_arc_points": [
+    { "pct": 0.00, "emotion": "curiosity", "visual_note": "what the image at this moment should evoke" },
+    { "pct": 0.25, "emotion": "...", "visual_note": "..." },
+    { "pct": 0.50, "emotion": "...", "visual_note": "..." },
+    { "pct": 0.85, "emotion": "callback_payoff", "visual_note": "this is where the callback lands — what the image should reinforce" },
+    { "pct": 1.00, "emotion": "reflection", "visual_note": "..." }
+  ],
+  "hook_promise": "the exact line or claim in the script's opening that has to be paid off by the end — this is what the callback resolves",
+  "callback_location_pct": 0.85,
+  "banned_imagery": [
+    "list of generic stock clichés that must NOT appear — the hacky shots this niche gets lazy with"
+  ],
+  "topic_clarity_rule": "A LOOSE guideline — NOT a rule for every image. Just: 'the hook (first 3-5 scenes) and the callback scene should unmistakably reference the specific topic. Every other scene serves its own narration and is free to use any image that fits the moment — mood, metaphor, concept, emotion.'",
+  "pacing_plan": "one paragraph — how visual rhythm should change across the video"
+}
+
+IMPORTANT principles for producing this bible:
+- The bible is CONTEXT, not a CAGE. The planner uses it to understand what the video IS, not to copy-paste visuals from it.
+- Every field should OPEN options, not restrict them. If you find yourself writing "MUST appear" or "every image must show", reframe as "strong options for hero moments" or "loose guidance".
+- metaphor_palette is essential — it gives the planner explicit permission to reach for conceptual visuals instead of forcing every scene into the same literal frame.
+- hero_images are for 3-5 moments of topic clarity (hook, reveal, callback). Everything else is free.

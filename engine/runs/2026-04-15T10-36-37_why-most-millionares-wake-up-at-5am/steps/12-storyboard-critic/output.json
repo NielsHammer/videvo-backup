@@ -1,0 +1,106 @@
+{
+  "verdict": "fail",
+  "gate_scores": {
+    "topic_identity": {
+      "score": 7,
+      "notes": "The vast majority of scenes are clearly anchored to pre-dawn ownership of time and attention. However, scenes 3-5 (David Chen's restaurant backstory and property portfolio) could slide into a generic real estate wealth video without the voiceover. Scene 92 (tech company lobby) reads as a tech-industry explainer. Scene 101 (urban intersection rush hour) is a generic 'busy world' stock shot that could belong to a productivity, commuting, or hustle-culture video. Scene 4's aerial property spread is the worst offender — zero visual connection to pre-dawn time ownership without narration carrying it. Scene 108 is marked [undefined] — this is a hard failure of identity for the closing frame."
+    },
+    "narrative_coherence": {
+      "score": 6,
+      "notes": "The hook promise ('he chose to be') is established in scenes 0-2 and partially paid off in the scene 106 callback, but the 88% callback beat (scene 106 per bible = beat 6 at 0.88) does NOT return to the kitchen table, the wrinkled t-shirt, the cold coffee, or the sunrise in the window as specified. Instead scene 106 is a generic 'ai_image_hero_centered' of a figure at a table — it lacks the specific earned intimacy the bible demands. Beat 6 is the emotional apex of the whole structure and it has been genericized. Additionally, the three human stories (Sarah, Marcus, Lisa, Rachel — four stories, not three as bible implies) create a mid-video sag across scenes 16-84 that runs 68 scenes. This is over 60% of the video spent on anecdotes, diluting the neuroscience and ownership argument. Scene 108 is [undefined] — the final scene has no visual assigned, which means the video literally has no closing image."
+    },
+    "visual_variety": {
+      "score": 5,
+      "notes": "There are multiple runs of 3+ consecutive AI images: scenes 29-36 (Marcus backstory, 7 AI images with only one cinematic_text break), scenes 51-56 (Lisa intro, 5 images with minimal graphic relief), scenes 61-63 (3 AI images back to back), and scenes 96-99 (3 AI images). The notification_stack component is used four times (scenes 14, 50, 78, 90) — by scene 90 it has lost all surprise value and the kinesthetic interruption effect the notes cite as its justification is fully depleted. The phone_screen component appears at scenes 9, 68, 94 — the scene 94 use ('Reach for me before your feet hit the floor') is clever but adjacent to scene 93 which is also a phone-reach image, creating a near-duplicate pair. Scene 27 was flagged for removing 'scrolling' references but the replacement (person lying in rumpled sheets) is described almost identically to scene 10 — these two scenes are visually near-duplicate rumpled-sheets bedroom shots. No banned imagery detected in visual specifications, which is a genuine win."
+    },
+    "pacing": {
+      "score": 5,
+      "notes": "The bible's pacing plan calls for the middle third (human stories) to feel 'grounded and warm, unhurried' and the fourth/fifth sections to 'pick up urgency with faster cuts.' Instead, the human stories section spans scenes 16-84 — roughly 68% of the storyboard — and never decisively accelerates. Sections four and five (scenes 64-107) do tighten but the damage is done: the video is structurally front-loaded with anecdotes. The bible specifies a final 30-second deliberate slowdown back to opening pace; scenes 100-108 do attempt this but scene 108 is [undefined] and scene 107's cinematic_text subtext ('ready to take back control') is too declarative and action-oriented to land as the quiet reflective stillness the bible demands. The emotional arc point at 100% calls for 'reflection' and 'a question rather than a conclusion' — scene 107's subtext IS a conclusion ('take back control'), not an open question. The opening IS correctly paced — scenes 0-8 are tight, intimate, and properly held."
+    }
+  },
+  "critical_issues": [
+    {
+      "scene_indices": [
+        108
+      ],
+      "gate": "narrative_coherence",
+      "problem": "Scene 108 has no visual assigned — it is marked [undefined] — meaning the video's final frame, which the bible explicitly describes as 'a single lit window in a dark building shot from outside, the quiet suggestion that somewhere in there someone is already an hour ahead,' does not exist in the storyboard.",
+      "fix_suggestion": "Assign scene 108 the bible's exact resolution image: a wide exterior shot of a single lit window in an otherwise dark residential building, city still sleeping, shot from the sidewalk — matching the ai_image_fullscreen_zoom treatment used in scene 48 for visual rhyme."
+    },
+    {
+      "scene_indices": [
+        106
+      ],
+      "gate": "narrative_coherence",
+      "problem": "The 88% callback beat (bible beat 6) is supposed to return to the specific kitchen table from scene 1 — wrinkled t-shirt, cold coffee, open laptop, sunrise appearing in the window — but scene 106 is a generic hero-centered pre-dawn figure that strips all the earned specificity from the opening, breaking the callback's emotional payoff.",
+      "fix_suggestion": "Replace scene 106's prompt with a direct callback to scenes 0-1: the same kitchen table, same amber lamp, same man in the wrinkled t-shirt, with the first thin line of sunrise visible through the window behind him — the visual must be recognizable as a return to the opening, not a new establishing shot."
+    },
+    {
+      "scene_indices": [
+        14,
+        50,
+        78,
+        90
+      ],
+      "gate": "visual_variety",
+      "problem": "The notification_stack component is used four times across the video; by its fourth appearance (scene 90) in the '2026 reality' section — where it most needs to feel visceral — it has been completely defused of impact and reads as a lazy visual habit rather than a deliberate device.",
+      "fix_suggestion": "Cut or replace at least two of the four uses: scene 14 ('no emails yet' framing) could become a minimal_centered text beat, and scene 78 (Rachel's morning intrusions) could become a rapid-cut sequence of three framed close-up images representing each intrusion category — preserving notification_stack only for scenes 50 and 90 where the contrast is sharpest."
+    },
+    {
+      "scene_indices": [
+        10,
+        27
+      ],
+      "gate": "visual_variety",
+      "problem": "Scene 10 (hand reaching to snooze under rumpled bedsheets, morning light barely starting) and scene 27 (person lying in rumpled sheets in a dark pre-dawn bedroom, arm draped over the side, alarm clock blurred in foreground) are near-duplicate compositions — both are bedroom rumpled-sheets pre-dawn shots with a reaching or resting figure — separated by only 17 scenes.",
+      "fix_suggestion": "Replace scene 27 with a clinical, precise visual to match its neuroscience context — the bible's emotional arc at 50% calls for 'precise and almost clinical, like looking at something under a microscope'; a framed overhead of a simple analog timer counting down 90 minutes on a bare desk surface would serve the 'wasting peak brain time' beat without the visual echo."
+    },
+    {
+      "scene_indices": [
+        3,
+        4
+      ],
+      "gate": "topic_identity",
+      "problem": "Scenes 3-4 (David Chen's failing restaurant and aerial property spread) are visually indistinguishable from a generic real estate wealth or entrepreneurship video — the restaurant kitchen and aerial property images carry zero pre-dawn or time-ownership visual identity without narration.",
+      "fix_suggestion": "Anchor at least one of these two scenes to the video's visual world: replace scene 4's aerial property shot with a split-panel showing a dark pre-dawn map on one side and a simple number (17) on the other — keeping the stat but grounding it in the video's color language rather than generic wealth imagery."
+    }
+  ],
+  "minor_issues": [
+    {
+      "scene_indices": [
+        58,
+        59
+      ],
+      "note": "The subscription CTA at scenes 58-59 breaks the narrative momentum during the Lisa Park story arc — it interrupts mid-anecdote rather than landing at a natural section boundary; consider moving it to after scene 64 (the chapter break) where it would sit between sections without fracturing a story."
+    },
+    {
+      "scene_indices": [
+        92
+      ],
+      "note": "Scene 92's tech company lobby with glowing monitors reads as a generic Silicon Valley stock shot; the bible's banned imagery includes 'generic coworking space or open-plan office as a stand-in for success' and while this is framed as dystopian rather than aspirational, it is visually close enough to the banned category to risk feeling borrowed."
+    },
+    {
+      "scene_indices": [
+        107
+      ],
+      "note": "Scene 107's cinematic_text subtext ('The question is whether you're ready to take back control of your time') is a call to action, not the reflective open question the bible's 100% emotional arc point demands — it tells the viewer what to feel rather than leaving them in contemplative silence; trimming the subtext or replacing it with no subtext would better serve the bible's intention."
+    },
+    {
+      "scene_indices": [
+        16,
+        51,
+        77
+      ],
+      "note": "Four human case studies (David, Sarah, Marcus, Lisa, Rachel — actually five if David is counted) create an anecdote-heavy mid-section that runs approximately scenes 16-84; the bible mentions only 'Marcus, Sarah, Lisa' by name, suggesting three stories, and the addition of Rachel and David dilutes the neuroscience and compound-effect arguments that are the video's intellectual spine."
+    },
+    {
+      "scene_indices": [
+        39
+      ],
+      "note": "Scene 39's compare_reveal graphic ('More Hours' vs 'Right Hours') echoes the same binary structure as scene 98 ('Consuming' vs 'Building') — both are compare_reveal components making a two-option contrast; while the content differs, the visual grammar is identical and the repetition weakens both."
+    }
+  ],
+  "biggest_win": "The pacing architecture of scenes 0-15 is genuinely strong — the tight opening sequence from the 5:27 AM clock through the notification 'not yet' stack to the 2.5-hour spotlight stat builds the video's central argument with precision, variety, and held intimacy before any anecdote begins, exactly as the bible demands.",
+  "biggest_risk": "Scene 108 is undefined — the video has no closing image — and scene 106 fails the 88% callback that is the bible's single most important emotional payoff moment; if these two scenes render as they currently stand, the video ends on a black frame after spending its entire runtime building toward an emotional landing that never arrives.",
+  "overall_review": "This storyboard has a genuinely well-constructed opening act and a clear thematic spine, but it is not ready to render. Three structural failures require fixes before any render budget is committed: the final scene is undefined (scene 108), the 88% callback (scene 106) has been genericized out of all earned intimacy, and the notification_stack is overused to the point of self-parody by its fourth appearance. Beyond the critical issues, the storyboard is structurally imbalanced — over 60% of its runtime is consumed by four or five human case studies when the bible implies three, and the neuroscience and compound-effect sections that give the video its intellectual credibility get progressively crowded out. The visual variety score of 5 is the most urgent non-critical concern: the mid-video run of consecutive AI images across the Marcus and Lisa arcs will feel like a slideshow, not a documentary, and the near-duplicate bedroom shots at scenes 10 and 27 will read as a production error to attentive viewers. Fix the undefined scene 108, rebuild the scene 106 callback to the specific bible description, cut two of four notification_stack instances, and replace the near-duplicate bedroom shot at scene 27 before this goes to render."
+}

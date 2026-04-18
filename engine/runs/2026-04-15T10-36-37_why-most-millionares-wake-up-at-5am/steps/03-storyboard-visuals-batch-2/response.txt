@@ -1,0 +1,189 @@
+I'll work through each scene carefully, thinking about the visual arc, ledger variety, and what a documentary filmmaker would actually put on screen.
+
+**Arc context:** We're at scenes 12-23, moving from the chaos/contrast section into the Sarah Martinez human story and then into the neuroscience chapter. The ledger shows heavy use of ai_image variants recently (framed, split_diagonal, fullscreen), a cinematic_text, elegant_accent, phone_screen, stacked_quote, spotlight_statement. I need to break runs and serve the emotional arc: reveal → transition into stillness → human story → chapter break.
+
+**Scene-by-scene thinking:**
+
+- **12** (reveal, hero): "Given away their first hour to chaos" — this is a declarative, damning line. It's the REVEAL of what the chaotic morning means. After ai_image_split_diagonal (scene 11), I need something punchy. `cinematic_text` was used at scene 7 though. `spotlight_statement` was scene 2. `minimal_centered` hasn't been used — bold, maximum whitespace, one line. The word "chaos" could be the accent word. Perfect contrast to what follows.
+
+- **13** (transition, medium): "Picture someone who wakes at five AM. The world is silent." — this is the narrative pivot into stillness. After a text treatment, I want a strong image. The bible's beat 3 image concept is the empty city street at 5 AM. `ai_image_fullscreen_zoom` was scene 0 — can't repeat immediately. `ai_image_magazine` was scene 1. A slow Ken-Burns zoom on an empty pre-dawn street would be perfect — `ai_image_fullscreen_zoom` hasn't been used since scene 0 (12 scenes ago), fine to revisit.
+
+- **14** (stat_beat, medium): "No emails... No social media... No urgent requests..." — three parallel negatives. This is a list being spoken. `bullet_list` or `notification_stack` could work. But wait — notification_stack showing the things that are ABSENT (or that won't arrive yet) is powerful. Actually, the narration is describing absence — so `notification_stack` showing the kinds of things they're NOT getting could be ironic/effective. But the narration says "no emails, no notifications, no urgent requests." A `phone_screen` showing notifications NOT flooding in would be strong — but phone_screen was scene 9. `notification_stack` hasn't been used. Three notifications representing what the early riser is avoiding — silence as contrast. Actually, showing the notifications that WOULD arrive later makes the absence more felt. Good fit_proof: the three specific "no X" items in the narration map directly onto notification cards.
+
+- **15** (reveal, hero): "For exactly two and a half hours, they exist in a bubble where their time belongs to them." — this is the key conceptual payload. "Two and a half hours" is a specific number. `spotlight_stat` with 2.5 Hours? Or `big_number`? The phrase "bubble where their time belongs to them" is beautiful imagery. Actually, I think a `spotlight_stat` with "2.5" and label "Hours of owned time" is precise and earned. The number is literally in the narration. `spotlight_stat` hasn't been used yet.
+
+- **16** (transition, medium): "Sarah Martinez... software engineer from Austin... newborn daughter waking up at five." — this introduces a real human character. She's fictional (or composite), so no stock_real_person. `ai_image_vintage_film` was scene 3. A warm, intimate image of a woman with a newborn in low pre-dawn light. `ai_image_polaroid` would suit the "memory" quality of this origin story moment — personal, nostalgic, "here's how it started." Polaroid hasn't been used yet.
+
+- **17** (transition, medium): "Instead of trying to go back to sleep, Sarah started using quiet hours to work on a side project." — Sarah at her laptop in pre-dawn quiet while baby sleeps. After polaroid (framed), I want a different image style. `ai_image_circular` — portrait focus on a woman at a laptop in pre-dawn light, warm amber. Circular hasn't been used. Good for focusing on one person, one moment.
+
+- **18** (transition, medium): "A simple app... Nothing fancy. She built it slowly, line by line, in the stillness before dawn." — the code, the laptop screen, the slow building. `script_typing` could work — showing code being typed, but narration doesn't give us actual code lines. `ai_image_framed` was scene 10 (2 scenes back in ledger, actually 8 scenes back now). An intimate image of hands on laptop keyboard, warm lamp light, dark window behind. `ai_image_framed` is clean for this quiet moment. Actually, the `google_docs` mockup or `script_typing` with generic placeholder lines showing "line by line" building would be more dynamic. `script_typing` — "built it slowly, line by line" is perfect language for this animation. I can use placeholder code lines consistent with "simple expense tracking app."
+
+- **19** (reveal, hero): "Eighteen months later, she sold that app for two point four million dollars." — this is a dramatic number reveal. `money_counter` counting up to $2,400,000 is absolutely right here. The number is the whole point of the scene. `money_counter` hasn't been used.
+
+- **20** (reveal, hero): "Here's the part that'll surprise you. Sarah says the money wasn't the real prize." — this is a pivot/subversion. After money_counter (a number), I want something that captures the "wait, what?" quality. `reaction_face` is too gimmicky. `pull_quote` — Sarah "says" something, perfect for a pull_quote. "The money wasn't the real prize." — but we don't have her exact words yet. Actually the narration IS giving us her statement indirectly. A `handwritten_note` could work — "the money wasn't the real prize" as if written in her voice. That's intimate and surprising. Handwritten_note hasn't been used.
+
+- **21** (reveal, hero): "The real prize was discovering she could think clearly for the first time in years." — this is the payoff line of the Sarah story. `spotlight_statement` was scene 2. `stacked_quote` was scene 5. `minimal_centered` — I used that for scene 12. `cinematic_text` was scene 7. `pull_quote` — this is explicitly what Sarah "says," so attributing it to her as a pull_quote is exact. Pull_quote hasn't been used.
+
+- **22** (transition, connective): "Number two. The neuroscience of stolen hours." — chapter break. `elegant_accent` was scene 8. `cinematic_text` was scene 7. This is a chapter title moment like scene 8. `elegant_accent` again would be a run. `newspaper_flash` — too jarring. `definition_card` — we could define "stolen hours" but that's forced. Actually a clean `minimal_centered` with accent on "neuroscience" — but I used minimal_centered at scene 12. The "Number two" framing is very similar to scene 8's chapter break. I should differentiate. `cinematic_text` with letterbox treatment for "Number Two / The Neuroscience of Stolen Hours" — scene 7 used cinematic_text but that was 15 scenes ago. Valid to revisit for chapter breaks. Or `elegant_accent` — scene 8 was the only use, 14 scenes ago. For chapter consistency, elegant_accent makes sense as the chapter-break "house style." Re-using it once for the same structural purpose is intentional, not lazy.
+
+- **23** (stat_beat, medium): "Your brain isn't the same at five AM as it is at nine AM. This isn't motivation talk." — this sets up neuroscience. A before/after of brain states? `compare_reveal` with 5 AM brain vs 9 AM brain? But we don't have data yet. An image of a brain or someone in focused thought vs distracted. `ai_image_split_diagonal` was scene 11 — too recent. `ai_image_fullscreen` was scene 6. An image of someone in serene focus at pre-dawn, very clean. `ai_image_magazine` — wide establishing shot. Let me use `ai_image_framed` for a clean, almost clinical image of a person in focused concentration at a desk before dawn — the "precise and almost clinical" note from the bible's emotional arc at 0.5. This sets up the neuroscience chapter visually with intimacy.
+
+Wait — let me recheck the ledger for consecutive runs. After scene 22 (elegant_accent = text), scene 23 can freely be an image.
+
+Let me also recheck scene 17-18: scene 16 is polaroid (image), 17 is circular (image), 18 is script_typing (animation) — good break. Scene 19 is money_counter (animation), 20 is handwritten_note (text/animation), 21 is pull_quote (text). That's three non-image scenes in a row at 19-21. Let me reconsider. 
+
+Scene 20: "The part that'll surprise you / money wasn't the real prize" — an image of Sarah looking at her phone/laptop with an expression of quiet realization would serve this. `ai_image_fullscreen` — she's looking away from the money, something reflective. That breaks the run after money_counter. Then scene 21 can be pull_quote. Better flow: 19 money_counter → 20 ai_image_fullscreen → 21 pull_quote → 22 elegant_accent → 23 ai_image_framed.
+
+Let me finalize all decisions:
+
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 12,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "They've given away their first hour to chaos.",
+        "accent_word": "chaos"
+      },
+      "fit_proof": "The declarative finality of 'given away their first hour to chaos' is a one-line verdict — maximum whitespace and a single accent word on 'chaos' lets the indictment land without visual noise competing with it.",
+      "reasoning": "After the frantic split-diagonal of scene 11 (rushing out the door), a sudden full-screen silence with one sentence is the correct editorial cut — the chaos is named and condemned in stillness.",
+      "ledger_summary": "Scene 12: minimal_centered — 'They've given away their first hour to chaos,' accent on 'chaos,' cold verdict beat."
+    },
+    {
+      "scene_index": 13,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Wide shot of an empty city street before dawn, amber sodium streetlights casting long warm pools on wet pavement, not a single person or car visible, low ground fog drifting at knee height, dark storefronts shuttered, total stillness — the city existing before anyone has claimed it, documentary photography, deep shadows, ultra-wide angle",
+      "reasoning": "The narration says 'picture someone who wakes at five AM, the world is silent' — the slow Ken-Burns zoom into an empty pre-dawn street is the most literal and powerful answer to that invitation, and the fullscreen_zoom's deliberate pace matches the word 'silent.'",
+      "ledger_summary": "Scene 13: ai_image_fullscreen_zoom — empty pre-dawn city street, amber streetlights, total stillness, narrative pivot into owned-time world."
+    },
+    {
+      "scene_index": 14,
+      "menu_key": "notification_stack",
+      "data": {
+        "notifications": [
+          {
+            "icon": "📧",
+            "title": "Email",
+            "text": "3 unread from your manager",
+            "time": "not yet"
+          },
+          {
+            "icon": "📱",
+            "title": "Social Media",
+            "text": "47 new notifications waiting",
+            "time": "not yet"
+          },
+          {
+            "icon": "💬",
+            "title": "Urgent Requests",
+            "text": "Can you handle this right now?",
+            "time": "not yet"
+          }
+        ]
+      },
+      "fit_proof": "The narration lists three specific categories of interruption ('emails flooding in,' 'social media notifications,' 'urgent requests') — rendering them as suppressed notification cards that haven't arrived yet makes the absence of chaos physically visible rather than merely described.",
+      "reasoning": "The rhetorical structure of three parallel 'no X' statements maps perfectly onto three notification cards, and seeing them labeled 'not yet' communicates the pre-dawn bubble more viscerally than any image of a quiet room would.",
+      "ledger_summary": "Scene 14: notification_stack — three suppressed notifications (email, social, requests) marked 'not yet,' visualizing the silence of pre-dawn as absence of digital demands."
+    },
+    {
+      "scene_index": 15,
+      "menu_key": "spotlight_stat",
+      "data": {
+        "value": "2.5",
+        "label": "Hours of owned time",
+        "context": "before the world wakes up"
+      },
+      "fit_proof": "The narration specifies 'exactly two and a half hours' as the duration of the pre-dawn bubble — this is the first concrete quantification of owned time in the video, and the dramatic number treatment gives it the weight of a discovered resource.",
+      "reasoning": "After the notification stack's motion, a single number in spotlight isolation makes the 2.5-hour window feel like territory being staked — matching the bible's 'territory' metaphor and earning a beat of pause before the human story begins.",
+      "ledger_summary": "Scene 15: spotlight_stat — '2.5 Hours of owned time / before the world wakes up,' first quantification of the pre-dawn window."
+    },
+    {
+      "scene_index": 16,
+      "menu_key": "ai_image_polaroid",
+      "data": {},
+      "ai_prompt": "Intimate polaroid-style memory: a young woman in her late twenties sitting cross-legged on a kitchen floor at five AM, cradling a swaddled newborn against her shoulder, a small lamp on the counter above casting warm amber light, everything else dark and quiet, the tender exhaustion and alertness of new parenthood, documentary intimacy, shallow depth of field on mother and child",
+      "reasoning": "The polaroid's 'personal memory' aesthetic is exactly right for introducing Sarah's origin story — this is a flashback to a specific intimate moment in 2026, and the white frame with slight tilt signals 'this is someone's real memory' without the sepia of vintage_film.",
+      "ledger_summary": "Scene 16: ai_image_polaroid — Sarah Martinez origin story, mother and newborn on kitchen floor at 5 AM, warm amber, memory-flashback aesthetic."
+    },
+    {
+      "scene_index": 17,
+      "menu_key": "ai_image_circular",
+      "data": {},
+      "ai_prompt": "Close circular portrait: a young woman's face and hands illuminated by a laptop screen in a very dark kitchen at five AM, her expression focused and quietly determined, the blue-white glow of the screen the only light source, newborn baby monitor visible at the edge of the frame, still pre-dawn world outside the window, documentary photography, shallow focus",
+      "reasoning": "The circular hero treatment focuses the viewer on Sarah as a single subject at the moment of her decision — 'instead of going back to sleep, she started' — and the portrait crop makes it personal and human before the achievement numbers arrive.",
+      "ledger_summary": "Scene 17: ai_image_circular — Sarah at laptop in pre-dawn dark, laptop screen glow, focused expression, baby monitor visible, single-subject portrait."
+    },
+    {
+      "scene_index": 18,
+      "menu_key": "script_typing",
+      "data": {
+        "title": "expense_tracker.js",
+        "lines": [
+          "// Simple expense tracker — v0.1",
+          "function addExpense(amount, category) {",
+          "  expenses.push({ amount, category, date: new Date() });",
+          "  return calculateTotal(expenses);",
+          "}",
+          "// built line by line, 5am, before anyone woke up"
+        ]
+      },
+      "fit_proof": "The narration says she 'built it slowly, line by line, in the stillness before dawn' — the animated typing of code lines arriving one at a time is the most literal visualization of incremental line-by-line construction, far more evocative than a static image of a laptop.",
+      "reasoning": "After two image-based scenes of Sarah, the script_typing animation gives tactile weight to the phrase 'line by line' and shows the actual labor of the pre-dawn work — the comment on the final line anchors it in the 5 AM context.",
+      "ledger_summary": "Scene 18: script_typing — expense_tracker.js code typed line by line, final comment '5am, before anyone woke up,' represents Sarah's incremental pre-dawn building."
+    },
+    {
+      "scene_index": 19,
+      "menu_key": "money_counter",
+      "data": {
+        "amount": 2400000,
+        "label": "app sale price",
+        "prefix": "$",
+        "duration": 2
+      },
+      "fit_proof": "The narration delivers a single climactic number — 'two point four million dollars' — and the counting animation earns that number by making the viewer watch it accumulate, mirroring the 18-month accumulation of pre-dawn hours that produced it.",
+      "reasoning": "After the quiet script_typing of code being built line by line, the money_counter's dramatic count-up is the correct editorial payoff — a number that arrives fast after slow building, just as the sale came after months of quiet work.",
+      "ledger_summary": "Scene 19: money_counter — $2,400,000 counting up over 2 seconds, Sarah's app sale price, climax of her story arc."
+    },
+    {
+      "scene_index": 20,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "A woman in her late twenties sitting very still at a kitchen table in early morning light, looking not at her phone or laptop but out a window at the first grey-blue hint of dawn, a slight expression of quiet surprise and internal realization on her face, a closed laptop on the table beside her, the money doesn't matter expression — documentary candid photography, warm interior versus cool window light, shallow depth of field",
+      "reasoning": "The pivot line 'the money wasn't the real prize' needs a human face carrying quiet revelation, not a graphic — the image of Sarah looking past the success toward the window captures the emotional subversion before the payoff line arrives.",
+      "ledger_summary": "Scene 20: ai_image_fullscreen — Sarah looking past laptop toward dawn window, quiet internal realization, 'money wasn't the real prize' emotional beat."
+    },
+    {
+      "scene_index": 21,
+      "menu_key": "pull_quote",
+      "data": {
+        "quote": "\"The real prize was discovering I could think clearly for the first time in years.\"",
+        "attribution": "Sarah Martinez, software engineer — Austin, TX"
+      },
+      "fit_proof": "The narration explicitly delivers Sarah's own statement — 'Sarah says the real prize was discovering she could think clearly for the first time in years' — making this the exact definition of a pull_quote moment where her words need to be seen and attributed.",
+      "reasoning": "After the image of her face, giving Sarah's conclusion in her own attributed voice elevates the anecdote from illustration to testimony — the quote format signals that this is a real person's real discovery, not the narrator's claim.",
+      "ledger_summary": "Scene 21: pull_quote — Sarah Martinez quote 'The real prize was discovering I could think clearly for the first time in years,' attributed with name and city."
+    },
+    {
+      "scene_index": 22,
+      "menu_key": "elegant_accent",
+      "data": {
+        "text": "NUMBER TWO\nThe Neuroscience of Stolen Hours",
+        "kicker": "SECTION TWO"
+      },
+      "fit_proof": "This is structurally identical to scene 8's chapter break — 'Number One / The Math That Changes Everything' — and using the same elegant_accent treatment intentionally establishes a visual grammar for section titles, making the video feel architecturally coherent rather than randomly styled.",
+      "reasoning": "The video has established elegant_accent as its chapter-break language at scene 8; repeating it here for 'Number Two' is a deliberate house style choice that helps viewers understand the video's structure at a glance.",
+      "ledger_summary": "Scene 22: elegant_accent — 'NUMBER TWO / The Neuroscience of Stolen Hours,' chapter break, consistent with scene 8 section-title grammar."
+    },
+    {
+      "scene_index": 23,
+      "menu_key": "ai_image_framed",
+      "data": {},
+      "ai_prompt": "Extreme close-up of a human brain scan MRI image lit on a light panel in a dark clinical room, the warm amber glow of early morning coming through a narrow window to one side contrasting with the cool blue light of the panel, suggesting the intersection of biology and time, no text visible, documentary medical photography style, sharp clinical detail, shallow focus on the brain scan surface",
+      "reasoning": "The narration says 'your brain isn't the same at five AM as it is at nine AM — this isn't motivation talk,' which demands something that looks scientific and precise rather than inspirational — the clinical MRI image in a framed presentation matches the bible's 'almost clinical, looking at something under a microscope' note for the neuroscience section.",
+      "ledger_summary": "Scene 23: ai_image_framed — MRI brain scan on light panel, warm amber window light versus cool clinical blue, opens neuroscience chapter with clinical precision."
+    }
+  ]
+}
+```

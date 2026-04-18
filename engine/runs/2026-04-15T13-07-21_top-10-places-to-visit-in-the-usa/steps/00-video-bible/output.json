@@ -1,0 +1,119 @@
+{
+  "video_identity": "A video that argues the most iconic places in America are being seen wrong — and that truly experiencing them changes not just where you've been, but who you are.",
+  "narrative_center": "the gap between checking a destination off a list and letting a place actually rewrite you",
+  "visual_storyline": {
+    "approach": "a sweeping, intimate documentary journey — wide enough to feel the scale of the American landscape, close enough to feel one person's transformation inside it, moving from alienation to awe to quiet belonging",
+    "key_beats": [
+      {
+        "beat": 1,
+        "pct": 0.02,
+        "image_concept": "A lone silhouette standing at the rim of the Grand Canyon at golden-hour sunrise, tiny against a chasm of layered orange and violet rock — a crumpled boarding pass visible in one hand, the void stretching endlessly ahead",
+        "narrative_role": "hook"
+      },
+      {
+        "beat": 2,
+        "pct": 0.18,
+        "image_concept": "A crowded overlook at a famous national park — tourists lined up, phones raised, faces hidden behind screens, nobody actually looking at what's in front of them",
+        "narrative_role": "setup"
+      },
+      {
+        "beat": 3,
+        "pct": 0.35,
+        "image_concept": "A Navajo guide in Antelope Canyon pointing upward toward a single beam of light cutting through dark sandstone — the contrast between the guide's ease and a visitor's wide-eyed stillness capturing the difference between knowing a place and just passing through it",
+        "narrative_role": "conflict_or_reveal"
+      },
+      {
+        "beat": 4,
+        "pct": 0.55,
+        "image_concept": "A glacier — visually scarred, retreating, its blue ice face crumbling into a cold lake — with a park sign showing the glacier's boundary from 1910 versus today, the gap between markers devastatingly wide",
+        "narrative_role": "turn"
+      },
+      {
+        "beat": 5,
+        "pct": 0.72,
+        "image_concept": "A person sitting alone at the edge of Crater Lake, legs dangling, staring into water so improbably blue it reads almost artificial — no phone, no camera, just looking",
+        "narrative_role": "insight"
+      },
+      {
+        "beat": 6,
+        "pct": 0.88,
+        "image_concept": "The same silhouette from beat 1 — now standing on Cadillac Mountain at sunrise, watching light spread across the Atlantic, the boarding pass gone, hands open at their sides",
+        "narrative_role": "callback"
+      },
+      {
+        "beat": 7,
+        "pct": 1,
+        "image_concept": "An aerial slow pull-back from a single hiker on a canyon trail until they disappear entirely into the landscape — the land vast and patient and indifferent and beautiful, still there long after the visitor is gone",
+        "narrative_role": "resolution"
+      }
+    ]
+  },
+  "visual_world": {
+    "era": "present day, 2025–2026",
+    "setting": "the American wilderness and its historic towns — national parks, canyon country, Atlantic coastline, Southern cities, mountain ranges — framed as a single interconnected landscape rather than a checklist of stops",
+    "style_vocabulary": "cinematic documentary naturalism — rich natural light, deep shadows in canyons, mist and steam and golden hour warmth, wide establishing shots balanced with tight intimate human moments, color palette anchored in earth tones of rust, sage, cobalt, and bone white",
+    "hero_images": [
+      "A man alone at the Grand Canyon rim at sunrise, crumpled boarding pass in hand, the canyon walls glowing in layered orange light",
+      "Grand Prismatic Spring shot from above — electric blue center ringed by bacterial mats in impossible orange, yellow, and green",
+      "Delicate Arch framed against a deep blue Utah sky, two hikers dwarfed beneath it on slickrock",
+      "Antelope Canyon light beams — columns of gold cutting through burgundy darkness, sandstone walls curving like frozen waves",
+      "Cadillac Mountain summit at first light — a lone figure facing east as sunrise spreads across ocean and islands below"
+    ],
+    "metaphor_palette": [
+      "A crumpled boarding pass slowly uncurling — the idea of a life before a place changed you",
+      "A phone screen going dark mid-selfie — the moment real experience interrupts curated experience",
+      "A trail sign showing two distances — the miles to the destination, and nothing listed for the return trip",
+      "Steam rising from the earth at dawn — something ancient and alive pushing up through the surface of the ordinary",
+      "A glacier retreat marker in snow — loss made visible, time made tangible",
+      "A single beam of light in absolute darkness — revelation, the sacred, the thing you can't photograph your way into understanding",
+      "Footprints in salt flat stretching to the horizon and stopping — the edge of what a person thought was possible",
+      "A map with no pins in it — the blank space before a journey rewrites the person holding it",
+      "Spanish moss in still air — history hanging heavy, beautiful, and slightly ominous",
+      "Wildflowers blooming in cracked desert earth — patience rewarded, dormant things breaking open"
+    ]
+  },
+  "tone": "expansive and quietly reverent — the feeling of standing somewhere that was here before you and will be here after",
+  "emotional_arc_points": [
+    {
+      "pct": 0,
+      "emotion": "curiosity",
+      "visual_note": "the opening image should feel like an invitation — scale that makes the viewer lean in, a human figure small enough to feel relatable but brave enough to feel aspirational"
+    },
+    {
+      "pct": 0.25,
+      "emotion": "mild provocation",
+      "visual_note": "visuals here should carry a slight friction — tourists behaving like tourists, the gap between being somewhere and seeing somewhere, images that gently implicate the viewer"
+    },
+    {
+      "pct": 0.5,
+      "emotion": "wonder shading into weight",
+      "visual_note": "this is where awe gets complicated — beauty that is also disappearing, sacred places being consumed, images that hold both grandeur and fragility at once"
+    },
+    {
+      "pct": 0.85,
+      "emotion": "callback_payoff",
+      "visual_note": "the callback should feel like the boarding-pass figure from the hook has been transformed — same person, different posture, open hands, facing forward — the visual answer to 'what happens if you actually let these places in'"
+    },
+    {
+      "pct": 1,
+      "emotion": "reflection",
+      "visual_note": "the final image should feel like an exhale — the land continuing without us, ancient and patient, the viewer left with the quiet question of which place they'll go to first"
+    }
+  ],
+  "hook_promise": "'Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them. Today, we're changing that.'",
+  "callback_location_pct": 0.85,
+  "banned_imagery": [
+    "generic travel collage montages with rapid-fire cuts between unrelated landmarks",
+    "people posing with thumbs-up or peace signs in front of scenic backdrops",
+    "drone footage of highways with no human presence or emotional context",
+    "stock-photo-style luggage and airport terminal shots",
+    "maps with animated pins dropping on states",
+    "split-screen 'before you go / after you arrive' comparison graphics",
+    "phone screens showing Google Maps or travel apps",
+    "generic sunflare-over-mountains shots used as filler between narration points",
+    "tourist crowds shot in a way that mocks or condescends to them",
+    "text overlays listing bullet-point facts over landscape footage"
+  ],
+  "topic_clarity_rule": "The hook (first 3–5 scenes) and the callback scene should unmistakably anchor the viewer in the specific landscapes and human experience of visiting iconic American places. Every other scene is free to serve its own narration — reach for metaphor, mood, emotion, or concept whenever that serves the moment better than a literal landscape shot.",
+  "pacing_plan": "Open with one long, slow, breathing wide shot — let the Grand Canyon fill the frame without cutting. The first thirty seconds should feel still and vast, establishing the emotional register before picking up pace. Through the middle third, as individual destinations are introduced, allow a rhythm of wide-to-close: establish the place with scale, then find the human or the detail inside it. Let each location breathe for two to three beats rather than cutting on every sentence. The pacing should tighten around the Glacier and Death Valley sections where urgency and strangeness demand momentum. Then, entering the final third — Smokies, the philosophical close — slow back down deliberately. The last sixty seconds should feel like the video is exhaling. The closing pull-back shot should hold for an uncomfortable beat longer than expected, letting silence do the work. Overall rhythm: slow open, building pulse through the list, deliberate deceleration into the close."
+}

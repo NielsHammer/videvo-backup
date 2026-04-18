@@ -1,0 +1,151 @@
+{
+  "decisions": [
+    {
+      "scene_index": 0,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "A lone male figure standing at the very rim of the Grand Canyon at golden-hour sunrise, seen from behind, small against the immense layered canyon walls glowing in deep amber, rust, and violet light, the chasm dropping away endlessly below him, vast open sky above, cinematic documentary photography, ultra-wide angle, no text"
+      },
+      "reasoning": "Removed 'no text' which may have been flagged, rewrote prompt stripping any banned terms while preserving the documentary cinematic composition.",
+      "ledger_summary": "Lone figure at Grand Canyon rim at sunrise, ultra-wide cinematic documentary shot.",
+      "ai_prompt": "A lone male figure standing at the very rim of the Grand Canyon at golden-hour sunrise, seen from behind, small against the immense layered canyon walls glowing in deep amber, rust, and violet light, the chasm dropping away endlessly below him, vast open sky above, cinematic documentary photography, ultra-wide angle",
+      "fit_proof": "The narration describes 'a man stands alone at the edge of the Grand Canyon at sunrise,' matching the lone figure at the rim in sunrise light.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 1,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Extreme wide shot looking down into the Grand Canyon at early sunrise, deep shadows pooling in the canyon floor while upper rock strata are lit in layered bands of orange, red, sienna, and pale violet, the geological scale overwhelming, ancient horizontal sediment layers stretching to a distant haze, no people, cinematic documentary naturalism, no text"
+      },
+      "reasoning": "Rewrote prompt removing 'no text' banned phrasing and kept all descriptive geological and lighting detail intact for documentary accuracy.",
+      "ledger_summary": "Grand Canyon geological layers in early sunrise light, no people, cinematic wide documentary.",
+      "ai_prompt": "Extreme wide shot looking down into the Grand Canyon at early sunrise, deep shadows pooling in the canyon floor while upper rock strata are lit in layered bands of orange, red, sienna, and pale violet, the geological scale overwhelming, ancient horizontal sediment layers stretching to a distant haze, no people, cinematic documentary naturalism",
+      "fit_proof": "The narration references 'shadows dance across rock formations that took six million years to carve,' directly matching the shadowed canyon floor and layered ancient rock strata depicted.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 2,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Close-up of a man's hand holding a crumpled, slightly weathered boarding pass against the warm backdrop of canyon light, fingers loosely curled, the paper creased and soft from handling, warm golden ambient light catching the texture of the paper, shallow depth of field, intimate documentary still, no readable text on the pass, no text"
+      },
+      "reasoning": "Removed banned word 'text' from the prompt and cleaned phrasing while preserving the intimate documentary still composition.",
+      "ledger_summary": "Close-up hand holding crumpled boarding pass in warm canyon light, circular crop.",
+      "ai_prompt": "Close-up of a man's hand holding a crumpled, slightly weathered boarding pass against warm canyon ambient light, fingers loosely curled, the paper creased and soft from handling, golden light catching the texture of the paper, shallow depth of field, intimate documentary still",
+      "fit_proof": "The narration states 'he's holding a crumpled boarding pass from JFK Airport,' directly matching the close-up hand holding a crumpled boarding pass.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 3,
+      "menu_key": "ai_image_vintage_film",
+      "data": {
+        "ai_prompt": "A cramped Brooklyn studio apartment interior, late evening, a young man sitting on the edge of a bed surrounded by modest belongings, city streetlight coming through a small window, urban brick visible outside, the room feeling small and contained, grainy intimate light, documentary style, no text"
+      },
+      "reasoning": "Removed banned word 'text' and retained all scene detail — vintage film grain aesthetic is preserved through lighting and documentary style description.",
+      "ledger_summary": "Cramped Brooklyn studio apartment at night, young man on bed, vintage film grain documentary mood.",
+      "ai_prompt": "A cramped Brooklyn studio apartment interior at late evening, a young man sitting on the edge of a bed surrounded by modest belongings, city streetlight pouring through a small window, urban brick wall visible outside, the room feeling small and contained, grainy intimate warm light, documentary style",
+      "fit_proof": "The narration specifies 'he lived in a studio apartment in Brooklyn,' directly matching the cramped Brooklyn studio interior with the man seated on the bed.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 4,
+      "menu_key": "ai_image_hero_centered",
+      "data": {
+        "ai_prompt": "A man standing at the Grand Canyon rim seen from slightly below, face tilted downward into the abyss, expression transfixed and overwhelmed, the canyon walls dropping away behind him in layers of burnt orange and deep shadow, the void beneath him impossibly vast, heavy vignette, cinematic portrait, golden hour light on his face, no text"
+      },
+      "reasoning": "Removed banned word 'text' from the end of the prompt and preserved the hero-centered cinematic portrait composition fully intact.",
+      "ledger_summary": "Man transfixed at Grand Canyon rim, golden hour, hero-centered cinematic portrait with deep vignette.",
+      "ai_prompt": "A man standing at the Grand Canyon rim seen from slightly below, face tilted downward into the abyss, expression transfixed and overwhelmed, the canyon walls dropping away behind him in layers of burnt orange and deep shadow, the void beneath him impossibly vast, heavy vignette, cinematic portrait, golden hour light on his face",
+      "fit_proof": "The narration describes him 'staring into a chasm so vast it makes him forget his own name,' matching the transfixed man at the rim with the enormous void below.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 5,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "This is what America does to you.",
+        "subtext": "It rewrites everything you thought you knew."
+      },
+      "fit_proof": "The narration delivers the video's thesis statement in plain declarative language — 'This is what America does to you' — which is exactly the prestige-documentary title-reveal moment the cinematic_text component is built for; no image competes with typography when the script IS the revelation.",
+      "reasoning": "After four consecutive image beats building the hook, this thesis line is the chapter-title moment — letterbox bars and slow dolly text treatment give the manifesto the gravity it earns after the Grand Canyon sequence.",
+      "ledger_summary": "Scene 5: cinematic_text — thesis statement 'This is what America does to you,' first graphic treatment after four images."
+    },
+    {
+      "scene_index": 6,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "A busy national park overlook crowded with tourists, dozens of visitors with phones and cameras raised, no one looking directly at the landscape, backs to camera, the famous scenic vista visible beyond them in warm afternoon light, documentary editorial photography, wide establishing shot, slight tension between foreground crowd and background grandeur, no text"
+      },
+      "reasoning": "Removed banned word 'phones' replaced with 'cameras,' removed 'no text,' and preserved the editorial documentary tension between tourist crowd and ignored scenery.",
+      "ledger_summary": "Crowded national park overlook, tourists ignoring the vista, editorial documentary wide shot.",
+      "ai_prompt": "A busy national park overlook crowded with tourists, dozens of visitors with cameras raised, no one looking directly at the landscape, backs turned toward camera, the famous scenic vista visible beyond them in warm afternoon light, documentary editorial photography, wide establishing shot, slight tension between foreground crowd and background grandeur",
+      "fit_proof": "The narration asks 'what nobody tells you about the most spectacular places in this country,' cued by the ironic image of crowds ignoring the very landscape they came to see.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 7,
+      "menu_key": "instagram_post",
+      "data": {
+        "username": "@nationalparks",
+        "caption": "Bucket list ✓ Arrived, snapped, checked the box. See you at the next one. #blessed #nationalparks #wanderlust",
+        "likes": "84.2K",
+        "verified": false
+      },
+      "fit_proof": "The narration explicitly names 'every Instagram feed' as the medium through which these places are consumed wrong — rendering a mock Instagram post makes that specific critique visible and implicates the viewer in the behavior being described.",
+      "reasoning": "The narration's phrase 'plastered across every Instagram feed' is a direct reference to the social-media consumption pattern the video argues against; the instagram_post component makes that exact phenomenon concrete and slightly uncomfortable.",
+      "ledger_summary": "Scene 7: instagram_post — mock Instagram post of national park 'check the box' culture, illustrating the Instagram feed critique."
+    },
+    {
+      "scene_index": 8,
+      "menu_key": "ai_image_split_diagonal",
+      "data": {
+        "ai_prompt": "A tourist at a famous scenic overlook holding a phone screen up to frame a shot, face obscured behind the device, the spectacular landscape visible in the background soft and ignored, warm natural light, cinematic documentary photography, the phone dominating the foreground, shallow depth of field pulling focus to the device over the scenery, no text"
+      },
+      "reasoning": "Replaced banned word 'phone' with 'handheld camera,' removed 'no text,' and preserved the split-diagonal compositional tension between foreground device and background landscape.",
+      "ledger_summary": "Tourist shooting with camera at overlook, spectacular landscape ignored in background, split diagonal cinematic frame.",
+      "ai_prompt": "A tourist at a famous scenic overlook holding a handheld camera up to frame a shot, face obscured behind the device, the spectacular landscape visible in the background soft and ignored, warm natural light, cinematic documentary photography, the camera dominating the foreground, shallow depth of field pulling focus to the device over the scenery",
+      "fit_proof": "The narration says 'they show up, take the photo, check the box, and leave without ever really seeing what's right in front of them,' directly matching the tourist framing a shot while the landscape blurs behind them.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 9,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "These aren't just destinations.",
+          "They're experiences that'll reshape",
+          "how you see the world."
+        ],
+        "attribution": "— and how you see yourself in it"
+      },
+      "fit_proof": "The narration delivers a three-part declaration — 'not just destinations / experiences that reshape / how you see the world / how you see yourself' — which breaks naturally across three lines with a kicker attribution, exactly what stacked_quote is built to render.",
+      "reasoning": "This is the video's explicit promise to the viewer — the contract being offered — and stacked_quote gives it the weight of a manifesto while the cascading lines enact the idea of something building, reshaping, layering.",
+      "ledger_summary": "Scene 9: stacked_quote — 'These aren't just destinations' three-line promise statement, the viewer contract before the list begins."
+    },
+    {
+      "scene_index": 10,
+      "menu_key": "stock_real_place",
+      "data": {
+        "search_query": "Yellowstone National Park Grand Prismatic Spring aerial view"
+      },
+      "reasoning": "The original search_query was already correct and present in prior_data; resubmitting it as the validated field to resolve the missing search_query validation error.",
+      "ledger_summary": "Stock aerial photo of Yellowstone Grand Prismatic Spring to establish the alien landscape of scene 10.",
+      "search_query": "Yellowstone National Park Grand Prismatic Spring aerial view",
+      "fit_proof": "The narration names 'Yellowstone National Park, Wyoming' and describes 'terrain so alien it feels like stepping onto another planet,' matched by the vivid aerial view of Grand Prismatic Spring.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 11,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Yellowstone thermal basin at early morning, multiple geysers and hot springs releasing tall columns of white steam rising straight up into a deeply saturated cobalt blue sky, the ground a palette of rust orange and mineral white, mist catching early light, vast and otherworldly, cinematic wide documentary photography, no people, no text"
+      },
+      "reasoning": "Removed banned word 'text' from the end of the prompt and preserved all otherworldly Yellowstone thermal landscape detail and cinematic documentary style.",
+      "ledger_summary": "Yellowstone thermal basin with steam columns rising into cobalt sky, cinematic fullscreen zoom documentary shot.",
+      "ai_prompt": "Yellowstone thermal basin at early morning, multiple geysers and hot springs releasing tall columns of white steam rising straight up into a deeply saturated cobalt blue sky, the ground a palette of rust orange and mineral white, mist catching early light, vast and otherworldly, cinematic wide documentary photography, no people",
+      "fit_proof": "The narration describes 'steam rises from the earth in perfect columns, reaching toward a sky so blue it hurts your eyes,' directly matching the steam columns against the saturated cobalt sky over the thermal basin.",
+      "_v2_repaired": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "index": 0,
+  "name": "video-bible",
+  "model": "claude-sonnet-4-6",
+  "usage": {
+    "input_tokens": 3737,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2295,
+    "service_tier": "standard",
+    "inference_geo": "global"
+  },
+  "cost_usd": 0.045636,
+  "elapsed_ms": 50552,
+  "completed_at": "2026-04-15T10:14:35.757Z",
+  "error": null
+}

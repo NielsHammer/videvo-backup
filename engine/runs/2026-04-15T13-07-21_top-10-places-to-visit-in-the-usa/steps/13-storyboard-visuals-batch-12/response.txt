@@ -1,0 +1,25 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 132,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "A lone figure standing on a vast canyon rim at golden hour, head tilted back and face lifted toward an immense open sky, phone nowhere in sight, arms relaxed at sides — the canyon walls glowing in deep amber and violet, the landscape ancient and boundless, the person small but present, cinematic documentary naturalism, rust and cobalt palette, ultra-wide.",
+      "reasoning": "The narration's core image — someone finally looking up from their screen to see what's been waiting — deserves the slow, reverent Ken-Burns zoom of fullscreen_zoom; it mirrors the bible's 'exhale' pacing directive for the final act and echoes the open-hands silhouette callback from scene 127 without repeating that beat exactly.",
+      "ledger_summary": "Scene 132: ai_image_fullscreen_zoom — lone figure head lifted to sky at canyon rim, golden hour, no phone, outro philosophical image."
+    },
+    {
+      "scene_index": 133,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "The only question left is which one you'll see first.",
+        "accent_word": "first"
+      },
+      "fit_proof": "The narration is a single direct-address closing question — 'which one you'll see first' — that needs maximum whitespace and typographic focus to land as an invitation rather than a statement; minimal_centered isolates those words on a blank field so the viewer sits with the question alone, exactly as the pacing plan's 'exhale' directive requires.",
+      "reasoning": "This is the video's final beat — a clean, quiet question addressed straight to the viewer — and minimal_centered with 'first' accented delivers it with the elegant restraint the outro demands, breaking the run of fullscreen images with one last graphic breath.",
+      "ledger_summary": "Scene 133: minimal_centered — 'The only question left is which one you'll see first,' accent on 'first,' final closing graphic of the video."
+    }
+  ]
+}
+```

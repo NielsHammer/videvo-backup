@@ -1,0 +1,159 @@
+{
+  "decisions": [
+    {
+      "scene_index": 84,
+      "menu_key": "before_after",
+      "data": {
+        "before": "Baseline Revenue",
+        "after": "3× Revenue",
+        "label": "18 months of owned mornings"
+      },
+      "fit_proof": "The narration delivers two explicit states — Rachel's starting revenue and her tripled result — making before_after the exact right component; it shows the transformation without fabricating a number not in the narration.",
+      "reasoning": "This is the hero reveal beat for Rachel's arc — a transformation needs a transformation component, and before_after captures the directional shift without an AI image that would dilute the quantified climax.",
+      "ledger_summary": "Scene 84: before_after — Rachel Kim revenue tripled in 18 months, transformation reveal beat."
+    },
+    {
+      "scene_index": 85,
+      "menu_key": "elegant_accent",
+      "data": {
+        "text": "NUMBER FIVE\nThe 2026 Reality.",
+        "kicker": "CHAPTER FIVE"
+      },
+      "fit_proof": "This is a direct chapter-break transition matching the established section-title grammar used in scenes 8, 22, 41, and 64 — elegant_accent with NUMBER + title is the video's structural language for these beats.",
+      "reasoning": "Consistency with the video's five prior chapter breaks demands elegant_accent; deviating here would break the visual grammar that signals a new section to the viewer.",
+      "ledger_summary": "Scene 85: elegant_accent — 'NUMBER FIVE / The 2026 Reality' chapter break, consistent with prior section titles."
+    },
+    {
+      "scene_index": 86,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Wide shot of a contemporary American city street at dawn, amber streetlights fading as cool morning light rises, a lone figure walking among empty storefronts, mist near the pavement, long shadows, shallow focus, documentary realism, warm and cool color contrast, cinematic stillness, no text, no devices",
+      "reasoning": "This transitional bridge — 'why this matters more now than ever' — needs a visual that carries weight without declaring a stat; the slow Ken-Burns zoom on an empty dawn street holds the contemplative mood and earns the incoming urgency without jumping ahead.",
+      "ledger_summary": "Scene 86: ai_image_fullscreen_zoom — lone figure on empty dawn city street, transitional weight into the distraction-era argument."
+    },
+    {
+      "scene_index": 87,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "The most distracted era in human history.",
+        "subtext": "And it's getting worse."
+      },
+      "fit_proof": "The narration makes a sweeping civilizational claim — 'the most distracted era in human history' — which demands cinematic scale; letterbox bars and prestige-documentary type treatment give the declaration the gravity it earns.",
+      "reasoning": "This is a thesis-level statement opening a new chapter, not a data point — cinematic_text gives it the weight of a documentary title card rather than flattening it into a stat or minimalist text.",
+      "ledger_summary": "Scene 87: cinematic_text — 'The most distracted era in human history' declared with letterbox gravitas."
+    },
+    {
+      "scene_index": 88,
+      "menu_key": "spotlight_stat",
+      "data": {
+        "value": "96×",
+        "label": "phone checks per day",
+        "context": "The average person, every single day"
+      },
+      "fit_proof": "The narration names a specific number — ninety-six times per day — that is the entire point of the scene; spotlight_stat gives that number maximum visual impact as a standalone quantified fact.",
+      "reasoning": "Ninety-six phone checks is a gut-punch statistic that deserves its own full-screen moment; spotlight_stat makes the viewer absorb the number before the next stat lands.",
+      "ledger_summary": "Scene 88: spotlight_stat — 96× phone checks per day, distraction-era data beat."
+    },
+    {
+      "scene_index": 89,
+      "menu_key": "big_number",
+      "data": {
+        "value": "121",
+        "label": "emails per day",
+        "context": "The average inbox, every single day",
+        "prefix": "",
+        "suffix": ""
+      },
+      "fit_proof": "The narration delivers a single raw number — one hundred and twenty-one emails — with nothing else; big_number is larger and more visceral than spotlight_stat, appropriate for a staccato stat in a rapid accumulation sequence.",
+      "reasoning": "This is a fast 1.8-second beat in a building stack of distraction stats — big_number hits hard and fast, matching the pacing without needing context copy around it.",
+      "ledger_summary": "Scene 89: big_number — 121 emails per day, rapid-fire distraction stat in accumulation sequence."
+    },
+    {
+      "scene_index": 90,
+      "menu_key": "notification_stack",
+      "data": {
+        "notifications": [
+          {
+            "icon": "📳",
+            "title": "Interrupted",
+            "text": "Digital notification — 11 minutes",
+            "time": "just now"
+          },
+          {
+            "icon": "📳",
+            "title": "Interrupted again",
+            "text": "Another alert pulling focus away",
+            "time": "11 min ago"
+          },
+          {
+            "icon": "📳",
+            "title": "Interrupted again",
+            "text": "Every eleven minutes. All day long.",
+            "time": "22 min ago"
+          }
+        ]
+      },
+      "fit_proof": "The narration describes being interrupted 'every eleven minutes by some form of digital notification' — notification_stack physically visualizes that cascade of interruptions arriving in sequence, making the stat felt rather than just read.",
+      "reasoning": "Three cascading notification cards landing on screen enact the very interruption pattern the narration describes, creating a kinesthetic recognition beat that an image or text treatment cannot achieve.",
+      "ledger_summary": "Scene 90: notification_stack — three interruption cards visualizing 'every eleven minutes' digital notification stat."
+    },
+    {
+      "scene_index": 91,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "Your attention has become the most valuable commodity on earth.",
+        "kicker": "THE 2026 REALITY"
+      },
+      "fit_proof": "This is the single declarative thesis of the entire chapter — a hero sentence that deserves theater; spotlight_statement opens a warm spotlight from darkness, giving it the solemn weight appropriate for the section's central claim.",
+      "reasoning": "The narration delivers the video's core economic argument in one sentence — 'the most valuable commodity on earth' — and this hero-importance reveal needs cinematic presence, not a data visualization or image underneath it.",
+      "ledger_summary": "Scene 91: spotlight_statement — 'Your attention has become the most valuable commodity on earth,' chapter thesis with spotlight treatment."
+    },
+    {
+      "scene_index": 92,
+      "menu_key": "ai_image_magazine",
+      "data": {},
+      "ai_prompt": "Wide editorial shot of a vast open-plan tech company lobby, rows of monitors glowing cool blue, empty ergonomic chairs, the scale of the space emphasizing industrial-grade infrastructure, late evening mood, hard shadows, cold palette, documentary realism, no people visible, no readable text on any surface, cinematic stillness",
+      "reasoning": "The narration describes 'tech companies spending billions' — a magazine-style wide editorial shot of an enormous, cold, inhuman tech infrastructure space visualizes the industrial scale of the attention economy without fabricating a stat.",
+      "ledger_summary": "Scene 92: ai_image_magazine — wide cold tech infrastructure space, visualizes scale of billions spent on attention capture."
+    },
+    {
+      "scene_index": 93,
+      "menu_key": "ai_image_framed",
+      "data": {},
+      "ai_prompt": "Extreme close-up of a hand reaching toward a smartphone on a bedside table in early morning darkness, cool blue ambient light, rumpled sheets visible, the phone face-up and glowing faintly, the gesture intimate and reflexive, shallow depth of field, documentary photography, warm skin tones against cold blue background, no readable screen content",
+      "reasoning": "This is a precise intimate moment — 'hand over their attention the moment they wake up' — the framed treatment holds it like a portrait, giving the reflexive reaching gesture the quiet intimacy it needs without the full-bleed drama of fullscreen.",
+      "ledger_summary": "Scene 93: ai_image_framed — close-up hand reaching for glowing phone in morning darkness, 'hand over attention' moment."
+    },
+    {
+      "scene_index": 94,
+      "menu_key": "phone_screen",
+      "data": {
+        "app": "generic",
+        "title": "6:03 AM",
+        "notification": "Reach for me before your feet hit the floor.",
+        "stats": [
+          "Morning. Already."
+        ]
+      },
+      "fit_proof": "The narration is explicitly about reaching for a phone before feet hit the floor — phone_screen renders the exact device UI being described, making the moment unmistakably specific and visceral rather than merely implied by an image.",
+      "reasoning": "This 2.4-second beat is a tight, specific phone-reach moment; the phone_screen component shows the glowing device from the inside, literalizing 'reach for their phone' with a cleanliness an AI-generated screen cannot match.",
+      "ledger_summary": "Scene 94: phone_screen — early morning phone UI, 'reach for phone before feet hit floor' beat."
+    },
+    {
+      "scene_index": 95,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "Other people's thoughts.",
+          "Other people's priorities.",
+          "Other people's carefully crafted content.",
+          "Designed to engage. Not to fulfill."
+        ],
+        "attribution": "The first hour of their day — owned by someone else"
+      },
+      "fit_proof": "The narration delivers a deliberate triadic structure — 'other people's thoughts, other people's priorities, other people's carefully crafted content' — which maps directly onto stacked_quote's cascade of lines, making the rhetorical rhythm visually felt.",
+      "reasoning": "This is the chapter's closing verdict and the longest scene at 9.1 seconds; the four-line cascade arriving in sequence gives the triadic 'other people's' repetition the weight of a spoken sermon, earning the slow pace the pacing plan prescribes for this section.",
+      "ledger_summary": "Scene 95: stacked_quote — four-line 'other people's thoughts / priorities / content / designed to engage not fulfill' cascade, closing verdict of the 2026 reality chapter."
+    }
+  ]
+}

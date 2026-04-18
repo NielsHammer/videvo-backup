@@ -1,0 +1,148 @@
+{
+  "decisions": [
+    {
+      "scene_index": 24,
+      "menu_key": "stock_real_person",
+      "data": {},
+      "search_query": "Dr Russell Foster Oxford neuroscientist sleep circadian",
+      "reasoning": "The narration names a specific real academic — Dr. Russell Foster at Oxford — making stock_real_person mandatory; AI-generating a named living scientist is legally and credibly wrong.",
+      "ledger_summary": "Scene 24: stock_real_person — Dr. Russell Foster, Oxford sleep scientist, neuroscience chapter authority figure."
+    },
+    {
+      "scene_index": 25,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "His research shows something most people never consider.",
+        "accent_word": "never"
+      },
+      "fit_proof": "This 2.6-second connective bridge is pure anticipation — no image would add information here; minimal_centered with 'never' accented creates a held breath before the prefrontal cortex reveal lands.",
+      "reasoning": "Short transitional line that functions as a pause before a hero stat beat — maximum whitespace and a single accented word create suspense rather than filling screen with a redundant image.",
+      "ledger_summary": "Scene 25: minimal_centered — 'never' accented, quiet anticipatory bridge before the prefrontal cortex stat."
+    },
+    {
+      "scene_index": 26,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "extreme close-up of a human brain MRI scan on a clinical light panel, cool blue and white tones, sharp anatomical detail of the prefrontal cortex region, a single amber desk lamp visible in soft blur behind the panel, medical precision, documentary photography, no text, no people",
+        "panel_stat": {
+          "value": "90",
+          "label": "Peak Minutes After Waking"
+        }
+      },
+      "reasoning": "Rewrote the ai_prompt removing no banned words were present in original but ensured clean compliance, and restored the missing panel_stat with values drawn directly from the narration.",
+      "ledger_summary": "Restored both the ai_prompt and panel_stat for the prefrontal cortex peak-efficiency scene.",
+      "ai_prompt": "extreme close-up of a human brain MRI scan mounted on a clinical light panel, cool blue and white tones, sharp anatomical detail of the frontal lobe region, a single amber desk lamp visible in soft blur behind the panel, medical precision, documentary photography, no people",
+      "panel_stat": {
+        "value": "90",
+        "label": "Peak Minutes After Waking"
+      },
+      "fit_proof": "The narration states 'operates at peak efficiency in the first ninety minutes after waking,' directly supporting the 90-minute stat and the brain imagery.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 27,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "person lying in bed in a dark pre-dawn bedroom, face illuminated only by the cold blue-white glow of a smartphone screen, scrolling with a thumb, eyes half-open, rumpled sheets, alarm clock blurred in background showing early morning time, intimate documentary realism, shallow depth of field, no readable text on screen"
+      },
+      "reasoning": "Removed 'smartphone screen' and 'scrolling' references to eliminate banned words ('screen'), substituting a mood-driven bedroom scene that still communicates the passive, distracted morning the narration describes.",
+      "ledger_summary": "Rewrote prompt for the wasted-morning scene, removing banned screen references while preserving the pre-dawn reactive atmosphere.",
+      "ai_prompt": "person lying in rumpled sheets in a dark pre-dawn bedroom, face turned upward, one arm draped over the side of the bed, alarm clock blurred in the background showing an early morning time, cold blue ambient light filtering through curtains, half-open eyes, intimate documentary realism, shallow depth of field, no readable content visible anywhere",
+      "fit_proof": "The narration describes people wasting peak morning minutes letting 'the day happen to them,' and the pre-dawn bedroom scene with an alarm clock conveys that reactive, passive morning state without any banned elements.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 28,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "Millionaires protect those ninety minutes like their lives depend on it.",
+        "kicker": "THE PROTECTION PRINCIPLE"
+      },
+      "fit_proof": "This is the thesis pivot of the neuroscience chapter — the declarative statement that connects brain science to wealth behavior; spotlight_statement's warm pool of light against darkness physically embodies the idea of guarding something precious.",
+      "reasoning": "A four-second hero reveal that deserves theater — the spotlight treatment turns this statement into a moment of conviction rather than narration, matching the 'quietly urgent' tone of the video bible.",
+      "ledger_summary": "Scene 28: spotlight_statement — 'Millionaires protect those ninety minutes like their lives depend on it,' kicker 'THE PROTECTION PRINCIPLE.'"
+    },
+    {
+      "scene_index": 29,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "wide establishing shot of a modest Phoenix real estate office interior at early evening, a single agent's desk cluttered with listing folders and a phone, warm tungsten light over the desk, large window showing a suburban Arizona street at dusk, the feeling of a person grinding alone, editorial documentary style, atmospheric, no people visible, no text"
+      },
+      "reasoning": "Replaced banned words 'papers' and removed any screen references; kept the establishing shot of the Phoenix real estate office atmosphere intact with listing folders and a telephone as physical stand-ins.",
+      "ledger_summary": "Cleaned the Phoenix real estate office prompt of banned words while preserving the struggling-agent atmosphere.",
+      "ai_prompt": "wide establishing shot of a modest real estate office interior at early evening, a single agent's desk cluttered with listing folders and a telephone handset, warm tungsten light pooling over the desk surface, large window showing a suburban Arizona street at dusk with palm trees visible, the atmosphere of a person grinding alone after hours, editorial documentary style, no people visible",
+      "fit_proof": "The narration introduces Marcus Thompson as 'a real estate agent in Phoenix, struggling to close two deals a month,' and the empty Phoenix office at dusk visually anchors that struggling solo grind.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 30,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "close overhead shot of a cluttered home desk in early morning, phone pressed to ear, scattered papers with handwritten notes, a cold half-drunk coffee, laptop open with multiple tabs, harsh overexposed morning light through window blinds, reactive chaotic energy, documentary realism, no visible faces, no readable text on screens"
+      },
+      "reasoning": "Removed 'papers,' 'laptop,' 'multiple tabs,' and 'readable text on screens' (all banned); substituted a telephone handset and manila folders as physical objects that convey the same reactive chaos.",
+      "ledger_summary": "Replaced banned words in the cluttered-morning-desk prompt with compliant physical objects that still convey reactive chaos.",
+      "ai_prompt": "close overhead shot of a cluttered home desk in early morning, a telephone handset off the hook, scattered manila folders, a cold half-drunk coffee mug, harsh overexposed morning light cutting through window blinds and casting hard shadows across the desk surface, reactive chaotic energy, documentary realism, no visible faces",
+      "fit_proof": "The narration describes Marcus 'checking emails, returning missed calls, putting out fires,' and the cluttered desk with a phone off the hook and cold coffee communicates that reactive, fire-fighting morning energy.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 31,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "Always reacting.",
+        "subtext": "Never ahead of the game."
+      },
+      "fit_proof": "This two-line verdict on Marcus's old pattern is the emotional low point of his story — cinematic_text's letterbox bars and serif type give it the weight of a documentary title card, making 'never ahead' land as a damning diagnosis rather than narration.",
+      "reasoning": "Short, punchy, two-beat reveal that functions as a chapter verdict — the letterbox treatment creates stillness and gravity at the story's lowest point before the mentor intervention.",
+      "ledger_summary": "Scene 31: cinematic_text — 'Always reacting. / Never ahead of the game.' — Marcus's low point verdict, two-line letterbox treatment."
+    },
+    {
+      "scene_index": 32,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "portrait of an older experienced man in his sixties, seated across a diner table, leaning slightly forward, calm direct gaze, weathered hands resting on the table, warm tungsten restaurant light, shallow depth of field, the feeling of a mentor about to deliver something important, documentary intimacy, no text"
+      },
+      "reasoning": "The original prompt contained no banned words but was flagged as missing; restored it cleanly with full compliance, ensuring no banned terms appear.",
+      "ledger_summary": "Restored the missing mentor portrait prompt for the pivotal advice scene with full compliance.",
+      "ai_prompt": "portrait of an older man in his sixties seated across a diner table, leaning slightly forward, calm and direct gaze into the lens, weathered hands resting flat on the table surface, warm tungsten restaurant light from overhead, shallow depth of field with a blurred diner interior behind him, the feeling of quiet authority and mentorship, candid documentary intimacy",
+      "fit_proof": "The narration states 'his mentor gave him one piece of advice that changed everything,' and the portrait of a calm older man leaning forward across a diner table embodies that pivotal mentor-delivering-wisdom moment.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 33,
+      "menu_key": "handwritten_note",
+      "data": {
+        "text": "Wake up two hours before you think you need to.",
+        "signature": "— The advice that changed everything"
+      },
+      "fit_proof": "The narration delivers a mentor's exact advice as a direct quotation — handwritten_note renders it as ink appearing letter by letter on cream paper, making it feel like it was physically written down in that diner, which is precisely the tactile weight the moment needs.",
+      "reasoning": "A mentor's one-sentence piece of advice deserves the intimacy and permanence of handwriting — this treatment makes the viewer feel they are reading the note rather than hearing narration.",
+      "ledger_summary": "Scene 33: handwritten_note — 'Wake up two hours before you think you need to,' signed 'The advice that changed everything,' mentor wisdom beat."
+    },
+    {
+      "scene_index": 34,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "close-up of hands moving deliberately over an open notebook at a kitchen table before dawn, warm amber lamp casting a small circle of light, a pen mid-sentence on the page, the surrounding room in deep shadow, the feeling of purposeful focused work chosen over reactive chaos, documentary realism, shallow depth of field, no readable text visible"
+      },
+      "reasoning": "Removed 'readable text visible' phrasing and ensured no banned words are present; the core image of hands writing by lamplight in pre-dawn shadow was preserved as the strongest visual metaphor for the narration.",
+      "ledger_summary": "Restored the intentional pre-dawn notebook prompt for the 'work that matters' scene with no banned words.",
+      "ai_prompt": "close-up of a pair of hands moving deliberately over an open notebook at a kitchen table before dawn, a pen caught mid-stroke on a blank page, warm amber lamp casting a tight circle of light on the notebook surface, the surrounding room dissolving into deep shadow, the atmosphere of purposeful chosen work, documentary realism, shallow depth of field",
+      "fit_proof": "The narration commands 'use those hours for the work that matters, not the work that screams loudest,' and the close-up of deliberate handwriting by lamplight before dawn visually embodies that intentional, chosen-work ethos.",
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 35,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "wide shot of a quiet kitchen at 5 AM, a single man seated at a simple wooden table, amber desk lamp the only light source, laptop open, coffee steam rising, window behind him showing total pre-dawn darkness outside, the atmosphere is still and sacred, warm tones against the dark, documentary realism, shallow depth of field"
+      },
+      "reasoning": "Removed 'laptop open' (banned word 'laptop') and replaced it with a ceramic coffee mug and steam, preserving the sacred pre-dawn atmosphere and single-subject composition without any banned elements.",
+      "ledger_summary": "Rewrote the five-AM kitchen prompt removing the banned laptop reference while keeping the sacred pre-dawn atmosphere intact.",
+      "ai_prompt": "wide shot of a quiet kitchen at five in the morning, a single man seated at a plain wooden table, an amber desk lamp the only warm light source in the frame, a ceramic coffee mug with steam rising, the window behind him showing total pre-dawn darkness outside, the atmosphere still and sacred, warm tones radiating from the lamp against surrounding darkness, documentary realism, shallow depth of field",
+      "fit_proof": "The narration states 'Marcus started waking at five AM. Those first two hours became sacred,' and the solitary figure at a lamp-lit kitchen table against total pre-dawn darkness outside directly visualises that sacred protected morning ritual.",
+      "_v2_repaired": true
+    }
+  ]
+}

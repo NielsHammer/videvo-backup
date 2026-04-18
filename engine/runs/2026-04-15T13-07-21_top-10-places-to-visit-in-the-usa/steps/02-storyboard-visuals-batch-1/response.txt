@@ -1,0 +1,126 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 0,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "A lone male figure standing at the very rim of the Grand Canyon at golden-hour sunrise, seen from behind, small against the immense layered canyon walls glowing in deep amber, rust, and violet light, the chasm dropping away endlessly below him, vast open sky above, cinematic documentary photography, ultra-wide angle, no text"
+      },
+      "reasoning": "This is the hook's opening image — the bible explicitly calls for a slow, breathing wide shot that lets the Grand Canyon fill the frame; the Ken-Burns zoom gives that stillness and scale the pacing plan demands before anything else happens.",
+      "ledger_summary": "Scene 0: ai_image_fullscreen_zoom — lone figure at Grand Canyon rim at sunrise, slow zoom establishing the hero image of the video."
+    },
+    {
+      "scene_index": 1,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Extreme wide shot looking down into the Grand Canyon at early sunrise, deep shadows pooling in the canyon floor while upper rock strata are lit in layered bands of orange, red, sienna, and pale violet, the geological scale overwhelming, ancient horizontal sediment layers stretching to a distant haze, no people, cinematic documentary naturalism, no text"
+      },
+      "reasoning": "The narration is about the six-million-year rock formations themselves — cutting to a pure geology shot without the human figure lets the Canyon's scale and age land viscerally, complementing Scene 0's figure-and-void composition with a pure landscape beat.",
+      "ledger_summary": "Scene 1: ai_image_fullscreen — pure Grand Canyon geology, layered strata in sunrise light, no human presence."
+    },
+    {
+      "scene_index": 2,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Close-up of a man's hand holding a crumpled, slightly weathered boarding pass against the warm backdrop of canyon light, fingers loosely curled, the paper creased and soft from handling, warm golden ambient light catching the texture of the paper, shallow depth of field, intimate documentary still, no readable text on the pass, no text"
+      },
+      "reasoning": "The narration isolates one physical object — the crumpled boarding pass — and the circular crop gives this single tactile detail the intimate hero-object treatment it deserves, pulling focus from the vast canyon to this small human artifact mid-hook.",
+      "ledger_summary": "Scene 2: ai_image_circular — close-up of crumpled boarding pass in hand, warm canyon light, intimate detail shot."
+    },
+    {
+      "scene_index": 3,
+      "menu_key": "ai_image_vintage_film",
+      "data": {
+        "ai_prompt": "A cramped Brooklyn studio apartment interior, late evening, a young man sitting on the edge of a bed surrounded by modest belongings, city streetlight coming through a small window, urban brick visible outside, the room feeling small and contained, grainy intimate light, documentary style, no text"
+      },
+      "reasoning": "Three days ago is a flashback — the vintage film treatment visually codes this as a memory from before, the sepia grain and vignette creating the exact temporal distance the narration establishes between the Brooklyn past and the Canyon present.",
+      "ledger_summary": "Scene 3: ai_image_vintage_film — Brooklyn studio apartment flashback, urban interior, before-the-journey memory."
+    },
+    {
+      "scene_index": 4,
+      "menu_key": "ai_image_hero_centered",
+      "data": {
+        "ai_prompt": "A man standing at the Grand Canyon rim seen from slightly below, face tilted downward into the abyss, expression transfixed and overwhelmed, the canyon walls dropping away behind him in layers of burnt orange and deep shadow, the void beneath him impossibly vast, heavy vignette, cinematic portrait, golden hour light on his face, no text"
+      },
+      "reasoning": "This is the emotional peak of the hook — 'forgets his own name' is the single most charged line before the thesis lands; ai_image_hero_centered is reserved for the biggest emotional beat and this is that moment, used exactly once.",
+      "ledger_summary": "Scene 4: ai_image_hero_centered — man overwhelmed at canyon rim, face into the abyss, used the one-per-video hero_centered slot."
+    },
+    {
+      "scene_index": 5,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "This is what America does to you.",
+        "subtext": "It rewrites everything you thought you knew."
+      },
+      "fit_proof": "The narration delivers the video's thesis statement in plain declarative language — 'This is what America does to you' — which is exactly the prestige-documentary title-reveal moment the cinematic_text component is built for; no image competes with typography when the script IS the revelation.",
+      "reasoning": "After four consecutive image beats building the hook, this thesis line is the chapter-title moment — letterbox bars and slow dolly text treatment give the manifesto the gravity it earns after the Grand Canyon sequence.",
+      "ledger_summary": "Scene 5: cinematic_text — thesis statement 'This is what America does to you,' first graphic treatment after four images."
+    },
+    {
+      "scene_index": 6,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "A busy national park overlook crowded with tourists, dozens of visitors with phones and cameras raised, no one looking directly at the landscape, backs to camera, the famous scenic vista visible beyond them in warm afternoon light, documentary editorial photography, wide establishing shot, slight tension between foreground crowd and background grandeur, no text"
+      },
+      "reasoning": "The narration pivots to 'but here's what nobody tells you' — introducing the video's conflict; the magazine editorial full-bleed treatment frames the tourist-crowd scene with authority, and the wide format holds both the people and the landscape in one frame.",
+      "ledger_summary": "Scene 6: ai_image_magazine — crowded national park overlook, tourists with phones raised, editorial wide shot introducing the conflict."
+    },
+    {
+      "scene_index": 7,
+      "menu_key": "instagram_post",
+      "data": {
+        "username": "@nationalparks",
+        "caption": "Bucket list ✓ Arrived, snapped, checked the box. See you at the next one. #blessed #nationalparks #wanderlust",
+        "likes": "84.2K",
+        "verified": false
+      },
+      "fit_proof": "The narration explicitly names 'every Instagram feed' as the medium through which these places are consumed wrong — rendering a mock Instagram post makes that specific critique visible and implicates the viewer in the behavior being described.",
+      "reasoning": "The narration's phrase 'plastered across every Instagram feed' is a direct reference to the social-media consumption pattern the video argues against; the instagram_post component makes that exact phenomenon concrete and slightly uncomfortable.",
+      "ledger_summary": "Scene 7: instagram_post — mock Instagram post of national park 'check the box' culture, illustrating the Instagram feed critique."
+    },
+    {
+      "scene_index": 8,
+      "menu_key": "ai_image_split_diagonal",
+      "data": {
+        "ai_prompt": "A tourist at a famous scenic overlook holding a phone screen up to frame a shot, face obscured behind the device, the spectacular landscape visible in the background soft and ignored, warm natural light, cinematic documentary photography, the phone dominating the foreground, shallow depth of field pulling focus to the device over the scenery, no text"
+      },
+      "reasoning": "The narration describes the sequence of wrong behavior — show up, take the photo, check the box, leave — and the diagonal reveal treatment works as a section-break transition, visually cutting from the social-media frame of Scene 7 into a real documentary moment of the tourist-with-phone.",
+      "ledger_summary": "Scene 8: ai_image_split_diagonal — tourist photographing with phone, landscape ignored behind them, section-break transition treatment."
+    },
+    {
+      "scene_index": 9,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "These aren't just destinations.",
+          "They're experiences that'll reshape",
+          "how you see the world."
+        ],
+        "attribution": "— and how you see yourself in it"
+      },
+      "fit_proof": "The narration delivers a three-part declaration — 'not just destinations / experiences that reshape / how you see the world / how you see yourself' — which breaks naturally across three lines with a kicker attribution, exactly what stacked_quote is built to render.",
+      "reasoning": "This is the video's explicit promise to the viewer — the contract being offered — and stacked_quote gives it the weight of a manifesto while the cascading lines enact the idea of something building, reshaping, layering.",
+      "ledger_summary": "Scene 9: stacked_quote — 'These aren't just destinations' three-line promise statement, the viewer contract before the list begins."
+    },
+    {
+      "scene_index": 10,
+      "menu_key": "stock_real_place",
+      "data": {
+        "search_query": "Yellowstone National Park Grand Prismatic Spring aerial view"
+      },
+      "reasoning": "The narration names Yellowstone explicitly and describes 'terrain so alien it feels like stepping onto another planet' — a real stock photograph of Yellowstone's Grand Prismatic Spring from above (electric blue center ringed by impossible orange and yellow bacterial mats) is the single most credible and visually arresting image for this introduction, and real photos always beat AI for named real places.",
+      "ledger_summary": "Scene 10: stock_real_place — Yellowstone Grand Prismatic Spring aerial, first named destination introduction, stock photo over AI."
+    },
+    {
+      "scene_index": 11,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Yellowstone thermal basin at early morning, multiple geysers and hot springs releasing tall columns of white steam rising straight up into a deeply saturated cobalt blue sky, the ground a palette of rust orange and mineral white, mist catching early light, vast and otherworldly, cinematic wide documentary photography, no people, no text"
+      },
+      "reasoning": "The narration is pure sensory description — 'steam rises in perfect columns toward a sky so blue it hurts' — the slow Ken-Burns zoom on a wide atmospheric steam-columns shot enacts that upward movement in the visual, giving the scene the reverence and weight the pacing plan calls for as each location is given room to breathe.",
+      "ledger_summary": "Scene 11: ai_image_fullscreen_zoom — Yellowstone steam columns against cobalt sky, wide atmospheric establishing shot, slow zoom upward."
+    }
+  ]
+}
+```

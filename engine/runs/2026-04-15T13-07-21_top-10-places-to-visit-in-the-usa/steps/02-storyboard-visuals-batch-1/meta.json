@@ -1,0 +1,21 @@
+{
+  "index": 2,
+  "name": "storyboard-visuals-batch-1",
+  "model": "claude-sonnet-4-6",
+  "usage": {
+    "input_tokens": 12030,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2685,
+    "service_tier": "standard",
+    "inference_geo": "global"
+  },
+  "cost_usd": 0.076365,
+  "elapsed_ms": 50683,
+  "completed_at": "2026-04-15T13:13:55.823Z",
+  "error": null
+}

@@ -1,0 +1,174 @@
+I'll think through each scene carefully, considering the narrative arc, visual variety, and what would work best for a documentary filmmaker at this moment in the story.
+
+**Scene 36** — Marcus doing pre-dawn prospecting: pure action, no data. Image.
+**Scene 37** — "8 deals a month" — a specific number earned by the narration. Brief scene (2.8s), stat treatment works.
+**Scene 38** — "team of twelve agents" — hero reveal, important number. Count-up or split-stat. Since scene 37 just used a stat, go image with stat overlay (split_right_stat) to vary format.
+**Scene 39** — Transition/contrast moment: "right hours" vs "more hours." This is a compare_reveal — myth vs fact, two options facing off.
+**Scene 40** — "sharp mind, world not demanding attention" — intimate, poetic. Image, close and warm.
+**Scene 41** — Chapter break "Number Three." Consistent with scenes 8 and 22: elegant_accent. But scene 22 was the last elegant_accent at scene 22, and scene 8 before that — this is intentional grammar, use it.
+**Scene 42** — "what really happens when you wake at 5 AM consistently" — building anticipation, transitional. Cinematic text would suit but scene 31 used it. Try minimal_centered for the quieter setup beat.
+**Scene 43** — "own your life instead of renting it" — the key metaphor. spotlight_statement or cinematic_text. Scene 31 used cinematic_text. This deserves spotlight_statement — but scene 28 used it. Scene 2 used spotlight_statement too. The metaphor is powerful enough for spotlight_statement again given the distance.
+**Scene 44** — Reactive morning description. Image — the chaotic morning world. Not fullscreen (used scenes 6, 20, 30). Try ai_image_magazine for the wide, cold framing of chaos.
+**Scene 45** — "Rush to meetings, eat lunch when calendar allows." notification_stack or bullet_list. The narration lists reactive events — checkmark_build as a descending list of surrendered decisions. Actually bullet_list fits better since these aren't achievements.
+**Scene 46** — "Drive home in traffic, collapse on couch." Image — the exhausted evening. ai_image_framed (last used scene 34, enough distance).
+**Scene 47** — "Every decision was made for you." Punchy verdict. cinematic_text — short, declarative, deserves letterbox gravity.
+
+Checking no same menu_key twice in a row:
+36: ai_image_fullscreen → 37: spotlight_stat → 38: ai_image_split_right_stat → 39: compare_reveal → 40: ai_image_fullscreen_zoom → 41: elegant_accent → 42: minimal_centered → 43: spotlight_statement → 44: ai_image_magazine → 45: bullet_list → 46: ai_image_framed → 47: cinematic_text ✓
+
+No 3+ image runs without a graphic:
+36-image, 37-graphic, 38-image+stat, 39-graphic, 40-image, 41-graphic, 42-graphic, 43-graphic, 44-image, 45-graphic, 46-image, 47-graphic ✓
+
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 36,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "A man in his early forties sits alone at a bare kitchen table in pre-dawn darkness, a single lamp casting warm amber light, a yellow legal pad in front of him with handwritten names and numbers, a landline phone within reach, no digital devices visible — the focused, unhurried posture of someone working through a prospect list before the world begins"
+      },
+      "ai_prompt": "A man in his early forties sits alone at a bare kitchen table in pre-dawn darkness, a single lamp casting warm amber light, a yellow legal pad in front of him with handwritten names and numbers, a landline phone within reach, no digital devices visible — the focused, unhurried posture of someone working through a prospect list before the world begins",
+      "reasoning": "The narration is pure action — prospecting, cold calling, pipeline building in silence — and a full-bleed image of a man at a pre-dawn table with his list communicates that sacred, undisturbed work better than any graphic could.",
+      "ledger_summary": "Scene 36: ai_image_fullscreen — Marcus pre-dawn prospecting, legal pad and lamp, warm amber, no devices, undisturbed pipeline work."
+    },
+    {
+      "scene_index": 37,
+      "menu_key": "spotlight_stat",
+      "data": {
+        "value": "8",
+        "label": "deals closed per month",
+        "context": "within six months"
+      },
+      "fit_proof": "The narration delivers a single concrete number — 'eight deals a month' — with a precise timeframe, which is exactly what spotlight_stat is built for: one dramatic number that deserves a full beat.",
+      "reasoning": "This is a brief 2.8s scene with one stat as its entire payload; spotlight_stat gives the number the weight it earned without diluting it with imagery.",
+      "ledger_summary": "Scene 37: spotlight_stat — '8 deals a month / within six months,' Marcus's first quantified milestone."
+    },
+    {
+      "scene_index": 38,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "A confident man in his mid-forties stands at the head of a conference table in a real estate office, twelve men and women seated around him studying property listings spread across the table, warm overhead light, casual professional attire, the atmosphere of a team briefing — pride without ostentation, leadership earned through consistency",
+        "panel_stat": {
+          "value": "12",
+          "label": "Agents. Two Years."
+        }
+      },
+      "ai_prompt": "A confident man in his mid-forties stands at the head of a conference table in a real estate office, twelve men and women seated around him studying property listings spread across the table, warm overhead light, casual professional attire, the atmosphere of a team briefing — pride without ostentation, leadership earned through consistency",
+      "reasoning": "The narration has both a vivid human image (team of twelve agents) and a specific number (twelve, two years) — splitting the frame lets both land simultaneously, and the right-image variant breaks symmetry with scene 26's split_left_stat.",
+      "ledger_summary": "Scene 38: ai_image_split_right_stat — Marcus leading team of 12 agents, stat panel '12 / Two Years,' hero reveal of his arc."
+    },
+    {
+      "scene_index": 39,
+      "menu_key": "compare_reveal",
+      "data": {
+        "title": "The Real Difference",
+        "items": [
+          {
+            "label": "More Hours",
+            "value": "Working longer than everyone else"
+          },
+          {
+            "label": "Right Hours",
+            "value": "Working when your mind is sharpest"
+          }
+        ],
+        "winner": 1
+      },
+      "fit_proof": "The narration explicitly frames a two-option contrast — 'the difference wasn't that he worked more hours, the difference was that he worked the right hours' — which is the exact myth-vs-fact facing-off structure compare_reveal is designed for.",
+      "reasoning": "This is the pivot thesis of Marcus's entire story and deserves a graphic that makes the two options visible simultaneously, so the winner (right hours) lands as a revelation rather than a statement.",
+      "ledger_summary": "Scene 39: compare_reveal — 'More Hours' vs 'Right Hours,' winner index 1, Marcus's narrative thesis."
+    },
+    {
+      "scene_index": 40,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Extreme close-up of a man's face in profile, lit only by the warm glow of a desk lamp in a dark room, eyes focused downward on work just out of frame, expression calm and alert — the quiet intensity of deep concentration before dawn, no distractions, no demands, just the still air of complete mental ownership"
+      },
+      "ai_prompt": "Extreme close-up of a man's face in profile, lit only by the warm glow of a desk lamp in a dark room, eyes focused downward on work just out of frame, expression calm and alert — the quiet intensity of deep concentration before dawn, no distractions, no demands, just the still air of complete mental ownership",
+      "reasoning": "The narration is intimate and internal — 'sharp mind, world not demanding his attention' — and a slow Ken-Burns zoom into a face in concentrated silence makes the viewer feel that sharpness rather than just hearing about it.",
+      "ledger_summary": "Scene 40: ai_image_fullscreen_zoom — extreme close-up man's face in profile, pre-dawn lamp glow, concentrated calm, 'sharp mind' emotional beat."
+    },
+    {
+      "scene_index": 41,
+      "menu_key": "elegant_accent",
+      "data": {
+        "text": "NUMBER THREE\nThe Compound Effect of Ownership",
+        "kicker": "SECTION"
+      },
+      "fit_proof": "Scenes 8 and 22 established elegant_accent as the deliberate chapter-break grammar for this video's numbered sections; 'Number Three. The compound effect of ownership.' is exactly that — a section title, not a dramatic reveal.",
+      "reasoning": "Consistent with the video's established chapter-break language at scenes 8 and 22; maintaining this editorial grammar gives the video structural clarity and signals a section shift without dramatic overreach.",
+      "ledger_summary": "Scene 41: elegant_accent — 'NUMBER THREE / The Compound Effect of Ownership,' third chapter break consistent with sections 8 and 22."
+    },
+    {
+      "scene_index": 42,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "Here's what really happens when you wake up at five AM consistently.",
+        "accent_word": "really"
+      },
+      "fit_proof": "The narration is a setup sentence building anticipation — 'here's what REALLY happens' — and minimal_centered lets the emphasis on 'really' land with quiet weight before the payoff arrives in scene 43.",
+      "reasoning": "This is a transitional anticipation beat that needs to feel like a held breath, not a visual spectacle; the emphasis on 'really' implies the viewer has been told half-truths before, which accent-word treatment makes palpable.",
+      "ledger_summary": "Scene 42: minimal_centered — 'Here's what really happens,' accent on 'really,' quiet anticipatory bridge into compound effect section."
+    },
+    {
+      "scene_index": 43,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "You start to feel like you own your life instead of renting it.",
+        "kicker": "THE COMPOUND EFFECT"
+      },
+      "fit_proof": "The narration delivers the central metaphor of the entire section — ownership versus renting — which is precisely the kind of hero sentence that spotlight_statement's warm theatrical reveal is built for.",
+      "reasoning": "This is the emotional thesis of Section Three and the most resonant metaphor in the video's second half; the spotlight treatment gives it the ceremonial weight it earns after Marcus's full arc has paid it off.",
+      "ledger_summary": "Scene 43: spotlight_statement — 'own your life instead of renting it,' kicker 'THE COMPOUND EFFECT,' central section metaphor."
+    },
+    {
+      "scene_index": 44,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Wide editorial shot of a harried person at a kitchen counter in overexposed morning daylight, coat half on, bag spilling, one hand reaching for keys, the other scrolling — the cold blue-white chaos of a reactive morning in full swing, shallow focus on the mess of the counter, the world already in control"
+      },
+      "ai_prompt": "Wide editorial shot of a harried person at a kitchen counter in overexposed morning daylight, coat half on, bag spilling, one hand reaching for keys, the other scrolling — the cold blue-white chaos of a reactive morning in full swing, shallow focus on the mess of the counter, the world already in control",
+      "reasoning": "The narration paints a wide scene of reactive morning chaos — alarm, messages, demands — and the magazine editorial frame with its overexposed cold palette matches the 'stolen time' visual world while giving the chaos documentary breadth.",
+      "ledger_summary": "Scene 44: ai_image_magazine — wide editorial reactive morning chaos, overexposed daylight, cold palette, coat half-on, keys and clutter."
+    },
+    {
+      "scene_index": 45,
+      "menu_key": "bullet_list",
+      "data": {
+        "title": "Your Day, Decided by Others",
+        "items": [
+          "Rush to meetings scheduled by others",
+          "Eat lunch when your calendar allows",
+          "React to priorities that aren't yours"
+        ],
+        "icon": "→"
+      },
+      "fit_proof": "The narration lists a rapid sequence of surrendered decisions — meetings, lunch, calendar — that accumulate into a portrait of a day where the person has no agency; a bullet list makes those surrendered moments visible as a stack rather than a blur.",
+      "reasoning": "Three concrete reactive events land harder as a visible list than as narration alone, giving the viewer a moment to recognize their own day in the specifics before the verdict arrives in scene 47.",
+      "ledger_summary": "Scene 45: bullet_list — 'Your Day, Decided by Others,' three reactive-day items, arrow icon, recognition beat."
+    },
+    {
+      "scene_index": 46,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "A person slumped on a dark living room couch at dusk, shoes still on, one arm over their face, the blue flicker of a television casting cold light across an otherwise dim room — the posture of total exhaustion, the day having spent them completely, nothing left for anything that matters"
+      },
+      "ai_prompt": "A person slumped on a dark living room couch at dusk, shoes still on, one arm over their face, the blue flicker of a television casting cold light across an otherwise dim room — the posture of total exhaustion, the day having spent them completely, nothing left for anything that matters",
+      "reasoning": "The narration ends with collapse — 'too tired to do anything meaningful' — and a framed portrait of someone slumped on a couch in cold blue light visualizes that depletion with the intimacy the moment deserves without overwhelming it.",
+      "ledger_summary": "Scene 46: ai_image_framed — person collapsed on couch at dusk, shoes on, cold TV flicker, exhaustion portrait, 'too tired to do anything meaningful.'"
+    },
+    {
+      "scene_index": 47,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "Every decision was made for you.",
+        "subtext": "The invisible cost of ordinary time."
+      },
+      "fit_proof": "The narration delivers a four-word verdict — 'every decision was made for you' — that functions as a closing indictment of the reactive life just described; cinematic_text's letterbox bars and serif reveal give it the weight of a documentary title card.",
+      "reasoning": "After the rapid accumulation of surrendered moments in scenes 44-46, this single declarative sentence needs maximum silence and gravity — the letterbox treatment creates that cinematic pause before the video pivots toward the solution.",
+      "ledger_summary": "Scene 47: cinematic_text — 'Every decision was made for you,' subtext 'The invisible cost of ordinary time,' closing verdict of the reactive-day sequence."
+    }
+  ]
+}
+```

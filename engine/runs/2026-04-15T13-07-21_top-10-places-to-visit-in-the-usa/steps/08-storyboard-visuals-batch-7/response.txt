@@ -1,0 +1,138 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 72,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Crater Lake Oregon filling slowly over millennia, cinematic cross-section concept — deep cobalt blue water surface viewed from the rim, snowmelt cascading down volcanic walls into the impossibly clear lake below, golden late-afternoon light, rust and cobalt palette, documentary naturalism, no people",
+        "panel_stat": {
+          "value": "1,943 ft",
+          "label": "Deepest lake, America"
+        }
+      },
+      "ai_prompt": "Crater Lake Oregon filling slowly over millennia, cinematic cross-section concept — deep cobalt blue water surface viewed from the rim, snowmelt cascading down volcanic walls into the impossibly clear lake below, golden late-afternoon light, rust and cobalt palette, documentary naturalism, no people",
+      "reasoning": "The narration delivers a specific superlative stat — deepest lake in America — that deserves a number on screen; the image of snowmelt water filling the caldera grounds the thousands-of-years process while the stat lands the punch.",
+      "fit_proof": "The phrase 'deepest lake in America' is a concrete superlative that earns a stat panel; pairing it with the visual of water filling the caldera over thousands of years makes both the number and the process tangible simultaneously.",
+      "ledger_summary": "Scene 72: ai_image_split_left_stat — Crater Lake depth stat (1,943 ft) paired with snowmelt-filling caldera image."
+    },
+    {
+      "scene_index": 73,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "The water is so blue it seems impossible.",
+        "accent_word": "impossible"
+      },
+      "reasoning": "This is a two-second hero reveal — the shortest, most declarative sentence in the batch — and it needs maximum white space and one accented word to let the impossibility of the color land before the next scene shows it; a graphic breath before the visual payoff.",
+      "fit_proof": "At 2.3 seconds this scene is too short for a complex image to read; the narration's entire point is the single word 'impossible,' which the accent_word field isolates exactly as the narration intends.",
+      "ledger_summary": "Scene 73: minimal_centered — 'The water is so blue it seems impossible,' accent on 'impossible,' graphic breath before the blue reveal."
+    },
+    {
+      "scene_index": 74,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Crater Lake Oregon surface viewed from inches above the waterline at midday, water an electric cobalt blue unlike ocean or sky — not turquoise, not navy, an entirely singular pure electric hue — volcanic rim walls reflected in glassy stillness, no boats, no people, absolute clarity, cinematic documentary naturalism, slow reverent framing"
+      },
+      "ai_prompt": "Crater Lake Oregon surface viewed from inches above the waterline at midday, water an electric cobalt blue unlike ocean or sky — not turquoise, not navy, an entirely singular pure electric hue — volcanic rim walls reflected in glassy stillness, no boats, no people, absolute clarity, cinematic documentary naturalism, slow reverent framing",
+      "reasoning": "The narration spends the entire 6.7 seconds describing an ineffable color — 'not ocean blue or sky blue, something entirely its own, almost electric' — and only a slow fullscreen zoom into that water can honor the language; the Ken-Burns pull into the surface makes the viewer feel they're descending into that impossible color.",
+      "ledger_summary": "Scene 74: ai_image_fullscreen_zoom — Crater Lake electric cobalt water surface at waterline level, slow zoom into the color itself."
+    },
+    {
+      "scene_index": 75,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "Underwater view inside Crater Lake Oregon, crystal-clear glacial water so pure the lake floor is visible far below — ancient volcanic rock formations fading into deep cobalt darkness, shafts of light penetrating the surface from above, no fish visible, extraordinary clarity, cinematic underwater documentary naturalism",
+        "panel_stat": {
+          "value": "100 ft",
+          "label": "Visibility depth, Western Hemisphere record"
+        }
+      },
+      "ai_prompt": "Underwater view inside Crater Lake Oregon, crystal-clear glacial water so pure the lake floor is visible far below — ancient volcanic rock formations fading into deep cobalt darkness, shafts of light penetrating the surface from above, no fish visible, extraordinary clarity, cinematic underwater documentary naturalism",
+      "reasoning": "The narration delivers a precise, record-breaking stat — 100-foot visibility, deepest in the Western Hemisphere — and the split-right layout lets that number dominate the left while the underwater clarity image on the right proves it visually; alternating from split_left to split_right breaks symmetry with scene 72.",
+      "fit_proof": "The narration states 'scientists have recorded visibility down to one hundred feet, deeper than anywhere else in the Western Hemisphere' — a verbatim stat that belongs on screen as a number, not paraphrased into an image alone.",
+      "ledger_summary": "Scene 75: ai_image_split_right_stat — 100ft visibility record stat with underwater Crater Lake clarity image, split-right variant."
+    },
+    {
+      "scene_index": 76,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Crater Lake Rim Drive Oregon in early summer, winding road hugging the volcanic caldera edge, snow still capping the surrounding peaks, the impossible cobalt blue lake visible far below, warm morning light catching the snow and the rock, one vehicle barely visible in the distance, sweeping editorial wide establishing shot, cinematic documentary naturalism"
+      },
+      "ai_prompt": "Crater Lake Rim Drive Oregon in early summer, winding road hugging the volcanic caldera edge, snow still capping the surrounding peaks, the impossible cobalt blue lake visible far below, warm morning light catching the snow and the rock, one vehicle barely visible in the distance, sweeping editorial wide establishing shot, cinematic documentary naturalism",
+      "reasoning": "The narration is a travel directive — 'Drive Rim Drive in early summer when snow still caps the peaks' — and an editorial magazine wide shot of the actual road hugging the rim with snow-capped peaks gives the viewer the experience of being on that drive without the cliché of a generic landscape filler.",
+      "ledger_summary": "Scene 76: ai_image_magazine — Rim Drive early summer with snow-capped peaks and cobalt lake below, editorial wide establishing shot."
+    },
+    {
+      "scene_index": 77,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Wizard Island Crater Lake Oregon rising from the center of the electric cobalt lake like a dark volcanic cone hat, perfectly symmetrical cinder cone emerging from impossibly blue water, snowfield on one side, volcanic rim walls encircling the scene, aerial perspective showing the island small against the vast caldera, golden late light, cinematic documentary naturalism, no people"
+      },
+      "ai_prompt": "Wizard Island Crater Lake Oregon rising from the center of the electric cobalt lake like a dark volcanic cone hat, perfectly symmetrical cinder cone emerging from impossibly blue water, snowfield on one side, volcanic rim walls encircling the scene, aerial perspective showing the island small against the vast caldera, golden late light, cinematic documentary naturalism, no people",
+      "reasoning": "Wizard Island is the scene's hero subject — the narration describes its specific surreal appearance ('like a hat dropped by a giant, actually the tip of a new volcanic cone') — and a slow fullscreen zoom from above lets the viewer discover it at the same pace the narration reveals what it actually is.",
+      "ledger_summary": "Scene 77: ai_image_fullscreen_zoom — Wizard Island cinder cone rising from Crater Lake cobalt center, slow aerial zoom reveal."
+    },
+    {
+      "scene_index": 78,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Crater Lake Oregon rim at dawn, absolute stillness — no boats on the water, no crowds on the trail, empty volcanic rim path with the electric blue lake stretching below in predawn quiet, mist barely visible at the water surface, deep shadow on the caldera walls, the profound silence of protected wilderness made visual, cinematic documentary naturalism, wide full-bleed"
+      },
+      "ai_prompt": "Crater Lake Oregon rim at dawn, absolute stillness — no boats on the water, no crowds on the trail, empty volcanic rim path with the electric blue lake stretching below in predawn quiet, mist barely visible at the water surface, deep shadow on the caldera walls, the profound silence of protected wilderness made visual, cinematic documentary naturalism, wide full-bleed",
+      "reasoning": "The narration is entirely about absence and silence — no motors, no development — and a full-bleed static (not zooming) wide shot of the empty undisturbed lake at dawn holds that silence in the frame; the stillness of ai_image_fullscreen over zoom honors the 'profound' quality the narration names.",
+      "ledger_summary": "Scene 78: ai_image_fullscreen — Empty Crater Lake rim at dawn, no boats, no people, profound stillness rendered full-bleed static."
+    },
+    {
+      "scene_index": 79,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "Just you and a lake so pristine it looks like the first day of creation.",
+        "kicker": "CRATER LAKE"
+      },
+      "reasoning": "This is the Crater Lake section's philosophical close — its equivalent of scene 57's Glacier statement and scene 41's Antelope Canyon statement — and the narration delivers a single luminous sentence that deserves the warm theatrical spotlight treatment to close the section before the chapter break.",
+      "fit_proof": "The sentence 'just you and a lake so pristine it looks like the first day of creation' is the section's emotional peak — verbatim narration that mirrors the spotlight_statement pattern established at scenes 31, 41, and 57 as the section-closing philosophical beat.",
+      "ledger_summary": "Scene 79: spotlight_statement — 'First day of creation' Crater Lake philosophical close, consistent with section-closing pattern at scenes 31, 41, 57."
+    },
+    {
+      "scene_index": 80,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER SEVEN",
+        "subtext": "Arches National Park, Utah"
+      },
+      "reasoning": "This is the chapter break introducing Arches National Park — identical structural role to scenes 22, 33, 45, 58, and 69 — and the cinematic_text treatment maintains the established section-break visual grammar that the viewer now recognizes as a reliable signpost.",
+      "ledger_summary": "Scene 80: cinematic_text — 'NUMBER SEVEN / Arches National Park, Utah' chapter break, consistent with section-break pattern."
+    },
+    {
+      "scene_index": 81,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Arches National Park Utah sweeping aerial editorial view, dozens of natural sandstone arches and fins rising from red desert floor like ancient abandoned sculptures, late afternoon golden light casting deep rust shadows across the canyon landscape, sage and bone white salt flats in the distance, vast scale dwarfing the formations, no people, cinematic documentary naturalism wide"
+      },
+      "ai_prompt": "Arches National Park Utah sweeping aerial editorial view, dozens of natural sandstone arches and fins rising from red desert floor like ancient abandoned sculptures, late afternoon golden light casting deep rust shadows across the canyon landscape, sage and bone white salt flats in the distance, vast scale dwarfing the formations, no people, cinematic documentary naturalism wide",
+      "reasoning": "The narration establishes scale — 'two thousand natural stone arches' across a red desert — and an editorial magazine wide shot is the right establishing frame to give the viewer the sweeping sense of the park's scope before the close-ups on individual formations begin.",
+      "ledger_summary": "Scene 81: ai_image_magazine — Arches National Park sweeping aerial editorial establishing the 2,000-arch desert landscape scale."
+    },
+    {
+      "scene_index": 82,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Delicate Arch Utah standing alone against a deep cobalt desert sky, sixty-five feet of rust-red sandstone curving impossibly overhead, slickrock bowl spreading beneath it, two hikers tiny at the base conveying scale, late afternoon golden hour light making the arch glow orange-red, no guardrails or infrastructure, cinematic reverent documentary naturalism, slow zoom"
+      },
+      "ai_prompt": "Delicate Arch Utah standing alone against a deep cobalt desert sky, sixty-five feet of rust-red sandstone curving impossibly overhead, slickrock bowl spreading beneath it, two hikers tiny at the base conveying scale, late afternoon golden hour light making the arch glow orange-red, no guardrails or infrastructure, cinematic reverent documentary naturalism, slow zoom",
+      "reasoning": "Delicate Arch is the hero formation of Arches — the narration calls it out by name and height — and a slow fullscreen zoom draws the viewer toward it with the same reverence the text implies, the Ken-Burns motion mimicking the experience of approaching it across slickrock.",
+      "ledger_summary": "Scene 82: ai_image_fullscreen_zoom — Delicate Arch alone against cobalt sky with tiny hikers for scale, 65-foot hero reveal slow zoom."
+    },
+    {
+      "scene_index": 83,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Delicate Arch Utah close-up from below looking up through the opening, framing a window of deep cobalt sky and distant canyon plateau beyond — the arch's rust sandstone curving overhead like frozen motion, wind-eroded surface texture visible in the late light, the stone impossibly thin at its peak, cinematic documentary naturalism, full-bleed no frame, awe-inspiring perspective"
+      },
+      "ai_prompt": "Delicate Arch Utah close-up from below looking up through the opening, framing a window of deep cobalt sky and distant canyon plateau beyond — the arch's rust sandstone curving overhead like frozen motion, wind-eroded surface texture visible in the late light, the stone impossibly thin at its peak, cinematic documentary naturalism, full-bleed no frame, awe-inspiring perspective",
+      "reasoning": "The narration is about the in-person rewriting experience of seeing Delicate Arch — 'seeing it in person rewrites your understanding of what stone can do' — and looking up through the arch from below is the intimate, unexpected perspective that delivers that rewrite; static fullscreen rather than zoom because this moment is about stillness and absorption, not approach.",
+      "ledger_summary": "Scene 83: ai_image_fullscreen — Looking up through Delicate Arch opening to cobalt sky, intimate perspective that 'rewrites understanding,' full-bleed static."
+    }
+  ]
+}
+```

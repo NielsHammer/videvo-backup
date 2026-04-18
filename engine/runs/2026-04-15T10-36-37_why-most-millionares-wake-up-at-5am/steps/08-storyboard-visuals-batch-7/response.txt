@@ -1,0 +1,152 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 72,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "The first two hours of every day belong to strategic thinking.",
+        "subtext": "Before the world makes its first demand"
+      },
+      "fit_proof": "This is a hero reveal — a declarative ownership claim that functions as a section thesis. Cinematic letterbox treatment gives it the weight of a manifesto line, matching the 'quietly urgent' tone of the video bible. An image would dilute the directness of this statement.",
+      "reasoning": "Scene 72 is marked role=reveal, importance=hero — the narration is a pure thesis line that deserves theatrical text treatment; cinematic_text hasn't been used since scene 55, so the rhythm is right.",
+      "ledger_summary": "Scene 72: cinematic_text — 'The first two hours of every day belong to strategic thinking,' hero thesis declared with letterbox treatment."
+    },
+    {
+      "scene_index": 73,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "Close-up overhead view of a large desk at pre-dawn, amber lamp casting warm circle of light onto dense printed industry reports spread open, a hand turning a page with deliberate focus, handwritten margin notes visible, steam rising from a coffee mug at the edge of frame, surrounding darkness complete"
+      },
+      "reasoning": "After a pure text beat, the ledger demands a visual break; this medium-importance stat beat calls for a grounded, intimate image of the exact behavior described — reading reports and scouting expansion — and framed treatment gives it clean editorial breathing room without the slow zoom weight of fullscreen_zoom.",
+      "ledger_summary": "Scene 73: ai_image_framed — close-up overhead pre-dawn desk with industry reports, hand turning page, amber lamp, expansion-scouting behavior visualized."
+    },
+    {
+      "scene_index": 74,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "Extreme close-up of a man's hand moving a single chess piece forward on a board in a darkened room, pre-dawn amber lamp the only light source, the rest of the board in soft shadow, shallow depth of field making the moved piece the sole point of focus, deliberate quiet confidence in the gesture"
+      },
+      "reasoning": "Hero reveal at 74 — the chess metaphor from the video bible ('an empty chess board with one player who has already moved three pieces forward') is a perfect visual for 'moves competitors won't see coming'; fullscreen_zoom gives the chess piece the slow reverence it deserves, and the metaphor lands harder as an image than any text treatment.",
+      "ledger_summary": "Scene 74: ai_image_fullscreen_zoom — extreme close-up chess piece moved forward in pre-dawn amber light, 'moves competitors won't see coming' metaphor."
+    },
+    {
+      "scene_index": 75,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "This isn't about being antisocial or ignoring responsibilities.",
+        "accent_word": "antisocial"
+      },
+      "fit_proof": "This is a transitional reframing line — the narration is explicitly dismissing a misconception. Minimal_centered lets the dismissal land flat and clear with maximum whitespace, the accent on 'antisocial' signaling the specific objection being waved away. An image here would soften a line that needs to be direct.",
+      "reasoning": "Transitional scene clearing a false premise — minimal_centered delivers the reframe with clean authority; it breaks the run of images since scene 72 and the last minimal_centered was scene 69, so the rhythm supports it.",
+      "ledger_summary": "Scene 75: minimal_centered — 'This isn't about being antisocial,' accent on 'antisocial,' transitional objection-clearing beat."
+    },
+    {
+      "scene_index": 76,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "If you don't protect your highest-value thinking time, nobody else will.",
+        "kicker": "THE PROTECTION PRINCIPLE"
+      },
+      "fit_proof": "This is the core ownership thesis of the Protection Protocol section — a declarative, actionable line that names the principle explicitly. Spotlight_statement's warm pool of light from darkness is the exact visual metaphor for 'protecting' something precious in the dark; the kicker anchors it to the section without repeating the chapter-break elegant_accent format.",
+      "reasoning": "Hero reveal importance and the strongest single sentence in this batch — spotlight_statement delivers the theater this line earns; the kicker 'THE PROTECTION PRINCIPLE' ties it to Tim's section already established at scene 28 without duplicating that treatment.",
+      "ledger_summary": "Scene 76: spotlight_statement — 'If you don't protect your highest-value thinking time, nobody else will,' kicker 'THE PROTECTION PRINCIPLE,' section thesis declared."
+    },
+    {
+      "scene_index": 77,
+      "menu_key": "ai_image_polaroid",
+      "data": {
+        "ai_prompt": "Memory-style portrait of a young woman at a craft table surrounded by handmade jewelry in progress — delicate wire forms, small gemstones, pliers — warm kitchen light, she is focused and content, the scene feels like the early days of something being built from nothing, intimate domestic scale"
+      },
+      "reasoning": "Rachel Kim is introduced as a new human story — polaroid treatment is the established grammar for origin-story flashback characters in this video (established at scene 16 for Sarah), marking this as 'the beginning of her story' with the nostalgic personal-memory frame.",
+      "ledger_summary": "Scene 77: ai_image_polaroid — Rachel Kim origin flashback, handmade jewelry craft table, warm kitchen light, personal memory aesthetic introducing new story arc."
+    },
+    {
+      "scene_index": 78,
+      "menu_key": "notification_stack",
+      "data": {
+        "notifications": [
+          {
+            "icon": "😤",
+            "title": "Customer Service",
+            "text": "Order #4471 still not delivered",
+            "time": "5:03 AM"
+          },
+          {
+            "icon": "📦",
+            "title": "Supplier Problem",
+            "text": "Shipment delayed — need answer now",
+            "time": "5:11 AM"
+          },
+          {
+            "icon": "👤",
+            "title": "Employee Question",
+            "text": "Can you approve this refund?",
+            "time": "5:18 AM"
+          }
+        ]
+      },
+      "fit_proof": "The narration explicitly lists 'customer service issues, supplier problems, and employee questions' as a parade cascading into Rachel's mornings — notification_stack's sliding-cards animation physically enacts the parade described, making the viewer feel the intrusions rather than just hear about them. The three categories map one-to-one onto three notifications.",
+      "reasoning": "Notification_stack hasn't been used since scene 50 and the narration describes exactly three categories of morning intrusion — this component was built for this moment; it breaks a run of images and text and makes the abstract 'parade' concrete.",
+      "ledger_summary": "Scene 78: notification_stack — three Rachel Kim morning intrusions: customer service, supplier problem, employee question — 'parade' of demands visualized."
+    },
+    {
+      "scene_index": 79,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "Wide shot of a woman sitting at a kitchen table at five AM, ambient amber lamp, but her posture is reactive — hands moving between papers, head turned toward the door, a look of distracted responsiveness rather than focus; the pre-dawn setting is identical to owned-time scenes but the energy is fractured, the stillness broken"
+      },
+      "reasoning": "Hero reveal — the irony of 'waking at 5 AM but still reactive' needs a full atmospheric image that shows the owned-time setting subverted; fullscreen lets the visual tension between the familiar pre-dawn environment and Rachel's reactive body language carry the scene without competing with text.",
+      "ledger_summary": "Scene 79: ai_image_fullscreen — Rachel Kim at pre-dawn kitchen table, reactive distracted posture, owned-time setting with stolen-time energy, hero irony beat."
+    },
+    {
+      "scene_index": 80,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "A handmade jewelry display at a market stall — beautiful and well-crafted necklaces and earrings arranged neatly, clearly a quality product with real customers visible browsing — but the scene has a ceiling to it, the same table, the same scale, as if growth has stopped; warm natural light, mid-morning atmosphere",
+        "panel_stat": {
+          "value": "$200K",
+          "label": "Revenue ceiling. Every year."
+        }
+      },
+      "fit_proof": "The narration gives an exact dollar figure — 'plateaued at around two hundred thousand dollars a year' — and pairs it with a visual cause (the business, the product). Split_left_stat lets the jewelry stall image and the $200K plateau number coexist in the same frame, making the ceiling tangible as both a visual and a quantity.",
+      "reasoning": "Stat beat with a specific number the narration delivers — split_left_stat is the right tool; the jewelry image on the left grounds who we're talking about while the plateau number on the right delivers the data beat; alternating from the split_right_stat at scene 79 keeps composition variety.",
+      "ledger_summary": "Scene 80: ai_image_split_left_stat — handmade jewelry market stall left panel, $200K revenue ceiling stat right panel, Rachel's plateau beat."
+    },
+    {
+      "scene_index": 81,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "Overhead close-up of a woman's hands resting flat on an empty desk surface at pre-dawn, the desk surface bare, no papers, no open work — just still hands and the warm amber circle of a lamp above; the posture communicates exhaustion of intention, time that exists but cannot be used, quiet frustration made physical"
+      },
+      "reasoning": "Transitional scene delivering an emotional truth — 'never had uninterrupted time to think' — framed treatment gives the image editorial restraint appropriate to the moment; the empty desk surface visually embodies the absence of opportunity rather than data, and framed hasn't been used since scene 73.",
+      "ledger_summary": "Scene 81: ai_image_framed — overhead close-up empty hands on bare desk, pre-dawn lamp, 'no uninterrupted thinking time' emotional portrait, Rachel's constraint beat."
+    },
+    {
+      "scene_index": 82,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "Rigid boundaries.",
+          "First ninety minutes",
+          "of consciousness.",
+          "Everything changed."
+        ],
+        "attribution": "The Protection Protocol — Rachel Kim"
+      },
+      "fit_proof": "The narration delivers a specific term ('protection protocol'), a specific duration ('first ninety minutes of consciousness'), and a climactic consequence ('everything changed') — stacked_quote's cascading line reveal physically enacts the building momentum of the sentence, with each line landing as a beat before the final payoff 'everything changed.'",
+      "reasoning": "Hero reveal for Rachel's turning point — the narration has a natural four-beat rhythm that stacked_quote is built to perform; last stacked_quote was scene 59 so variety is maintained; this avoids duplicating the cinematic_text or spotlight_statement used earlier in this batch.",
+      "ledger_summary": "Scene 82: stacked_quote — four-line cascade 'Rigid boundaries / First ninety minutes / of consciousness / Everything changed,' Rachel Kim protection protocol turning point."
+    },
+    {
+      "scene_index": 83,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "Wide editorial shot of a woman at a pre-dawn kitchen table, amber lamp, open notebook with handwritten notes, a look of quiet discovery — she has found something; in front of her, wholesale order catalogs spread open, her pen circling a line item, the atmosphere warm and unhurried, the first thin light of dawn visible in the window behind her"
+      },
+      "reasoning": "Transitional scene showing Rachel's breakthrough discovery — magazine editorial treatment gives the warm 'protected hours' atmosphere the wide establishing quality it needs; the wholesale catalogs and circled line item visualize the specific narrative beat ('identify a wholesale opportunity') without any text overlay; magazine framing last used at scene 65 so the return fits.",
+      "ledger_summary": "Scene 83: ai_image_magazine — Rachel Kim pre-dawn kitchen table, wholesale catalogs open, pen circling opportunity, warm amber dawn light, 'protected hours' breakthrough beat."
+    }
+  ]
+}
+```

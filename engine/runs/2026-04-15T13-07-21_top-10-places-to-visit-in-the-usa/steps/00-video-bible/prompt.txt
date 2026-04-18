@@ -1,0 +1,180 @@
+You are a senior video director reading a full script to produce a one-page design bible. Every downstream visual decision — every image, every animation, every infographic — will read this bible before choosing what to show. Your job is to lock in the visual vision for the ENTIRE video so nothing drifts off-topic after the first minute.
+
+Title: "Top 10 places to visit in the USA"
+Topic: Top 10 places to visit in the USA
+Niche: Travel
+
+Narrative arc (already designed):
+null
+
+Full script (READ THE ENTIRE THING):
+"""
+A man stands alone at the edge of the Grand Canyon at sunrise, watching shadows dance across rock formations that took six million years to carve. He's holding a crumpled boarding pass from JFK Airport. Three days ago, he lived in a studio apartment in Brooklyn and had never seen a mountain. Now he's staring into a chasm so vast it makes him forget his own name.
+
+This is what America does to you. It rewrites everything you thought you knew about scale, about beauty, about what's possible when nature and time decide to collaborate.
+
+But here's what nobody tells you about the most spectacular places in this country. The ones that end up on every list, in every guidebook, plastered across every Instagram feed. Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them.
+
+Today, we're changing that. These aren't just destinations. They're experiences that'll reshape how you see the world. And more importantly, how you see yourself in it.
+
+Number one. Yellowstone National Park, Wyoming.
+
+Picture terrain so alien it feels like stepping onto another planet. Steam rises from the earth in perfect columns, reaching toward a sky so blue it hurts your eyes. The smell hits you first—sulfur and pine and something ancient you can't quite name. 
+
+This is Yellowstone in early morning, when the crowds haven't arrived yet and the wildlife owns the roads. A massive bison blocks traffic on Grand Loop Road, steam rising from his fur in the cold mountain air. He weighs two thousand pounds and moves like he knows he's been here longer than any of us.
+
+But Yellowstone's real magic isn't Old Faithful, though watching that geyser launch one hundred and eighty-five-degree water three hundred feet into the air will leave you speechless. It's standing at the edge of Grand Prismatic Spring, staring into a pool of water so blue it looks fake, ringed by bacteria that paint the rocks in impossible shades of orange and yellow and green.
+
+You're standing on top of a supervolcano that last erupted six hundred and forty thousand years ago. The next eruption could happen tomorrow, or in another million years. Nobody knows. But feeling that power rumbling beneath your feet changes something fundamental about how small you realize you are.
+
+Number two. The Florida Keys.
+
+Forget everything you think you know about Florida. Drive south from Miami and watch the world transform mile by mile until you're crossing bridges that stretch so far into blue water they seem to end in the sky itself.
+
+This is the Overseas Highway, one hundred and thirteen miles of road connecting forty-two islands, built on the bones of a railroad that a hurricane destroyed in nineteen thirty-five. You're driving through what used to be the Eighth Wonder of the World, following a route so ambitious it seemed impossible until Henry Flagler decided to build it anyway.
+
+Key West sits at the end of this chain of bridges and dreams, closer to Cuba than to mainland Florida. Here, the sun sets like a daily celebration, turning the sky into something that looks painted by someone who's never heard the word "subtle." Mallory Square fills with street performers and tourists and locals who moved here specifically to watch this happen every single night.
+
+But the real treasure lies underwater. Slip on a mask and fins and drop into the only living coral reef in North American waters. Fish in colors that don't have names swim past coral formations that took thousands of years to grow. You're floating in an underwater city more vibrant than anything humans have ever built.
+
+Stories like this don't make it into the typical travel guides. Subscribe so you don't miss what comes next.
+
+Number three. Antelope Canyon, Arizona.
+
+Walk into a slot canyon carved by flash floods over millions of years, and you'll understand why the Navajo people consider this place sacred. The walls curve overhead like cathedral architecture designed by water and wind and time itself.
+
+Light enters through the opening above and becomes something magical. Beams slice through darkness in perfect columns, illuminating red sandstone that flows like frozen liquid. The walls are smooth as silk, carved by flash floods that can still fill this space in minutes during summer storms.
+
+Your guide is Navajo, descended from people who've known these canyons for generations. He shows you how to position your camera to catch those famous light beams, but more importantly, he tells you stories about what this place means to his family, to his people, to anyone who understands that some beautiful things deserve more respect than just another selfie.
+
+The silence here is complete. No traffic, no phones, no sounds except the whisper of wind through stone passages so narrow you can touch both walls with your arms outstretched. You're walking through sculpture created by forces so patient they make human timescales seem like heartbeats.
+
+Number four. Glacier National Park, Montana.
+
+In nineteen ten, this park had one hundred and fifty glaciers. Today, twenty-six remain. Climate scientists predict they'll all be gone by twenty fifty. You're visiting a place that's disappearing in real time.
+
+But what remains takes your breath away. Drive Going-to-the-Sun Road, a fifty-mile engineering marvel that clings to mountainsides so steep the guardrails seem like suggestions. Mountain goats graze on ledges where one wrong step means a thousand-foot fall. They've been doing this for millennia. You've been holding your breath for twenty minutes.
+
+Lake McDonald stretches before you, so clear you can see rocks thirty feet down, surrounded by peaks that scrape the belly of clouds. This water is glacier melt, so cold it takes your breath away even in summer. Rainbow trout cruise the shallows like they own the place. They do.
+
+The trails here lead to hidden lakes tucked between peaks that most people never see. Grinnell Glacier sits in a cirque that looks carved by giants, surrounded by walls of rock that change color with the light. You're hiking through terrain that won't exist for your grandchildren.
+
+Number five. Savannah, Georgia.
+
+Spanish moss drapes from oak trees like nature's curtains, creating a canopy over cobblestone streets that haven't changed since before the Civil War. Horse-drawn carriages clip-clop past mansions that have survived hurricanes and wars and centuries of humid Georgia summers.
+
+This is Savannah's Historic District, where every building tells a story and half of them involve ghosts. Forsyth Park spreads before you like a green ocean, anchored by a fountain that's been photographed more times than most celebrities. Young couples get married here every weekend, exchanging vows under trees that were already ancient when their great-great-grandparents were born.
+
+But Savannah's real magic happens after dark. Take a ghost tour through squares laid out by James Oglethorpe in seventeen thirty-three, and you'll hear stories about places where the past refuses to stay buried. The Mercer-Williams House stands on Monterey Square, forever linked to the murder that inspired "Midnight in the Garden of Good and Evil."
+
+River Street runs along the Savannah River, lined with buildings that once stored cotton bound for ports around the world. Today they house restaurants and bars where you can eat shrimp and grits while watching cargo ships navigate the same waters that made this city wealthy two centuries ago.
+
+Number six. Crater Lake, Oregon.
+
+Seven thousand seven hundred years ago, Mount Mazama exploded with the force of four thousand atomic bombs. When the ash settled, what remained was a caldera so perfectly round it looks artificial. Rain and snowmelt filled it over thousands of years, creating the deepest lake in America.
+
+The water is so blue it seems impossible. Not ocean blue or sky blue, but something entirely its own color, so pure it's almost electric. You're staring into water so clear that scientists have recorded visibility down to one hundred feet, deeper than anywhere else in the Western Hemisphere.
+
+Drive Rim Drive in early summer when snow still caps the peaks surrounding this geological masterpiece. Wizard Island rises from the lake's center like a hat dropped by a giant, actually the tip of a new volcanic cone growing from the caldera floor.
+
+The silence here is profound. No motors are allowed on the water except for research boats. No development crowds the rim. Just you and a lake so pristine it looks like the first day of creation.
+
+Number seven. Arches National Park, Utah.
+
+Two thousand natural stone arches rise from red desert like sculptures abandoned by ancient artists. Delicate Arch stands alone against the sky, sixty-five feet of sandstone defying gravity and time. You've seen it on Utah's license plate, but seeing it in person rewrites your understanding of what stone can do when shaped by wind and weather over millions of years.
+
+The trail to Delicate Arch crosses three miles of slickrock under a sun that turns everything the color of rust and dreams. Lizards dart between your feet. Ravens ride thermals overhead. You're walking through terrain that looks more like Mars than Earth.
+
+But Arches holds secrets beyond its famous formations. Fiery Furnace is a maze of narrow canyons where you can get lost ten feet from the trail. Rangers lead tours through passages so tight you'll wonder how ancient peoples ever found their way through this stone labyrinth.
+
+Watch sunset from Courthouse Towers and understand why Edward Abbey called this "the most beautiful place on earth." The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic.
+
+Number eight. Acadia National Park, Maine.
+
+Cadillac Mountain rises from the Atlantic Ocean like nature's lighthouse, the first place to see sunrise in America from October through March. Stand on the summit at dawn and watch the sun emerge from the ocean, painting islands scattered across Frenchman Bay in shades of gold and pink.
+
+Bar Harbor spreads below you, a fishing village turned resort town where lobster boats share the harbor with yachts worth more than most houses. The contrast tells the story of coastal Maine—authentic working waterfronts surviving alongside tourist destinations that exist because that authenticity is exactly what visitors come seeking.
+
+The carriage roads here wind through forests of birch and maple that explode in color every October. John D. Rockefeller Jr. built these roads specifically for horse-drawn carriages, banning cars to preserve the peace that brings people to places like this.
+
+Jordan Pond reflects surrounding peaks so perfectly it's hard to tell where water ends and sky begins. Sit on the lawn at Jordan Pond House, eating popovers with wild blueberry jam while watching loons patrol waters so clear you can see the rocky bottom twenty feet down.
+
+Number nine. Death Valley National Park, California.
+
+This is the hottest, driest, lowest place in North America. Summer temperatures reach one hundred and thirty-four degrees. Rainfall averages less than two inches per year. It's a place that seems designed to kill anything foolish enough to enter.
+
+But visit in winter or early spring, and you'll discover beauty so stark it rewrites your definition of the word. Badwater Basin sits two hundred and eighty-two feet below sea level, covered in salt flats that stretch to the horizon like frozen lightning. Mountains ring this valley in purple and gold, rising directly from the desert floor to peaks over eleven thousand feet high.
+
+The silence here is absolute. No birds. No insects. No sound except wind across salt and the whisper of your own footsteps. You're standing in terrain so severe it was used to train Apollo astronauts for lunar missions.
+
+But Death Valley saves its greatest magic for rare El Niño years, when desert rains trigger wildflower blooms that transform this desolation into a carpet of yellow and purple and pink. Seeds that have waited decades for enough water suddenly explode into life, creating beauty so unexpected it feels like witnessing miracles.
+
+Number ten. The Great Smoky Mountains, Tennessee and North Carolina.
+
+These are the most visited mountains in America, and for good reason. Morning mist rises from valleys like smoke from ancient campfires, giving these peaks their name and their mystical quality that brings eight million visitors every year.
+
+Cataract Falls crashes down rock faces carved by water that's been following the same path for thousands of years. Rainbow trout swim in pools so clear you can count their spots. Black bears lumber through forests of maple and oak that turn the mountainsides into tapestries every October.
+
+But the Smokies hold deeper magic than scenic beauty. This is some of the oldest mountain range on Earth, worn smooth by time and weather into peaks that roll like sleeping giants. Cades Cove preserves a valley where settlers built cabins and churches that still stand, surrounded by fields where deer graze like livestock.
+
+The Cherokee lived in these mountains for thousands of years before European settlers arrived. Their presence remains in place names and stories and a understanding that these mountains are more than just scenic backdrop—they're home to something ancient and patient and worth protecting.
+
+Here's what matters about these places in twenty twenty-six. We live in a world of virtual reality and artificial intelligence and experiences designed by algorithms to capture our attention for exactly the length of time needed to sell us something.
+
+But standing at the edge of the Grand Canyon or watching sunrise from Cadillac Mountain or walking through slot canyons carved by millions of years of flash floods—these experiences can't be digitized. They can't be optimized or improved or updated.
+
+They remind us that we're part of something larger and older and more beautiful than anything we've managed to build. They teach us patience in a world obsessed with speed, silence in a culture that never stops talking, and wonder in an age that thinks it has figured everything out.
+
+America's greatest places aren't just destinations. They're reminders of who we are when we remember to look up from our screens long enough to see what's been waiting for us all along.
+
+The only question left is which one you'll see first.
+"""
+
+Now produce the video bible. The bible is a LOOSE CONTEXT DOCUMENT that the planner consults for tone, topic, and narrative center. It is NOT a visual template that every scene must match. A great video uses metaphor, mood, mindset shots, and conceptual angles — not 24 variations of the same literal scene. The bible gives context, the individual scenes serve their own narration.
+
+Return a single JSON object inside a ```json code block:
+
+{
+  "video_identity": "one sentence — what this video is about, said so clearly that the hook + callback scenes can be tested against it by asking 'does this answer the core question?'",
+  "narrative_center": "a short phrase capturing the core idea, NOT a literal visual. For a trading video, this is 'the behavioral gap that separates the 10% who survive' — an IDEA, not 'trader at a desk'. For a Japanese balloon bomb video, this is 'a weapons program that killed American civilians at the exact moment its makers declared it a failure' — a STORY, not 'a balloon in a tree'. Think concept, not prop.",
+  "visual_storyline": {
+    "approach": "one sentence describing how this video should feel visually as a WHOLE — as if you were pitching the shot list to a documentary filmmaker. e.g. 'a quiet descent from morning calm into the trader's breaking point, ending on an empty desk at dawn' or 'five decades of a program told through the objects it left behind'",
+    "key_beats": [
+      { "beat": 1, "pct": 0.02, "image_concept": "the OPENING SHOT — what the viewer sees in the first 3 seconds. Be visually specific. This is the hook's visual.", "narrative_role": "hook" },
+      { "beat": 2, "pct": 0.18, "image_concept": "second visual beat — builds on beat 1 or contrasts it", "narrative_role": "setup" },
+      { "beat": 3, "pct": 0.35, "image_concept": "third visual beat — introduces the conflict or reveal", "narrative_role": "conflict_or_reveal" },
+      { "beat": 4, "pct": 0.55, "image_concept": "fourth visual beat — the midpoint turn", "narrative_role": "turn" },
+      { "beat": 5, "pct": 0.72, "image_concept": "fifth visual beat — insight or implication", "narrative_role": "insight" },
+      { "beat": 6, "pct": 0.88, "image_concept": "sixth visual beat — the CALLBACK payoff shot that resolves the hook", "narrative_role": "callback" },
+      { "beat": 7, "pct": 1.00, "image_concept": "the CLOSING SHOT — final image the viewer sees, the bitter/hopeful/quiet note that lingers", "narrative_role": "resolution" }
+    ]
+  },
+  "visual_world": {
+    "era": "time period when the story takes place",
+    "setting": "the broader world context — historical period, geography, cultural moment — but stay broad. NOT 'home trading desk'; rather '2020s retail trading era'.",
+    "style_vocabulary": "the visual aesthetic the video should cohere around (e.g. 'documentary realism, cold palette, forensic detail')",
+    "hero_images": ["3-5 STRONG concrete images the hook scenes or callback scene should reach for. These are options, not requirements."],
+    "metaphor_palette": ["5-10 CONCEPTUAL / METAPHORICAL visuals the planner can reach for when a scene is about mood, mindset, consequence, strategy, or emotion rather than the literal subject."]
+  },
+  "tone": "one phrase — the emotional color of the visuals (e.g. 'quietly ominous', 'reverent and tragic', 'clinical and forensic', 'warm and nostalgic')",
+  "emotional_arc_points": [
+    { "pct": 0.00, "emotion": "curiosity", "visual_note": "what the image at this moment should evoke" },
+    { "pct": 0.25, "emotion": "...", "visual_note": "..." },
+    { "pct": 0.50, "emotion": "...", "visual_note": "..." },
+    { "pct": 0.85, "emotion": "callback_payoff", "visual_note": "this is where the callback lands — what the image should reinforce" },
+    { "pct": 1.00, "emotion": "reflection", "visual_note": "..." }
+  ],
+  "hook_promise": "the exact line or claim in the script's opening that has to be paid off by the end — this is what the callback resolves",
+  "callback_location_pct": 0.85,
+  "banned_imagery": [
+    "list of generic stock clichés that must NOT appear — the hacky shots this niche gets lazy with"
+  ],
+  "topic_clarity_rule": "A LOOSE guideline — NOT a rule for every image. Just: 'the hook (first 3-5 scenes) and the callback scene should unmistakably reference the specific topic. Every other scene serves its own narration and is free to use any image that fits the moment — mood, metaphor, concept, emotion.'",
+  "pacing_plan": "one paragraph — how visual rhythm should change across the video"
+}
+
+IMPORTANT principles for producing this bible:
+- The bible is CONTEXT, not a CAGE. The planner uses it to understand what the video IS, not to copy-paste visuals from it.
+- Every field should OPEN options, not restrict them. If you find yourself writing "MUST appear" or "every image must show", reframe as "strong options for hero moments" or "loose guidance".
+- metaphor_palette is essential — it gives the planner explicit permission to reach for conceptual visuals instead of forcing every scene into the same literal frame.
+- hero_images are for 3-5 moments of topic clarity (hook, reveal, callback). Everything else is free.

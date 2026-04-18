@@ -1,0 +1,264 @@
+{
+  "runs": [
+    {
+      "run_id": "2026-04-15T10-36-37_why-most-millionares-wake-up-at-5am",
+      "title": "Why Most Millionares Wake Up At 5AM",
+      "recorded_at": "2026-04-15T10:56:34.279Z",
+      "recommendations": [
+        {
+          "scene": 15,
+          "narration_excerpt": "For exactly two and a half hours, they exist in a bubble where their time belongs to them",
+          "current_pick": "spotlight_stat",
+          "proposed_component_name": "time_ownership_clock",
+          "one_line_description": "An animated 24-hour clock face that visually segments the day into color-coded zones: owned time (early morning), contested time, and surrendered time",
+          "why_this_fits_better": "A static stat can't convey the visceral feeling of a protected bubble of time the way a clock with a glowing highlighted arc from 5AM–7:30AM versus a greyed-out chaos zone would",
+          "schema_sketch": "{ owned_blocks: [{ start_hour: 5, end_hour: 7.5, label: 'yours', color: '#gold' }], contested_blocks: [{ start_hour: 7.5, end_hour: 9, label: 'chaos', color: '#red' }], surrendered_blocks: [{ start_hour: 9, end_hour: 22, label: 'theirs', color: '#grey' }], animation_style: 'arc_fill', show_duration_label: true }"
+        },
+        {
+          "scene": 39,
+          "narration_excerpt": "The difference was that he worked the right hours, when his mind was sharp",
+          "current_pick": "compare_reveal",
+          "proposed_component_name": "energy_curve_overlay",
+          "one_line_description": "A dual-line animated chart showing cognitive energy level across the waking day for two profiles — reactive morning person vs. protected early riser — with a shaded 'peak zone' highlight",
+          "why_this_fits_better": "The narration is fundamentally about timing versus quantity of work; an energy curve makes the invisible biological argument visual in a way no existing comparison or stat component can",
+          "schema_sketch": "{ x_axis: 'time_of_day', y_axis: 'cognitive_energy_0_to_100', profiles: [{ label: 'Reactive', color: '#red', data_points: [{ hour: 7.5, energy: 90 }, { hour: 9, energy: 60 }, { hour: 12, energy: 45 }] }, { label: 'Protected Riser', color: '#gold', data_points: [{ hour: 5, energy: 90 }, { hour: 7.5, energy: 80 }, { hour: 9, energy: 65 }] }], highlight_zone: { start_hour: 5, end_hour: 6.5, label: 'Peak Window' }, animate_draw: true }"
+        },
+        {
+          "scene": 88,
+          "narration_excerpt": "The average person checks their phone ninety-six times per day",
+          "current_pick": "spotlight_stat",
+          "proposed_component_name": "interruption_scatter",
+          "one_line_description": "A visual grid of a 16-hour waking day broken into minute-level cells, with animated red dots scattering across cells to represent each phone check, email, and notification hit — showing how fragmented the day truly is",
+          "why_this_fits_better": "The three stats in scenes 88–90 (96 checks, 121 emails, interrupted every 11 min) are begging for a unified density visualization that makes fragmentation viscerally obvious rather than three sequential number reveals",
+          "schema_sketch": "{ day_duration_hours: 16, grid_resolution: 'minutes', interruption_layers: [{ type: 'phone_check', count: 96, dot_color: '#red', label: 'Phone checks' }, { type: 'email', count: 121, dot_color: '#orange', label: 'Emails' }, { type: 'notification', frequency_minutes: 11, dot_color: '#yellow', label: 'Notifications' }], animate_scatter: true, protected_zone: { start_hour: 5, end_hour: 7, highlight_color: '#gold', label: 'Protected' } }"
+        },
+        {
+          "scene": 19,
+          "narration_excerpt": "Eighteen months later, she sold that app for two point four million dollars",
+          "current_pick": "money_counter",
+          "proposed_component_name": "effort_to_outcome_timeline",
+          "one_line_description": "A horizontal timeline strip showing discrete effort inputs (small icons or marks) accumulating over months, culminating in a single large outcome event — visualizing the compounding relationship between consistent small actions and a breakthrough result",
+          "why_this_fits_better": "The money_counter shows the destination but misses the entire narrative point — that two point four million was the product of dozens of quiet early mornings, not a single event; this component makes the causal chain visible",
+          "schema_sketch": "{ duration_label: '18 months', effort_events: [{ month: 1, label: 'First lines of code', icon: 'code' }, { month: 3, label: 'Beta version', icon: 'phone' }, { month: 9, label: '500 users', icon: 'people' }], outcome_event: { month: 18, label: 'Sold for $2.4M', icon: 'money', highlight: true }, bar_style: 'dot_accumulation', animate_left_to_right: true }"
+        },
+        {
+          "scene": 45,
+          "narration_excerpt": "Rush to meetings scheduled by others. Eat lunch when your calendar allows it",
+          "current_pick": "bullet_list",
+          "proposed_component_name": "agency_calendar_grid",
+          "one_line_description": "A mock day-view calendar where each time block is color-coded by who controls it — red for externally imposed events, gold for self-owned time — with an animated tally showing the ratio at the end",
+          "why_this_fits_better": "The narration is building a case about autonomy theft across an entire day; a color-coded calendar grid makes the ownership ratio immediately and emotionally obvious in a way a bullet list completely fails to convey",
+          "schema_sketch": "{ time_blocks: [{ start: '07:30', end: '09:00', label: 'Morning chaos', owner: 'external', color: '#red' }, { start: '09:00', end: '09:30', label: 'Commute', owner: 'external', color: '#red' }, { start: '10:00', end: '11:00', label: 'Team standup', owner: 'external', color: '#red' }, { start: '12:30', end: '13:00', label: 'Lunch (if lucky)', owner: 'external', color: '#orange' }, { start: '18:30', end: '22:00', label: 'Too tired', owner: 'surrendered', color: '#grey' }], tally_animation: { owned_pct: 8, external_pct: 92 }, contrast_mode: 'early_riser_overlay' }"
+        }
+      ],
+      "top_priority_gap": "energy_curve_overlay"
+    },
+    {
+      "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+      "title": "Top 10 places to visit in the USA",
+      "recorded_at": "2026-04-15T13:28:35.928Z",
+      "recommendations": [
+        {
+          "scene": 46,
+          "narration_excerpt": "nineteen ten, one hundred fifty glaciers. Today, twenty-six remain",
+          "current_pick": "before_after",
+          "proposed_component_name": "depletion_timeline",
+          "one_line_description": "A horizontal timeline with icon-dots representing a resource shrinking across labeled year markers, final count highlighted in alarming contrast",
+          "why_this_fits_better": "before_after shows only two states, but the glacier story is a continuous multi-decade collapse that needs a temporal quantity trail, not a binary flip",
+          "schema_sketch": "{ label: string, unit: string, data_points: [{ year: number, count: number }], projection: { year: number, count: number }, accent_color: string }"
+        },
+        {
+          "scene": 24,
+          "narration_excerpt": "one hundred thirteen miles of road connecting forty-two islands",
+          "current_pick": "ai_image_split_left_stat",
+          "proposed_component_name": "route_chain_map",
+          "one_line_description": "A stylized linear map of a road or route threading through labeled waypoints (islands, bridges, towns) with distance markers between each node",
+          "why_this_fits_better": "The Overseas Highway story is fundamentally about geographic continuity and scale across dozens of distinct stops — a stat panel loses the spatial chain that makes this route viscerally impressive",
+          "schema_sketch": "{ route_name: string, total_distance_miles: number, nodes: [{ name: string, type: 'island'|'bridge'|'city', distance_from_prev: number }], orientation: 'horizontal'|'vertical' }"
+        },
+        {
+          "scene": 70,
+          "narration_excerpt": "exploded with the force of four thousand atomic bombs",
+          "current_pick": "spotlight_stat",
+          "proposed_component_name": "force_scale_comparator",
+          "one_line_description": "A radial or bar-based visual that anchors one catastrophic event against a universally understood reference unit, with animated magnitude rings expanding outward",
+          "why_this_fits_better": "A spotlight_stat just renders the number as text; the emotional punch of 4,000 atomic bombs demands a spatial magnitude visualization that lets viewers feel the scale difference viscerally",
+          "schema_sketch": "{ event_label: string, event_value: number, reference_unit_label: string, reference_unit_value: number, multiplier: number, animation: 'radial_rings'|'bar_stack', color_scheme: string }"
+        },
+        {
+          "scene": 26,
+          "narration_excerpt": "Key West, closer to Cuba than to mainland Florida",
+          "current_pick": "map_callout",
+          "proposed_component_name": "proximity_distance_map",
+          "one_line_description": "A clean geographic map with two simultaneous distance arcs drawn from a pinned location to two different destinations, labeled with miles, making relative proximity visually undeniable",
+          "why_this_fits_better": "map_callout places a single pin with a label, but the entire rhetorical point is the surprise of a dual-distance comparison — Cuba vs. Miami — which requires two competing arcs rendered simultaneously",
+          "schema_sketch": "{ anchor: { name: string, lat: number, lng: number }, destinations: [{ name: string, lat: number, lng: number, distance_miles: number, arc_color: string }], map_style: 'minimal'|'satellite' }"
+        },
+        {
+          "scene": 115,
+          "narration_excerpt": "most visited mountains in America, eight million visitors every year",
+          "current_pick": "ai_image_split_right_stat",
+          "proposed_component_name": "ranked_attendance_bar",
+          "one_line_description": "A horizontal bar chart ranking the top national parks by annual visitors, with the featured park highlighted and labeled, other bars dimmed for contrast",
+          "why_this_fits_better": "Claiming 'most visited' is an assertion that earns instant credibility when shown as a ranked comparative — a split-stat panel just prints a number with no competitive context to validate the superlative",
+          "schema_sketch": "{ title: string, metric_label: string, entries: [{ name: string, value: number, highlighted: boolean }], value_format: string, sort: 'desc'|'asc' }"
+        },
+        {
+          "scene": 106,
+          "narration_excerpt": "Badwater Basin, two hundred eighty-two feet below sea level",
+          "current_pick": "ai_image_fullscreen_zoom",
+          "proposed_component_name": "elevation_cross_section",
+          "one_line_description": "An animated vertical cross-section diagram showing sea level as a baseline with labeled points above and below it — peaks, valleys, and the viewer's position marked with a depth callout",
+          "why_this_fits_better": "Below-sea-level elevation is one of the hardest geographic facts to feel from a landscape photo; a cross-section that shows Badwater dropping beneath the sea level line while a nearby peak soars above it would make the extremity tangible",
+          "schema_sketch": "{ baseline_label: string, locations: [{ name: string, elevation_ft: number, highlight: boolean }], animation: 'draw_down'|'static', accent_color: string, show_landmark_icons: boolean }"
+        }
+      ],
+      "top_priority_gap": "depletion_timeline"
+    }
+  ],
+  "aggregated_gaps": {
+    "time_ownership_clock": {
+      "count": 1,
+      "description": "An animated 24-hour clock face that visually segments the day into color-coded zones: owned time (early morning), contested time, and surrendered time",
+      "schema_sketch": "{ owned_blocks: [{ start_hour: 5, end_hour: 7.5, label: 'yours', color: '#gold' }], contested_blocks: [{ start_hour: 7.5, end_hour: 9, label: 'chaos', color: '#red' }], surrendered_blocks: [{ start_hour: 9, end_hour: 22, label: 'theirs', color: '#grey' }], animation_style: 'arc_fill', show_duration_label: true }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T10-36-37_why-most-millionares-wake-up-at-5am",
+          "scene": 15,
+          "narration": "For exactly two and a half hours, they exist in a bubble where their time belongs to them",
+          "why": "A static stat can't convey the visceral feeling of a protected bubble of time the way a clock with a glowing highlighted arc from 5AM–7:30AM versus a greyed-out chaos zone would"
+        }
+      ]
+    },
+    "energy_curve_overlay": {
+      "count": 1,
+      "description": "A dual-line animated chart showing cognitive energy level across the waking day for two profiles — reactive morning person vs. protected early riser — with a shaded 'peak zone' highlight",
+      "schema_sketch": "{ x_axis: 'time_of_day', y_axis: 'cognitive_energy_0_to_100', profiles: [{ label: 'Reactive', color: '#red', data_points: [{ hour: 7.5, energy: 90 }, { hour: 9, energy: 60 }, { hour: 12, energy: 45 }] }, { label: 'Protected Riser', color: '#gold', data_points: [{ hour: 5, energy: 90 }, { hour: 7.5, energy: 80 }, { hour: 9, energy: 65 }] }], highlight_zone: { start_hour: 5, end_hour: 6.5, label: 'Peak Window' }, animate_draw: true }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T10-36-37_why-most-millionares-wake-up-at-5am",
+          "scene": 39,
+          "narration": "The difference was that he worked the right hours, when his mind was sharp",
+          "why": "The narration is fundamentally about timing versus quantity of work; an energy curve makes the invisible biological argument visual in a way no existing comparison or stat component can"
+        }
+      ]
+    },
+    "interruption_scatter": {
+      "count": 1,
+      "description": "A visual grid of a 16-hour waking day broken into minute-level cells, with animated red dots scattering across cells to represent each phone check, email, and notification hit — showing how fragmented the day truly is",
+      "schema_sketch": "{ day_duration_hours: 16, grid_resolution: 'minutes', interruption_layers: [{ type: 'phone_check', count: 96, dot_color: '#red', label: 'Phone checks' }, { type: 'email', count: 121, dot_color: '#orange', label: 'Emails' }, { type: 'notification', frequency_minutes: 11, dot_color: '#yellow', label: 'Notifications' }], animate_scatter: true, protected_zone: { start_hour: 5, end_hour: 7, highlight_color: '#gold', label: 'Protected' } }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T10-36-37_why-most-millionares-wake-up-at-5am",
+          "scene": 88,
+          "narration": "The average person checks their phone ninety-six times per day",
+          "why": "The three stats in scenes 88–90 (96 checks, 121 emails, interrupted every 11 min) are begging for a unified density visualization that makes fragmentation viscerally obvious rather than three sequential number reveals"
+        }
+      ]
+    },
+    "effort_to_outcome_timeline": {
+      "count": 1,
+      "description": "A horizontal timeline strip showing discrete effort inputs (small icons or marks) accumulating over months, culminating in a single large outcome event — visualizing the compounding relationship between consistent small actions and a breakthrough result",
+      "schema_sketch": "{ duration_label: '18 months', effort_events: [{ month: 1, label: 'First lines of code', icon: 'code' }, { month: 3, label: 'Beta version', icon: 'phone' }, { month: 9, label: '500 users', icon: 'people' }], outcome_event: { month: 18, label: 'Sold for $2.4M', icon: 'money', highlight: true }, bar_style: 'dot_accumulation', animate_left_to_right: true }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T10-36-37_why-most-millionares-wake-up-at-5am",
+          "scene": 19,
+          "narration": "Eighteen months later, she sold that app for two point four million dollars",
+          "why": "The money_counter shows the destination but misses the entire narrative point — that two point four million was the product of dozens of quiet early mornings, not a single event; this component makes the causal chain visible"
+        }
+      ]
+    },
+    "agency_calendar_grid": {
+      "count": 1,
+      "description": "A mock day-view calendar where each time block is color-coded by who controls it — red for externally imposed events, gold for self-owned time — with an animated tally showing the ratio at the end",
+      "schema_sketch": "{ time_blocks: [{ start: '07:30', end: '09:00', label: 'Morning chaos', owner: 'external', color: '#red' }, { start: '09:00', end: '09:30', label: 'Commute', owner: 'external', color: '#red' }, { start: '10:00', end: '11:00', label: 'Team standup', owner: 'external', color: '#red' }, { start: '12:30', end: '13:00', label: 'Lunch (if lucky)', owner: 'external', color: '#orange' }, { start: '18:30', end: '22:00', label: 'Too tired', owner: 'surrendered', color: '#grey' }], tally_animation: { owned_pct: 8, external_pct: 92 }, contrast_mode: 'early_riser_overlay' }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T10-36-37_why-most-millionares-wake-up-at-5am",
+          "scene": 45,
+          "narration": "Rush to meetings scheduled by others. Eat lunch when your calendar allows it",
+          "why": "The narration is building a case about autonomy theft across an entire day; a color-coded calendar grid makes the ownership ratio immediately and emotionally obvious in a way a bullet list completely fails to convey"
+        }
+      ]
+    },
+    "depletion_timeline": {
+      "count": 1,
+      "description": "A horizontal timeline with icon-dots representing a resource shrinking across labeled year markers, final count highlighted in alarming contrast",
+      "schema_sketch": "{ label: string, unit: string, data_points: [{ year: number, count: number }], projection: { year: number, count: number }, accent_color: string }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+          "scene": 46,
+          "narration": "nineteen ten, one hundred fifty glaciers. Today, twenty-six remain",
+          "why": "before_after shows only two states, but the glacier story is a continuous multi-decade collapse that needs a temporal quantity trail, not a binary flip"
+        }
+      ]
+    },
+    "route_chain_map": {
+      "count": 1,
+      "description": "A stylized linear map of a road or route threading through labeled waypoints (islands, bridges, towns) with distance markers between each node",
+      "schema_sketch": "{ route_name: string, total_distance_miles: number, nodes: [{ name: string, type: 'island'|'bridge'|'city', distance_from_prev: number }], orientation: 'horizontal'|'vertical' }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+          "scene": 24,
+          "narration": "one hundred thirteen miles of road connecting forty-two islands",
+          "why": "The Overseas Highway story is fundamentally about geographic continuity and scale across dozens of distinct stops — a stat panel loses the spatial chain that makes this route viscerally impressive"
+        }
+      ]
+    },
+    "force_scale_comparator": {
+      "count": 1,
+      "description": "A radial or bar-based visual that anchors one catastrophic event against a universally understood reference unit, with animated magnitude rings expanding outward",
+      "schema_sketch": "{ event_label: string, event_value: number, reference_unit_label: string, reference_unit_value: number, multiplier: number, animation: 'radial_rings'|'bar_stack', color_scheme: string }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+          "scene": 70,
+          "narration": "exploded with the force of four thousand atomic bombs",
+          "why": "A spotlight_stat just renders the number as text; the emotional punch of 4,000 atomic bombs demands a spatial magnitude visualization that lets viewers feel the scale difference viscerally"
+        }
+      ]
+    },
+    "proximity_distance_map": {
+      "count": 1,
+      "description": "A clean geographic map with two simultaneous distance arcs drawn from a pinned location to two different destinations, labeled with miles, making relative proximity visually undeniable",
+      "schema_sketch": "{ anchor: { name: string, lat: number, lng: number }, destinations: [{ name: string, lat: number, lng: number, distance_miles: number, arc_color: string }], map_style: 'minimal'|'satellite' }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+          "scene": 26,
+          "narration": "Key West, closer to Cuba than to mainland Florida",
+          "why": "map_callout places a single pin with a label, but the entire rhetorical point is the surprise of a dual-distance comparison — Cuba vs. Miami — which requires two competing arcs rendered simultaneously"
+        }
+      ]
+    },
+    "ranked_attendance_bar": {
+      "count": 1,
+      "description": "A horizontal bar chart ranking the top national parks by annual visitors, with the featured park highlighted and labeled, other bars dimmed for contrast",
+      "schema_sketch": "{ title: string, metric_label: string, entries: [{ name: string, value: number, highlighted: boolean }], value_format: string, sort: 'desc'|'asc' }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+          "scene": 115,
+          "narration": "most visited mountains in America, eight million visitors every year",
+          "why": "Claiming 'most visited' is an assertion that earns instant credibility when shown as a ranked comparative — a split-stat panel just prints a number with no competitive context to validate the superlative"
+        }
+      ]
+    },
+    "elevation_cross_section": {
+      "count": 1,
+      "description": "An animated vertical cross-section diagram showing sea level as a baseline with labeled points above and below it — peaks, valleys, and the viewer's position marked with a depth callout",
+      "schema_sketch": "{ baseline_label: string, locations: [{ name: string, elevation_ft: number, highlight: boolean }], animation: 'draw_down'|'static', accent_color: string, show_landmark_icons: boolean }",
+      "examples": [
+        {
+          "run_id": "2026-04-15T13-07-21_top-10-places-to-visit-in-the-usa",
+          "scene": 106,
+          "narration": "Badwater Basin, two hundred eighty-two feet below sea level",
+          "why": "Below-sea-level elevation is one of the hardest geographic facts to feel from a landscape photo; a cross-section that shows Badwater dropping beneath the sea level line while a nearby peak soars above it would make the extremity tangible"
+        }
+      ]
+    }
+  }
+}

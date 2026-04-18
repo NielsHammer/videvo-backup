@@ -1,0 +1,188 @@
+I'll think through each scene carefully, considering the visual arc, variety in the ledger, and what a documentary filmmaker would actually cut to.
+
+**Scene 24** — Real person named (Dr. Russell Foster, Oxford). MANDATORY stock_real_person. Can't AI-generate a named academic.
+
+**Scene 25** — Short transition ("His research shows something most people never consider"). This is a connective bridge — a graphic treatment that creates anticipation would serve better than a flat image. A definition_card or minimal_centered would work; minimal_centered fits the pause before a revelation.
+
+**Scene 26** — Hero stat beat about prefrontal cortex operating at peak in first 90 minutes. This is THE neuroscience payload. The brain's function is the point — a clinical/anatomical image with a stat would be powerful. ai_image_split_left_stat pairing a brain scan visual with "90" minutes.
+
+**Scene 27** — People wasting those 90 minutes on phones. Need an image showing this reactive morning behavior. Haven't used ai_image_fullscreen_zoom since scene 13. Good moment for it — slow zoom on someone scrolling in bed, pre-dawn, the waste of peak brain time.
+
+**Scene 28** — "Millionaires protect those ninety minutes like their lives depend on it." Short reveal/hero. A statement treatment — spotlight_statement would be powerful and hasn't been used since scene 2. Perfect here.
+
+**Scene 29** — Marcus Thompson introduced. Real estate agent in Phoenix struggling. This is a new character intro — ai_image_vintage_film was used for David Chen's flashback (scene 3). For Marcus I should differentiate. ai_image_polaroid works for a memory/origin moment and hasn't been used since scene 16 (Sarah). Actually scene 16 was Sarah's polaroid. Let me use ai_image_framed for a clean character intro — but scene 23 was ai_image_framed. So I can use it since it's not consecutive. Actually scene 23 was the last scene in the ledger. I can't use ai_image_framed immediately. Let me use ai_image_magazine for a wide establishing shot of Phoenix real estate world.
+
+**Scene 30** — Marcus's reactive mornings: emails, calls, fires. This screams notification_stack — cascading demands arriving, which visualizes the chaos of a reactive morning perfectly. Haven't used it since scene 14.
+
+**Scene 31** — "He was always reacting. Never ahead of the game." Short punchy reveal. minimal_centered used in scene 12. cinematic_text used in scene 7. stacked_quote used in scene 5. elegant_accent used in scenes 8 and 22. This calls for a graphic. stacked_quote could work as a two-line reveal — "Always reacting. / Never ahead." But attribution would be awkward. minimal_centered with accent word "reacting" is clean. It was used in scene 12 — that's 19 scenes ago, fine.
+
+**Scene 32** — "His mentor gave him one piece of advice." Transition/story beat. Image — ai_image_circular for a mentor-figure portrait moment, single subject, close and intimate. Not used yet.
+
+**Scene 33** — The advice: "Wake up two hours before you think you need to." Short hero reveal. handwritten_note — this IS the advice, it feels like something a mentor would write down. Creates a tactile, personal moment. Not used yet.
+
+**Scene 34** — "Use those hours for the work that matters, not the work that screams loudest." Hero reveal. This is a thesis-within-a-story moment. pull_quote was used in scene 21. cinematic_text was scene 7. spotlight_statement was scene 2 and potentially scene 28. I'll use cinematic_text here — it's the mentor's wisdom as a prestige moment, and it's been 27 scenes since scene 7.
+
+**Scene 35** — "Marcus started waking at five AM. Those first two hours became sacred." Transition into his story arc. ai_image_fullscreen — a warm pre-dawn image of someone at a desk beginning work, sacred stillness. ai_image_fullscreen was used in scenes 6 and 20. Scene 20 was 15 scenes ago. Fine to use.
+
+Wait — let me recheck: scene 28 I was going to use spotlight_statement, then scene 33 handwritten_note, scene 34 cinematic_text. That's three graphics in a row (28, 33, 34) with only scene 32 (image) between 31 and 33. Let me check: 31=minimal_centered, 32=ai_image_circular, 33=handwritten_note, 34=cinematic_text. That's two graphics back to back at 33-34. And scene 28=spotlight_statement, 29=ai_image_magazine, 30=notification_stack, 31=minimal_centered — that's 28, 30, 31 are all graphics with only one image in between. Let me adjust.
+
+Revised plan:
+- Scene 31: ai_image_split_diagonal — a quick visual of Marcus at his desk, reactive, overwhelmed — the diagonal reveal suits "here's the problem" energy. Saves minimal_centered for later.
+- Scene 34: stacked_quote — the mentor's advice broken into lines, since it's a direct piece of wisdom being delivered.
+
+Let me also reconsider scene 28 — spotlight_statement is powerful but I've used it and the next scenes have more graphics. Maybe scene 28 is better as ai_image_fullscreen_zoom — a person's hand protectively placed over a closed notebook at dawn, the physical act of "protecting" those hours. Then scene 31 gets minimal_centered.
+
+Final revised pass:
+- 24: stock_real_person
+- 25: minimal_centered
+- 26: ai_image_split_left_stat
+- 27: ai_image_fullscreen_zoom
+- 28: spotlight_statement
+- 29: ai_image_magazine
+- 30: notification_stack
+- 31: minimal_centered — wait, I just used minimal_centered in 25. That's 6 scenes apart, fine.
+- 31: actually, let me use cinematic_text for scene 31 ("Always reacting. Never ahead.") — short, punchy, prestige reveal.
+- 32: ai_image_circular
+- 33: handwritten_note
+- 34: stacked_quote
+- 35: ai_image_fullscreen
+
+Check variety: 24(stock), 25(graphic/minimal), 26(ai_split_stat), 27(ai_fullscreen_zoom), 28(graphic/spotlight), 29(ai_magazine), 30(graphic/notification), 31(graphic/cinematic), 32(ai_circular), 33(graphic/handwritten), 34(graphic/stacked), 35(ai_fullscreen).
+
+31-34 is four graphics with only one image (32) in between. Let me swap 34 to an image — scene 34 "use those hours for the work that matters" — ai_image_framed of someone in deliberate focused work, pre-dawn, hands on a notebook. This breaks the graphic run.
+
+Scene 34: ai_image_framed — person in pre-dawn focused work. Last ai_image_framed was scene 23. That's 11 scenes ago. Fine.
+
+Then scene 33 (handwritten_note) and scene 31 (cinematic_text) are separated by scene 32 (image) and scene 33 (graphic). 30=notification_stack, 31=cinematic_text — two graphics back to back. Let me make scene 30 an image instead.
+
+Scene 30: ai_image_fullscreen — Marcus at a cluttered desk, phone to ear, papers everywhere, early morning chaos. This is a strong visual that shows reactive morning behavior. ai_image_fullscreen was scene 20 — 10 scenes ago, fine.
+
+Now: 29(ai_magazine), 30(ai_fullscreen), 31(cinematic_text), 32(ai_circular), 33(handwritten_note), 34(ai_image_framed), 35(ai_fullscreen) — scene 34 and 35 are both images, different styles, fine. 30 and 29 are both images consecutive — 29=magazine, 30=fullscreen, different styles, acceptable.
+
+This feels solid. Let me write it up.
+
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 24,
+      "menu_key": "stock_real_person",
+      "data": {},
+      "search_query": "Dr Russell Foster Oxford neuroscientist sleep circadian",
+      "reasoning": "The narration names a specific real academic — Dr. Russell Foster at Oxford — making stock_real_person mandatory; AI-generating a named living scientist is legally and credibly wrong.",
+      "ledger_summary": "Scene 24: stock_real_person — Dr. Russell Foster, Oxford sleep scientist, neuroscience chapter authority figure."
+    },
+    {
+      "scene_index": 25,
+      "menu_key": "minimal_centered",
+      "data": {
+        "text": "His research shows something most people never consider.",
+        "accent_word": "never"
+      },
+      "fit_proof": "This 2.6-second connective bridge is pure anticipation — no image would add information here; minimal_centered with 'never' accented creates a held breath before the prefrontal cortex reveal lands.",
+      "reasoning": "Short transitional line that functions as a pause before a hero stat beat — maximum whitespace and a single accented word create suspense rather than filling screen with a redundant image.",
+      "ledger_summary": "Scene 25: minimal_centered — 'never' accented, quiet anticipatory bridge before the prefrontal cortex stat."
+    },
+    {
+      "scene_index": 26,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "extreme close-up of a human brain MRI scan on a clinical light panel, cool blue and white tones, sharp anatomical detail of the prefrontal cortex region, a single amber desk lamp visible in soft blur behind the panel, medical precision, documentary photography, no text, no people",
+        "panel_stat": {
+          "value": "90",
+          "label": "Peak Minutes After Waking"
+        }
+      },
+      "reasoning": "The narration delivers a specific, measurable biological claim — 90 minutes of peak prefrontal efficiency — pairing the clinical brain image with the exact number makes the science land as both visual and data simultaneously.",
+      "ledger_summary": "Scene 26: ai_image_split_left_stat — brain MRI left panel, '90 / Peak Minutes After Waking' right panel, hero neuroscience data beat."
+    },
+    {
+      "scene_index": 27,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "person lying in bed in a dark pre-dawn bedroom, face illuminated only by the cold blue-white glow of a smartphone screen, scrolling with a thumb, eyes half-open, rumpled sheets, alarm clock blurred in background showing early morning time, intimate documentary realism, shallow depth of field, no readable text on screen"
+      },
+      "reasoning": "A slow Ken-Burns zoom into the blue phone glow in a dark room makes the viewer physically feel the waste of peak brain time — the visual opposite of the amber desk lamp world established earlier in the arc.",
+      "ledger_summary": "Scene 27: ai_image_fullscreen_zoom — person in dark bedroom scrolling phone at dawn, cool blue glow, 'stolen' peak brain time visual."
+    },
+    {
+      "scene_index": 28,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "Millionaires protect those ninety minutes like their lives depend on it.",
+        "kicker": "THE PROTECTION PRINCIPLE"
+      },
+      "fit_proof": "This is the thesis pivot of the neuroscience chapter — the declarative statement that connects brain science to wealth behavior; spotlight_statement's warm pool of light against darkness physically embodies the idea of guarding something precious.",
+      "reasoning": "A four-second hero reveal that deserves theater — the spotlight treatment turns this statement into a moment of conviction rather than narration, matching the 'quietly urgent' tone of the video bible.",
+      "ledger_summary": "Scene 28: spotlight_statement — 'Millionaires protect those ninety minutes like their lives depend on it,' kicker 'THE PROTECTION PRINCIPLE.'"
+    },
+    {
+      "scene_index": 29,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "wide establishing shot of a modest Phoenix real estate office interior at early evening, a single agent's desk cluttered with listing folders and a phone, warm tungsten light over the desk, large window showing a suburban Arizona street at dusk, the feeling of a person grinding alone, editorial documentary style, atmospheric, no people visible, no text"
+      },
+      "reasoning": "Marcus's introduction as a struggling Phoenix real estate agent needs a wide atmospheric establishing shot that sets geography and stakes — ai_image_magazine's editorial full-bleed treatment gives the scene the same weight as a documentary location card.",
+      "ledger_summary": "Scene 29: ai_image_magazine — wide Phoenix real estate office at dusk, establishing Marcus Thompson's world before the change."
+    },
+    {
+      "scene_index": 30,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "close overhead shot of a cluttered home desk in early morning, phone pressed to ear, scattered papers with handwritten notes, a cold half-drunk coffee, laptop open with multiple tabs, harsh overexposed morning light through window blinds, reactive chaotic energy, documentary realism, no visible faces, no readable text on screens"
+      },
+      "reasoning": "Marcus's reactive morning — emails, missed calls, fires from yesterday — demands a visual of physical chaos at a desk; a fullscreen atmospheric image of the cluttered reactive workspace is more visceral than any graphic treatment.",
+      "ledger_summary": "Scene 30: ai_image_fullscreen — overhead cluttered desk, cold coffee, phone in hand, overexposed morning light, Marcus's reactive morning chaos."
+    },
+    {
+      "scene_index": 31,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "Always reacting.",
+        "subtext": "Never ahead of the game."
+      },
+      "fit_proof": "This two-line verdict on Marcus's old pattern is the emotional low point of his story — cinematic_text's letterbox bars and serif type give it the weight of a documentary title card, making 'never ahead' land as a damning diagnosis rather than narration.",
+      "reasoning": "Short, punchy, two-beat reveal that functions as a chapter verdict — the letterbox treatment creates stillness and gravity at the story's lowest point before the mentor intervention.",
+      "ledger_summary": "Scene 31: cinematic_text — 'Always reacting. / Never ahead of the game.' — Marcus's low point verdict, two-line letterbox treatment."
+    },
+    {
+      "scene_index": 32,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "portrait of an older experienced man in his sixties, seated across a diner table, leaning slightly forward, calm direct gaze, weathered hands resting on the table, warm tungsten restaurant light, shallow depth of field, the feeling of a mentor about to deliver something important, documentary intimacy, no text"
+      },
+      "reasoning": "The mentor is the sole subject of this moment — ai_image_circular's round crop with accent ring glow is the hero treatment for a single face, giving the unseen mentor a physical presence before his advice lands.",
+      "ledger_summary": "Scene 32: ai_image_circular — mentor figure portrait, warm diner light, leaning forward, calm gaze, single-subject hero treatment."
+    },
+    {
+      "scene_index": 33,
+      "menu_key": "handwritten_note",
+      "data": {
+        "text": "Wake up two hours before you think you need to.",
+        "signature": "— The advice that changed everything"
+      },
+      "fit_proof": "The narration delivers a mentor's exact advice as a direct quotation — handwritten_note renders it as ink appearing letter by letter on cream paper, making it feel like it was physically written down in that diner, which is precisely the tactile weight the moment needs.",
+      "reasoning": "A mentor's one-sentence piece of advice deserves the intimacy and permanence of handwriting — this treatment makes the viewer feel they are reading the note rather than hearing narration.",
+      "ledger_summary": "Scene 33: handwritten_note — 'Wake up two hours before you think you need to,' signed 'The advice that changed everything,' mentor wisdom beat."
+    },
+    {
+      "scene_index": 34,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "close-up of hands moving deliberately over an open notebook at a kitchen table before dawn, warm amber lamp casting a small circle of light, a pen mid-sentence on the page, the surrounding room in deep shadow, the feeling of purposeful focused work chosen over reactive chaos, documentary realism, shallow depth of field, no readable text visible"
+      },
+      "reasoning": "The mentor's second instruction — 'work that matters, not the work that screams loudest' — is best visualized as the physical act of deliberate focused writing in pre-dawn amber light, the clearest visual antidote to the cluttered reactive desk in scene 30.",
+      "ledger_summary": "Scene 34: ai_image_framed — hands on notebook in amber pre-dawn lamp light, deliberate purposeful work, visual answer to scene 30's reactive chaos."
+    },
+    {
+      "scene_index": 35,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "wide shot of a quiet kitchen at 5 AM, a single man seated at a simple wooden table, amber desk lamp the only light source, laptop open, coffee steam rising, window behind him showing total pre-dawn darkness outside, the atmosphere is still and sacred, warm tones against the dark, documentary realism, shallow depth of field"
+      },
+      "reasoning": "'Those first two hours became sacred' calls for the slow reverent Ken-Burns zoom — the exact camera language the video bible uses for owned time, and a deliberate echo of the opening visual world (kitchen table, amber lamp) now applied to Marcus's transformation.",
+      "ledger_summary": "Scene 35: ai_image_fullscreen_zoom — Marcus at kitchen table 5 AM, amber lamp, laptop, pre-dawn darkness outside, sacred stillness, slow zoom echoes opening visual world."
+    }
+  ]
+}
+```

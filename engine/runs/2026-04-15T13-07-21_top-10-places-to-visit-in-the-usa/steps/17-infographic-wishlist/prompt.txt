@@ -1,0 +1,170 @@
+You are reviewing a generated storyboard and identifying gaps in the visual component library.
+
+VIDEO TITLE: Top 10 places to visit in the USA
+NARRATIVE CENTER: the gap between checking a destination off a list and letting a place actually rewrite you
+
+STORYBOARD (what was picked for each scene):
+0. [ai_image_fullscreen_zoom] A man stands alone at the edge of the Grand Canyon at sunrise,
+1. [ai_image_fullscreen] watching shadows dance across rock formations that took six million years to carve.
+2. [ai_image_circular] He's holding a crumpled boarding pass from JFK Airport.
+3. [ai_image_vintage_film] Three days ago, he lived in a studio apartment in Brooklyn and had never seen a mountain.
+4. [ai_image_hero_centered] Now he's staring into a chasm so vast it makes him forget his own name.
+5. [cinematic_text] This is what America does to you. It rewrites everything you thought you knew about scale, about beauty, about what's possible when nature and time decide to collaborate.
+6. [ai_image_magazine] But here's what nobody tells you about the most spectacular places in this country.
+7. [instagram_post] The ones that end up on every list, in every guidebook, plastered across every Instagram feed.
+8. [ai_image_split_diagonal] Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them.
+9. [stacked_quote] Today, we're changing that. These aren't just destinations. They're experiences that'll reshape how you see the world. And more importantly, how you see yourself in it.
+10. [stock_real_place] Number one. Yellowstone National Park, Wyoming. Picture terrain so alien it feels like stepping onto another planet.
+11. [ai_image_fullscreen_zoom] Steam rises from the earth in perfect columns, reaching toward a sky so blue it hurts your eyes.
+12. [ai_image_circular] The smell hits you first—sulfur and pine and something ancient you can't quite name.
+13. [ai_image_fullscreen] This is Yellowstone in early morning, when the crowds haven't arrived yet and the wildlife owns the roads.
+14. [stock_fullscreen] A massive bison blocks traffic on Grand Loop Road, steam rising from his fur in the cold mountain air.
+15. [ai_image_split_right_stat] He weighs two thousand pounds and moves like he knows he's been here longer than any of us.
+16. [ai_image_magazine] But Yellowstone's real magic isn't Old Faithful, though watching that geyser launch one hundred and eighty-five-degree water three hundred feet into the air will leave you speechless.
+17. [ai_image_fullscreen_zoom] It's standing at the edge of Grand Prismatic Spring, staring into a pool of water so blue it looks fake,
+18. [ai_image_split_diagonal] ringed by bacteria that paint the rocks in impossible shades of orange and yellow and green.
+19. [spotlight_stat] You're standing on top of a supervolcano that last erupted six hundred and forty thousand years ago.
+20. [compare_reveal] The next eruption could happen tomorrow, or in another million years. Nobody knows.
+21. [ai_image_fullscreen_zoom] But feeling that power rumbling beneath your feet changes something fundamental about how small you realize you are.
+22. [cinematic_text] Number two. The Florida Keys. Forget everything you think you know about Florida.
+23. [stock_real_place] Drive south from Miami and watch the world transform mile by mile until you're crossing bridges that stretch so far into blue water they seem to end in the sky itself.
+24. [ai_image_split_left_stat] This is the Overseas Highway, one hundred and thirteen miles of road connecting forty-two islands, built on the bones of a railroad that a hurricane destroyed in nineteen thirty-five.
+25. [ai_image_vintage_film] You're driving through what used to be the Eighth Wonder of the World, following a route so ambitious it seemed impossible until Henry Flagler decided to build it anyway.
+26. [map_callout] Key West sits at the end of this chain of bridges and dreams, closer to Cuba than to mainland Florida.
+27. [ai_image_fullscreen_zoom] Here, the sun sets like a daily celebration, turning the sky into something that looks painted by someone who's never heard the word "subtle."
+28. [ai_image_magazine] Mallory Square fills with street performers and tourists and locals who moved here specifically to watch this happen every single night.
+29. [ai_image_fullscreen] But the real treasure lies underwater. Slip on a mask and fins and drop into the only living coral reef in North American waters.
+30. [ai_image_circular] Fish in colors that don't have names swim past coral formations that took thousands of years to grow.
+31. [spotlight_statement] You're floating in an underwater city more vibrant than anything humans have ever built.
+32. [ai_image_split_left_icon] Stories like this don't make it into the typical travel guides. Subscribe so you don't miss what comes next.
+33. [cinematic_text] Number three. Antelope Canyon, Arizona.
+34. [ai_image_fullscreen_zoom] Walk into a slot canyon carved by flash floods over millions of years, and you'll understand why the Navajo people consider this place sacred.
+35. [ai_image_magazine] The walls curve overhead like cathedral architecture designed by water and wind and time itself.
+36. [ai_image_fullscreen] Light enters through the opening above and becomes something magical.
+37. [ai_image_fullscreen_zoom] Beams slice through darkness in perfect columns, illuminating red sandstone that flows like frozen liquid.
+38. [ai_image_split_left_stat] The walls are smooth as silk, carved by flash floods that can still fill this space in minutes during summer storms.
+39. [ai_image_magazine] Your guide is Navajo, descended from people who've known these canyons for generations.
+40. [ai_image_circular] He shows you how to position your camera to catch those famous light beams,
+41. [spotlight_statement] but more importantly, he tells you stories about what this place means to his family, to his people, to anyone who understands that some beautiful things deserve more respect than just another selfie.
+42. [ai_image_fullscreen] The silence here is complete. No traffic, no phones, no sounds except the whisper of wind through stone
+43. [ai_image_split_right_stat] passages so narrow you can touch both walls with your arms outstretched.
+44. [ai_image_fullscreen_zoom] You're walking through sculpture created by forces so patient they make human timescales seem like heartbeats.
+45. [cinematic_text] Number four. Glacier National Park, Montana.
+46. [before_after] In nineteen ten, this park had one hundred and fifty glaciers. Today, twenty-six remain.
+47. [ai_image_split_left_stat] Climate scientists predict they'll all be gone by twenty fifty. You're visiting a place that's disappearing in real time.
+48. [ai_image_fullscreen] But what remains takes your breath away.
+49. [stock_real_place] Drive Going-to-the-Sun Road, a fifty-mile engineering marvel that clings to mountainsides so steep the guardrails seem like suggestions.
+50. [ai_image_magazine] Mountain goats graze on ledges where one wrong step means a thousand-foot fall.
+51. [ai_image_circular] They've been doing this for millennia. You've been holding your breath for twenty minutes.
+52. [ai_image_fullscreen_zoom] Lake McDonald stretches before you, so clear you can see rocks thirty feet down, surrounded by peaks that scrape the belly of clouds.
+53. [ai_image_split_left_stat] This water is glacier melt, so cold it takes your breath away even in summer.
+54. [ai_image_fullscreen] Rainbow trout cruise the shallows like they own the place. They do.
+55. [ai_image_magazine] The trails here lead to hidden lakes tucked between peaks that most people never see.
+56. [ai_image_fullscreen_zoom] Grinnell Glacier sits in a cirque that looks carved by giants, surrounded by walls of rock that change color with the light.
+57. [spotlight_statement] You're hiking through terrain that won't exist for your grandchildren.
+58. [cinematic_text] Number five. Savannah, Georgia.
+59. [ai_image_fullscreen_zoom] Spanish moss drapes from oak trees like nature's curtains, creating a canopy over cobblestone streets that haven't changed since before the Civil War.
+60. [ai_image_fullscreen_zoom] Horse-drawn carriages clip-clop past mansions that have survived hurricanes and wars and centuries of humid Georgia summers.
+61. [ai_image_magazine] This is Savannah's Historic District, where every building tells a story and half of them involve ghosts.
+62. [ai_image_fullscreen] Forsyth Park spreads before you like a green ocean, anchored by a fountain that's been photographed more times than most celebrities.
+63. [ai_image_hero_centered] Young couples get married here every weekend, exchanging vows under trees that were already ancient when their great-great-grandparents were born.
+64. [cinematic_text] But Savannah's real magic happens after dark.
+65. [ai_image_fullscreen_zoom] Take a ghost tour through squares laid out by James Oglethorpe in seventeen thirty-three, and you'll hear stories about places where the past refuses to stay buried.
+66. [stock_real_place] The Mercer-Williams House stands on Monterey Square, forever linked to the murder that inspired "Midnight in the Garden of Good and Evil."
+67. [ai_image_magazine] River Street runs along the Savannah River, lined with buildings that once stored cotton bound for ports around the world.
+68. [ai_image_split_left_twin] Today they house restaurants and bars where you can eat shrimp and grits while watching cargo ships navigate the same waters that made this city wealthy two centuries ago.
+69. [cinematic_text] Number six. Crater Lake, Oregon.
+70. [spotlight_stat] Seven thousand seven hundred years ago, Mount Mazama exploded with the force of four thousand atomic bombs.
+71. [ai_image_fullscreen_zoom] When the ash settled, what remained was a caldera so perfectly round it looks artificial.
+72. [ai_image_split_left_stat] Rain and snowmelt filled it over thousands of years, creating the deepest lake in America.
+73. [minimal_centered] The water is so blue it seems impossible.
+74. [ai_image_fullscreen_zoom] Not ocean blue or sky blue, but something entirely its own color, so pure it's almost electric.
+75. [ai_image_split_right_stat] You're staring into water so clear that scientists have recorded visibility down to one hundred feet, deeper than anywhere else in the Western Hemisphere.
+76. [ai_image_magazine] Drive Rim Drive in early summer when snow still caps the peaks surrounding this geological masterpiece.
+77. [ai_image_fullscreen_zoom] Wizard Island rises from the lake's center like a hat dropped by a giant, actually the tip of a new volcanic cone growing from the caldera floor.
+78. [ai_image_fullscreen] The silence here is profound. No motors are allowed on the water except for research boats. No development crowds the rim.
+79. [spotlight_statement] Just you and a lake so pristine it looks like the first day of creation.
+80. [cinematic_text] Number seven. Arches National Park, Utah.
+81. [ai_image_magazine] Two thousand natural stone arches rise from red desert like sculptures abandoned by ancient artists.
+82. [ai_image_fullscreen_zoom] Delicate Arch stands alone against the sky, sixty-five feet of sandstone defying gravity and time.
+83. [ai_image_fullscreen] You've seen it on Utah's license plate, but seeing it in person rewrites your understanding of what stone can do when shaped by wind and weather over millions of years.
+84. [ai_image_fullscreen_zoom] The trail to Delicate Arch crosses three miles of slickrock under a sun that turns everything the color of rust and dreams.
+85. [ai_image_magazine] Lizards dart between your feet. Ravens ride thermals overhead. You're walking through terrain that looks more like Mars than Earth.
+86. [minimal_centered] But Arches holds secrets beyond its famous formations.
+87. [ai_image_fullscreen] Fiery Furnace is a maze of narrow canyons where you can get lost ten feet from the trail.
+88. [ai_image_split_left_stat] Rangers lead tours through passages so tight you'll wonder how ancient peoples ever found their way through this stone labyrinth.
+89. [ai_image_fullscreen_zoom] Watch sunset from Courthouse Towers and understand why Edward Abbey called this "the most beautiful place on earth."
+90. [spotlight_statement] The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic.
+91. [cinematic_text] Number eight. Acadia National Park, Maine.
+92. [ai_image_magazine] Cadillac Mountain rises from the Atlantic Ocean like nature's lighthouse,
+93. [ai_image_split_left_stat] the first place to see sunrise in America from October through March.
+94. [ai_image_fullscreen_zoom] Stand on the summit at dawn and watch the sun emerge from the ocean, painting islands scattered across Frenchman Bay in shades of gold and pink.
+95. [ai_image_fullscreen] Bar Harbor spreads below you, a fishing village turned resort town where lobster boats share the harbor with yachts worth more than most houses.
+96. [ai_image_split_left_twin] The contrast tells the story of coastal Maine—authentic working waterfronts surviving alongside tourist destinations that exist because that authenticity is exactly what visitors come seeking.
+97. [ai_image_fullscreen_zoom] The carriage roads here wind through forests of birch and maple that explode in color every October.
+98. [ai_image_split_left_stat] John D. Rockefeller Jr. built these roads specifically for horse-drawn carriages, banning cars to preserve the peace that brings people to places like this.
+99. [ai_image_hero_centered] Jordan Pond reflects surrounding peaks so perfectly it's hard to tell where water ends and sky begins.
+100. [ai_image_fullscreen_zoom] Sit on the lawn at Jordan Pond House, eating popovers with wild blueberry jam while watching loons patrol waters so clear you can see the rocky bottom twenty feet down.
+101. [cinematic_text] Number nine. Death Valley National Park, California.
+102. [ai_image_fullscreen] This is the hottest, driest, lowest place in North America.
+103. [ai_image_split_right_stat] Summer temperatures reach one hundred and thirty-four degrees. Rainfall averages less than two inches per year.
+104. [minimal_centered] It's a place that seems designed to kill anything foolish enough to enter.
+105. [ai_image_fullscreen_zoom] But visit in winter or early spring, and you'll discover beauty so stark it rewrites your definition of the word.
+106. [ai_image_fullscreen_zoom] Badwater Basin sits two hundred and eighty-two feet below sea level, covered in salt flats that stretch to the horizon like frozen lightning.
+107. [ai_image_magazine] Mountains ring this valley in purple and gold, rising directly from the desert floor to peaks over eleven thousand feet high.
+108. [ai_image_fullscreen] The silence here is absolute.
+109. [ai_image_fullscreen_zoom] No birds. No insects. No sound except wind across salt and the whisper of your own footsteps.
+110. [ai_image_split_left_stat] You're standing in terrain so severe it was used to train Apollo astronauts for lunar missions.
+111. [minimal_centered] But Death Valley saves its greatest magic for rare El Niño years,
+112. [ai_image_fullscreen_zoom] when desert rains trigger wildflower blooms that transform this desolation into a carpet of yellow and purple and pink.
+113. [ai_image_magazine] Seeds that have waited decades for enough water suddenly explode into life, creating beauty so unexpected it feels like witnessing miracles.
+114. [cinematic_text] Number ten. The Great Smoky Mountains, Tennessee and North Carolina.
+115. [ai_image_split_right_stat] These are the most visited mountains in America, and for good reason.
+116. [ai_image_fullscreen_zoom] Morning mist rises from valleys like smoke from ancient campfires, giving these peaks their name and their mystical quality that brings eight million visitors every year.
+117. [ai_image_fullscreen] Cataract Falls crashes down rock faces carved by water that's been following the same path for thousands of years.
+118. [ai_image_circular] Rainbow trout swim in pools so clear you can count their spots.
+119. [ai_image_magazine] Black bears lumber through forests of maple and oak that turn the mountainsides into tapestries every October.
+120. [minimal_centered] But the Smokies hold deeper magic than scenic beauty.
+121. [ai_image_fullscreen_zoom] This is some of the oldest mountain range on Earth, worn smooth by time and weather into peaks that roll like sleeping giants.
+122. [ai_image_magazine] Cades Cove preserves a valley where settlers built cabins and churches that still stand, surrounded by fields where deer graze like livestock.
+123. [ai_image_vintage_film] The Cherokee lived in these mountains for thousands of years before European settlers arrived.
+124. [ai_image_fullscreen_zoom] Their presence remains in place names and stories and a understanding that these mountains are more than just scenic backdrop—they're home to something ancient and patient and worth protecting.
+125. [cinematic_text] Here's what matters about these places in twenty twenty-six.
+126. [ai_image_split_diagonal] We live in a world of virtual reality and artificial intelligence and experiences designed by algorithms to capture our attention for exactly the length of time needed to sell us something.
+127. [ai_image_fullscreen_zoom] But standing at the edge of the Grand Canyon or watching sunrise from Cadillac Mountain or walking through slot canyons carved by millions of years of flash floods—these
+128. [spotlight_statement] experiences can't be digitized. They can't be optimized or improved or updated.
+129. [ai_image_fullscreen] They remind us that we're part of something larger and older and more beautiful than anything we've managed to build.
+130. [stacked_quote] They teach us patience in a world obsessed with speed, silence in a culture that never stops talking, and wonder in an age that thinks it has figured everything out.
+131. [elegant_accent] America's greatest places aren't just destinations.
+132. [ai_image_fullscreen_zoom] They're reminders of who we are when we remember to look up from our screens long enough to see what's been waiting for us all along.
+133. [minimal_centered] The only question left is which one you'll see first.
+
+CURRENT COMPONENT LIBRARY (what the planner could choose from):
+ai_image_framed, ai_image_polaroid, ai_image_circular, ai_image_magazine, ai_image_vintage_film, ai_image_hero_centered, ai_image_split_diagonal, ai_image_fullscreen, ai_image_fullscreen_zoom, ai_image_split_left_stat, ai_image_split_right_stat, ai_image_split_left_twin, ai_image_split_right_twin, ai_image_split_left_icon, stock_framed, stock_fullscreen, stock_brand_screenshot, web_screenshot, stock_real_person, stock_real_place, polaroid_stack, side_by_side_image, spotlight_stat, big_number, count_up, percent_fill, before_after, compare_reveal, stat_comparison, checkmark_build, bullet_list, three_points, tweet_card, reddit_post, youtube_card, google_search, instagram_post, phone_screen, youtube_dashboard, youtube_channel_page, youtube_video_page, youtube_comments, elevenlabs_voices, chatgpt_chat, fiverr_gig, notion_page, canva_editor, google_docs, gmail_inbox, slack_channel, script_typing, forex_pair, tradingview_chart, pnl_ledger, candlestick_chart, stock_ticker, money_counter, trend_arrow, animated_line_chart, net_worth_reveal, handwritten_note, spotlight_statement, stacked_quote, minimal_centered, cinematic_text, elegant_accent, newspaper_flash, document_reveal, evidence_board, pull_quote, gauge_meter, scale_balance, pyramid_stack, funnel_chart, definition_card, price_tag, ranking_list, comparison_table, calendar_date, warning_alert, review_stars, roadmap_journey, countdown_timer, notification_stack, boarding_pass, passport_stamp, reaction_face, lightbulb_moment, map_callout, timeline, horizontal_bar, donut_chart, icon_grid, map_highlight
+
+Your job: identify 3-6 scenes where a DIFFERENT, BETTER infographic would have served the narration more perfectly if it existed in the library. Skip scenes where the existing pick was genuinely good.
+
+Return JSON:
+
+```json
+{
+  "recommendations": [
+    {
+      "scene": 5,
+      "narration_excerpt": "the 14 words that matter most for this recommendation",
+      "current_pick": "ai_image_framed",
+      "proposed_component_name": "jet_stream_arc",
+      "one_line_description": "An animated map arc from point A to point B with altitude label and transit time",
+      "why_this_fits_better": "one sentence — why the proposed component would capture this narration better than anything already in the library",
+      "schema_sketch": "brief idea of what data fields the component would need, e.g. { origin, destination, arc_label, duration_seconds }"
+    }
+  ],
+  "top_priority_gap": "the single most impactful missing component name"
+}
+```
+
+Rules:
+- Only suggest components that are GENUINELY missing — don't propose small variants of existing ones.
+- Don't propose text-heavy components (we already have enough).
+- Focus on visual/data/animation gaps.
+- Be specific about the schema so we could actually build it.

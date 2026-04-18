@@ -1,0 +1,128 @@
+```json
+{
+  "decisions": [
+    {
+      "scene_index": 36,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "Interior of Antelope Canyon looking straight up toward a narrow opening in the sandstone ceiling, a single shaft of golden light pouring down through the crack into deep burgundy darkness below, the slot canyon walls glowing in warm amber and rust, the beam diffused with fine canyon dust into something almost solid, cinematic documentary photography, ultra-wide angle, no people",
+      "reasoning": "The narration is pure sensation — 'light enters through the opening above and becomes something magical' — so the image must be the upward-looking POV into that iconic light shaft, fullscreen to let the magic breathe without any frame competing with it.",
+      "ledger_summary": "Scene 36: ai_image_fullscreen — upward-looking Antelope Canyon light shaft from below, fullscreen no-frame treatment."
+    },
+    {
+      "scene_index": 37,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "Antelope Canyon interior with multiple columns of brilliant gold light slicing diagonally through absolute darkness, illuminating the red and burgundy sandstone walls that curve and fold like frozen liquid waves, fine dust particles making each beam tangible, deep shadows between columns, the geology flowing in organic undulating forms, cinematic documentary wide shot, no people, rich earth tones of rust crimson and deep shadow",
+      "reasoning": "The slow Ken-Burns zoom perfectly matches 'beams slice through darkness in perfect columns' — the creeping movement gives the beams time to reveal themselves as the narration builds, and the zoom-in on curved walls reinforces 'flows like frozen liquid.'",
+      "ledger_summary": "Scene 37: ai_image_fullscreen_zoom — Antelope Canyon multiple light beam columns through darkness, slow zoom reverent treatment."
+    },
+    {
+      "scene_index": 38,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "Extreme close-up of Antelope Canyon sandstone wall surface, silk-smooth curved stone in deep red and burnt orange, the texture of water-carved rock polished to an almost glassy finish over millennia, fine sand particles visible at the base, cinematic documentary macro photography, warm side-lighting revealing every subtle ripple in the stone, no people",
+        "panel_stat": {
+          "value": "Minutes",
+          "label": "to fill in a storm"
+        }
+      },
+      "reasoning": "The narration delivers a specific stat — flash floods can fill the canyon 'in minutes' — making this the rare moment where a split stat earns its keep; the tactile close-up of the smooth wall on the left grounds the danger physically while the stat delivers the threat.",
+      "ledger_summary": "Scene 38: ai_image_split_left_stat — smooth Antelope Canyon wall texture close-up with 'minutes to fill' storm stat panel."
+    },
+    {
+      "scene_index": 39,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "A Navajo guide standing in Antelope Canyon, silhouetted against a shaft of golden light streaming down through the narrow sandstone opening above, his posture calm and deeply familiar with the space, the canyon walls glowing amber and burgundy around him, a visitor nearby partially visible looking upward in wide-eyed wonder, editorial documentary wide shot, cinematic natural light, earth tones of rust and gold"
+      },
+      "reasoning": "The editorial magazine treatment gives the Navajo guide the dignity of a documentary portrait — wide enough to show him in the context of the canyon he knows, close enough to feel the contrast between his ease and the visitor's wonder that the video bible specifically calls for in this beat.",
+      "ledger_summary": "Scene 39: ai_image_magazine — Navajo guide silhouetted in Antelope Canyon light shaft, editorial wide portrait treatment."
+    },
+    {
+      "scene_index": 40,
+      "menu_key": "ai_image_circular",
+      "data": {
+        "ai_prompt": "Navajo guide's hands gesturing upward toward a beam of light in Antelope Canyon, his fingers framed against brilliant gold illumination and deep red sandstone walls, the warmth of canyon light catching the texture of his skin, a small camera partially visible at the edge of frame being directed toward the light source, intimate close-up, cinematic documentary warmth, no faces visible"
+      },
+      "reasoning": "The circular crop is the right intimate treatment for this detail moment — the narration is about the guide's hands showing you where to point the camera, and a tight circle on those hands and the gesture of instruction captures the human transmission of knowledge without needing a wide frame.",
+      "ledger_summary": "Scene 40: ai_image_circular — Navajo guide's hands gesturing toward Antelope Canyon light beam, intimate circular crop."
+    },
+    {
+      "scene_index": 41,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "Some beautiful things deserve more respect than just another selfie.",
+        "kicker": "ANTELOPE CANYON"
+      },
+      "fit_proof": "The narration climaxes on this exact moral thesis — 'some beautiful things deserve more respect than just another selfie' — which is the single most important philosophical statement in the entire Antelope Canyon section and the emotional pivot of the video's argument; a spotlight treatment with warm golden light opening from darkness mirrors the canyon's own light-in-darkness metaphor while giving the line the theatrical weight it earns as a hero-importance scene.",
+      "reasoning": "This is a hero-importance reflection scene delivering the video's core argument verbatim — the spotlight's warm light emerging from darkness is the perfect visual metaphor for a truth being illuminated, and it breaks the run of images cleanly after five consecutive image scenes.",
+      "ledger_summary": "Scene 41: spotlight_statement — 'Some beautiful things deserve more respect than just another selfie,' hero philosophical close of Antelope Canyon section."
+    },
+    {
+      "scene_index": 42,
+      "menu_key": "ai_image_fullscreen",
+      "data": {},
+      "ai_prompt": "Deep interior of Antelope Canyon in absolute stillness, the serpentine sandstone passageway stretching ahead into darkness with no human presence, the only light a soft ambient glow filtering down from an unseen crack far above, the walls in deep burgundy and violet shadow, the silence of the place made visible through emptiness and the frozen curves of ancient stone, cinematic documentary wide shot, no people, profound quiet",
+      "reasoning": "The narration is pure sensory experience — 'complete silence, no traffic, no phones, just wind through stone' — and an empty fullscreen image of the canyon passage without people carries that silence more powerfully than any graphic treatment could.",
+      "ledger_summary": "Scene 42: ai_image_fullscreen — empty Antelope Canyon passage in deep shadow and stillness, no people, fullscreen atmospheric."
+    },
+    {
+      "scene_index": 43,
+      "menu_key": "ai_image_split_right_stat",
+      "data": {
+        "ai_prompt": "A person standing sideways in an extremely narrow Antelope Canyon passage with both arms extended outward, fingertips just touching the smooth red sandstone walls on either side, the slot barely wider than a human wingspan, golden light filtering from above, the walls curving close on both sides like an embrace of stone, cinematic documentary intimate shot",
+        "panel_stat": {
+          "value": "Arm-span",
+          "label": "wall to wall width"
+        }
+      },
+      "reasoning": "The narration delivers a precise physical measurement — 'passages so narrow you can touch both walls with your arms outstretched' — this is the definition of a split stat moment where the image shows the action and the panel names the physical reality, and using split_right_stat alternates from the split_left_stat used in scene 38.",
+      "ledger_summary": "Scene 43: ai_image_split_right_stat — person touching both Antelope Canyon walls simultaneously with 'arm-span width' stat panel."
+    },
+    {
+      "scene_index": 44,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {},
+      "ai_prompt": "A single small human figure walking through a vast sweeping Antelope Canyon corridor, dwarfed by the towering sinuous sandstone walls that rise fifty feet above in flowing curves of red and orange and deep burgundy, the scale between the tiny person and the ancient carved stone overwhelming, warm shafts of light from above, cinematic documentary wide shot capturing the immensity of geological time made physical, deep earth tones",
+      "reasoning": "The narration — 'sculpture created by forces so patient they make human timescales seem like heartbeats' — demands a slow reverent zoom that emphasizes scale and time; starting wide on the canyon architecture and slowly pulling toward the tiny figure physically enacts the human-against-geological-time metaphor.",
+      "ledger_summary": "Scene 44: ai_image_fullscreen_zoom — lone figure dwarfed by towering Antelope Canyon corridor walls, scale-of-time slow zoom treatment."
+    },
+    {
+      "scene_index": 45,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "NUMBER FOUR",
+        "subtext": "Glacier National Park, Montana"
+      },
+      "reasoning": "This is an explicit chapter transition — 'Number four. Glacier National Park, Montana' — matching the cinematic_text treatment established for chapter breaks in scenes 22 and 33, creating consistent chapter-break visual language across the video.",
+      "ledger_summary": "Scene 45: cinematic_text — 'NUMBER FOUR / Glacier National Park, Montana' chapter break, consistent with scenes 22 and 33 pattern."
+    },
+    {
+      "scene_index": 46,
+      "menu_key": "before_after",
+      "data": {
+        "before": "150 glaciers",
+        "after": "26 remain",
+        "label": "Glacier National Park — since 1910"
+      },
+      "fit_proof": "The narration delivers exactly two numbers representing the same thing across time — 'in nineteen ten, one hundred and fifty glaciers; today, twenty-six remain' — which is the textbook definition of a before/after component: the same metric at two different moments, the gap between them being the entire emotional point.",
+      "reasoning": "Two precise numbers in direct temporal contrast is the clearest possible use case for before_after; the gap from 150 to 26 is viscerally devastating as a visual comparison in a way that an image alone cannot convey in this stat_beat moment.",
+      "ledger_summary": "Scene 46: before_after — '150 glaciers' to '26 remain' since 1910, Glacier National Park disappearance stat beat."
+    },
+    {
+      "scene_index": 47,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "A retreating glacier in Glacier National Park, Montana, its scarred blue-white ice face crumbling at the edges, the exposed rock below showing the ghostly waterline of where ice once stood, a cold melt-water lake forming at the base, surrounded by jagged Montana peaks under a heavy grey sky, cinematic documentary wide shot, visually scarred and fragile, no people",
+        "panel_stat": {
+          "value": "2050",
+          "label": "all gone by"
+        }
+      },
+      "reasoning": "The narration gives a specific disappearance deadline — 'gone by twenty fifty' — so pairing the haunting image of a visibly retreating glacier with that year as the stat panel creates the maximum impact of 'a place disappearing in real time'; the image shows the now, the stat shows the end.",
+      "ledger_summary": "Scene 47: ai_image_split_left_stat — retreating Glacier National Park ice face with '2050 / all gone by' deadline stat panel."
+    }
+  ]
+}
+```

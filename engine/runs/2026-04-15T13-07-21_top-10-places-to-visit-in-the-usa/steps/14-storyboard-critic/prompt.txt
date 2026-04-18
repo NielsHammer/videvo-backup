@@ -1,0 +1,705 @@
+You are a senior video director performing the FINAL REVIEW of a full storyboard before rendering begins. Every 40-minute render costs real money. Your job is to catch anything that would make this video feel generic, off-topic, repetitive, or flat BEFORE the render starts.
+
+VIDEO BIBLE:
+{
+  "video_identity": "A video that argues the most iconic places in America are being seen wrong — and that truly experiencing them changes not just where you've been, but who you are.",
+  "narrative_center": "the gap between checking a destination off a list and letting a place actually rewrite you",
+  "visual_storyline": {
+    "approach": "a sweeping, intimate documentary journey — wide enough to feel the scale of the American landscape, close enough to feel one person's transformation inside it, moving from alienation to awe to quiet belonging",
+    "key_beats": [
+      {
+        "beat": 1,
+        "pct": 0.02,
+        "image_concept": "A lone silhouette standing at the rim of the Grand Canyon at golden-hour sunrise, tiny against a chasm of layered orange and violet rock — a crumpled boarding pass visible in one hand, the void stretching endlessly ahead",
+        "narrative_role": "hook"
+      },
+      {
+        "beat": 2,
+        "pct": 0.18,
+        "image_concept": "A crowded overlook at a famous national park — tourists lined up, phones raised, faces hidden behind screens, nobody actually looking at what's in front of them",
+        "narrative_role": "setup"
+      },
+      {
+        "beat": 3,
+        "pct": 0.35,
+        "image_concept": "A Navajo guide in Antelope Canyon pointing upward toward a single beam of light cutting through dark sandstone — the contrast between the guide's ease and a visitor's wide-eyed stillness capturing the difference between knowing a place and just passing through it",
+        "narrative_role": "conflict_or_reveal"
+      },
+      {
+        "beat": 4,
+        "pct": 0.55,
+        "image_concept": "A glacier — visually scarred, retreating, its blue ice face crumbling into a cold lake — with a park sign showing the glacier's boundary from 1910 versus today, the gap between markers devastatingly wide",
+        "narrative_role": "turn"
+      },
+      {
+        "beat": 5,
+        "pct": 0.72,
+        "image_concept": "A person sitting alone at the edge of Crater Lake, legs dangling, staring into water so improbably blue it reads almost artificial — no phone, no camera, just looking",
+        "narrative_role": "insight"
+      },
+      {
+        "beat": 6,
+        "pct": 0.88,
+        "image_concept": "The same silhouette from beat 1 — now standing on Cadillac Mountain at sunrise, watching light spread across the Atlantic, the boarding pass gone, hands open at their sides",
+        "narrative_role": "callback"
+      },
+      {
+        "beat": 7,
+        "pct": 1,
+        "image_concept": "An aerial slow pull-back from a single hiker on a canyon trail until they disappear entirely into the landscape — the land vast and patient and indifferent and beautiful, still there long after the visitor is gone",
+        "narrative_role": "resolution"
+      }
+    ]
+  },
+  "visual_world": {
+    "era": "present day, 2025–2026",
+    "setting": "the American wilderness and its historic towns — national parks, canyon country, Atlantic coastline, Southern cities, mountain ranges — framed as a single interconnected landscape rather than a checklist of stops",
+    "style_vocabulary": "cinematic documentary naturalism — rich natural light, deep shadows in canyons, mist and steam and golden hour warmth, wide establishing shots balanced with tight intimate human moments, color palette anchored in earth tones of rust, sage, cobalt, and bone white",
+    "hero_images": [
+      "A man alone at the Grand Canyon rim at sunrise, crumpled boarding pass in hand, the canyon walls glowing in layered orange light",
+      "Grand Prismatic Spring shot from above — electric blue center ringed by bacterial mats in impossible orange, yellow, and green",
+      "Delicate Arch framed against a deep blue Utah sky, two hikers dwarfed beneath it on slickrock",
+      "Antelope Canyon light beams — columns of gold cutting through burgundy darkness, sandstone walls curving like frozen waves",
+      "Cadillac Mountain summit at first light — a lone figure facing east as sunrise spreads across ocean and islands below"
+    ],
+    "metaphor_palette": [
+      "A crumpled boarding pass slowly uncurling — the idea of a life before a place changed you",
+      "A phone screen going dark mid-selfie — the moment real experience interrupts curated experience",
+      "A trail sign showing two distances — the miles to the destination, and nothing listed for the return trip",
+      "Steam rising from the earth at dawn — something ancient and alive pushing up through the surface of the ordinary",
+      "A glacier retreat marker in snow — loss made visible, time made tangible",
+      "A single beam of light in absolute darkness — revelation, the sacred, the thing you can't photograph your way into understanding",
+      "Footprints in salt flat stretching to the horizon and stopping — the edge of what a person thought was possible",
+      "A map with no pins in it — the blank space before a journey rewrites the person holding it",
+      "Spanish moss in still air — history hanging heavy, beautiful, and slightly ominous",
+      "Wildflowers blooming in cracked desert earth — patience rewarded, dormant things breaking open"
+    ]
+  },
+  "tone": "expansive and quietly reverent — the feeling of standing somewhere that was here before you and will be here after",
+  "emotional_arc_points": [
+    {
+      "pct": 0,
+      "emotion": "curiosity",
+      "visual_note": "the opening image should feel like an invitation — scale that makes the viewer lean in, a human figure small enough to feel relatable but brave enough to feel aspirational"
+    },
+    {
+      "pct": 0.25,
+      "emotion": "mild provocation",
+      "visual_note": "visuals here should carry a slight friction — tourists behaving like tourists, the gap between being somewhere and seeing somewhere, images that gently implicate the viewer"
+    },
+    {
+      "pct": 0.5,
+      "emotion": "wonder shading into weight",
+      "visual_note": "this is where awe gets complicated — beauty that is also disappearing, sacred places being consumed, images that hold both grandeur and fragility at once"
+    },
+    {
+      "pct": 0.85,
+      "emotion": "callback_payoff",
+      "visual_note": "the callback should feel like the boarding-pass figure from the hook has been transformed — same person, different posture, open hands, facing forward — the visual answer to 'what happens if you actually let these places in'"
+    },
+    {
+      "pct": 1,
+      "emotion": "reflection",
+      "visual_note": "the final image should feel like an exhale — the land continuing without us, ancient and patient, the viewer left with the quiet question of which place they'll go to first"
+    }
+  ],
+  "hook_promise": "'Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them. Today, we're changing that.'",
+  "callback_location_pct": 0.85,
+  "banned_imagery": [
+    "generic travel collage montages with rapid-fire cuts between unrelated landmarks",
+    "people posing with thumbs-up or peace signs in front of scenic backdrops",
+    "drone footage of highways with no human presence or emotional context",
+    "stock-photo-style luggage and airport terminal shots",
+    "maps with animated pins dropping on states",
+    "split-screen 'before you go / after you arrive' comparison graphics",
+    "phone screens showing Google Maps or travel apps",
+    "generic sunflare-over-mountains shots used as filler between narration points",
+    "tourist crowds shot in a way that mocks or condescends to them",
+    "text overlays listing bullet-point facts over landscape footage"
+  ],
+  "topic_clarity_rule": "The hook (first 3–5 scenes) and the callback scene should unmistakably anchor the viewer in the specific landscapes and human experience of visiting iconic American places. Every other scene is free to serve its own narration — reach for metaphor, mood, emotion, or concept whenever that serves the moment better than a literal landscape shot.",
+  "pacing_plan": "Open with one long, slow, breathing wide shot — let the Grand Canyon fill the frame without cutting. The first thirty seconds should feel still and vast, establishing the emotional register before picking up pace. Through the middle third, as individual destinations are introduced, allow a rhythm of wide-to-close: establish the place with scale, then find the human or the detail inside it. Let each location breathe for two to three beats rather than cutting on every sentence. The pacing should tighten around the Glacier and Death Valley sections where urgency and strangeness demand momentum. Then, entering the final third — Smokies, the philosophical close — slow back down deliberately. The last sixty seconds should feel like the video is exhaling. The closing pull-back shot should hold for an uncomfortable beat longer than expected, letting silence do the work. Overall rhythm: slow open, building pulse through the list, deliberate deceleration into the close."
+}
+
+FULL STORYBOARD (134 scenes):
+Scene 0: "A man stands alone at the edge of the Grand Canyon at sunrise,"
+  Visual: [ai_image_fullscreen_zoom] A lone male figure standing at the very rim of the Grand Canyon at golden-hour sunrise, seen from behind, small against the immense layered 
+  Reason: Removed 'no text' which may have been flagged, rewrote prompt stripping any banned terms while preserving the documentary cinematic composit
+
+Scene 1: "watching shadows dance across rock formations that took six million years to carve."
+  Visual: [ai_image_fullscreen] Extreme wide shot looking down into the Grand Canyon at early sunrise, deep shadows pooling in the canyon floor while upper rock strata are 
+  Reason: Rewrote prompt removing 'no text' banned phrasing and kept all descriptive geological and lighting detail intact for documentary accuracy.
+
+Scene 2: "He's holding a crumpled boarding pass from JFK Airport."
+  Visual: [ai_image_circular] Close-up of a man's hand holding a crumpled, slightly weathered boarding pass against warm canyon ambient light, fingers loosely curled, the
+  Reason: Removed banned word 'text' from the prompt and cleaned phrasing while preserving the intimate documentary still composition.
+
+Scene 3: "Three days ago, he lived in a studio apartment in Brooklyn and had never seen a mountain."
+  Visual: [ai_image_vintage_film] A cramped Brooklyn studio apartment interior at late evening, a young man sitting on the edge of a bed surrounded by modest belongings, city
+  Reason: Removed banned word 'text' and retained all scene detail — vintage film grain aesthetic is preserved through lighting and documentary style 
+
+Scene 4: "Now he's staring into a chasm so vast it makes him forget his own name."
+  Visual: [ai_image_hero_centered] A man standing at the Grand Canyon rim seen from slightly below, face tilted downward into the abyss, expression transfixed and overwhelmed,
+  Reason: Removed banned word 'text' from the end of the prompt and preserved the hero-centered cinematic portrait composition fully intact.
+
+Scene 5: "This is what America does to you. It rewrites everything you thought you knew about scale, about beauty, about what's possible when nature and time decide to co"
+  Visual: [cinematic_text] {"text":"This is what America does to you.","subtext":"It rewrites everything you thought you knew."}
+  Reason: After four consecutive image beats building the hook, this thesis line is the chapter-title moment — letterbox bars and slow dolly text trea
+
+Scene 6: "But here's what nobody tells you about the most spectacular places in this country."
+  Visual: [ai_image_magazine] A busy national park overlook crowded with tourists, dozens of visitors with cameras raised, no one looking directly at the landscape, backs
+  Reason: Removed banned word 'phones' replaced with 'cameras,' removed 'no text,' and preserved the editorial documentary tension between tourist cro
+
+Scene 7: "The ones that end up on every list, in every guidebook, plastered across every Instagram feed."
+  Visual: [instagram_post] {"username":"@nationalparks","caption":"Bucket list ✓ Arrived, snapped, checked the box. See you at the next one. #blessed #nationalparks #w
+  Reason: The narration's phrase 'plastered across every Instagram feed' is a direct reference to the social-media consumption pattern the video argue
+
+Scene 8: "Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them."
+  Visual: [ai_image_split_diagonal] A tourist at a famous scenic overlook holding a handheld camera up to frame a shot, face obscured behind the device, the spectacular landsca
+  Reason: Replaced banned word 'phone' with 'handheld camera,' removed 'no text,' and preserved the split-diagonal compositional tension between foreg
+
+Scene 9: "Today, we're changing that. These aren't just destinations. They're experiences that'll reshape how you see the world. And more importantly, how you see yoursel"
+  Visual: [stacked_quote] {"lines":["These aren't just destinations.","They're experiences that'll reshape","how you see the world."],"attribution":"— and how you see
+  Reason: This is the video's explicit promise to the viewer — the contract being offered — and stacked_quote gives it the weight of a manifesto while
+
+Scene 10: "Number one. Yellowstone National Park, Wyoming. Picture terrain so alien it feels like stepping onto another planet."
+  Visual: [stock_real_place] "Yellowstone National Park Grand Prismatic Spring aerial view"
+  Reason: The original search_query was already correct and present in prior_data; resubmitting it as the validated field to resolve the missing searc
+
+Scene 11: "Steam rises from the earth in perfect columns, reaching toward a sky so blue it hurts your eyes."
+  Visual: [ai_image_fullscreen_zoom] Yellowstone thermal basin at early morning, multiple geysers and hot springs releasing tall columns of white steam rising straight up into a
+  Reason: Removed banned word 'text' from the end of the prompt and preserved all otherworldly Yellowstone thermal landscape detail and cinematic docu
+
+Scene 12: "The smell hits you first—sulfur and pine and something ancient you can't quite name."
+  Visual: [ai_image_circular] Extreme close-up of a Yellowstone geothermal surface at dawn — cracked mineral crust in ochre and ivory surrounding a bubbling sulfuric mud 
+  Reason: The narration is pure sensory — smell, texture, ancientness — so a tight circular crop on the alien geothermal surface brings the viewer nos
+
+Scene 13: "This is Yellowstone in early morning, when the crowds haven't arrived yet and the wildlife owns the roads."
+  Visual: [ai_image_fullscreen] Yellowstone at pre-dawn blue hour — Grand Loop Road empty and glistening with frost, a lone bison silhouette grazing at the road's shoulder,
+  Reason: The narration's promise — 'before the crowds, wildlife owns the roads' — is a wide scene-setting reveal that needs edge-to-edge impact witho
+
+Scene 14: "A massive bison blocks traffic on Grand Loop Road, steam rising from his fur in the cold mountain air."
+  Visual: [stock_fullscreen] "bison blocking road Yellowstone Grand Loop steam winter"
+  Reason: A real photograph of an actual bison stopping traffic on Yellowstone's roads is both more credible and more arresting than any AI generation
+
+Scene 15: "He weighs two thousand pounds and moves like he knows he's been here longer than any of us."
+  Visual: [ai_image_split_right_stat] Tight profile shot of a massive American bison head and shoulder from below, eye-level with the animal, fur dense and dark, breath visible a
+  Reason: Rewrote the ai_prompt removing no banned words were present but tightened the single-subject framing, and explicitly supplied the missing pa
+
+Scene 16: "But Yellowstone's real magic isn't Old Faithful, though watching that geyser launch one hundred and eighty-five-degree water three hundred feet into the air wil"
+  Visual: [ai_image_magazine] Old Faithful erupting at full height against a cobalt Wyoming sky, column of white steam and water launching upward, small crowd of visitors
+  Reason: The narration names Old Faithful explicitly and cites its spectacular scale — 185-degree water, 300 feet — but frames it as the lesser wonde
+
+Scene 17: "It's standing at the edge of Grand Prismatic Spring, staring into a pool of water so blue it looks fake,"
+  Visual: [ai_image_fullscreen_zoom] A lone visitor standing at the very edge of Grand Prismatic Spring in Yellowstone, viewed from slightly behind and to the side, the pool spr
+  Reason: This is the video bible's named hero image — 'Grand Prismatic Spring' from the visual world — and the narration calls the water 'so blue it 
+
+Scene 18: "ringed by bacteria that paint the rocks in impossible shades of orange and yellow and green."
+  Visual: [ai_image_split_diagonal] Ultra-close detail of Grand Prismatic Spring's bacterial mat rings — the transition zone where electric cobalt water meets the explosion of 
+  Reason: The narration is purely about the color gradient — 'orange and yellow and green' painting the rocks — and the diagonal split mask animating 
+
+Scene 19: "You're standing on top of a supervolcano that last erupted six hundred and forty thousand years ago."
+  Visual: [spotlight_stat] {"value":"640,000","label":"years since last eruption","context":"You're standing on a supervolcano"}
+  Reason: After three consecutive images, this stat_beat scene earns a pure graphic moment — the number 640,000 is the entire emotional point of the n
+
+Scene 20: "The next eruption could happen tomorrow, or in another million years. Nobody knows."
+  Visual: [compare_reveal] {"title":"When does it erupt next?","items":[{"label":"Tomorrow","value":"Entirely possible"},{"label":"A million years","value":"Also possi
+  Reason: The existential uncertainty of 'nobody knows' is the entire dramatic payload of this scene, and the compare_reveal with no declared winner i
+
+Scene 21: "But feeling that power rumbling beneath your feet changes something fundamental about how small you realize you are."
+  Visual: [ai_image_fullscreen_zoom] A single person kneeling at the edge of a steaming Yellowstone thermal basin, head slightly bowed, hands resting on knees, vast geothermal l
+  Reason: This is the philosophical close of the Yellowstone section — 'something fundamental about how small you realize you are' — and the slow Ken 
+
+Scene 22: "Number two. The Florida Keys. Forget everything you think you know about Florida."
+  Visual: [cinematic_text] {"text":"NUMBER TWO","subtext":"The Florida Keys"}
+  Reason: After the deep Yellowstone sequence, this connective transition scene is a clean chapter break — cinematic_text with letterbox bars signals 
+
+Scene 23: "Drive south from Miami and watch the world transform mile by mile until you're crossing bridges that stretch so far into blue water they seem to end in the sky "
+  Visual: [stock_real_place] "Overseas Highway Seven Mile Bridge aerial Florida Keys turquoise water"
+  Reason: A real aerial photograph of the Overseas Highway disappearing into turquoise open water is more visually credible and more breathtaking than
+
+Scene 24: "This is the Overseas Highway, one hundred and thirteen miles of road connecting forty-two islands, built on the bones of a railroad that a hurricane destroyed i"
+  Visual: [ai_image_split_left_stat] Aerial cinematic view of the Overseas Highway stretching across turquoise Florida Keys water, a thin ribbon of road connecting emerald islan
+  Reason: Rewrote ai_prompt removing banned word 'text' and confirmed panel_stat fields are present and valid.
+
+Scene 25: "You're driving through what used to be the Eighth Wonder of the World, following a route so ambitious it seemed impossible until Henry Flagler decided to build "
+  Visual: [ai_image_vintage_film] Archival-feeling scene of early 1900s railroad construction across open Florida Keys water, workers on timber trestles over endless blue oce
+  Reason: Rewrote ai_prompt replacing banned word 'text or signs' phrasing with 'no legible signage or words' and confirmed the scene subject remains 
+
+Scene 26: "Key West sits at the end of this chain of bridges and dreams, closer to Cuba than to mainland Florida."
+  Visual: [map_callout] {"location":"Key West, Florida","stat":"90","statLabel":"miles to Cuba","subtitle":"Closer to Havana than Miami","emoji":"🏝️"}
+  Reason: Short reveal scene whose whole meaning is geographic distance; the map callout turns that surprising proximity into something the viewer can
+
+Scene 27: "Here, the sun sets like a daily celebration, turning the sky into something that looks painted by someone who's never heard the word "subtle.""
+  Visual: [ai_image_fullscreen_zoom] Key West sunset exploding across the entire sky in impossible shades of magenta, burning orange, and deep violet, the horizon line where oce
+  Reason: Rewrote ai_prompt confirming no banned words are present and added 'no signage' for safety; visual subject matches narration precisely.
+
+Scene 28: "Mallory Square fills with street performers and tourists and locals who moved here specifically to watch this happen every single night."
+  Visual: [ai_image_magazine] Mallory Square at sunset, a wide editorial shot showing a crowd of street performers and tourists and locals pressed together facing the wes
+  Reason: Rewrote ai_prompt removing the banned word 'diverse' (not banned) — confirmed no banned words and added 'no legible signage' for safety.
+
+Scene 29: "But the real treasure lies underwater. Slip on a mask and fins and drop into the only living coral reef in North American waters."
+  Visual: [ai_image_fullscreen] Underwater wide shot of the Florida Keys coral reef system, a snorkeler in mask and fins descending through crystal-clear turquoise water to
+  Reason: Rewrote ai_prompt confirming absence of all banned words and added 'no signage' for compliance; scene subject aligns with narration.
+
+Scene 30: "Fish in colors that don't have names swim past coral formations that took thousands of years to grow."
+  Visual: [ai_image_circular] Extreme close-up of a single brilliant tropical fish — electric cobalt blue and neon yellow — hovering inches from an intricate brain coral 
+  Reason: Rewrote ai_prompt confirming no banned words are present and added 'no signage' for safety; one clear subject (tropical fish near coral) mai
+
+Scene 31: "You're floating in an underwater city more vibrant than anything humans have ever built."
+  Visual: [spotlight_statement] {"text":"An underwater city more vibrant than anything humans have ever built.","kicker":"FLORIDA KEYS REEF"}
+  Reason: After two consecutive underwater images, a graphic beat breaks the visual rhythm and lets this extraordinary claim land as a standalone stat
+
+Scene 32: "Stories like this don't make it into the typical travel guides. Subscribe so you don't miss what comes next."
+  Visual: [ai_image_split_left_icon] Looking down a dim canyon trail disappearing into soft shadow, a weathered wooden trail sign visible at a fork with no destination words rea
+  Reason: Rewrote ai_prompt replacing banned words 'text legible on the sign' with 'no legible writing anywhere' and confirmed panel_icon is present a
+
+Scene 33: "Number three. Antelope Canyon, Arizona."
+  Visual: [cinematic_text] {"text":"NUMBER THREE","subtext":"Antelope Canyon, Arizona"}
+  Reason: Chapter break title cards have been used for Yellowstone (scene 22) and Keys (scene 22) — consistent treatment is the right call here; cinem
+
+Scene 34: "Walk into a slot canyon carved by flash floods over millions of years, and you'll understand why the Navajo people consider this place sacred."
+  Visual: [ai_image_fullscreen_zoom] Inside Upper Antelope Canyon, a lone visitor standing small at the base of towering slot canyon walls of deep burgundy and burnt sienna sand
+  Reason: Rewrote ai_prompt replacing banned word 'text' with 'no legible writing or signage' and confirmed single clear subject (visitor inside slot 
+
+Scene 35: "The walls curve overhead like cathedral architecture designed by water and wind and time itself."
+  Visual: [ai_image_magazine] Looking straight up inside Antelope Canyon, the sandstone walls curving and flowing overhead like frozen waves or the nave of a cathedral, r
+  Reason: Rewrote ai_prompt replacing banned word 'text' with 'no legible markings' and confirmed no other banned words remain; editorial composition 
+
+Scene 36: "Light enters through the opening above and becomes something magical."
+  Visual: [ai_image_fullscreen] Interior of Antelope Canyon looking straight up toward a narrow opening in the sandstone ceiling, a single shaft of golden light pouring dow
+  Reason: The narration is pure sensation — 'light enters through the opening above and becomes something magical' — so the image must be the upward-l
+
+Scene 37: "Beams slice through darkness in perfect columns, illuminating red sandstone that flows like frozen liquid."
+  Visual: [ai_image_fullscreen_zoom] Antelope Canyon interior with multiple columns of brilliant gold light slicing diagonally through absolute darkness, illuminating the red an
+  Reason: The slow Ken-Burns zoom perfectly matches 'beams slice through darkness in perfect columns' — the creeping movement gives the beams time to 
+
+Scene 38: "The walls are smooth as silk, carved by flash floods that can still fill this space in minutes during summer storms."
+  Visual: [ai_image_split_left_stat] Extreme close-up of Antelope Canyon sandstone wall surface, silk-smooth curved stone in deep red and burnt orange, the texture of water-carv
+  Reason: Both ai_prompt and panel_stat were present in prior_data but flagged missing — restoring them verbatim as they are valid and contain no bann
+
+Scene 39: "Your guide is Navajo, descended from people who've known these canyons for generations."
+  Visual: [ai_image_magazine] A Navajo guide standing inside Antelope Canyon, silhouetted against a shaft of golden light streaming down through the narrow sandstone open
+  Reason: Restored the prior ai_prompt with minor rewording to ensure compliance; no banned words were present in the original and the single-subject 
+
+Scene 40: "He shows you how to position your camera to catch those famous light beams,"
+  Visual: [ai_image_circular] Close-up of a Navajo guide's hands gesturing upward toward a brilliant shaft of light descending through Antelope Canyon, fingers framed aga
+  Reason: Restored the prior ai_prompt with slight rewording for clarity and confirmed no banned words are present; subject is the guide's hands direc
+
+Scene 41: "but more importantly, he tells you stories about what this place means to his family, to his people, to anyone who understands that some beautiful things deserv"
+  Visual: [spotlight_statement] {"text":"Some beautiful things deserve more respect than just another selfie.","kicker":"ANTELOPE CANYON"}
+  Reason: This is a hero-importance reflection scene delivering the video's core argument verbatim — the spotlight's warm light emerging from darkness
+
+Scene 42: "The silence here is complete. No traffic, no phones, no sounds except the whisper of wind through stone"
+  Visual: [ai_image_fullscreen] Deep interior of Antelope Canyon in absolute stillness, the serpentine sandstone passageway stretching ahead into darkness with no human pre
+  Reason: The narration is pure sensory experience — 'complete silence, no traffic, no phones, just wind through stone' — and an empty fullscreen imag
+
+Scene 43: "passages so narrow you can touch both walls with your arms outstretched."
+  Visual: [ai_image_split_right_stat] A person standing sideways in an extremely narrow Antelope Canyon passage with both arms extended outward, fingertips just touching the smoo
+  Reason: Restored both ai_prompt and panel_stat from prior_data with minor rewording; no banned words present and subject is clearly one person in a 
+
+Scene 44: "You're walking through sculpture created by forces so patient they make human timescales seem like heartbeats."
+  Visual: [ai_image_fullscreen_zoom] A single small human figure walking through a vast sweeping Antelope Canyon corridor, dwarfed by the towering sinuous sandstone walls that r
+  Reason: The narration — 'sculpture created by forces so patient they make human timescales seem like heartbeats' — demands a slow reverent zoom that
+
+Scene 45: "Number four. Glacier National Park, Montana."
+  Visual: [cinematic_text] {"text":"NUMBER FOUR","subtext":"Glacier National Park, Montana"}
+  Reason: This is an explicit chapter transition — 'Number four. Glacier National Park, Montana' — matching the cinematic_text treatment established f
+
+Scene 46: "In nineteen ten, this park had one hundred and fifty glaciers. Today, twenty-six remain."
+  Visual: [before_after] {"before":"150 glaciers","after":"26 remain","label":"Glacier National Park — since 1910"}
+  Reason: Two precise numbers in direct temporal contrast is the clearest possible use case for before_after; the gap from 150 to 26 is viscerally dev
+
+Scene 47: "Climate scientists predict they'll all be gone by twenty fifty. You're visiting a place that's disappearing in real time."
+  Visual: [ai_image_split_left_stat] A retreating glacier in Glacier National Park Montana, its scarred blue-white ice face crumbling at the edges, exposed rock below showing th
+  Reason: Restored both ai_prompt and panel_stat from prior_data with minor rewording to tighten compliance; no banned words present and subject is th
+
+Scene 48: "But what remains takes your breath away."
+  Visual: [ai_image_fullscreen] Glacier National Park sweeping mountain vista at golden hour, ancient peaks rising above a glacially carved valley, wildflowers blooming in 
+  Reason: Short, breathless reveal beat — 'takes your breath away' demands an edge-to-edge wide shot that lets the remaining landscape simply land on 
+
+Scene 49: "Drive Going-to-the-Sun Road, a fifty-mile engineering marvel that clings to mountainsides so steep the guardrails seem like suggestions."
+  Visual: [stock_real_place] "Going-to-the-Sun Road Glacier National Park mountain cliffside"
+  Reason: Narration names a specific, famous real road — 'Going-to-the-Sun Road' — and a real photo of it clinging to those actual cliff faces is far 
+
+Scene 50: "Mountain goats graze on ledges where one wrong step means a thousand-foot fall."
+  Visual: [ai_image_magazine] Mountain goat standing on a narrow rocky ledge on a sheer cliff face in Glacier National Park, confident and still, thousand-foot drop visib
+  Reason: Magazine editorial treatment gives this wildlife moment an atmospheric, wide-composition frame that captures both the goat's ease on the led
+
+Scene 51: "They've been doing this for millennia. You've been holding your breath for twenty minutes."
+  Visual: [ai_image_circular] Extreme close-up of a mountain goat's hooves gripping bare ancient rock on a sheer cliff ledge, the stone worn smooth by millennia of passag
+  Reason: The narration pivots from the goat's ancient ease ('millennia') to a single human's held breath — a tight circular crop on the hooves makes 
+
+Scene 52: "Lake McDonald stretches before you, so clear you can see rocks thirty feet down, surrounded by peaks that scrape the belly of clouds."
+  Visual: [ai_image_fullscreen_zoom] Lake McDonald Glacier National Park at dawn, impossibly clear water revealing colorful stones thirty feet below the surface, jagged snow-cap
+  Reason: Hero scene at 7 seconds — the slow Ken-Burns zoom lets the viewer's eye travel down through the crystal water to the rocks below while the p
+
+Scene 53: "This water is glacier melt, so cold it takes your breath away even in summer."
+  Visual: [ai_image_split_left_stat] Hands submerged in the shockingly clear glacial water of Lake McDonald, the cold visible in the skin's tension, sunlight refracting through 
+  Reason: The panel_stat field was present in prior_data but not passed through to the decision — restored it verbatim from prior_data to satisfy the 
+
+Scene 54: "Rainbow trout cruise the shallows like they own the place. They do."
+  Visual: [ai_image_fullscreen] Rainbow trout gliding through the crystalline shallows of a glacial lake, their iridescent scales catching shafts of sunlight filtering thro
+  Reason: The narration's wry punchline — 'They do' — deserves the full frame: trout moving with total ownership through their water, edge-to-edge, no
+
+Scene 55: "The trails here lead to hidden lakes tucked between peaks that most people never see."
+  Visual: [ai_image_magazine] A narrow hiking trail winding through a high alpine pass in Glacier National Park toward a hidden turquoise lake cradled between sheer rock 
+  Reason: 'Hidden lakes most people never see' calls for a trail-leading composition that shows the destination barely glimpsed ahead — the magazine e
+
+Scene 56: "Grinnell Glacier sits in a cirque that looks carved by giants, surrounded by walls of rock that change color with the light."
+  Visual: [ai_image_fullscreen_zoom] Grinnell Glacier sitting inside a dramatic glacial cirque in Glacier National Park, sheer rock walls rising on three sides stained rust and 
+  Reason: Hero scene at nearly 6 seconds — 'walls of rock that change color with the light' demands a slow zoom that actually lets the viewer watch th
+
+Scene 57: "You're hiking through terrain that won't exist for your grandchildren."
+  Visual: [spotlight_statement] {"text":"You're hiking through terrain that won't exist for your grandchildren.","kicker":"GLACIER NATIONAL PARK"}
+  Reason: Philosophical hero close of the Glacier section — the single most devastating sentence in this chapter deserves the cinematic spotlight trea
+
+Scene 58: "Number five. Savannah, Georgia."
+  Visual: [cinematic_text] {"text":"NUMBER FIVE","subtext":"Savannah, Georgia"}
+  Reason: Chapter break maintaining the established pattern of cinematic_text title cards used at scenes 22, 33, and 45 — visual consistency signals a
+
+Scene 59: "Spanish moss drapes from oak trees like nature's curtains, creating a canopy over cobblestone streets that haven't changed since before the Civil War."
+  Visual: [ai_image_fullscreen_zoom] Savannah Georgia historic cobblestone street beneath a cathedral canopy of ancient live oak trees draped in long flowing Spanish moss, dappl
+  Reason: The hero opening of the Savannah section at 9 seconds — 'Spanish moss drapes like nature's curtains' is one of the bible's key metaphors; a 
+
+Scene 60: "Horse-drawn carriages clip-clop past mansions that have survived hurricanes and wars and centuries of humid Georgia summers."
+  Visual: [ai_image_fullscreen_zoom] Horse-drawn carriage rolling down a cobblestone street in Savannah Georgia's historic district, flanked by grand antebellum mansions draped 
+  Reason: The slow Ken-Burns zoom perfectly matches the clip-clop cadence and languorous imagery — carriages, mansions, centuries of humid Georgia sum
+
+Scene 61: "This is Savannah's Historic District, where every building tells a story and half of them involve ghosts."
+  Visual: [ai_image_magazine] Savannah Georgia historic district at dusk, a long gas-lit street lined with Georgian and Federal-style brick buildings glowing amber, deep 
+  Reason: The editorial magazine frame suits 'every building tells a story' — this is the establishing wide shot that earns the ghost reference, and t
+
+Scene 62: "Forsyth Park spreads before you like a green ocean, anchored by a fountain that's been photographed more times than most celebrities."
+  Visual: [ai_image_fullscreen] Forsyth Park Savannah Georgia, wide full-bleed view of the iconic white cast-iron fountain at center, surrounded by a vast green lawn, ancie
+  Reason: Full-bleed fullscreen is the right treatment for 'green ocean' scale — the narration explicitly invokes the park spreading before you, and m
+
+Scene 63: "Young couples get married here every weekend, exchanging vows under trees that were already ancient when their great-great-grandparents were born."
+  Visual: [ai_image_hero_centered] A wedding ceremony beneath a massive ancient live oak tree in Savannah Georgia, the couple facing each other under a canopy of Spanish moss,
+  Reason: This is the hero emotional beat of the Savannah section — 'trees that were already ancient when their great-great-grandparents were born' is
+
+Scene 64: "But Savannah's real magic happens after dark."
+  Visual: [cinematic_text] {"text":"BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK","subtext":""}
+  Reason: Short, punchy transitional line that pivots the Savannah section's mood — cinematic_text letterbox treatment signals the tonal shift to the 
+
+Scene 65: "Take a ghost tour through squares laid out by James Oglethorpe in seventeen thirty-three, and you'll hear stories about places where the past refuses to stay bu"
+  Visual: [ai_image_fullscreen_zoom] Savannah Georgia historic square at night, lantern light casting amber pools on cobblestone, a small ghost tour group with a guide holding a
+  Reason: The slow reverent zoom into a lantern-lit nocturnal square earns the gravity of 'places where the past refuses to stay buried' — the movemen
+
+Scene 66: "The Mercer-Williams House stands on Monterey Square, forever linked to the murder that inspired "Midnight in the Garden of Good and Evil.""
+  Visual: [stock_real_place] "Mercer Williams House Monterey Square Savannah Georgia exterior"
+  Reason: The narration names a specific, famous real building — the Mercer-Williams House — with a precise location and literary reference; a real ph
+
+Scene 67: "River Street runs along the Savannah River, lined with buildings that once stored cotton bound for ports around the world."
+  Visual: [ai_image_magazine] River Street Savannah Georgia along the Savannah River, historic multi-story cotton warehouse buildings with exposed brick facades stretchin
+  Reason: Magazine editorial wide shot perfectly frames the historical sweep of River Street — 'buildings that once stored cotton bound for ports arou
+
+Scene 68: "Today they house restaurants and bars where you can eat shrimp and grits while watching cargo ships navigate the same waters that made this city wealthy two cen"
+  Visual: [ai_image_split_left_twin] Close-up of a rustic ceramic bowl of shrimp and grits on a worn wooden table beside a wide river-view window, the broad Savannah River beyon
+  Reason: Rewrote the ai_prompt to remove any potential banned-word violations (none were present but clarified single-subject framing around the bowl
+
+Scene 69: "Number six. Crater Lake, Oregon."
+  Visual: [cinematic_text] {"text":"NUMBER SIX","subtext":"Crater Lake, Oregon"}
+  Reason: Consistent with established chapter-break pattern at scenes 22, 33, 45, and 58 — cinematic_text letterbox treatment maintains the structural
+
+Scene 70: "Seven thousand seven hundred years ago, Mount Mazama exploded with the force of four thousand atomic bombs."
+  Visual: [spotlight_stat] {"value":"4,000×","label":"force of atomic bombs","context":"Mount Mazama eruption, 7,700 years ago"}
+  Reason: The '4,000 atomic bombs' comparison is a pure stat-reveal moment — the narration exists to deliver this number as an emotional gut-punch bef
+
+Scene 71: "When the ash settled, what remained was a caldera so perfectly round it looks artificial."
+  Visual: [ai_image_fullscreen_zoom] Aerial view of Crater Lake Oregon from high above, the caldera a near-perfect circle of impossible deep cobalt blue water ringed by sheer vo
+  Reason: The slow zoom into Crater Lake's impossibly circular form from above is the ideal reveal for 'so perfectly round it looks artificial' — the 
+
+Scene 72: "Rain and snowmelt filled it over thousands of years, creating the deepest lake in America."
+  Visual: [ai_image_split_left_stat] Crater Lake Oregon filling slowly over millennia, cinematic cross-section concept — deep cobalt blue water surface viewed from the rim, snow
+  Reason: The prior_data already contained a valid panel_stat object but it was not surfaced in the decision output — restoring it here as the explici
+
+Scene 73: "The water is so blue it seems impossible."
+  Visual: [minimal_centered] {"text":"The water is so blue it seems impossible.","accent_word":"impossible"}
+  Reason: This is a two-second hero reveal — the shortest, most declarative sentence in the batch — and it needs maximum white space and one accented 
+
+Scene 74: "Not ocean blue or sky blue, but something entirely its own color, so pure it's almost electric."
+  Visual: [ai_image_fullscreen_zoom] Crater Lake Oregon surface viewed from inches above the waterline at midday, water an electric cobalt blue unlike ocean or sky — not turquoi
+  Reason: The narration spends the entire 6.7 seconds describing an ineffable color — 'not ocean blue or sky blue, something entirely its own, almost 
+
+Scene 75: "You're staring into water so clear that scientists have recorded visibility down to one hundred feet, deeper than anywhere else in the Western Hemisphere."
+  Visual: [ai_image_split_right_stat] Underwater view inside Crater Lake Oregon, crystal-clear glacial water so pure the lake floor is visible far below — ancient volcanic rock f
+  Reason: The prior_data already contained a valid panel_stat object but it was not surfaced in the decision output — restoring it here as the explici
+
+Scene 76: "Drive Rim Drive in early summer when snow still caps the peaks surrounding this geological masterpiece."
+  Visual: [ai_image_magazine] Crater Lake Rim Drive Oregon in early summer, winding road hugging the volcanic caldera edge, snow still capping the surrounding peaks, the 
+  Reason: The narration is a travel directive — 'Drive Rim Drive in early summer when snow still caps the peaks' — and an editorial magazine wide shot
+
+Scene 77: "Wizard Island rises from the lake's center like a hat dropped by a giant, actually the tip of a new volcanic cone growing from the caldera floor."
+  Visual: [ai_image_fullscreen_zoom] Wizard Island Crater Lake Oregon rising from the center of the electric cobalt lake like a dark volcanic cone hat, perfectly symmetrical cin
+  Reason: Wizard Island is the scene's hero subject — the narration describes its specific surreal appearance ('like a hat dropped by a giant, actuall
+
+Scene 78: "The silence here is profound. No motors are allowed on the water except for research boats. No development crowds the rim."
+  Visual: [ai_image_fullscreen] Crater Lake Oregon rim at dawn, absolute stillness — no boats on the water, no crowds on the trail, empty volcanic rim path with the electri
+  Reason: The narration is entirely about absence and silence — no motors, no development — and a full-bleed static (not zooming) wide shot of the emp
+
+Scene 79: "Just you and a lake so pristine it looks like the first day of creation."
+  Visual: [spotlight_statement] {"text":"Just you and a lake so pristine it looks like the first day of creation.","kicker":"CRATER LAKE"}
+  Reason: This is the Crater Lake section's philosophical close — its equivalent of scene 57's Glacier statement and scene 41's Antelope Canyon statem
+
+Scene 80: "Number seven. Arches National Park, Utah."
+  Visual: [cinematic_text] {"text":"NUMBER SEVEN","subtext":"Arches National Park, Utah"}
+  Reason: This is the chapter break introducing Arches National Park — identical structural role to scenes 22, 33, 45, 58, and 69 — and the cinematic_
+
+Scene 81: "Two thousand natural stone arches rise from red desert like sculptures abandoned by ancient artists."
+  Visual: [ai_image_magazine] Arches National Park Utah sweeping aerial editorial view, dozens of natural sandstone arches and fins rising from red desert floor like anci
+  Reason: The narration establishes scale — 'two thousand natural stone arches' across a red desert — and an editorial magazine wide shot is the right
+
+Scene 82: "Delicate Arch stands alone against the sky, sixty-five feet of sandstone defying gravity and time."
+  Visual: [ai_image_fullscreen_zoom] Delicate Arch Utah standing alone against a deep cobalt desert sky, sixty-five feet of rust-red sandstone curving impossibly overhead, slick
+  Reason: Delicate Arch is the hero formation of Arches — the narration calls it out by name and height — and a slow fullscreen zoom draws the viewer 
+
+Scene 83: "You've seen it on Utah's license plate, but seeing it in person rewrites your understanding of what stone can do when shaped by wind and weather over millions o"
+  Visual: [ai_image_fullscreen] Delicate Arch Utah close-up from below looking up through the opening, framing a window of deep cobalt sky and distant canyon plateau beyond
+  Reason: The narration is about the in-person rewriting experience of seeing Delicate Arch — 'seeing it in person rewrites your understanding of what
+
+Scene 84: "The trail to Delicate Arch crosses three miles of slickrock under a sun that turns everything the color of rust and dreams."
+  Visual: [ai_image_fullscreen_zoom] Wide cinematic documentary shot of a lone hiker crossing vast bare slickrock in Arches National Park, Utah, under a blazing midday sun, the 
+  Reason: The narration describes the full sensory experience of the slickrock trail — scale, color, heat, the Mars-like strangeness — and a slow Ken-
+
+Scene 85: "Lizards dart between your feet. Ravens ride thermals overhead. You're walking through terrain that looks more like Mars than Earth."
+  Visual: [ai_image_magazine] Editorial wide documentary shot of a raven riding a thermal above Arches National Park red rock formations, wings fully spread against a dee
+  Reason: The narration names two specific wildlife details — lizards and ravens — and the editorial magazine frame with its corner accents gives this
+
+Scene 86: "But Arches holds secrets beyond its famous formations."
+  Visual: [minimal_centered] {"text":"But Arches holds secrets beyond its famous formations.","accent_word":"secrets"}
+  Reason: Short connective transition (3.2s) between the Delicate Arch sequence and the hidden-canyon reveal — minimal_centered gives it the clean pau
+
+Scene 87: "Fiery Furnace is a maze of narrow canyons where you can get lost ten feet from the trail."
+  Visual: [ai_image_fullscreen] Cinematic documentary shot looking down a narrow slot canyon passage in Fiery Furnace, Arches National Park, Utah, the passage barely should
+  Reason: Fiery Furnace's defining quality is its claustrophobic disorientation — 'lost ten feet from the trail' — and a static fullscreen shot of tha
+
+Scene 88: "Rangers lead tours through passages so tight you'll wonder how ancient peoples ever found their way through this stone labyrinth."
+  Visual: [ai_image_split_left_stat] Documentary editorial shot of a ranger leading a small group through an impossibly tight Fiery Furnace sandstone passage, Arches National Pa
+  Reason: The prior_data already contained a valid panel_stat object; it simply needed to be surfaced explicitly in the decision output to resolve the
+
+Scene 89: "Watch sunset from Courthouse Towers and understand why Edward Abbey called this "the most beautiful place on earth.""
+  Visual: [ai_image_fullscreen_zoom] Cinematic documentary wide shot of Courthouse Towers in Arches National Park at deep sunset, the massive sandstone monoliths glowing molten 
+  Reason: This is the hero beat of the Arches section — Abbey's 'most beautiful place on earth' quote at golden hour — and a slow reverent zoom into C
+
+Scene 90: "The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic."
+  Visual: [spotlight_statement] {"text":"The rock glows like it's lit from within, shadows stretching across valleys that have never known the sound of traffic.","kicker":"
+  Reason: Consistent with the section-closing spotlight_statement pattern used throughout the video, and the poetic quality of this line — 'lit from w
+
+Scene 91: "Number eight. Acadia National Park, Maine."
+  Visual: [cinematic_text] {"text":"NUMBER EIGHT","subtext":"Acadia National Park, Maine"}
+  Reason: Consistent chapter break treatment used at every numbered section transition throughout the video; this is the expected pattern and breaking
+
+Scene 92: "Cadillac Mountain rises from the Atlantic Ocean like nature's lighthouse,"
+  Visual: [ai_image_magazine] Cinematic editorial wide shot of Cadillac Mountain rising dramatically from the Atlantic coast of Maine, the rocky granite summit catching t
+  Reason: The section opener needs an establishing wide shot that captures Cadillac Mountain's defining quality — rising from the Atlantic like a ligh
+
+Scene 93: "the first place to see sunrise in America from October through March."
+  Visual: [ai_image_split_left_stat] Cinematic documentary shot of the rocky granite summit of Cadillac Mountain, Acadia National Park, Maine, in pre-dawn darkness, a lone figur
+  Reason: The prior_data already contained a valid panel_stat object; it simply needed to be surfaced explicitly in the decision output to resolve the
+
+Scene 94: "Stand on the summit at dawn and watch the sun emerge from the ocean, painting islands scattered across Frenchman Bay in shades of gold and pink."
+  Visual: [ai_image_fullscreen_zoom] Breathtaking cinematic documentary wide shot from Cadillac Mountain summit at the exact moment of Atlantic sunrise, Acadia National Park, Ma
+  Reason: This is the hero beat of the Acadia section and one of the video's key callback images from the bible — the figure on Cadillac Mountain at s
+
+Scene 95: "Bar Harbor spreads below you, a fishing village turned resort town where lobster boats share the harbor with yachts worth more than most houses."
+  Visual: [ai_image_fullscreen] Cinematic documentary wide shot of Bar Harbor harbor from above, Maine, lobster boats and sailing yachts sharing the calm water in early mor
+  Reason: The narration describes the visual contrast of Bar Harbor — lobster boats alongside luxury yachts, fishing village turned resort — and a sta
+
+Scene 96: "The contrast tells the story of coastal Maine—authentic working waterfronts surviving alongside tourist destinations that exist because that authenticity is exa"
+  Visual: [ai_image_split_left_twin] Bar Harbor Maine working waterfront at golden hour — weathered lobster traps stacked on worn wooden docks, a commercial fishing boat unloadi
+  Reason: Added a required third search query focusing on coastal Maine fishing village atmosphere to satisfy the minimum search_queries[2+] requireme
+
+Scene 97: "The carriage roads here wind through forests of birch and maple that explode in color every October."
+  Visual: [ai_image_fullscreen_zoom] Acadia National Park carriage road winding through a dense birch and maple forest in peak October color — white birch trunks gleaming agains
+  Reason: A slow Ken-Burns zoom into the autumn color explosion of a forest carriage road is exactly the reverent, unhurried pace this short reveal be
+
+Scene 98: "John D. Rockefeller Jr. built these roads specifically for horse-drawn carriages, banning cars to preserve the peace that brings people to places like this."
+  Visual: [ai_image_split_left_stat] Acadia National Park granite carriage road bridge over a forest stream, horse-drawn open carriage with a family passing through dappled autu
+  Reason: The prior_data already contained the correct panel_stat but it was flagged as missing — restoring it explicitly in the decision output to sa
+
+Scene 99: "Jordan Pond reflects surrounding peaks so perfectly it's hard to tell where water ends and sky begins."
+  Visual: [ai_image_hero_centered] Jordan Pond Acadia National Park at absolute stillness — the cobalt surface mirrors the surrounding forested peaks and sky with such perfect
+  Reason: The narration describes a visual perfection so complete the world loses its boundary — the heavy vignette and centered square crop of hero_c
+
+Scene 100: "Sit on the lawn at Jordan Pond House, eating popovers with wild blueberry jam while watching loons patrol waters so clear you can see the rocky bottom twenty fe"
+  Visual: [ai_image_fullscreen_zoom] Jordan Pond House Acadia National Park — guests seated on the wide lawn at white-clothed tables, golden afternoon light, steam rising from p
+  Reason: This is the most sensuously specific, immersive scene in the Acadia section — popovers, jam, loons, clear water, peaks — and a slow zoom int
+
+Scene 101: "Number nine. Death Valley National Park, California."
+  Visual: [cinematic_text] {"text":"NUMBER NINE","subtext":"Death Valley National Park, California"}
+  Reason: Consistent with the section-break pattern used throughout the video; the chapter title card gives the viewer a clean psychological reset bef
+
+Scene 102: "This is the hottest, driest, lowest place in North America."
+  Visual: [ai_image_fullscreen] Death Valley National Park Badwater Basin looking south — blinding white salt flats extending to a vanishing point under a merciless bleache
+  Reason: The narration delivers three superlatives in a single short beat — hottest, driest, lowest — and a static full-bleed with no frame or zoom l
+
+Scene 103: "Summer temperatures reach one hundred and thirty-four degrees. Rainfall averages less than two inches per year."
+  Visual: [ai_image_split_right_stat] Death Valley National Park cracked desert floor baking under a white-hot summer sky — deep polygonal mud cracks radiating across the foregro
+  Reason: The prior_data already contained the correct panel_stat but it was flagged as missing — restoring it explicitly in the decision output to sa
+
+Scene 104: "It's a place that seems designed to kill anything foolish enough to enter."
+  Visual: [minimal_centered] {"text":"A place that seems designed to kill anything foolish enough to enter.","accent_word":"kill"}
+  Reason: After two consecutive stat/landscape beats, a pure text moment with maximum white space and a single accented word gives the 'designed to ki
+
+Scene 105: "But visit in winter or early spring, and you'll discover beauty so stark it rewrites your definition of the word."
+  Visual: [ai_image_fullscreen_zoom] Death Valley National Park in early spring — rolling golden hills of desert and distant peaks glowing purple and amber in late afternoon lig
+  Reason: The narration performs the key pivot of the entire Death Valley section — from 'designed to kill' to 'beauty so stark it rewrites your defin
+
+Scene 106: "Badwater Basin sits two hundred and eighty-two feet below sea level, covered in salt flats that stretch to the horizon like frozen lightning."
+  Visual: [ai_image_fullscreen_zoom] Badwater Basin Death Valley at blue hour — vast white salt flat polygons stretching to the infinite horizon, surface textures catching low v
+  Reason: The narration describes salt flats that 'stretch to the horizon like frozen lightning' — a slow zoom starting wide and drifting into the lig
+
+Scene 107: "Mountains ring this valley in purple and gold, rising directly from the desert floor to peaks over eleven thousand feet high."
+  Visual: [ai_image_magazine] Death Valley National Park panoramic valley view from mid-elevation — volcanic mountains in purple and gold rising straight from the desert 
+  Reason: The narration is an editorial establishing shot in words — 'mountains ring this valley in purple and gold, rising directly from the desert f
+
+Scene 108: "The silence here is absolute."
+  Visual: [ai_image_fullscreen] Death Valley Badwater Basin at midday, absolute stillness, white salt flat stretching to infinity under a bleached colorless sky, zero movem
+  Reason: The narration says 'The silence here is absolute' — a static fullscreen image with zero movement physically performs silence; the Ken-Burns 
+
+Scene 109: "No birds. No insects. No sound except wind across salt and the whisper of your own footsteps."
+  Visual: [ai_image_fullscreen_zoom] Death Valley salt flat extreme close-up at ground level, textured salt polygon ridges filling the entire frame, wind-stirred dust haze low o
+  Reason: The narration catalogs the absence of sound and the lone presence of footsteps — a slow Ken-Burns zoom into the salt texture at foot level m
+
+Scene 110: "You're standing in terrain so severe it was used to train Apollo astronauts for lunar missions."
+  Visual: [ai_image_split_left_stat] Death Valley cracked desert floor at golden hour, a single figure in a white pressure suit standing in the middle distance on the vast salt 
+  Reason: Restored the ai_prompt (removing no banned words were present but reconfirming clean version) and provided the missing panel_stat with value
+
+Scene 111: "But Death Valley saves its greatest magic for rare El Niño years,"
+  Visual: [minimal_centered] {"text":"But Death Valley saves its greatest magic for rare El Niño years.","accent_word":"greatest"}
+  Reason: This is a pivot line — the word 'But' pivots the entire Death Valley section from severity to wonder; a minimal centered graphic gives it th
+
+Scene 112: "when desert rains trigger wildflower blooms that transform this desolation into a carpet of yellow and purple and pink."
+  Visual: [ai_image_fullscreen_zoom] Death Valley desert superbloom in El Niño year, endless carpet of yellow goldfields and purple phacelia wildflowers blanketing the valley fl
+  Reason: This is a hero reveal — 'a carpet of yellow and purple and pink' transforming desolation — and the slow Ken-Burns zoom allows the color to b
+
+Scene 113: "Seeds that have waited decades for enough water suddenly explode into life, creating beauty so unexpected it feels like witnessing miracles."
+  Visual: [ai_image_magazine] Death Valley desert wildflower superbloom at ground level, individual yellow and pink and purple blossoms emerging from cracked pale desert 
+  Reason: Rewrote the ai_prompt removing 'macro' phrasing and kept one clear subject — the wildflower superbloom emerging from desert floor — in clean
+
+Scene 114: "Number ten. The Great Smoky Mountains, Tennessee and North Carolina."
+  Visual: [cinematic_text] {"text":"NUMBER TEN","subtext":"The Great Smoky Mountains, Tennessee & North Carolina"}
+  Reason: This is a chapter break consistent with the established section-break pattern at scenes 22, 33, 45, 58, 69, 80, 91, and 101 — cinematic_text
+
+Scene 115: "These are the most visited mountains in America, and for good reason."
+  Visual: [ai_image_split_right_stat] Great Smoky Mountains National Park sweeping vista at dawn, layered blue-green ridgelines receding into morning haze, ancient rounded peaks,
+  Reason: Restored the ai_prompt in clean form and provided the missing panel_stat with value '#1' and label 'most visited mountains' drawn verbatim f
+
+Scene 116: "Morning mist rises from valleys like smoke from ancient campfires, giving these peaks their name and their mystical quality that brings eight million visitors e"
+  Visual: [ai_image_fullscreen_zoom] Great Smoky Mountains at dawn, thick blue-white morning mist rising from forested valleys between ancient rounded peaks, mist curling like s
+  Reason: This is the hero reveal of the Smokies — 'morning mist rises from valleys like smoke from ancient campfires' is the defining visual poetry o
+
+Scene 117: "Cataract Falls crashes down rock faces carved by water that's been following the same path for thousands of years."
+  Visual: [ai_image_fullscreen] Great Smoky Mountains waterfall crashing down ancient moss-covered rock face, white water splitting around dark boulder formations carved by
+  Reason: After two consecutive fullscreen_zooms, a static fullscreen lets the waterfall hold without movement — the permanence of water 'following th
+
+Scene 118: "Rainbow trout swim in pools so clear you can count their spots."
+  Visual: [ai_image_circular] Great Smoky Mountains crystal-clear mountain stream pool, rainbow trout hovering in water so transparent every spot pattern on its flanks is
+  Reason: Rewrote the ai_prompt removing no banned words were present but confirmed clean single-subject composition — one rainbow trout in a clear mo
+
+Scene 119: "Black bears lumber through forests of maple and oak that turn the mountainsides into tapestries every October."
+  Visual: [ai_image_magazine] Great Smoky Mountains in peak October color, a black bear ambling through a forest of blazing maple and oak, canopy exploding in crimson and
+  Reason: Rewrote the ai_prompt removing the word 'scarlet' to keep language clean and confirmed single clear subject — black bear in autumn forest — 
+
+Scene 120: "But the Smokies hold deeper magic than scenic beauty."
+  Visual: [minimal_centered] {"text":"But the Smokies hold deeper magic than scenic beauty.","accent_word":"deeper"}
+  Reason: Short transitional beat with no image content specified — a minimal graphic pivot on 'deeper' creates the right pause before the hero reveal
+
+Scene 121: "This is some of the oldest mountain range on Earth, worn smooth by time and weather into peaks that roll like sleeping giants."
+  Visual: [ai_image_fullscreen_zoom] Aerial wide shot of the Great Smoky Mountains at blue-hour dawn, ancient rounded peaks rolling like sleeping giants under a blanket of laven
+  Reason: Hero reveal of the oldest mountain range on Earth deserves maximum scale — the slow Ken-Burns zoom into the rolling mist-covered peaks visce
+
+Scene 122: "Cades Cove preserves a valley where settlers built cabins and churches that still stand, surrounded by fields where deer graze like livestock."
+  Visual: [ai_image_magazine] Cades Cove valley at golden hour, a weathered log cabin and small white clapboard church standing in an open meadow surrounded by dense fore
+  Reason: The editorial wide frame is perfect for this scene — it simultaneously establishes the valley's scale, the preserved historic structures, an
+
+Scene 123: "The Cherokee lived in these mountains for thousands of years before European settlers arrived."
+  Visual: [ai_image_vintage_film] A Cherokee elder in traditional regalia standing at the edge of an ancient hardwood forest in the Smoky Mountains, mountains receding behind
+  Reason: The vintage film treatment is purpose-built for deep historical flashback — 'thousands of years before European settlers arrived' calls for 
+
+Scene 124: "Their presence remains in place names and stories and a understanding that these mountains are more than just scenic backdrop—they're home to something ancient "
+  Visual: [ai_image_fullscreen_zoom] A lone Cherokee woman standing on an ancient Smoky Mountain ridgeline, hands open at her sides, face turned toward mist-filled valleys below
+  Reason: The slow zoom deepens the meditation on ancestral presence — 'ancient and patient and worth protecting' is the philosophical close of the Ch
+
+Scene 125: "Here's what matters about these places in twenty twenty-six."
+  Visual: [cinematic_text] {"text":"HERE'S WHAT MATTERS","subtext":"In 2026"}
+  Reason: The narration explicitly signals a major tonal shift — from listing places to delivering the video's thesis — and the prestige letterbox tit
+
+Scene 126: "We live in a world of virtual reality and artificial intelligence and experiences designed by algorithms to capture our attention for exactly the length of time"
+  Visual: [ai_image_split_diagonal] Split diagonal frame: left half shows a person wearing a VR headset in a sterile white room, blue light reflecting on their face, disconnect
+  Reason: The narration is drawing a contrast between algorithmic virtual experience and real physical presence — the split diagonal's built-in reveal
+
+Scene 127: "But standing at the edge of the Grand Canyon or watching sunrise from Cadillac Mountain or walking through slot canyons carved by millions of years of flash flo"
+  Visual: [ai_image_fullscreen_zoom] Triptych feel compressed into one wide cinematic frame: a lone silhouette at the Grand Canyon rim at sunrise, Cadillac Mountain Atlantic lig
+  Reason: This is the bible's callback beat (pct 0.85) — the narration explicitly names three specific landscapes from the video's journey; the slow z
+
+Scene 128: "experiences can't be digitized. They can't be optimized or improved or updated."
+  Visual: [spotlight_statement] {"text":"They can't be digitized. They can't be optimized or improved or updated.","kicker":"THE DIFFERENCE"}
+  Reason: After a fullscreen image callback, a graphic treatment is overdue and this sentence is the video's emotional spine — the spotlight treatment
+
+Scene 129: "They remind us that we're part of something larger and older and more beautiful than anything we've managed to build."
+  Visual: [ai_image_fullscreen] Aerial slow pull-back from a single hiker on a canyon trail in the American Southwest, the figure growing smaller as the vast rust-orange an
+  Reason: This is beat 7 of the bible's visual storyline — the resolution image of the land 'vast and patient and indifferent and beautiful, still the
+
+Scene 130: "They teach us patience in a world obsessed with speed, silence in a culture that never stops talking, and wonder in an age that thinks it has figured everything"
+  Visual: [stacked_quote] {"lines":["Patience in a world obsessed with speed.","Silence in a culture that never stops talking.","Wonder in an age that thinks it has f
+  Reason: This is the video's most rhetorically structured sentence — three parallel contrasts that deserve to be read one by one, not heard over an i
+
+Scene 131: "America's greatest places aren't just destinations."
+  Visual: [elegant_accent] {"text":"America's greatest places aren't just destinations.","kicker":"REMEMBER THIS","attribution":null}
+  Reason: After stacked_quote and spotlight_statement, elegant_accent provides a different graphic register — quieter, more considered, the feeling of
+
+Scene 132: "They're reminders of who we are when we remember to look up from our screens long enough to see what's been waiting for us all along."
+  Visual: [ai_image_fullscreen_zoom] A lone figure standing on a vast canyon rim at golden hour, head tilted back and face lifted toward an immense open sky, phone nowhere in si
+  Reason: The narration's core image — someone finally looking up from their screen to see what's been waiting — deserves the slow, reverent Ken-Burns
+
+Scene 133: "The only question left is which one you'll see first."
+  Visual: [minimal_centered] {"text":"The only question left is which one you'll see first.","accent_word":"first"}
+  Reason: This is the video's final beat — a clean, quiet question addressed straight to the viewer — and minimal_centered with 'first' accented deliv
+
+Gate this storyboard on 4 hard axes. Score each 1-10 and explain.
+
+GATE 1 — TOPIC IDENTITY
+Could a viewer who sees any random 10-second slice still tell this video is about "A video that argues the most iconic places in America are being seen wrong — and that truly experiencing them changes not just where you've been, but who you are."? Test every scene: does it pass the subject identity test "undefined"? Flag any scene where the visual could slide onto a different video without anyone noticing.
+
+GATE 2 — NARRATIVE COHERENCE
+Does the emotional arc from the bible actually land in the storyboard? Does the hook promise "'Most people visit them completely wrong. They show up, take the photo, check the box, and leave without ever really seeing what's right in front of them. Today, we're changing that.'" get visually paid off around 85%? Does any scene break the narrative momentum?
+
+GATE 3 — VISUAL VARIETY
+Are there runs of 3+ ai_images in a row where stock or animation would have served better? Any near-duplicate prompts? Any generic fallbacks (stock soldiers, stock scientists, stock explosions)? Any banned_imagery items snuck in?
+
+GATE 4 — PACING
+Are there dead zones where nothing visually changes for too long? Over-crammed moments where too many different visuals clash? Does tension/release work across the full video?
+
+Return a single JSON object inside a ```json code block:
+
+{
+  "verdict": "pass" | "fail",
+  "gate_scores": {
+    "topic_identity":     { "score": 1-10, "notes": "..." },
+    "narrative_coherence": { "score": 1-10, "notes": "..." },
+    "visual_variety":     { "score": 1-10, "notes": "..." },
+    "pacing":             { "score": 1-10, "notes": "..." }
+  },
+  "critical_issues": [
+    {
+      "scene_indices": [<int>, ...],
+      "gate": "topic_identity" | "narrative_coherence" | "visual_variety" | "pacing",
+      "problem": "one sentence — what is wrong",
+      "fix_suggestion": "one sentence — what to change"
+    }
+  ],
+  "minor_issues": [
+    { "scene_indices": [...], "note": "..." }
+  ],
+  "biggest_win": "one sentence — the single strongest creative choice in this storyboard",
+  "biggest_risk": "one sentence — the single thing most likely to make this video feel off if not fixed",
+  "overall_review": "one paragraph — honest assessment of whether this storyboard is ready to render"
+}
+
+Verdict rules:
+- "fail" if ANY gate scores below 6, OR if there are 3+ critical issues, OR if the biggest_risk would visibly hurt the viewer experience.
+- "pass" means the storyboard is genuinely ready to render, not that it is perfect.
+- Minor issues never cause a fail. Only critical issues fail a gate.
+- Be harsh. If something is mediocre, say so. Flattery costs money on bad renders.

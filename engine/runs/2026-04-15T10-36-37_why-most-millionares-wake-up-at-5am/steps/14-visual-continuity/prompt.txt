@@ -1,0 +1,154 @@
+You are a documentary film editor reviewing a rough cut's shot list. Your ONE question: do these shots tell a single continuous visual story, or do they feel like random stock photos glued together?
+
+VIDEO IDENTITY: This video answers why the world's most successful wealth-builders treat the pre-dawn hours not as a productivity trick but as an act of reclaiming ownership over their own minds — before the world wakes up and starts spending their attention for them.
+
+PLANNED VISUAL STORYLINE FROM THE BIBLE (7 beats):
+beat 1 @2% — extreme close-up: a digital clock reading 5:27 AM, its blue light the only illumination in a dark room — just the numbers, the darkness, and the faint reflection of a man's face watching it
+beat 2 @18% — split comparison: on one side, a bedroom with curtains drawn, phone alarm snoozing on repeat, time-lapse hands of a clock spinning; on the other, a single lamp over a kitchen table, steam rising from coffee, hands moving deliberately over a notebook — same clock, different worlds
+beat 3 @35% — a wide shot of a city street at 5 AM — completely empty, amber streetlights, no movement — then a cut to the same street at 8:45 AM, gridlocked, crowded, chaotic; the contrast is the reveal: two versions of the same morning
+beat 4 @55% — a person sitting at a desk, phone face-down on the table, a deliberate and almost ceremonial act — the camera lingers on the dark screen as light slowly grows in the window behind them; the world is waking up but they're already an hour ahead of it
+beat 5 @72% — a smartphone screen at 7:30 AM — notifications erupting all at once, a waterfall of emails, alerts, and pings — but the camera pulls back to show the phone is still face-down on the table, untouched; on the other side of the frame, a notebook full of handwritten plans
+beat 6 @88% — callback to beat 1: the same kitchen table, the same lamp, but now we see the full scene — the man in the wrinkled t-shirt, the cold coffee, the open laptop — and through the window behind him, the first thin line of sunrise appears; he was here before the sun
+beat 7 @100% — a single lit window in a dark building — shot from outside, wide, the city still sleeping — the quiet suggestion that somewhere in there, someone is already an hour ahead of everyone else
+
+Approach: a slow drift from the intimate stillness of a single lit window before dawn, through the neuroscience and human stories of people who rewired their days, arriving finally at the feeling that the early hours are not a sacrifice but a kind of territory — land you can own before anyone else shows up to claim it
+
+ACTUAL SHOT LIST (109 scenes, in order):
+0. AI: extreme close-up of a digital clock on a dark nightstand reading 5:27 AM, cool blue LED numerals casting the only light in a pitch-black room, faint blurred ref
+1. AI: wide atmospheric shot of a man in a wrinkled t-shirt seated at a small kitchen table before dawn, a laptop open casting pale light on his face, a ceramic mug of
+2. GRAPHIC(spotlight_statement): {"text":"Not because he has to be. Because he chose to be.","kicker":"5:27 AM"}
+3. AI: a tired man in his early thirties standing in a dim failing restaurant kitchen late at night, stainless steel surfaces, sparse customers visible through a servi
+4. AI: aerial view of a diverse collection of residential properties — brick townhouses, suburban homes, apartment buildings — spread across different neighborhoods ph
+5. GRAPHIC(stacked_quote): {"lines":["Not talent.","Not luck.","Not even money.","Twenty-seven extra minutes."],"attribution":"The only difference"}
+6. AI: a crowded social media feed visible on a desk surface beside a scattered pile of self-help books with bright covers, a half-eaten breakfast, an unmade bed in th
+7. GRAPHIC(cinematic_text): {"text":"Stealing time from a world that wants to control every second of your day.","subtext":"This is what early rising is actually about.
+8. GRAPHIC(elegant_accent): {"text":"The Math That Changes Everything.","kicker":"NUMBER ONE"}
+9. GRAPHIC(phone_screen): {"app":"generic","title":"ALARM","notification":"7:30 AM — Snooze","stats":["Snoozed 1 time","Next alarm: 7:39 AM"]}
+10. AI: a person's hand reaching from under rumpled bedsheets to silence a phone on a nightstand for the second time, morning light barely starting through curtains, co
+11. AI: a person rushing out of an apartment building front door at morning rush hour, coat half-buttoned, coffee cup in one hand, phone in the other, bright harsh over
+12. GRAPHIC(minimal_centered): {"text":"They've given away their first hour to chaos.","accent_word":"chaos"}
+13. AI: Wide shot of an empty city street before dawn, amber sodium streetlights casting long warm pools on wet pavement, not a single person or car visible, low ground
+14. GRAPHIC(notification_stack): {"notifications":[{"icon":"📧","title":"Email","text":"3 unread from your manager","time":"not yet"},{"icon":"📱","title":"Social Media","te
+15. GRAPHIC(spotlight_stat): {"value":"2.5","label":"Hours of owned time","context":"before the world wakes up"}
+16. AI: Intimate polaroid-style memory: a young woman in her late twenties sitting cross-legged on a kitchen floor at five AM, cradling a swaddled newborn against her s
+17. AI: Close circular portrait: a young woman's face and hands illuminated by a laptop screen in a very dark kitchen at five AM, her expression focused and quietly det
+18. GRAPHIC(script_typing): {"title":"expense_tracker.js","lines":["// Simple expense tracker — v0.1","function addExpense(amount, category) {","  expenses.push({ amoun
+19. GRAPHIC(money_counter): {"amount":2400000,"label":"app sale price","prefix":"$","duration":2}
+20. AI: A woman in her late twenties sitting very still at a kitchen table in early morning light, looking not at her phone or laptop but out a window at the first grey
+21. GRAPHIC(pull_quote): {"quote":"\"The real prize was discovering I could think clearly for the first time in years.\"","attribution":"Sarah Martinez, software eng
+22. GRAPHIC(elegant_accent): {"text":"NUMBER TWO\nThe Neuroscience of Stolen Hours","kicker":"SECTION TWO"}
+23. AI: Extreme close-up of a human brain scan MRI image lit on a light panel in a dark clinical room, the warm amber glow of early morning coming through a narrow wind
+24. STOCK: Dr Russell Foster Oxford neuroscientist sleep circadian
+25. GRAPHIC(minimal_centered): {"text":"His research shows something most people never consider.","accent_word":"never"}
+26. AI: extreme close-up of a human brain MRI scan mounted on a clinical light panel, cool blue and white tones, sharp anatomical detail of the frontal lobe region, a s
+27. AI: person lying in rumpled sheets in a dark pre-dawn bedroom, face turned upward, one arm draped over the side of the bed, alarm clock blurred in the background sh
+28. GRAPHIC(spotlight_statement): {"text":"Millionaires protect those ninety minutes like their lives depend on it.","kicker":"THE PROTECTION PRINCIPLE"}
+29. AI: wide establishing shot of a modest real estate office interior at early evening, a single agent's desk cluttered with listing folders and a telephone handset, w
+30. AI: close overhead shot of a cluttered home desk in early morning, a telephone handset off the hook, scattered manila folders, a cold half-drunk coffee mug, harsh o
+31. GRAPHIC(cinematic_text): {"text":"Always reacting.","subtext":"Never ahead of the game."}
+32. AI: portrait of an older man in his sixties seated across a diner table, leaning slightly forward, calm and direct gaze into the lens, weathered hands resting flat 
+33. GRAPHIC(handwritten_note): {"text":"Wake up two hours before you think you need to.","signature":"— The advice that changed everything"}
+34. AI: close-up of a pair of hands moving deliberately over an open notebook at a kitchen table before dawn, a pen caught mid-stroke on a blank page, warm amber lamp c
+35. AI: wide shot of a quiet kitchen at five in the morning, a single man seated at a plain wooden table, an amber desk lamp the only warm light source in the frame, a 
+36. AI: A man in his early forties sits alone at a bare kitchen table in pre-dawn darkness, a single lamp casting warm amber light, a yellow legal pad in front of him w
+37. GRAPHIC(spotlight_stat): {"value":"8","label":"deals closed per month","context":"within six months"}
+38. AI: A confident man in his mid-forties stands at the head of a conference table in a real estate office, twelve men and women seated around him in casual profession
+39. GRAPHIC(compare_reveal): {"title":"The Real Difference","items":[{"label":"More Hours","value":"Working longer than everyone else"},{"label":"Right Hours","value":"W
+40. AI: Extreme close-up of a man's face in profile, lit only by the warm glow of a desk lamp in a dark room, eyes focused downward on work just out of frame, expressio
+41. GRAPHIC(elegant_accent): {"text":"NUMBER THREE\nThe Compound Effect of Ownership","kicker":"SECTION"}
+42. GRAPHIC(minimal_centered): {"text":"Here's what really happens when you wake up at five AM consistently.","accent_word":"really"}
+43. GRAPHIC(spotlight_statement): {"text":"You start to feel like you own your life instead of renting it.","kicker":"THE COMPOUND EFFECT"}
+44. AI: Wide editorial shot of a harried person at a kitchen counter in overexposed morning daylight, coat half on, bag spilling, one hand reaching for keys, the other 
+45. GRAPHIC(bullet_list): {"title":"Your Day, Decided by Others","items":["Rush to meetings scheduled by others","Eat lunch when your calendar allows","React to prior
+46. AI: A person slumped on a dark living room couch at dusk, shoes still on, one arm over their face, the blue flicker of a television casting cold light across an oth
+47. GRAPHIC(cinematic_text): {"text":"Every decision was made for you.","subtext":"The invisible cost of ordinary time."}
+48. AI: Wide shot looking up at a single lit window in a dark residential building, pre-dawn, city street below empty and silent, amber warm glow spilling from one room
+49. GRAPHIC(minimal_centered): {"text":"Nobody can schedule a meeting at 5:15 AM.","accent_word":"Nobody"}
+50. GRAPHIC(notification_stack): {"notifications":[{"icon":"🔴","title":"URGENT: Need this by EOD","text":"Actually due next week.","time":"8:47 AM"},{"icon":"🔴","title":"Q
+51. AI: Wide editorial establishing shot of a Seattle tech office building exterior at dusk, glass and steel facade lit from inside with cool blue-white fluorescent lig
+52. AI: Close portrait of a woman in her mid-thirties at a desk covered in stacked folders and deadline calendars, cool fluorescent office light, exhausted but focused 
+53. AI: Woman in her mid-thirties sitting alone at a kitchen table at five in the morning, warm amber lamp the only light source, hands wrapped around a coffee mug, eye
+54. GRAPHIC(handwritten_note): {"text":"Those first weeks were brutal. Her body fought her. Her mind felt foggy.","signature":"Week one. Week two."}
+55. GRAPHIC(cinematic_text): {"text":"But something shifted around week three.","subtext":""}
+56. AI: Close overhead shot of a kitchen table surface at dawn, an open spiral notebook filled with handwritten notes and diagrams, a highlighted finance textbook open 
+57. GRAPHIC(checkmark_build): {"title":"Skills She Taught Herself","items":["Financial planning","Investment strategy","How to spot good business opportunities"]}
+58. AI: Portrait of a person's hands holding a phone showing a subscribe button, warm amber background, shallow depth of field, intimate and direct, the gesture feels d
+59. GRAPHIC(stacked_quote): {"lines":["These patterns repeat","across every industry.","You won't want to miss","what we uncover next."],"attribution":""}
+60. GRAPHIC(percent_fill): {"percentage":400,"label":"Return on investment","context":"Six months of 5 AM crypto research","style":"bar"}
+61. AI: A woman in her early thirties sits alone at a kitchen table before dawn, amber lamp the only light source, hands wrapped around a ceramic mug, eyes cast downwar
+62. GRAPHIC(before_after): {"before":"Corporate Job","after":"Her Own Consultancy","label":"confidence became the catalyst"}
+63. AI: A woman in her mid-thirties sits relaxed at a home office desk, warm morning light filling the room from a large window behind her, an open notebook and a ceram
+64. GRAPHIC(elegant_accent): {"text":"NUMBER FOUR\nThe Protection Protocol","kicker":"SECTION FOUR"}
+65. AI: Wide editorial shot of a pre-dawn workspace — a purposefully arranged wooden desk holding a physical notebook splayed open, a mechanical wristwatch laid face-up
+66. AI: Interior of a modern fitness center before opening hours — long rows of equipment receding into the background, polished floors, no clients present, a single fi
+67. AI: Extreme close-up of a man's weathered hands, early fifties, setting a simple analog wristwatch on a bare kitchen counter — pre-dawn darkness surrounds the frame
+68. GRAPHIC(phone_screen): {"app":"generic","title":"Airplane Mode","notification":"Until 7:00 AM — No Exceptions","stats":["Status: AIRPLANE MODE ON","Active until: 7
+69. GRAPHIC(minimal_centered): {"text":"No exceptions. Not for family emergencies, not for business crises, not for anything.","accent_word":"anything"}
+70. AI: Extreme close-up of a closed clamshell portable device sitting untouched on a wooden desk in a pre-dawn kitchen — the lid shut tight, amber lamp light falling a
+71. GRAPHIC(three_points): {"title":"Everyone in Tim's world knows the rules","points":["His team knows this","His family knows this","His lawyers know this"]}
+72. GRAPHIC(cinematic_text): {"text":"The first two hours of every day belong to strategic thinking.","subtext":"Before the world makes its first demand"}
+73. AI: Close-up overhead view of a large wooden desk at pre-dawn, amber lamp casting a warm circle of light onto dense printed industry reports spread open, a single h
+74. AI: Extreme close-up of a man's hand moving a single chess piece forward on a wooden board in a darkened room, pre-dawn amber lamp the only light source, the rest o
+75. GRAPHIC(minimal_centered): {"text":"This isn't about being antisocial or ignoring responsibilities.","accent_word":"antisocial"}
+76. GRAPHIC(spotlight_statement): {"text":"If you don't protect your highest-value thinking time, nobody else will.","kicker":"THE PROTECTION PRINCIPLE"}
+77. AI: Memory-style candid portrait of a young woman at a worn craft table surrounded by handmade jewelry in progress — delicate wire forms, small gemstones, and plier
+78. GRAPHIC(notification_stack): {"notifications":[{"icon":"😤","title":"Customer Service","text":"Order #4471 still not delivered","time":"5:03 AM"},{"icon":"📦","title":"S
+79. AI: Wide candid shot of a woman sitting at a kitchen table at five AM, ambient amber lamp casting warm light, but her posture is reactive — her body turned slightly
+80. AI: Candid wide shot of a handmade jewelry display at an outdoor market stall — delicate necklaces and earrings arranged neatly on a cloth-covered table, clearly we
+81. AI: Overhead close-up of a woman's hands resting flat and still on a bare wooden desk surface at pre-dawn, the desk entirely clear around them, no open work, just m
+82. GRAPHIC(stacked_quote): {"lines":["Rigid boundaries.","First ninety minutes","of consciousness.","Everything changed."],"attribution":"The Protection Protocol — Rac
+83. AI: Wide editorial candid shot of a woman seated at a pre-dawn kitchen table, amber lamp casting warm light, an open notebook beside her filled with handwritten not
+84. GRAPHIC(before_after): {"before":"Baseline Revenue","after":"3× Revenue","label":"18 months of owned mornings"}
+85. GRAPHIC(elegant_accent): {"text":"NUMBER FIVE\nThe 2026 Reality.","kicker":"CHAPTER FIVE"}
+86. AI: Wide shot of a contemporary American city street at dawn, amber streetlights fading as cool morning light rises, a lone figure walking among empty storefronts, 
+87. GRAPHIC(cinematic_text): {"text":"The most distracted era in human history.","subtext":"And it's getting worse."}
+88. GRAPHIC(spotlight_stat): {"value":"96×","label":"phone checks per day","context":"The average person, every single day"}
+89. GRAPHIC(big_number): {"value":"121","label":"emails per day","context":"The average inbox, every single day","prefix":"","suffix":""}
+90. GRAPHIC(notification_stack): {"notifications":[{"icon":"📳","title":"Interrupted","text":"Digital notification — 11 minutes","time":"just now"},{"icon":"📳","title":"Int
+91. GRAPHIC(spotlight_statement): {"text":"Your attention has become the most valuable commodity on earth.","kicker":"THE 2026 REALITY"}
+92. AI: Wide editorial shot of a vast open-plan tech company lobby, rows of monitors glowing cool blue, empty ergonomic chairs, the scale of the space emphasizing indus
+93. AI: Extreme close-up of a hand reaching toward a smartphone on a bedside table in early morning darkness, cool blue ambient light, rumpled sheets visible, the phone
+94. GRAPHIC(phone_screen): {"app":"generic","title":"6:03 AM","notification":"Reach for me before your feet hit the floor.","stats":["Morning. Already."]}
+95. GRAPHIC(stacked_quote): {"lines":["Other people's thoughts.","Other people's priorities.","Other people's carefully crafted content.","Designed to engage. Not to fu
+96. AI: wide editorial shot of a quiet pre-dawn kitchen, a lone figure seated at a wooden table under a warm amber lamp, hands wrapped around a ceramic coffee mug, comp
+97. GRAPHIC(minimal_centered): {"text":"At least not for the first few hours.","accent_word":"first"}
+98. GRAPHIC(compare_reveal): {"title":"What Are You Doing With Peak Mental Energy?","items":[{"label":"Consuming","value":"Scrolling, reacting, absorbing content"},{"lab
+99. AI: close-up of weathered hands at a pre-dawn desk, one hand holding a fountain pen over an open notebook, the other resting flat on the wooden surface — a steaming
+100. GRAPHIC(cinematic_text): {"text":"This isn't about judging people who wake up later.","subtext":"It's about something more important."}
+101. AI: wide overhead view of a modern urban intersection at morning rush hour — dozens of commuters moving in every direction, crossing signals blinking, a sea of face
+102. GRAPHIC(spotlight_statement): {"text":"Protecting consecutive hours of focused thinking has become a competitive advantage.","kicker":"THE ATTENTION ECONOMY"}
+103. AI: extreme close-up of a man's face in three-quarter profile, lit only by the warm amber glow of a lamp just out of frame — pre-dawn darkness surrounds him entirel
+104. GRAPHIC(stacked_quote): {"lines":["Owning your first few hours","means owning","your entire day."],"attribution":null}
+105. AI: wide editorial shot of a busy open-plan office in morning chaos — overexposed fluorescent light, multiple workers hunched forward in their chairs, ceramic coffe
+106. AI: a single figure seated at a kitchen table in pre-dawn darkness, an amber lamp casting a warm circle of light around them, an open notebook and a ceramic coffee 
+107. GRAPHIC(cinematic_text): {"text":"The question isn't whether you're a morning person.","subtext":"The question is whether you're ready to take back control of your t
+108. [undefined]
+
+THINK LIKE A DOCUMENTARY EDITOR:
+- A good documentary's shot list has visual flow. Each shot relates to the one before and the one after. Even when cutting away for a metaphor, the metaphor earns its place by reinforcing the emotional beat.
+- A bad documentary's shot list has visual whiplash. Shot 7 is hands writing with a pen, shot 8 is a chess board, shot 9 is a mountain sunrise. None of them connect. They're all "vaguely on-topic" but they tell NO story.
+- The reference benchmark: the Japanese balloon bomb video had a shot list that read like a documentary — forest road → balloon in branches → man at car → wartime map → schoolgirls laminating washi paper → jet stream → monument. Every shot was a new page in the same story.
+
+YOUR TASK:
+1. Walk the shot list in order.
+2. Identify any scene where the visual CLEARLY breaks the thread — the shot doesn't connect to what came before, doesn't connect to what comes after, or feels randomly picked.
+3. For each broken shot, suggest a specific replacement image that would reconnect the thread.
+4. If the overall flow is strong, say so — don't invent issues to pad a list.
+
+Return a JSON object inside a ```json code block:
+
+{
+  "verdict": "coherent | broken_thread",
+  "overall_continuity_score": 1-10,
+  "broken_scenes": [
+    {
+      "scene_index": <int>,
+      "why_it_breaks": "one sentence — specifically why this image fails to connect to its neighbors",
+      "suggested_replacement": "one sentence describing a specific image that would maintain continuity"
+    }
+  ],
+  "strongest_thread": "one sentence — the best visual throughline in this shot list",
+  "editor_note": "one paragraph — honest assessment of whether this feels like a documentary or like a slideshow of stock photos"
+}
+
+Be HONEST, not charitable. A score of 6 is "passable but unmemorable". A score of 8 is "feels like a real film". A score of 10 is "every shot earns its place and advances the story".

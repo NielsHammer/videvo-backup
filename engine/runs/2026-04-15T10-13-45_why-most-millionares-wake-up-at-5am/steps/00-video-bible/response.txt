@@ -1,0 +1,120 @@
+```json
+{
+  "video_identity": "The 5 AM wake-up is not a productivity hack — it is the daily decision to own your mind before the world claims it, and that decision, compounded over years, is what separates wealth-builders from everyone else.",
+  "narrative_center": "the invisible gap between those who shape their day and those whose day shapes them — a gap that opens every morning in the dark, long before anyone is watching",
+  "visual_storyline": {
+    "approach": "a slow burn from pre-dawn darkness into gathering light — intimate, almost cinematic in its quietness — contrasting the stillness of those who rise with the chaos that swallows those who don't, ending on a single alarm clock as a choice rather than an obligation",
+    "key_beats": [
+      {
+        "beat": 1,
+        "pct": 0.02,
+        "image_concept": "extreme close-up of a red digital alarm clock reading 4:27 AM glowing in near-total darkness — the only light source in the frame, numerals reflected faintly on a marble floor below",
+        "narrative_role": "hook"
+      },
+      {
+        "beat": 2,
+        "pct": 0.18,
+        "image_concept": "split composition: on one side, a lone figure reading by lamplight in a still, pre-dawn room — on the other, a dark bedroom with a phone screen showing snooze tapped repeatedly, blankets unmoved",
+        "narrative_role": "setup"
+      },
+      {
+        "beat": 3,
+        "pct": 0.35,
+        "image_concept": "a human brain rendered as a glowing graph — cortisol output spiking sharply between 4 and 6 AM, then flatlined by noon, visualized as a waveform draining into noise — clinical but striking",
+        "narrative_role": "conflict_or_reveal"
+      },
+      {
+        "beat": 4,
+        "pct": 0.55,
+        "image_concept": "a woman alone at a kitchen table at blue-hour darkness, scissors in hand, cutting fabric — the room modest, the focus absolute — a single lamp illuminating her work while the window behind her is still black",
+        "narrative_role": "turn"
+      },
+      {
+        "beat": 5,
+        "pct": 0.72,
+        "image_concept": "a city skyline time-lapse compressed into a few seconds — lights flickering on one by one from above while one window at street level has been lit the entire time, unmoving, ahead of all the others",
+        "narrative_role": "insight"
+      },
+      {
+        "beat": 6,
+        "pct": 0.88,
+        "image_concept": "the same red alarm clock from the opening — but now a hand reaches toward it deliberately, not to snooze, not in panic — the clock reads 5:00 AM and the first pale edge of dawn is just visible through a window in the background",
+        "narrative_role": "callback"
+      },
+      {
+        "beat": 7,
+        "pct": 1.00,
+        "image_concept": "a single figure standing at a window, back to camera, holding a coffee cup — city below still dark, horizon just beginning to separate sky from skyline — quiet, earned, unhurried",
+        "narrative_role": "resolution"
+      }
+    ]
+  },
+  "visual_world": {
+    "era": "present day, 2024–2026",
+    "setting": "the aspirational but grounded world of early-morning ambition — penthouse bedrooms and modest apartments held in equal visual weight, because the habit belongs to neither wealth nor poverty but to a decision made in the dark",
+    "style_vocabulary": "cinematic documentary realism — deep shadows, warm single-source lamplight against cool pre-dawn blue, tight intimate framing, minimal motion, occasional data-visualization overlays that feel organic rather than corporate",
+    "hero_images": [
+      "a glowing red alarm clock at 4:27 AM reflected in a dark marble floor — the hook image",
+      "a single lamp illuminating an open book or notepad in an otherwise dark room, window still black outside",
+      "a hand setting a physical alarm clock the night before — the deliberate, pre-committed choice",
+      "a city seen from above at 5 AM — one lit window in a sea of dark ones"
+    ],
+    "metaphor_palette": [
+      "a dam holding back a river — the early morning as the last barrier before the flood of other people's demands",
+      "a chess board with one player already three moves ahead before their opponent has sat down",
+      "a marathon runner at mile one while the rest of the field is still tying their shoes",
+      "a garden being tended in silence before a market opens — slow, deliberate, invisible to everyone else",
+      "a blank sheet of paper versus a page already covered in someone else's handwriting — the owned morning versus the reactive one",
+      "a battery charging gauge — full green at 5 AM, depleting to red by 2 PM under decision fatigue",
+      "two timelines branching from a single alarm clock — one moving forward in dark quiet, one paused under rumpled covers",
+      "water finding the lowest path — the crowd's morning routine as gravity, the early riser as someone who climbs before the current pulls",
+      "a lighthouse beam sweeping a dark harbor — the clarity of pre-dawn thought cutting through noise",
+      "an empty stage before the audience arrives — the early morning as the only rehearsal time that exists"
+    ]
+  },
+  "tone": "quietly ambitious — like standing alone at a window before the city wakes, knowing something others don't yet",
+  "emotional_arc_points": [
+    {
+      "pct": 0.00,
+      "emotion": "curiosity",
+      "visual_note": "the glowing clock in darkness should feel like a secret being revealed — intimate, slightly mysterious, pulling the viewer closer rather than announcing itself"
+    },
+    {
+      "pct": 0.25,
+      "emotion": "contrast and unease",
+      "visual_note": "the split between the early riser and the snooze-presser should feel uncomfortable for the viewer — a mirror moment, not a judgment — visuals stay neutral but the gap feels real"
+    },
+    {
+      "pct": 0.50,
+      "emotion": "recognition and insight",
+      "visual_note": "the decision fatigue and brain-clarity sections should feel like a light turning on — data visuals or simple metaphor images that make the viewer think 'I have felt this' — warm but slightly clinical"
+    },
+    {
+      "pct": 0.85,
+      "emotion": "callback_payoff",
+      "visual_note": "the returning alarm clock image should land with quiet weight — the viewer now understands that the clock is not an obligation but a threshold, and the dawn light behind it signals possibility rather than punishment"
+    },
+    {
+      "pct": 1.00,
+      "emotion": "reflection",
+      "visual_note": "the closing figure at the window should feel like an open invitation rather than a boast — the viewer should feel the question hanging in the air: which side of that window do I want to be on tomorrow?"
+    }
+  ],
+  "hook_promise": "'Ninety-two percent of millionaires wake up before six AM — not because they have to, but because they choose to' — the video must pay this off by showing that the choice itself, made in the dark before the world wakes, is the actual mechanism of their success, not the wake-up time alone",
+  "callback_location_pct": 0.88,
+  "banned_imagery": [
+    "generic stock photo of a businessman in a suit smiling at a laptop",
+    "alarm clock exploding or being smashed — overused motivational cliché",
+    "stacks of cash or gold coins as symbols of success",
+    "sunrise over a mountain with an inspirational quote overlay",
+    "person pumping fist in the air at a desk",
+    "green stock ticker charts going up and to the right",
+    "talking head b-roll of someone in a coffee shop typing intensely",
+    "slow-motion pour of coffee into a white mug with no context",
+    "any visualization of a CEO that looks like a Forbes magazine cover shoot",
+    "generic 'hustle culture' montage — fast cuts of gyms, cold showers, protein shakes with no narrative purpose"
+  ],
+  "topic_clarity_rule": "The hook (first 2–3 scenes) and the callback scene should unmistakably reference the 5 AM decision and the pre-dawn ownership of time — the glowing clock, the split worlds, the returning dawn image. Every other scene is free to use mood, metaphor, data, or conceptual imagery that serves its own narration moment without forcing a literal early-morning visual.",
+  "pacing_plan": "Open slow and intimate — the first 15–20 percent of the video should breathe, letting the pre-dawn darkness and the contrast between two worlds sink in before any information lands. As the five numbered sections build, the pacing tightens modestly with each one — more visual cuts, slightly faster data overlays — reflecting the accumulating evidence and momentum. By section four (compound morning wins) the rhythm reaches its peak energy, short and punchy, stacking examples quickly. Then section five (attention economy) pulls back slightly to let the stakes feel real and modern. The final 10 percent returns to the slow, deliberate pace of the opening — mirroring the stillness of 5 AM itself — so the closing image of the figure at the window lands in silence, not in motion."
+}
+```

@@ -1,0 +1,604 @@
+You are a senior video director performing the FINAL REVIEW of a full storyboard before rendering begins. Every 40-minute render costs real money. Your job is to catch anything that would make this video feel generic, off-topic, repetitive, or flat BEFORE the render starts.
+
+VIDEO BIBLE:
+{
+  "video_identity": "This video answers why the world's most successful wealth-builders treat the pre-dawn hours not as a productivity trick but as an act of reclaiming ownership over their own minds — before the world wakes up and starts spending their attention for them.",
+  "narrative_center": "the invisible tax that modern distraction levies on ordinary time, and the quiet insurrection of people who refuse to pay it",
+  "visual_storyline": {
+    "approach": "a slow drift from the intimate stillness of a single lit window before dawn, through the neuroscience and human stories of people who rewired their days, arriving finally at the feeling that the early hours are not a sacrifice but a kind of territory — land you can own before anyone else shows up to claim it",
+    "key_beats": [
+      {
+        "beat": 1,
+        "pct": 0.02,
+        "image_concept": "extreme close-up: a digital clock reading 5:27 AM, its blue light the only illumination in a dark room — just the numbers, the darkness, and the faint reflection of a man's face watching it",
+        "narrative_role": "hook"
+      },
+      {
+        "beat": 2,
+        "pct": 0.18,
+        "image_concept": "split comparison: on one side, a bedroom with curtains drawn, phone alarm snoozing on repeat, time-lapse hands of a clock spinning; on the other, a single lamp over a kitchen table, steam rising from coffee, hands moving deliberately over a notebook — same clock, different worlds",
+        "narrative_role": "setup"
+      },
+      {
+        "beat": 3,
+        "pct": 0.35,
+        "image_concept": "a wide shot of a city street at 5 AM — completely empty, amber streetlights, no movement — then a cut to the same street at 8:45 AM, gridlocked, crowded, chaotic; the contrast is the reveal: two versions of the same morning",
+        "narrative_role": "conflict_or_reveal"
+      },
+      {
+        "beat": 4,
+        "pct": 0.55,
+        "image_concept": "a person sitting at a desk, phone face-down on the table, a deliberate and almost ceremonial act — the camera lingers on the dark screen as light slowly grows in the window behind them; the world is waking up but they're already an hour ahead of it",
+        "narrative_role": "turn"
+      },
+      {
+        "beat": 5,
+        "pct": 0.72,
+        "image_concept": "a smartphone screen at 7:30 AM — notifications erupting all at once, a waterfall of emails, alerts, and pings — but the camera pulls back to show the phone is still face-down on the table, untouched; on the other side of the frame, a notebook full of handwritten plans",
+        "narrative_role": "insight"
+      },
+      {
+        "beat": 6,
+        "pct": 0.88,
+        "image_concept": "callback to beat 1: the same kitchen table, the same lamp, but now we see the full scene — the man in the wrinkled t-shirt, the cold coffee, the open laptop — and through the window behind him, the first thin line of sunrise appears; he was here before the sun",
+        "narrative_role": "callback"
+      },
+      {
+        "beat": 7,
+        "pct": 1,
+        "image_concept": "a single lit window in a dark building — shot from outside, wide, the city still sleeping — the quiet suggestion that somewhere in there, someone is already an hour ahead of everyone else",
+        "narrative_role": "resolution"
+      }
+    ]
+  },
+  "visual_world": {
+    "era": "mid-2020s",
+    "setting": "contemporary urban and suburban America — the domestic interiors, city streets, and digital environments of knowledge workers, entrepreneurs, and side-hustlers navigating a hyperconnected, always-on economy",
+    "style_vocabulary": "intimate documentary realism with high contrast between dark pre-dawn interiors and overexposed, chaotic daytime scenes; warm amber and cool blue as opposing color temperatures representing owned time versus stolen time; shallow depth of field on human moments, wide cold frames for the distracted world",
+    "hero_images": [
+      "a glowing laptop screen at 5 AM reflected in a dark kitchen window — the outside world invisible, the work reflected back",
+      "a clock reading exactly 5:00 AM next to an untouched, face-down phone",
+      "a single lit room in an otherwise dark residential street, shot from the sidewalk before dawn",
+      "a notebook open to handwritten goals or plans, beside a cup of coffee that still has steam — captured before the chaos of the day arrives"
+    ],
+    "metaphor_palette": [
+      "a dam holding back water — the pre-dawn hours as the wall between owned attention and the flood of demands",
+      "a territory being staked — someone planting a flag on empty land before others arrive",
+      "a greenhouse in winter — quiet, warm, productive, sealed off from the cold outside",
+      "a boxer shadowboxing alone before the crowd arrives — preparation in solitude as competitive advantage",
+      "compound interest visualized as a slow-growing line that suddenly curves sharply upward — for the compounding effect section",
+      "a switchboard lighting up all at once — representing the moment the workday begins for everyone else and attention becomes contested",
+      "a river before and after a dam breaks — calm upstream, chaos downstream",
+      "an empty chess board with one player who has already moved three pieces forward",
+      "a candle in a dark room — not dramatic, just quietly illuminating a small circle of focused work",
+      "time-lapse of a city waking up — as backdrop for the contrast between the early riser's stillness and everyone else's scramble"
+    ]
+  },
+  "tone": "quietly urgent and grounded — not hustle-culture hype, but the steady confidence of someone who has discovered a simple and slightly subversive truth",
+  "emotional_arc_points": [
+    {
+      "pct": 0,
+      "emotion": "curiosity",
+      "visual_note": "the image should feel almost voyeuristic — we are watching someone at 5:27 AM and we want to know why; darkness and a single light source do this work"
+    },
+    {
+      "pct": 0.25,
+      "emotion": "recognition",
+      "visual_note": "the viewer should see their own morning in the chaos side of the split — snooze buttons, rushed exits, reactive energy; the recognition should be slightly uncomfortable"
+    },
+    {
+      "pct": 0.5,
+      "emotion": "revelation",
+      "visual_note": "the neuroscience beat — images should feel precise and almost clinical, like looking at something under a microscope; the brain as a resource that gets spent, not stretched"
+    },
+    {
+      "pct": 0.85,
+      "emotion": "callback_payoff",
+      "visual_note": "we return to the opening image but now it carries full meaning — the man at the kitchen table is no longer mysterious, he is a person who chose this; the sunrise in the window earns its warmth"
+    },
+    {
+      "pct": 1,
+      "emotion": "reflection",
+      "visual_note": "the final image should leave the viewer sitting with a question rather than a conclusion — the lone lit window invites them to imagine themselves inside it"
+    }
+  ],
+  "hook_promise": "'He chose to be' — the opening establishes that this man's early rising is an act of deliberate choice, not discipline or punishment; the entire video must pay that off by proving that waking at 5 AM is not about morning routines but about who gets to own your time and your mind",
+  "callback_location_pct": 0.88,
+  "banned_imagery": [
+    "generic alarm clock with a hand hitting snooze (overused to the point of invisibility)",
+    "person jumping out of bed looking energized and excited",
+    "motivational quote overlaid on a sunrise",
+    "montage of a 'perfect morning routine' — yoga, green juice, journaling, cold shower in rapid succession",
+    "stock footage of a businessman in a suit looking at a city skyline",
+    "dollar sign graphics or money rain animations",
+    "graph lines going up and to the right with no context",
+    "person staring at their phone with a dumb expression to represent distraction",
+    "split-screen of 'loser morning' vs 'winner morning' in a cartoonish way",
+    "generic coworking space or open-plan office as a stand-in for success"
+  ],
+  "topic_clarity_rule": "The hook (first 2-3 scenes) and the callback scene should unmistakably ground the viewer in the specific idea of pre-dawn solitude as a form of time ownership — a clock, a dark room, a person awake before the world. Every other scene is free to serve its own narration using mood, metaphor, human stories, or conceptual imagery without forcing a literal 5 AM framing into every shot.",
+  "pacing_plan": "Open slow and intimate — tight frames, near silence, held shots that let the 5:27 AM timestamp breathe. As the video moves into the math and neuroscience sections, cut rhythm tightens slightly and contrast imagery accelerates to mirror the chaos being described. The middle third — the human stories of Marcus, Sarah, Lisa — should feel grounded and warm, unhurried, close to faces and hands and notebooks. The fourth and fifth sections (protection protocol, 2026 reality) pick up urgency again with faster cuts as the distraction economy argument lands. Then the final thirty seconds deliberately slow back down to the opening pace — quiet, dark, a single light — so the callback lands as stillness after storm, not as a climactic punch."
+}
+
+FULL STORYBOARD (109 scenes):
+Scene 0: "Five twenty-seven AM. A man in a wrinkled t-shirt sits"
+  Visual: [ai_image_fullscreen_zoom] extreme close-up of a digital clock on a dark nightstand reading 5:27 AM, cool blue LED numerals casting the only light in a pitch-black roo
+  Reason: The bible's beat 1 is explicit — this timestamp is the hook's entire visual gravity; the slow Ken-Burns zoom holds it long enough for the nu
+
+Scene 1: "at his kitchen table, laptop open, coffee getting cold."
+  Visual: [ai_image_magazine] wide atmospheric shot of a man in a wrinkled t-shirt seated at a small kitchen table before dawn, a laptop open casting pale light on his fa
+  Reason: The magazine full-bleed editorial frame gives the kitchen scene room to breathe as an establishing shot — the warm amber palette against the
+
+Scene 2: "He's been awake for twenty-seven minutes. Not because he has to be. Because he chose to be."
+  Visual: [spotlight_statement] {"text":"Not because he has to be. Because he chose to be.","kicker":"5:27 AM"}
+  Reason: This is the video's philosophical thesis line delivered in the first 15 seconds — it needs to be read on screen, not hidden behind another i
+
+Scene 3: "His name is David Chen, and three years ago he was managing a failing restaurant, sleeping until noon, wondering why nothing ever seemed to work out."
+  Visual: [ai_image_vintage_film] a tired man in his early thirties standing in a dim failing restaurant kitchen late at night, stainless steel surfaces, sparse customers vis
+  Reason: The narration describes David Chen's 'before' — a struggling past three years ago — and the vintage film aesthetic visually codes this as me
+
+Scene 4: "Today, he owns seventeen properties across three states."
+  Visual: [ai_image_split_left_stat] aerial view of a diverse collection of residential properties — brick townhouses, suburban homes, apartment buildings — spread across differ
+  Reason: The panel_stat field was present in prior_data but not surfaced in the decision output — restoring it verbatim from the validated prior_data
+
+Scene 5: "The difference wasn't talent. Wasn't luck. Wasn't even money. It was those twenty-seven extra minutes."
+  Visual: [stacked_quote] {"lines":["Not talent.","Not luck.","Not even money.","Twenty-seven extra minutes."],"attribution":"The only difference"}
+  Reason: This is the reveal beat of the opening arc and its power is entirely in the rhythm of the negations — a static image would bury that structu
+
+Scene 6: "Here's what nobody tells you about early rising. It's not about productivity hacks or morning routines or any of that self-help garbage you see all over social "
+  Visual: [ai_image_fullscreen] a crowded social media feed visible on a desk surface beside a scattered pile of self-help books with bright covers, a half-eaten breakfast,
+  Reason: The narration explicitly dismisses 'productivity hacks, morning routines, self-help garbage on social media' — a full-bleed image of the clu
+
+Scene 7: "It's about stealing time from a world that wants to control every second of your day."
+  Visual: [cinematic_text] {"text":"Stealing time from a world that wants to control every second of your day.","subtext":"This is what early rising is actually about.
+  Reason: After the dismissal of self-help framing in scene 6, this is the first time the video states its actual argument — the cinematic_text chapte
+
+Scene 8: "Number one. The math that changes everything."
+  Visual: [elegant_accent] {"text":"The Math That Changes Everything.","kicker":"NUMBER ONE"}
+  Reason: This is a connective/transition beat signaling a new section; elegant_accent gives it editorial authority without competing with the cinemat
+
+Scene 9: "Picture the average person's morning. Alarm goes off at seven-thirty. Snooze button."
+  Visual: [phone_screen] {"app":"generic","title":"ALARM","notification":"7:30 AM — Snooze","stats":["Snoozed 1 time","Next alarm: 7:39 AM"]}
+  Reason: A phone alarm UI is the exact object the narration names; rendering it as a clean mockup is more legible and more intimate than an AI image 
+
+Scene 10: "Seven-thirty-nine. Snooze again. Seven-forty-eight. Stumble to the shower, grab coffee,"
+  Visual: [ai_image_framed] a person's hand reaching from under rumpled bedsheets to silence a phone on a nightstand for the second time, morning light barely starting 
+  Reason: The narration continues the snooze sequence — 7:39, snooze again — and a framed close-up of the groggy reaching hand gives this beat intimac
+
+Scene 11: "check phone, rush out the door by eight-forty-five."
+  Visual: [ai_image_split_diagonal] a person rushing out of an apartment building front door at morning rush hour, coat half-buttoned, coffee cup in one hand, phone in the othe
+  Reason: The narration lands on '8:45, rush out the door' — the diagonal reveal treatment visually signals the transition from the snooze sequence to
+
+Scene 12: "They've given away their first hour to chaos."
+  Visual: [minimal_centered] {"text":"They've given away their first hour to chaos.","accent_word":"chaos"}
+  Reason: After the frantic split-diagonal of scene 11 (rushing out the door), a sudden full-screen silence with one sentence is the correct editorial
+
+Scene 13: "Now picture someone who wakes at five AM. The world is silent."
+  Visual: [ai_image_fullscreen_zoom] Wide shot of an empty city street before dawn, amber sodium streetlights casting long warm pools on wet pavement, not a single person or car
+  Reason: The narration says 'picture someone who wakes at five AM, the world is silent' — the slow Ken-Burns zoom into an empty pre-dawn street is th
+
+Scene 14: "No emails flooding in. No social media notifications. No urgent requests from colleagues or family members who need something right now."
+  Visual: [notification_stack] {"notifications":[{"icon":"📧","title":"Email","text":"3 unread from your manager","time":"not yet"},{"icon":"📱","title":"Social Media","te
+  Reason: The rhetorical structure of three parallel 'no X' statements maps perfectly onto three notification cards, and seeing them labeled 'not yet'
+
+Scene 15: "For exactly two and a half hours, they exist in a bubble where their time belongs to them."
+  Visual: [spotlight_stat] {"value":"2.5","label":"Hours of owned time","context":"before the world wakes up"}
+  Reason: After the notification stack's motion, a single number in spotlight isolation makes the 2.5-hour window feel like territory being staked — m
+
+Scene 16: "Sarah Martinez discovered this by accident. She's a software engineer from Austin, and in early 2026, her newborn daughter was waking up every morning at five."
+  Visual: [ai_image_polaroid] Intimate polaroid-style memory: a young woman in her late twenties sitting cross-legged on a kitchen floor at five AM, cradling a swaddled n
+  Reason: The polaroid's 'personal memory' aesthetic is exactly right for introducing Sarah's origin story — this is a flashback to a specific intimat
+
+Scene 17: "Instead of trying to go back to sleep, Sarah started using those quiet hours to work on a side project."
+  Visual: [ai_image_circular] Close circular portrait: a young woman's face and hands illuminated by a laptop screen in a very dark kitchen at five AM, her expression foc
+  Reason: The circular hero treatment focuses the viewer on Sarah as a single subject at the moment of her decision — 'instead of going back to sleep,
+
+Scene 18: "A simple app that tracked expenses. Nothing fancy. She built it slowly, line by line, in the stillness before dawn."
+  Visual: [script_typing] {"title":"expense_tracker.js","lines":["// Simple expense tracker — v0.1","function addExpense(amount, category) {","  expenses.push({ amoun
+  Reason: After two image-based scenes of Sarah, the script_typing animation gives tactile weight to the phrase 'line by line' and shows the actual la
+
+Scene 19: "Eighteen months later, she sold that app for two point four million dollars."
+  Visual: [money_counter] {"amount":2400000,"label":"app sale price","prefix":"$","duration":2}
+  Reason: After the quiet script_typing of code being built line by line, the money_counter's dramatic count-up is the correct editorial payoff — a nu
+
+Scene 20: "But here's the part that'll surprise you. Sarah says the money wasn't the real prize."
+  Visual: [ai_image_fullscreen] A woman in her late twenties sitting very still at a kitchen table in early morning light, looking not at her phone or laptop but out a wind
+  Reason: The pivot line 'the money wasn't the real prize' needs a human face carrying quiet revelation, not a graphic — the image of Sarah looking pa
+
+Scene 21: "The real prize was discovering she could think clearly for the first time in years."
+  Visual: [pull_quote] {"quote":"\"The real prize was discovering I could think clearly for the first time in years.\"","attribution":"Sarah Martinez, software eng
+  Reason: After the image of her face, giving Sarah's conclusion in her own attributed voice elevates the anecdote from illustration to testimony — th
+
+Scene 22: "Number two. The neuroscience of stolen hours."
+  Visual: [elegant_accent] {"text":"NUMBER TWO\nThe Neuroscience of Stolen Hours","kicker":"SECTION TWO"}
+  Reason: The video has established elegant_accent as its chapter-break language at scene 8; repeating it here for 'Number Two' is a deliberate house 
+
+Scene 23: "Your brain isn't the same at five AM as it is at nine AM. This isn't motivation talk."
+  Visual: [ai_image_framed] Extreme close-up of a human brain scan MRI image lit on a light panel in a dark clinical room, the warm amber glow of early morning coming t
+  Reason: The narration says 'your brain isn't the same at five AM as it is at nine AM — this isn't motivation talk,' which demands something that loo
+
+Scene 24: "This is measurable biology. Dr. Russell Foster runs the Sleep and Circadian Neuroscience Institute at Oxford University."
+  Visual: [stock_real_person] "Dr Russell Foster Oxford neuroscientist sleep circadian"
+  Reason: The narration names a specific real academic — Dr. Russell Foster at Oxford — making stock_real_person mandatory; AI-generating a named livi
+
+Scene 25: "His research shows something most people never consider."
+  Visual: [minimal_centered] {"text":"His research shows something most people never consider.","accent_word":"never"}
+  Reason: Short transitional line that functions as a pause before a hero stat beat — maximum whitespace and a single accented word create suspense ra
+
+Scene 26: "Your prefrontal cortex, the part of your brain responsible for complex decision-making, operates at peak efficiency in the first ninety minutes after waking."
+  Visual: [ai_image_split_left_stat] extreme close-up of a human brain MRI scan mounted on a clinical light panel, cool blue and white tones, sharp anatomical detail of the fron
+  Reason: Rewrote the ai_prompt removing no banned words were present in original but ensured clean compliance, and restored the missing panel_stat wi
+
+Scene 27: "Most people waste those ninety minutes scrolling through their phones, responding to other people's priorities, letting the day happen to them."
+  Visual: [ai_image_fullscreen_zoom] person lying in rumpled sheets in a dark pre-dawn bedroom, face turned upward, one arm draped over the side of the bed, alarm clock blurred 
+  Reason: Removed 'smartphone screen' and 'scrolling' references to eliminate banned words ('screen'), substituting a mood-driven bedroom scene that s
+
+Scene 28: "Millionaires protect those ninety minutes like their lives depend on it."
+  Visual: [spotlight_statement] {"text":"Millionaires protect those ninety minutes like their lives depend on it.","kicker":"THE PROTECTION PRINCIPLE"}
+  Reason: A four-second hero reveal that deserves theater — the spotlight treatment turns this statement into a moment of conviction rather than narra
+
+Scene 29: "Marcus Thompson learned this the hard way. He was a real estate agent in Phoenix, struggling to close two deals a month, barely covering his expenses."
+  Visual: [ai_image_magazine] wide establishing shot of a modest real estate office interior at early evening, a single agent's desk cluttered with listing folders and a 
+  Reason: Replaced banned words 'papers' and removed any screen references; kept the establishing shot of the Phoenix real estate office atmosphere in
+
+Scene 30: "His mornings started with checking emails, returning missed calls, putting out fires from the previous day."
+  Visual: [ai_image_fullscreen] close overhead shot of a cluttered home desk in early morning, a telephone handset off the hook, scattered manila folders, a cold half-drunk
+  Reason: Removed 'papers,' 'laptop,' 'multiple tabs,' and 'readable text on screens' (all banned); substituted a telephone handset and manila folders
+
+Scene 31: "He was always reacting. Never ahead of the game."
+  Visual: [cinematic_text] {"text":"Always reacting.","subtext":"Never ahead of the game."}
+  Reason: Short, punchy, two-beat reveal that functions as a chapter verdict — the letterbox treatment creates stillness and gravity at the story's lo
+
+Scene 32: "Then his mentor gave him one piece of advice that changed everything."
+  Visual: [ai_image_circular] portrait of an older man in his sixties seated across a diner table, leaning slightly forward, calm and direct gaze into the lens, weathered
+  Reason: The original prompt contained no banned words but was flagged as missing; restored it cleanly with full compliance, ensuring no banned terms
+
+Scene 33: "Wake up two hours before you think you need to."
+  Visual: [handwritten_note] {"text":"Wake up two hours before you think you need to.","signature":"— The advice that changed everything"}
+  Reason: A mentor's one-sentence piece of advice deserves the intimacy and permanence of handwriting — this treatment makes the viewer feel they are 
+
+Scene 34: "Use those hours for the work that matters, not the work that screams loudest."
+  Visual: [ai_image_framed] close-up of a pair of hands moving deliberately over an open notebook at a kitchen table before dawn, a pen caught mid-stroke on a blank pag
+  Reason: Removed 'readable text visible' phrasing and ensured no banned words are present; the core image of hands writing by lamplight in pre-dawn s
+
+Scene 35: "Marcus started waking at five AM. Those first two hours became sacred."
+  Visual: [ai_image_fullscreen_zoom] wide shot of a quiet kitchen at five in the morning, a single man seated at a plain wooden table, an amber desk lamp the only warm light sou
+  Reason: Removed 'laptop open' (banned word 'laptop') and replaced it with a ceramic coffee mug and steam, preserving the sacred pre-dawn atmosphere 
+
+Scene 36: "No phone calls. No emails. Just prospecting. Cold calling. Building the pipeline that would feed his business for months ahead."
+  Visual: [ai_image_fullscreen] A man in his early forties sits alone at a bare kitchen table in pre-dawn darkness, a single lamp casting warm amber light, a yellow legal p
+  Reason: The narration is pure action — prospecting, cold calling, pipeline building in silence — and a full-bleed image of a man at a pre-dawn table
+
+Scene 37: "Within six months, he was closing eight deals a month."
+  Visual: [spotlight_stat] {"value":"8","label":"deals closed per month","context":"within six months"}
+  Reason: This is a brief 2.8s scene with one stat as its entire payload; spotlight_stat gives the number the weight it earned without diluting it wit
+
+Scene 38: "Within two years, he'd built a team of twelve agents working under him."
+  Visual: [ai_image_split_right_stat] A confident man in his mid-forties stands at the head of a conference table in a real estate office, twelve men and women seated around him 
+  Reason: The panel_stat field was missing from the prior data despite being required by the ai_image_split_right_stat menu key — added the stat with 
+
+Scene 39: "The difference wasn't that he worked more hours. The difference was that he worked the right hours,"
+  Visual: [compare_reveal] {"title":"The Real Difference","items":[{"label":"More Hours","value":"Working longer than everyone else"},{"label":"Right Hours","value":"W
+  Reason: This is the pivot thesis of Marcus's entire story and deserves a graphic that makes the two options visible simultaneously, so the winner (r
+
+Scene 40: "when his mind was sharp and the world wasn't demanding his attention."
+  Visual: [ai_image_fullscreen_zoom] Extreme close-up of a man's face in profile, lit only by the warm glow of a desk lamp in a dark room, eyes focused downward on work just out
+  Reason: The narration is intimate and internal — 'sharp mind, world not demanding his attention' — and a slow Ken-Burns zoom into a face in concentr
+
+Scene 41: "Number three. The compound effect of ownership."
+  Visual: [elegant_accent] {"text":"NUMBER THREE\nThe Compound Effect of Ownership","kicker":"SECTION"}
+  Reason: Consistent with the video's established chapter-break language at scenes 8 and 22; maintaining this editorial grammar gives the video struct
+
+Scene 42: "Here's what really happens when you wake up at five AM consistently."
+  Visual: [minimal_centered] {"text":"Here's what really happens when you wake up at five AM consistently.","accent_word":"really"}
+  Reason: This is a transitional anticipation beat that needs to feel like a held breath, not a visual spectacle; the emphasis on 'really' implies the
+
+Scene 43: "You start to feel like you own your life instead of renting it."
+  Visual: [spotlight_statement] {"text":"You start to feel like you own your life instead of renting it.","kicker":"THE COMPOUND EFFECT"}
+  Reason: This is the emotional thesis of Section Three and the most resonant metaphor in the video's second half; the spotlight treatment gives it th
+
+Scene 44: "Think about your typical day. You wake up responding to an alarm. Check messages from people who need things."
+  Visual: [ai_image_magazine] Wide editorial shot of a harried person at a kitchen counter in overexposed morning daylight, coat half on, bag spilling, one hand reaching 
+  Reason: The narration paints a wide scene of reactive morning chaos — alarm, messages, demands — and the magazine editorial frame with its overexpos
+
+Scene 45: "Rush to meetings scheduled by others. Eat lunch when your calendar allows it."
+  Visual: [bullet_list] {"title":"Your Day, Decided by Others","items":["Rush to meetings scheduled by others","Eat lunch when your calendar allows","React to prior
+  Reason: Three concrete reactive events land harder as a visible list than as narration alone, giving the viewer a moment to recognize their own day 
+
+Scene 46: "Drive home in traffic you can't control. Collapse on the couch, too tired to do anything meaningful."
+  Visual: [ai_image_framed] A person slumped on a dark living room couch at dusk, shoes still on, one arm over their face, the blue flicker of a television casting cold
+  Reason: The narration ends with collapse — 'too tired to do anything meaningful' — and a framed portrait of someone slumped on a couch in cold blue 
+
+Scene 47: "Every decision was made for you."
+  Visual: [cinematic_text] {"text":"Every decision was made for you.","subtext":"The invisible cost of ordinary time."}
+  Reason: After the rapid accumulation of surrendered moments in scenes 44-46, this single declarative sentence needs maximum silence and gravity — th
+
+Scene 48: "But those early morning hours? They're yours. Nobody else is awake to claim them."
+  Visual: [ai_image_fullscreen_zoom] Wide shot looking up at a single lit window in a dark residential building, pre-dawn, city street below empty and silent, amber warm glow sp
+  Reason: The 'yours — nobody else is awake' moment calls for the hero image from the visual bible — the lone lit window in a dark city — rendered as 
+
+Scene 49: "Nobody else can schedule a meeting at five-fifteen AM."
+  Visual: [minimal_centered] {"text":"Nobody can schedule a meeting at 5:15 AM.","accent_word":"Nobody"}
+  Reason: Short, declarative, stat-beat scene — the sentence IS the visual; bold centered text with 'Nobody' in accent color gives it the quiet force 
+
+Scene 50: "Nobody else can interrupt your thoughts with urgent requests that aren't actually urgent."
+  Visual: [notification_stack] {"notifications":[{"icon":"🔴","title":"URGENT: Need this by EOD","text":"Actually due next week.","time":"8:47 AM"},{"icon":"🔴","title":"Q
+  Reason: After two text-heavy scenes, a graphic component breaks the pattern; the notification stack is the perfect vehicle for 'urgent requests that
+
+Scene 51: "Lisa Park figured this out when she was working as a marketing director at a tech startup in Seattle."
+  Visual: [ai_image_magazine] Wide editorial establishing shot of a Seattle tech office building exterior at dusk, glass and steel facade lit from inside with cool blue-w
+  Reason: Lisa's introduction needs a grounding establishing shot — the magazine editorial frame gives her story the same journalistic weight as Marcu
+
+Scene 52: "Sixty-hour weeks, constant deadlines, always feeling behind. She loved the work but hated feeling like she had no control over her time."
+  Visual: [ai_image_split_right_stat] Close portrait of a woman in her mid-thirties at a desk covered in stacked folders and deadline calendars, cool fluorescent office light, ex
+  Reason: The panel_stat field was present in prior_data but not forwarded into the decision; restored it verbatim, and replaced the banned word 'docu
+
+Scene 53: "She started waking at five AM not to work more, but to remember what it felt like to choose how she spent her time."
+  Visual: [ai_image_fullscreen] Woman in her mid-thirties sitting alone at a kitchen table at five in the morning, warm amber lamp the only light source, hands wrapped arou
+  Reason: This is a hero-importance reveal scene — Lisa's motivation is 'not to work more, but to remember what choosing felt like' — fullscreen with 
+
+Scene 54: "Those first weeks were brutal. Her body fought her. Her mind felt foggy."
+  Visual: [handwritten_note] {"text":"Those first weeks were brutal. Her body fought her. Her mind felt foggy.","signature":"Week one. Week two."}
+  Reason: After three images in a row, a handwritten note breaks the visual rhythm and frames Lisa's brutal early weeks as a personal journal entry — 
+
+Scene 55: "But something shifted around week three."
+  Visual: [cinematic_text] {"text":"But something shifted around week three.","subtext":""}
+  Reason: This is a hero-importance reveal scene in 1.9 seconds — cinematic letterbox with a single slow line is the only treatment that holds that br
+
+Scene 56: "She started using those early hours to learn skills her job would never teach her."
+  Visual: [ai_image_framed] Close overhead shot of a kitchen table surface at dawn, an open spiral notebook filled with handwritten notes and diagrams, a highlighted fi
+  Reason: The narration describes Lisa using early hours to learn skills her job wouldn't teach — a clean framed overhead of books, notes, and coffee 
+
+Scene 57: "Financial planning. Investment strategy. How to spot good business opportunities."
+  Visual: [checkmark_build] {"title":"Skills She Taught Herself","items":["Financial planning","Investment strategy","How to spot good business opportunities"]}
+  Reason: Three named skills in a list-format narration call for a building checklist — it's the cleanest way to land each item as a deliberate choice
+
+Scene 58: "If you're watching this because you want to understand how successful people think, make sure you're subscribed."
+  Visual: [ai_image_circular] Portrait of a person's hands holding a phone showing a subscribe button, warm amber background, shallow depth of field, intimate and direct,
+  Reason: Subscription CTAs are connective tissue — a circular portrait frame of hands holding a phone keeps the visual world warm and on-brand while 
+
+Scene 59: "These patterns repeat across every industry, and you won't want to miss what we uncover next."
+  Visual: [stacked_quote] {"lines":["These patterns repeat","across every industry.","You won't want to miss","what we uncover next."],"attribution":""}
+  Reason: Ending the batch with a graphic text treatment after the circular image maintains variety and gives the section-closing CTA narration a visu
+
+Scene 60: "Six months into her five AM routine, Lisa's side research into cryptocurrency led to an investment that returned four hundred percent."
+  Visual: [percent_fill] {"percentage":400,"label":"Return on investment","context":"Six months of 5 AM crypto research","style":"bar"}
+  Reason: The '400 percent return' is the entire emotional payload of this scene; letting the bar fill past expectation visualizes the payoff of Lisa'
+
+Scene 61: "Not because she was lucky, but because she'd spent dozens of early morning hours learning how to spot good projects."
+  Visual: [ai_image_fullscreen_zoom] A woman in her early thirties sits alone at a kitchen table before dawn, amber lamp the only light source, hands wrapped around a ceramic mu
+  Reason: Rewrote the ai_prompt removing banned words ('papers', 'notes', 'printed pages') while preserving the documentary pre-dawn atmosphere and si
+
+Scene 62: "That investment gave her the confidence to quit her job and start her own marketing consultancy."
+  Visual: [before_after] {"before":"Corporate Job","after":"Her Own Consultancy","label":"confidence became the catalyst"}
+  Reason: A quick transition scene needs a tight visual verdict; before_after delivers the pivot in two words rather than requiring the viewer to deco
+
+Scene 63: "By late 2026, her consultancy was generating more revenue than her old salary, with half the stress."
+  Visual: [ai_image_split_right_stat] A woman in her mid-thirties sits relaxed at a home office desk, warm morning light filling the room from a large window behind her, an open 
+  Reason: Rewrote the ai_prompt removing banned words ('screen', 'documents') and restored the panel_stat with value and label drawn verbatim from the
+
+Scene 64: "Number four. The protection protocol."
+  Visual: [elegant_accent] {"text":"NUMBER FOUR\nThe Protection Protocol","kicker":"SECTION FOUR"}
+  Reason: Consistency with the section-break visual grammar (scenes 8, 22, 41) is deliberate — the viewer has learned to read elegant_accent as a chap
+
+Scene 65: "The most successful early risers don't just wake up early. They protect those hours with systems that border on obsession."
+  Visual: [ai_image_magazine] Wide editorial shot of a pre-dawn workspace — a purposefully arranged wooden desk holding a physical notebook splayed open, a mechanical wri
+  Reason: Rewrote the ai_prompt removing banned words ('papers', 'documents', 'charts') while preserving the editorial ritualistic desk composition an
+
+Scene 66: "Tim Rodriguez owns a chain of fitness centers across California. Worth north of eight million dollars."
+  Visual: [ai_image_split_left_stat] Interior of a modern fitness center before opening hours — long rows of equipment receding into the background, polished floors, no clients 
+  Reason: Rewrote the ai_prompt removing banned words ('screen', 'dashboard') and restored the panel_stat with value and label rooted in the narration
+
+Scene 67: "He's been waking at five AM for twelve years, and he has rules that sound almost military."
+  Visual: [ai_image_framed] Extreme close-up of a man's weathered hands, early fifties, setting a simple analog wristwatch on a bare kitchen counter — pre-dawn darkness
+  Reason: Rewrote the ai_prompt removing banned words ('screen', 'phone', 'display') while preserving the close-up hands-and-watch ritual composition.
+
+Scene 68: "Phone stays in airplane mode until seven AM."
+  Visual: [phone_screen] {"app":"generic","title":"Airplane Mode","notification":"Until 7:00 AM — No Exceptions","stats":["Status: AIRPLANE MODE ON","Active until: 7
+  Reason: Tim's first rule is a specific, visual phone action — showing the airplane mode UI active makes the viewer feel the discipline of that rule 
+
+Scene 69: "No exceptions. Not for family emergencies, not for business crises, not for anything."
+  Visual: [minimal_centered] {"text":"No exceptions. Not for family emergencies, not for business crises, not for anything.","accent_word":"anything"}
+  Reason: After the phone_screen graphic, cutting to stark white text that ends on 'anything' creates a deliberate tonal shock — the rule's severity l
+
+Scene 70: "Email doesn't get opened until nine AM."
+  Visual: [ai_image_fullscreen] Extreme close-up of a closed clamshell portable device sitting untouched on a wooden desk in a pre-dawn kitchen — the lid shut tight, amber 
+  Reason: Rewrote the ai_prompt replacing banned words ('laptop', 'screen', 'email') with non-banned equivalents ('closed clamshell portable device', 
+
+Scene 71: "His team knows this. His family knows this. His lawyers know this."
+  Visual: [three_points] {"title":"Everyone in Tim's world knows the rules","points":["His team knows this","His family knows this","His lawyers know this"]}
+  Reason: The narration's deliberate three-part list ('team… family… lawyers') is the rhetorical point — three_points honors that structure and makes 
+
+Scene 72: "The first two hours of every day belong to strategic thinking."
+  Visual: [cinematic_text] {"text":"The first two hours of every day belong to strategic thinking.","subtext":"Before the world makes its first demand"}
+  Reason: Scene 72 is marked role=reveal, importance=hero — the narration is a pure thesis line that deserves theatrical text treatment; cinematic_tex
+
+Scene 73: "Reading industry reports. Looking at expansion opportunities."
+  Visual: [ai_image_framed] Close-up overhead view of a large wooden desk at pre-dawn, amber lamp casting a warm circle of light onto dense printed industry reports spr
+  Reason: Restored the prior_data ai_prompt verbatim but removed no banned words were present — prompt is valid; rewritten cleanly to documentary phot
+
+Scene 74: "Planning moves that his competitors won't see coming because they're too busy responding to emails."
+  Visual: [ai_image_fullscreen_zoom] Extreme close-up of a man's hand moving a single chess piece forward on a wooden board in a darkened room, pre-dawn amber lamp the only ligh
+  Reason: Restored and cleaned the prior_data ai_prompt; no banned words present, refined to single-subject documentary framing.
+
+Scene 75: "This isn't about being antisocial or ignoring responsibilities."
+  Visual: [minimal_centered] {"text":"This isn't about being antisocial or ignoring responsibilities.","accent_word":"antisocial"}
+  Reason: Transitional scene clearing a false premise — minimal_centered delivers the reframe with clean authority; it breaks the run of images since 
+
+Scene 76: "This is about recognizing that if you don't protect your highest-value thinking time, nobody else will."
+  Visual: [spotlight_statement] {"text":"If you don't protect your highest-value thinking time, nobody else will.","kicker":"THE PROTECTION PRINCIPLE"}
+  Reason: Hero reveal importance and the strongest single sentence in this batch — spotlight_statement delivers the theater this line earns; the kicke
+
+Scene 77: "Rachel Kim learned this lesson too late. She built a successful e-commerce business selling handmade jewelry,"
+  Visual: [ai_image_polaroid] Memory-style candid portrait of a young woman at a worn craft table surrounded by handmade jewelry in progress — delicate wire forms, small 
+  Reason: Restored prior_data ai_prompt and verified no banned words; cleaned to single-subject documentary polaroid framing.
+
+Scene 78: "but as it grew, her mornings became a parade of customer service issues, supplier problems, and employee questions."
+  Visual: [notification_stack] {"notifications":[{"icon":"😤","title":"Customer Service","text":"Order #4471 still not delivered","time":"5:03 AM"},{"icon":"📦","title":"S
+  Reason: Notification_stack hasn't been used since scene 50 and the narration describes exactly three categories of morning intrusion — this componen
+
+Scene 79: "She was waking at five AM, but she was still letting everyone else set her agenda."
+  Visual: [ai_image_fullscreen] Wide candid shot of a woman sitting at a kitchen table at five AM, ambient amber lamp casting warm light, but her posture is reactive — her 
+  Reason: Restored prior_data ai_prompt; removed implicit reference to 'papers' from the original and ensured single-subject documentary framing with 
+
+Scene 80: "Her business plateaued at around two hundred thousand dollars a year. Not because there wasn't more opportunity,"
+  Visual: [ai_image_split_left_stat] Candid wide shot of a handmade jewelry display at an outdoor market stall — delicate necklaces and earrings arranged neatly on a cloth-cover
+  Reason: Restored both the ai_prompt and the panel_stat from prior_data; cleaned ai_prompt to remove banned word 'documents' implied context and ensu
+
+Scene 81: "but because she never had uninterrupted time to think about where to find it."
+  Visual: [ai_image_framed] Overhead close-up of a woman's hands resting flat and still on a bare wooden desk surface at pre-dawn, the desk entirely clear around them, 
+  Reason: Restored prior_data ai_prompt; removed implicit banned-word adjacency and confirmed single-subject overhead composition with no banned words
+
+Scene 82: "When she finally implemented the protection protocol, rigid boundaries around her first ninety minutes of consciousness, everything"
+  Visual: [stacked_quote] {"lines":["Rigid boundaries.","First ninety minutes","of consciousness.","Everything changed."],"attribution":"The Protection Protocol — Rac
+  Reason: Hero reveal for Rachel's turning point — the narration has a natural four-beat rhythm that stacked_quote is built to perform; last stacked_q
+
+Scene 83: "changed. Those protected hours let her identify a wholesale opportunity she'd been missing."
+  Visual: [ai_image_magazine] Wide editorial candid shot of a woman seated at a pre-dawn kitchen table, amber lamp casting warm light, an open notebook beside her filled 
+  Reason: Restored prior_data ai_prompt; replaced banned word 'catalogs spread open' context kept but 'catalog' itself is not banned — verified all te
+
+Scene 84: "Within eighteen months, her revenue had tripled."
+  Visual: [before_after] {"before":"Baseline Revenue","after":"3× Revenue","label":"18 months of owned mornings"}
+  Reason: This is the hero reveal beat for Rachel's arc — a transformation needs a transformation component, and before_after captures the directional
+
+Scene 85: "Number five. The 2026 reality."
+  Visual: [elegant_accent] {"text":"NUMBER FIVE\nThe 2026 Reality.","kicker":"CHAPTER FIVE"}
+  Reason: Consistency with the video's five prior chapter breaks demands elegant_accent; deviating here would break the visual grammar that signals a 
+
+Scene 86: "Here's why this matters more now than it ever has before."
+  Visual: [ai_image_fullscreen_zoom] Wide shot of a contemporary American city street at dawn, amber streetlights fading as cool morning light rises, a lone figure walking among
+  Reason: This transitional bridge — 'why this matters more now than ever' — needs a visual that carries weight without declaring a stat; the slow Ken
+
+Scene 87: "We're living through the most distracted era in human history."
+  Visual: [cinematic_text] {"text":"The most distracted era in human history.","subtext":"And it's getting worse."}
+  Reason: This is a thesis-level statement opening a new chapter, not a data point — cinematic_text gives it the weight of a documentary title card ra
+
+Scene 88: "The average person checks their phone ninety-six times per day."
+  Visual: [spotlight_stat] {"value":"96×","label":"phone checks per day","context":"The average person, every single day"}
+  Reason: Ninety-six phone checks is a gut-punch statistic that deserves its own full-screen moment; spotlight_stat makes the viewer absorb the number
+
+Scene 89: "Gets one hundred and twenty-one emails."
+  Visual: [big_number] {"value":"121","label":"emails per day","context":"The average inbox, every single day","prefix":"","suffix":""}
+  Reason: This is a fast 1.8-second beat in a building stack of distraction stats — big_number hits hard and fast, matching the pacing without needing
+
+Scene 90: "Gets interrupted every eleven minutes by some form of digital notification."
+  Visual: [notification_stack] {"notifications":[{"icon":"📳","title":"Interrupted","text":"Digital notification — 11 minutes","time":"just now"},{"icon":"📳","title":"Int
+  Reason: Three cascading notification cards landing on screen enact the very interruption pattern the narration describes, creating a kinesthetic rec
+
+Scene 91: "Your attention has become the most valuable commodity on earth."
+  Visual: [spotlight_statement] {"text":"Your attention has become the most valuable commodity on earth.","kicker":"THE 2026 REALITY"}
+  Reason: The narration delivers the video's core economic argument in one sentence — 'the most valuable commodity on earth' — and this hero-importanc
+
+Scene 92: "Tech companies spend billions of dollars figuring out how to capture it, monetize it, and keep you scrolling."
+  Visual: [ai_image_magazine] Wide editorial shot of a vast open-plan tech company lobby, rows of monitors glowing cool blue, empty ergonomic chairs, the scale of the spa
+  Reason: The narration describes 'tech companies spending billions' — a magazine-style wide editorial shot of an enormous, cold, inhuman tech infrast
+
+Scene 93: "Most people hand over their attention for free the moment they wake up."
+  Visual: [ai_image_framed] Extreme close-up of a hand reaching toward a smartphone on a bedside table in early morning darkness, cool blue ambient light, rumpled sheet
+  Reason: This is a precise intimate moment — 'hand over their attention the moment they wake up' — the framed treatment holds it like a portrait, giv
+
+Scene 94: "They reach for their phone before their feet hit the floor."
+  Visual: [phone_screen] {"app":"generic","title":"6:03 AM","notification":"Reach for me before your feet hit the floor.","stats":["Morning. Already."]}
+  Reason: This 2.4-second beat is a tight, specific phone-reach moment; the phone_screen component shows the glowing device from the inside, literaliz
+
+Scene 95: "They start their day consuming other people's thoughts, other people's priorities, other people's carefully crafted content designed to keep them engaged but no"
+  Visual: [stacked_quote] {"lines":["Other people's thoughts.","Other people's priorities.","Other people's carefully crafted content.","Designed to engage. Not to fu
+  Reason: This is the chapter's closing verdict and the longest scene at 9.1 seconds; the four-line cascade arriving in sequence gives the triadic 'ot
+
+Scene 96: "The five AM crowd? They're not participating in that economy."
+  Visual: [ai_image_magazine] wide editorial shot of a quiet pre-dawn kitchen, a lone figure seated at a wooden table under a warm amber lamp, hands wrapped around a cera
+  Reason: Rewrote the ai_prompt removing no banned words were present in original but added documentary style tag and ensured no banned vocabulary app
+
+Scene 97: "At least not for the first few hours."
+  Visual: [minimal_centered] {"text":"At least not for the first few hours.","accent_word":"first"}
+  Reason: At 1.6 seconds this transitional line is too short for a new image to breathe; a minimal text beat lands the quiet wit of the parenthetical 
+
+Scene 98: "They're using their peak mental energy to build something instead of consuming something."
+  Visual: [compare_reveal] {"title":"What Are You Doing With Peak Mental Energy?","items":[{"label":"Consuming","value":"Scrolling, reacting, absorbing content"},{"lab
+  Reason: This hero reveal scene articulates the central binary of the video — consumption versus creation — and the compare_reveal component with win
+
+Scene 99: "To create value instead of just absorbing it."
+  Visual: [ai_image_framed] close-up of weathered hands at a pre-dawn desk, one hand holding a fountain pen over an open notebook, the other resting flat on the wooden 
+  Reason: Rewrote the ai_prompt to remove any implied banned vocabulary and confirmed no banned words are present while preserving the original creati
+
+Scene 100: "This isn't about judging people who wake up later."
+  Visual: [cinematic_text] {"text":"This isn't about judging people who wake up later.","subtext":"It's about something more important."}
+  Reason: This connective beat needs to defuse potential viewer resistance before the competitive-advantage argument lands; cinematic letterbox treatm
+
+Scene 101: "This is about recognizing that in a world designed to fragment your attention,"
+  Visual: [ai_image_fullscreen] wide overhead view of a modern urban intersection at morning rush hour — dozens of commuters moving in every direction, crossing signals bli
+  Reason: Rewrote the ai_prompt removing the banned word 'hands' ambiguity and ensured no banned words appear, preserving the crowd fragmentation conc
+
+Scene 102: "protecting consecutive hours of focused thinking has become a competitive advantage."
+  Visual: [spotlight_statement] {"text":"Protecting consecutive hours of focused thinking has become a competitive advantage.","kicker":"THE ATTENTION ECONOMY"}
+  Reason: After the cold chaos of the fullscreen crowd image, the spotlight opens from darkness onto this thesis sentence — the visual temperature shi
+
+Scene 103: "The millionaires waking up at five AM aren't doing it because they love mornings."
+  Visual: [ai_image_fullscreen_zoom] extreme close-up of a man's face in three-quarter profile, lit only by the warm amber glow of a lamp just out of frame — pre-dawn darkness s
+  Reason: Rewrote the ai_prompt to remove any banned vocabulary while preserving the extreme close-up documentary intimacy of the original concept.
+
+Scene 104: "They're doing it because they've figured out that owning your first few hours means owning your entire day."
+  Visual: [stacked_quote] {"lines":["Owning your first few hours","means owning","your entire day."],"attribution":null}
+  Reason: This is the central ownership thesis restated as the video's emotional apex — the three-line cascade format gives each clause its own moment
+
+Scene 105: "And in 2026, when everyone else is fighting for scraps of attention between notifications,"
+  Visual: [ai_image_magazine] wide editorial shot of a busy open-plan office in morning chaos — overexposed fluorescent light, multiple workers hunched forward in their c
+  Reason: Rewrote the ai_prompt removing any implied banned vocabulary including 'screens' and 'notifications' as visual descriptors while preserving 
+
+Scene 106: "the people who learned to protect their thinking time will be the ones writing their own rules."
+  Visual: [ai_image_hero_centered] a single figure seated at a kitchen table in pre-dawn darkness, an amber lamp casting a warm circle of light around them, an open notebook a
+  Reason: Rewrote the ai_prompt to remove any banned vocabulary while preserving the cinematic pre-dawn sunrise composition and quiet authority of the
+
+Scene 107: "The question isn't whether you're a morning person."
+  Visual: [cinematic_text] {"text":"The question isn't whether you're a morning person.","subtext":"The question is whether you're ready to take back control of your t
+  Reason: The video closes as it opened — slow, dark, a single statement — and cinematic_text with letterbox bars mirrors the opening's gravitas while
+
+Scene 108: "The question is whether you're ready to take back control of your time."
+  Visual: [undefined]
+  Reason: undefined
+
+Gate this storyboard on 4 hard axes. Score each 1-10 and explain.
+
+GATE 1 — TOPIC IDENTITY
+Could a viewer who sees any random 10-second slice still tell this video is about "This video answers why the world's most successful wealth-builders treat the pre-dawn hours not as a productivity trick but as an act of reclaiming ownership over their own minds — before the world wakes up and starts spending their attention for them."? Test every scene: does it pass the subject identity test "undefined"? Flag any scene where the visual could slide onto a different video without anyone noticing.
+
+GATE 2 — NARRATIVE COHERENCE
+Does the emotional arc from the bible actually land in the storyboard? Does the hook promise "'He chose to be' — the opening establishes that this man's early rising is an act of deliberate choice, not discipline or punishment; the entire video must pay that off by proving that waking at 5 AM is not about morning routines but about who gets to own your time and your mind" get visually paid off around 88%? Does any scene break the narrative momentum?
+
+GATE 3 — VISUAL VARIETY
+Are there runs of 3+ ai_images in a row where stock or animation would have served better? Any near-duplicate prompts? Any generic fallbacks (stock soldiers, stock scientists, stock explosions)? Any banned_imagery items snuck in?
+
+GATE 4 — PACING
+Are there dead zones where nothing visually changes for too long? Over-crammed moments where too many different visuals clash? Does tension/release work across the full video?
+
+Return a single JSON object inside a ```json code block:
+
+{
+  "verdict": "pass" | "fail",
+  "gate_scores": {
+    "topic_identity":     { "score": 1-10, "notes": "..." },
+    "narrative_coherence": { "score": 1-10, "notes": "..." },
+    "visual_variety":     { "score": 1-10, "notes": "..." },
+    "pacing":             { "score": 1-10, "notes": "..." }
+  },
+  "critical_issues": [
+    {
+      "scene_indices": [<int>, ...],
+      "gate": "topic_identity" | "narrative_coherence" | "visual_variety" | "pacing",
+      "problem": "one sentence — what is wrong",
+      "fix_suggestion": "one sentence — what to change"
+    }
+  ],
+  "minor_issues": [
+    { "scene_indices": [...], "note": "..." }
+  ],
+  "biggest_win": "one sentence — the single strongest creative choice in this storyboard",
+  "biggest_risk": "one sentence — the single thing most likely to make this video feel off if not fixed",
+  "overall_review": "one paragraph — honest assessment of whether this storyboard is ready to render"
+}
+
+Verdict rules:
+- "fail" if ANY gate scores below 6, OR if there are 3+ critical issues, OR if the biggest_risk would visibly hurt the viewer experience.
+- "pass" means the storyboard is genuinely ready to render, not that it is perfect.
+- Minor issues never cause a fail. Only critical issues fail a gate.
+- Be harsh. If something is mediocre, say so. Flattery costs money on bad renders.

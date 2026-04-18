@@ -1,0 +1,72 @@
+```json
+{
+  "verdict": "pass",
+  "gate_scores": {
+    "topic_identity": {
+      "score": 8,
+      "notes": "The vast majority of scenes are unmistakably anchored in iconic American wilderness and the human experience of being inside it. The hook (scenes 0–5) and callback (scenes 127–128) do exactly what the bible demands. Two scenes weaken identity: Scene 7 is a mock Instagram post that reads as generic social-media critique and could belong to any travel video, lifestyle video, or digital-detox video — the American landscape is absent. Scene 126 (the VR headset split-diagonal) is the same problem: it could belong to a tech commentary video or a meditation app ad. Both scenes are conceptually defensible but visually unmoored from the American-places subject. Scene 3 (Brooklyn apartment) risks reading as a generic 'guy leaves city' setup without sufficient landscape context to ground it. All other scenes pass the 10-second identity test clearly."
+    },
+    "narrative_coherence": {
+      "score": 8,
+      "notes": "The arc from curiosity → mild provocation → wonder-shading-into-weight → callback payoff → reflection is structurally sound and the bible's beats land in the correct positions. The hook promise is set up crisply by scenes 6–9 and the callback at scene 127 explicitly names Grand Canyon, Cadillac Mountain, and slot canyons, which is a genuine earned payoff. Two coherence problems: (1) Scene 7's Instagram post graphic introduces a mocking tone toward tourist behavior that the bible explicitly bans ('tourist crowds shot in a way that mocks or condescends') — the mock-username format '@nationalparks' with '#blessed' is light condescension and undercuts the video's stated reverence. (2) The philosophical close (scenes 125–133) runs nine consecutive scenes of near-abstract thesis delivery without a single new landscape image to ground the argument, making the emotional payoff feel increasingly theoretical rather than felt. The Glacier section (scenes 46–57) lands the 'wonder shading into weight' beat very well — this is the arc's strongest middle stretch."
+    },
+    "visual_variety": {
+      "score": 7,
+      "notes": "The storyboard uses a healthy rotation of fullscreen, magazine, circular, split, minimal_centered, spotlight, cinematic_text, stacked_quote, and stat formats. However, there are three runs of concern: (1) Scenes 34–44 (Antelope Canyon) run nine consecutive ai_image scenes with only one spotlight_statement break — despite varied crop formats, the subject matter is nearly identical (sandstone, light beams, darkness, curves) and the visual vocabulary is repetitive enough to feel indistinct by scene 42. (2) Scenes 115–124 (Great Smokies) run ten consecutive ai_image and minimal_centered scenes with no real-photo anchor, which is a credibility gap for the most visited park in the country — a real photograph of the morning mist or Cades Cove would ground the sequence. (3) Scene 5 introduces a cinematic_text thesis card immediately after only four images, which is earlier than it earns — the viewer hasn't been in the landscape long enough for this declaration to land with weight. No banned imagery was found in ai_prompts: no thumbs-up posers, no animated pin-drop maps, no Google Maps screens, no highway drone shots, no bullet-point text overlays. The mock Instagram post at scene 7 is structurally a 'banned-adjacent' risk (see narrative_coherence note) but does not technically match any banned_imagery item verbatim."
+    },
+    "pacing": {
+      "score": 7,
+      "notes": "The pacing plan is followed well through the first two-thirds: the Grand Canyon open breathes correctly, each location gets wide-to-close rhythm, and the Glacier and Death Valley sections do tighten as instructed. Two pacing problems: (1) The philosophical close (scenes 125–133) is nine scenes of pure thesis — cinematic_text, split_diagonal, fullscreen_zoom, spotlight, fullscreen, stacked_quote, elegant_accent, fullscreen_zoom, minimal_centered — and while the intent is a deliberate deceleration, the effect is a run of graphic/text scenes that stalls rather than exhales. The bible specifies 'the last sixty seconds should feel like the video is exhaling' but this sequence feels more like a lecture. The final pull-back (scene 129) is buried at position 129 of 134 and surrounded by graphic cards rather than allowed to breathe as the climactic visual moment. (2) The Savannah section (scenes 58–68) contains a second cinematic_text mid-section break at scene 64 ('BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK'), which interrupts the location's rhythm and adds an unnecessary beat — by this point in the video, the chapter-break pattern is established and a mid-chapter title card reads as hesitation rather than drama. The opening's pacing is genuinely excellent: scenes 0–5 hold the Grand Canyon for five consecutive beats before any text appears, exactly as the bible demands."
+    }
+  },
+  "critical_issues": [
+    {
+      "scene_indices": [7],
+      "gate": "topic_identity",
+      "problem": "The mock Instagram post (@nationalparks, '#blessed #nationalparks') is visually unmoored from any American landscape and carries a lightly condescending tone toward tourist behavior that the bible explicitly prohibits.",
+      "fix_suggestion": "Replace with an ai_image_magazine of a crowded overlook where visitors' faces are absorbed in their screens but the landscape is still visible and beautiful behind them — critiquing the behavior through contrast rather than mockery, keeping the American landscape in frame."
+    },
+    {
+      "scene_indices": [126],
+      "gate": "topic_identity",
+      "problem": "The VR headset split-diagonal removes the American landscape entirely for the first time since the hook and could belong to a technology commentary, meditation app, or digital-detox video with zero modification.",
+      "fix_suggestion": "Replace the VR-headset left panel with a tight shot of someone looking at a glowing screen in a dark room, then cut directly to the right panel — a real landscape at dawn — using the split itself to make the contrast without the generic VR hardware that severs the video's visual identity."
+    },
+    {
+      "scene_indices": [125, 126, 127, 128, 129, 130, 131, 132, 133],
+      "gate": "pacing",
+      "problem": "The nine-scene philosophical close runs heavily graphic and text-forward, burying the bible's resolution pull-back shot (scene 129) mid-sequence rather than using it as the climactic final image, turning an intended exhale into a lecture.",
+      "fix_suggestion": "Reorder the close so scene 129's aerial pull-back is the literal last visual — move the stacked_quote (130), elegant_accent (131), and minimal_centered (133) to precede it, and let the pull-back hold for the 'uncomfortable beat longer than expected' the bible prescribes as the true final image."
+    }
+  ],
+  "minor_issues": [
+    {
+      "scene_indices": [5],
+      "note": "The cinematic_text thesis card arrives after only four images — the Grand Canyon hasn't been inhabited long enough for this declaration to feel earned; consider pushing it one scene later and adding one more landscape beat first."
+    },
+    {
+      "scene_indices": [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44],
+      "note": "Eleven consecutive scenes in Antelope Canyon with nearly identical subject matter (sandstone, light beams, narrow passages, darkness, curves) — the section is visually repetitive despite format variety; trimming two or three scenes and inserting one real-photo anchor would sharpen it."
+    },
+    {
+      "scene_indices": [64],
+      "note": "The mid-section cinematic_text break inside Savannah ('BUT SAVANNAH'S REAL MAGIC HAPPENS AFTER DARK') interrupts the location's rhythm and is unnecessary given the established chapter-break pattern — a simple tonal shift in the ai_image that follows would achieve the same effect."
+    },
+    {
+      "scene_indices": [115, 116, 117, 118, 119, 120, 121, 122, 123, 124],
+      "note": "The Great Smokies section has no real-photo anchor despite being the most visited national park in America — one stock_real_place shot of the morning mist or Cades Cove would add credibility and break the all-ai run."
+    },
+    {
+      "scene_indices": [3],
+      "note": "The Brooklyn apartment scene risks reading as generic 'guy leaves city' setup without any visual American-landscape grounding — if the boarding pass prop from scene 2 were visible here, it would maintain the thread."
+    },
+    {
+      "scene_indices": [9],
+      "note": "The stacked_quote graphic at scene 9 and the cinematic_text at scene 5 come very close together in the hook — two consecutive graphic/text treatments within five scenes of each other slightly dilutes the landing of both."
+    }
+  ],
+  "biggest_win": "The Glacier National Park section (scenes 45–57) is the storyboard's most complete execution of the bible's emotional arc — the before_after graphic (150 → 26 glaciers), the retreating ice face, the 'you're hiking through terrain that won't exist for your grandchildren' spotlight, and the pacing tightening exactly as instructed all work in concert to deliver wonder shading into weight with genuine force.",
+  "biggest_risk": "Burying the aerial pull-back resolution shot (scene 129) mid-sequence inside a nine-scene graphic lecture means the video's most powerful and biblically mandated final image — the land continuing without us, patient and indifferent — never gets to breathe as the last thing the viewer sees, and the video ends on a text card instead of on the landscape itself.",
+  "overall_review": "This storyboard is ready to render with targeted revisions to three specific structural problems before the queue opens. The creative foundation is strong: the hook is visually committed and scale-appropriate, the location chapters are individually well-crafted with genuine variety in format and emotional register, and the bible's metaphor palette (crumpled boarding pass, light beams in darkness, glacier retreat markers) is deployed with consistency and intention throughout. The two scenes that break topic identity — the mock Instagram post and the VR headset graphic — are fixable in under an hour and should be fixed before render because they are the exact visual category the bible was built to avoid. The more consequential structural problem is the ending: the bible is explicit that the aerial pull-back should hold for an 'uncomfortable beat longer than expected' and that 'silence does the work' — instead, the pull-back is scene 129 of 134 and the video talks for four more scenes after it, ending on a minimal_centered text card. Reordering the close so the pull-back is the final image would cost nothing and would transform a good ending into the one the bible was asking for. Fix those three issues — mock Instagram, VR headset, close reorder — and this storyboard is clean."
+}
+```

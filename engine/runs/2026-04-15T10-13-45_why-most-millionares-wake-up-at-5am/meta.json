@@ -1,0 +1,15 @@
+{
+  "run_id": "2026-04-15T10-13-45_why-most-millionares-wake-up-at-5am",
+  "topic": "Why Most Millionares Wake Up At 5AM",
+  "niche": "Explainer business",
+  "target_seconds": 120,
+  "started_at": "2026-04-15T10:13:45.203Z",
+  "status": "in_progress",
+  "steps_completed": [
+    "0-video-bible"
+  ],
+  "total_input_tokens": 3737,
+  "total_output_tokens": 2295,
+  "total_cost_usd": 0.045636,
+  "errors": []
+}

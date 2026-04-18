@@ -1,0 +1,149 @@
+{
+  "decisions": [
+    {
+      "scene_index": 0,
+      "menu_key": "ai_image_fullscreen_zoom",
+      "data": {
+        "ai_prompt": "extreme close-up of a digital clock on a dark nightstand reading 5:27 AM, cool blue LED numerals casting the only light in a pitch-black room, faint blurred reflection of a man's face in the clock's surface, shallow depth of field, documentary photography, intimate and voyeuristic atmosphere"
+      },
+      "ai_prompt": "extreme close-up of a digital clock on a dark nightstand reading 5:27 AM, cool blue LED numerals casting the only light in a pitch-black room, faint blurred reflection of a man's face in the clock's surface, shallow depth of field, documentary photography, intimate and voyeuristic atmosphere",
+      "reasoning": "The bible's beat 1 is explicit — this timestamp is the hook's entire visual gravity; the slow Ken-Burns zoom holds it long enough for the number to register, matching the pacing instruction to 'let the 5:27 AM timestamp breathe.'",
+      "ledger_summary": "Scene 0: ai_image_fullscreen_zoom — close-up digital clock 5:27 AM, cool blue light, dark room, hook opening."
+    },
+    {
+      "scene_index": 1,
+      "menu_key": "ai_image_magazine",
+      "data": {
+        "ai_prompt": "wide atmospheric shot of a man in a wrinkled t-shirt seated at a small kitchen table before dawn, a laptop open casting pale light on his face, a ceramic mug of coffee beside him going cold, the kitchen dark except for a single lamp overhead, warm amber glow, intimate documentary style, cinematic grain"
+      },
+      "ai_prompt": "wide atmospheric shot of a man in a wrinkled t-shirt seated at a small kitchen table before dawn, a laptop open casting pale light on his face, a ceramic mug of coffee beside him going cold, the kitchen dark except for a single lamp overhead, warm amber glow, intimate documentary style, cinematic grain",
+      "reasoning": "The magazine full-bleed editorial frame gives the kitchen scene room to breathe as an establishing shot — the warm amber palette against the prior cool blue clock creates the visual contrast the bible flags as 'owned time vs stolen time' and avoids repeating fullscreen treatment back-to-back.",
+      "ledger_summary": "Scene 1: ai_image_magazine — wide kitchen table pre-dawn, man in wrinkled tee, warm amber lamp, cold coffee, editorial frame."
+    },
+    {
+      "scene_index": 2,
+      "menu_key": "spotlight_statement",
+      "data": {
+        "text": "Not because he has to be. Because he chose to be.",
+        "kicker": "5:27 AM"
+      },
+      "fit_proof": "The narration's exact words 'not because he has to be — because he chose to be' are the hook_promise the entire video is built around; the spotlight opening from darkness mirrors the single-lamp-in-a-dark-room visual world and gives this pivotal sentence the theatrical weight it earns.",
+      "reasoning": "This is the video's philosophical thesis line delivered in the first 15 seconds — it needs to be read on screen, not hidden behind another image; the warm spotlight aesthetic matches the lamp/amber visual world already established.",
+      "ledger_summary": "Scene 2: spotlight_statement — 'Not because he has to be. Because he chose to be.' — hook thesis revealed, text treatment used."
+    },
+    {
+      "scene_index": 3,
+      "menu_key": "ai_image_vintage_film",
+      "data": {
+        "ai_prompt": "a tired man in his early thirties standing in a dim failing restaurant kitchen late at night, stainless steel surfaces, sparse customers visible through a service window, his posture slumped and defeated, fluorescent overhead light, documentary realism, sepia-toned grain, melancholy atmosphere, cinematic film grain"
+      },
+      "ai_prompt": "a tired man in his early thirties standing in a dim failing restaurant kitchen late at night, stainless steel surfaces, sparse customers visible through a service window, his posture slumped and defeated, fluorescent overhead light, documentary realism, sepia-toned grain, melancholy atmosphere, cinematic film grain",
+      "reasoning": "The narration describes David Chen's 'before' — a struggling past three years ago — and the vintage film aesthetic visually codes this as memory and contrast, separating his former life from the amber pre-dawn world of the present without any telling-not-showing.",
+      "ledger_summary": "Scene 3: ai_image_vintage_film — David Chen flashback, failing restaurant kitchen, slumped figure, sepia past-tense treatment."
+    },
+    {
+      "scene_index": 4,
+      "menu_key": "ai_image_split_left_stat",
+      "data": {
+        "ai_prompt": "aerial view of a diverse collection of residential properties — brick townhouses, suburban homes, apartment buildings — spread across different neighborhoods photographed from above at golden hour, warm light, real estate documentary style, no people",
+        "panel_stat": {
+          "value": "17",
+          "label": "Properties. Three States."
+        }
+      },
+      "ai_prompt": "aerial view of a diverse collection of residential properties — brick townhouses, suburban homes, apartment buildings — spread across different neighborhoods photographed from above at golden hour, warm light, real estate documentary style, no people",
+      "fit_proof": "The narration states 'he owns seventeen properties across three states,' directly supporting the stat value of 17 and label referencing three states.",
+      "reasoning": "The panel_stat field was present in prior_data but not surfaced in the decision output — restoring it verbatim from the validated prior_data to satisfy the ai_image_split_left_stat requirement.",
+      "ledger_summary": "Restored missing panel_stat with value '17' and label 'Properties. Three States.' to match narration and fix validation error.",
+      "panel_stat": {
+        "value": "17",
+        "label": "Properties. Three States."
+      },
+      "_v2_repaired": true
+    },
+    {
+      "scene_index": 5,
+      "menu_key": "stacked_quote",
+      "data": {
+        "lines": [
+          "Not talent.",
+          "Not luck.",
+          "Not even money.",
+          "Twenty-seven extra minutes."
+        ],
+        "attribution": "The only difference"
+      },
+      "fit_proof": "The narration's rhetorical structure — three negations followed by one quiet revelation — is a natural cascade that lands one line at a time; the stacked_quote's sequential cascade-in animation mirrors this exact rhythm and makes the final line land like a punch.",
+      "reasoning": "This is the reveal beat of the opening arc and its power is entirely in the rhythm of the negations — a static image would bury that structure; the cascading lines let each denial land before the answer arrives.",
+      "ledger_summary": "Scene 5: stacked_quote — four-line cascade 'Not talent / Not luck / Not even money / Twenty-seven extra minutes,' rhetorical reveal."
+    },
+    {
+      "scene_index": 6,
+      "menu_key": "ai_image_fullscreen",
+      "data": {
+        "ai_prompt": "a crowded social media feed visible on a desk surface beside a scattered pile of self-help books with bright covers, a half-eaten breakfast, an unmade bed in the background, chaotic morning domestic scene, cool overexposed daylight flooding through curtains, shallow focus on the messy foreground, documentary realism"
+      },
+      "ai_prompt": "a crowded social media feed visible on a desk surface beside a scattered pile of self-help books with bright covers, a half-eaten breakfast, an unmade bed in the background, chaotic morning domestic scene, cool overexposed daylight flooding through curtains, shallow focus on the messy foreground, documentary realism",
+      "reasoning": "The narration explicitly dismisses 'productivity hacks, morning routines, self-help garbage on social media' — a full-bleed image of the cluttered, overexposed chaos world visually represents everything being rejected, matching the bible's cool/chaotic palette for stolen time.",
+      "ledger_summary": "Scene 6: ai_image_fullscreen — chaotic morning desk, self-help books, overexposed daylight, cool palette, 'stolen time' visual world."
+    },
+    {
+      "scene_index": 7,
+      "menu_key": "cinematic_text",
+      "data": {
+        "text": "Stealing time from a world that wants to control every second of your day.",
+        "subtext": "This is what early rising is actually about."
+      },
+      "fit_proof": "The narration delivers the video's central thesis in its most confrontational form — 'stealing time from a world that wants to control every second' — and the prestige-documentary letterbox treatment gives this ideological declaration the gravity it needs to land as a turning point, not a passing line.",
+      "reasoning": "After the dismissal of self-help framing in scene 6, this is the first time the video states its actual argument — the cinematic_text chapter-break treatment marks it as the video's true subject, distinct from what came before.",
+      "ledger_summary": "Scene 7: cinematic_text — 'Stealing time from a world that wants to control every second' — central thesis declared, cinematic letterbox."
+    },
+    {
+      "scene_index": 8,
+      "menu_key": "elegant_accent",
+      "data": {
+        "text": "The Math That Changes Everything.",
+        "kicker": "NUMBER ONE"
+      },
+      "fit_proof": "The narration delivers a section header — 'Number one. The math that changes everything' — and the editorial accent bar clearly signals a structural chapter transition without the full cinematic weight of cinematic_text (just used in scene 7), keeping visual variety intact.",
+      "reasoning": "This is a connective/transition beat signaling a new section; elegant_accent gives it editorial authority without competing with the cinematic_text used one scene earlier or burning a second big-text moment on a structural marker.",
+      "ledger_summary": "Scene 8: elegant_accent — 'NUMBER ONE / The Math That Changes Everything' — section chapter break, editorial transition."
+    },
+    {
+      "scene_index": 9,
+      "menu_key": "phone_screen",
+      "data": {
+        "app": "generic",
+        "title": "ALARM",
+        "notification": "7:30 AM — Snooze",
+        "stats": [
+          "Snoozed 1 time",
+          "Next alarm: 7:39 AM"
+        ]
+      },
+      "fit_proof": "The narration describes a specific phone alarm moment — '7:30 AM, snooze button' — and the phone_screen mockup renders this UI cleanly and literally, making the viewer see their own morning habit reflected back at them exactly as the bible's emotional arc note at 25% says ('the recognition should be slightly uncomfortable').",
+      "reasoning": "A phone alarm UI is the exact object the narration names; rendering it as a clean mockup is more legible and more intimate than an AI image of someone holding a phone, and creates the 'uncomfortable recognition' the bible calls for at this emotional beat.",
+      "ledger_summary": "Scene 9: phone_screen — alarm UI showing 7:30 AM snooze, 'Snoozed 1 time / Next alarm 7:39 AM,' uncomfortable recognition beat."
+    },
+    {
+      "scene_index": 10,
+      "menu_key": "ai_image_framed",
+      "data": {
+        "ai_prompt": "a person's hand reaching from under rumpled bedsheets to silence a phone on a nightstand for the second time, morning light barely starting through curtains, cool blue-grey color temperature, motion blur on the reaching arm suggesting groggy urgency, documentary style, shallow focus on the glowing phone screen edge"
+      },
+      "ai_prompt": "a person's hand reaching from under rumpled bedsheets to silence a phone on a nightstand for the second time, morning light barely starting through curtains, cool blue-grey color temperature, motion blur on the reaching arm suggesting groggy urgency, documentary style, shallow focus on the glowing phone screen edge",
+      "reasoning": "The narration continues the snooze sequence — 7:39, snooze again — and a framed close-up of the groggy reaching hand gives this beat intimacy and the cool blue-grey stolen-time palette without repeating the phone_screen UI component back-to-back.",
+      "ledger_summary": "Scene 10: ai_image_framed — hand reaching to snooze phone second time, rumpled sheets, cool blue-grey, groggy morning intimacy."
+    },
+    {
+      "scene_index": 11,
+      "menu_key": "ai_image_split_diagonal",
+      "data": {
+        "ai_prompt": "a person rushing out of an apartment building front door at morning rush hour, coat half-buttoned, coffee cup in one hand, phone in the other, bright harsh overexposed daylight, crowded city sidewalk beginning to fill, documentary street photography style, motion blur on background commuters"
+      },
+      "ai_prompt": "a person rushing out of an apartment building front door at morning rush hour, coat half-buttoned, coffee cup in one hand, phone in the other, bright harsh overexposed daylight, crowded city sidewalk beginning to fill, documentary street photography style, motion blur on background commuters",
+      "reasoning": "The narration lands on '8:45, rush out the door' — the diagonal reveal treatment visually signals the transition from the snooze sequence to the chaotic outside world, and its animating-in-from-left motion mirrors the sudden lurch from reactive morning to the street.",
+      "ledger_summary": "Scene 11: ai_image_split_diagonal — person rushing out door 8:45 AM, overexposed daylight, crowded sidewalk, diagonal reveal signals world-entering transition."
+    }
+  ]
+}

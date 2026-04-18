@@ -1,0 +1,60 @@
+```json
+{
+  "verdict": "broken_thread",
+  "overall_continuity_score": 6,
+  "broken_scenes": [
+    {
+      "scene_index": 3,
+      "why_it_breaks": "A cramped Brooklyn studio apartment drops us into a backstory that was never established and never returns — the film opened with a man at the canyon rim, and this flashback has no visual bridge to get us there or back.",
+      "suggested_replacement": "A close-up of the man's face at the canyon rim, eyes adjusting to the scale of the void — an internal arrival shot that keeps us at the location rather than cutting away to a place we'll never see again."
+    },
+    {
+      "scene_index": 7,
+      "why_it_breaks": "A graphic mocking an Instagram post is a tonal and visual non-sequitur between two straightforward observational shots of tourists — it editorializes with social-media irony in a film that otherwise speaks in landscape and silence.",
+      "suggested_replacement": "A tight shot of a phone screen showing a blurry, auto-exposed photo of the overlook — the landscape unrecognizable through the screen — held in someone's hand while the actual view blazes behind them, making the same point visually without breaking the documentary register."
+    },
+    {
+      "scene_index": 25,
+      "why_it_breaks": "An archival-feeling railroad construction scene is a historical tangent that has no visual or narrative setup — the film cuts from an aerial of the Overseas Highway directly into a period piece with no transition to explain why we've gone back in time.",
+      "suggested_replacement": "A low angle shot of the Overseas Highway's concrete pilings disappearing into turquoise water, a visual echo of old trestles that earns the historical connection without requiring a full archival scene."
+    },
+    {
+      "scene_index": 32,
+      "why_it_breaks": "A dim canyon trail with an unreadable wooden sign appears between the Florida Keys coral reef sequence and the title card for Antelope Canyon — it belongs to no location that has been established and reads as a placeholder or accidental insertion.",
+      "suggested_replacement": "A transitional aerial shot pulling up from turquoise Keys water to reveal the hard red-brown desert edge of Arizona, a geographic dissolve that physically moves the viewer from one world to the next."
+    },
+    {
+      "scene_index": 63,
+      "why_it_breaks": "A wedding ceremony under a live oak is a human-interest vignette that introduces an entirely new cast of characters — a couple — with no connection to the solitary traveler thread or the observational tone the film has maintained through every other location.",
+      "suggested_replacement": "A single person sitting alone on a bench beneath the same massive live oak, face tilted up into the Spanish moss canopy, the weight of the place landing on one quiet figure rather than a staged celebration."
+    },
+    {
+      "scene_index": 72,
+      "why_it_breaks": "A 'cinematic cross-section concept' of Crater Lake filling over millennia is a visualized scientific diagram — an abstract or illustrated shot — dropped between two photographic observational images, breaking the documentary's visual language entirely.",
+      "suggested_replacement": "A time-lapse or long-exposure shot of snowmelt cascading down the caldera rim into the lake surface, showing the filling process through real observed imagery rather than a conceptual graphic."
+    },
+    {
+      "scene_index": 98,
+      "why_it_breaks": "A horse-drawn carriage with a family on a carriage road introduces a new group of anonymous characters mid-sequence, pulling focus away from the solitary traveler thread and landing on a tourism-brochure image that serves no narrative function.",
+      "suggested_replacement": "A lone figure walking the same carriage road through peak autumn color, seen from behind and small against the birch trunks, reconnecting to the solitary-witness motif that runs through the film."
+    },
+    {
+      "scene_index": 110,
+      "why_it_breaks": "A figure in a white pressure suit on the Death Valley salt flat is a surreal, costumed image that reads as an art installation or sci-fi reference — it shatters the naturalistic documentary tone and has no visual antecedent or follow-up to earn the absurdity.",
+      "suggested_replacement": "A lone visitor in ordinary hiking clothes standing at the center of the Badwater Basin salt flat, dwarfed by the blinding white expanse, the human scale making the inhospitability legible without costume theatrics."
+    },
+    {
+      "scene_index": 126,
+      "why_it_breaks": "A split-diagonal frame showing a VR headset user beside a landscape is a graphic design conceit — a manufactured diptych — that abandons the film's observational visual language in favor of an illustrated argument, feeling like a slide from a TED talk dropped into a documentary.",
+      "suggested_replacement": "A simple cut between two consecutive shots: someone indoors staring at a bright phone screen in a dark room, then a hard cut to a wide landscape with no human sound — the juxtaposition achieved through editing rather than graphic design."
+    },
+    {
+      "scene_index": 127,
+      "why_it_breaks": "A triptych of three locations compressed into one wide cinematic frame is another graphic-design construct masquerading as a shot — it cannot exist as a photographed or filmed image and breaks the film's visual covenant with the viewer at the exact moment it should be paying off emotionally.",
+      "suggested_replacement": "A single wide shot of the returning silhouette on Cadillac Mountain at sunrise — the visual callback already scripted in beat 6 — which carries the emotional weight of the entire journey without requiring a composite."
+    }
+  ],
+  "strongest_thread": "The recurring solitary silhouette — hands holding a boarding pass at the Grand Canyon rim, evolving to open empty hands on Cadillac Mountain — is a clean, earned visual throughline that gives the film a genuine protagonist arc and makes beats 1, 5, and 6 feel like actual cinema.",
+  "editor_note": "This shot list is doing two different jobs and only succeeding at one of them. When it trusts the landscape and the lone figure — the Canyon silhouette, the person dangling legs at Crater Lake, the guide's hands in Antelope Canyon light — it genuinely reads like documentary footage from a film with something to say. The visual language in those stretches is coherent, patient, and specific. But the list keeps breaking its own contract: the Brooklyn apartment that appears once and vanishes, the pressure-suit figure in Death Valley, the wedding couple in Savannah, the VR headset split-frame, the triptych composite. These aren't documentary shots — they're pitch-deck illustrations. They signal that someone didn't fully trust the landscape to carry the argument, so they papered over the gaps with graphic concepts disguised as visuals. The ten-destination structure also creates a structural problem no shot list can fully solve: each location gets its own mini-arc, and the transitions between them are thin. The viewer experiences ten short films rather than one long journey. The boarding-pass-to-open-hands throughline is the right answer to this problem, but it only appears at the very beginning and the very end — it needs to be woven into the intermediate locations to feel like a continuous story rather than bookends on a listicle. Tighten the graphic overlays to function as chapter titles only, cut the shots that introduce new characters, and let the single traveler carry every location, and this becomes a genuine 8. As assembled, it's a 6 — competent, occasionally beautiful, but not yet a film."
+}
+```

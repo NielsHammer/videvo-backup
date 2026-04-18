@@ -1,0 +1,31 @@
+{
+  "run_id": "2026-04-15T10-36-37_why-most-millionares-wake-up-at-5am",
+  "topic": "Why Most Millionares Wake Up At 5AM",
+  "niche": "Explainer business",
+  "target_seconds": 120,
+  "started_at": "2026-04-15T10:36:37.760Z",
+  "status": "in_progress",
+  "steps_completed": [
+    "0-video-bible",
+    "1-scene-boundaries",
+    "2-storyboard-visuals-batch-1",
+    "3-storyboard-visuals-batch-2",
+    "4-storyboard-visuals-batch-3",
+    "5-storyboard-visuals-batch-4",
+    "6-storyboard-visuals-batch-5",
+    "7-storyboard-visuals-batch-6",
+    "8-storyboard-visuals-batch-7",
+    "9-storyboard-visuals-batch-8",
+    "10-storyboard-visuals-batch-9",
+    "11-storyboard-visuals-batch-10",
+    "12-storyboard-critic",
+    "13-taste-reviewer",
+    "14-visual-continuity",
+    "15-infographic-wishlist",
+    "16-storyboard-adapter-build"
+  ],
+  "total_input_tokens": 200803,
+  "total_output_tokens": 52331,
+  "total_cost_usd": 1.387374,
+  "errors": []
+}
